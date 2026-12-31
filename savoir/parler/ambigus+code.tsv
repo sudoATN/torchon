@@ -1,0 +1,16 @@
+ultra[ -](?:think|fink|tink|thinke|syncke)|ultrafink|ultratink	ultrathink	*
+ultra[ -](?:sink|sinque)(?= (?:sur|on|about|et|and|this|ce|cette|la|le|pour)(?!\w))	ultrathink	ia,code
+(?:work|worke|ouorke?)[ -](?:tree|tri|trie|triz)|ouorktri(?:e)?	worktree	code,ia
+(?:work|worke|ouorke?)[ -](?:trees|tris)	worktrees	code,ia
+contexte?[ -](?:rote?|rotte|rod)	context rot	ia
+(?:token|tokene|tokens)[ -]?max(?:ing|sing|ine|igne|in)	tokenmaxxing	*
+(?:bench|benche)[ -]?max(?:ing|sing|ine|igne)	benchmaxxing	*
+(?:harnesse|arnesse|hareness|harnaisse)	harness	ia,code
+rafle[ -](?:loop|loupe?|loope)|(?:ralf|ralfe|ralphe)[ -](?:loop|loope)	ralph loop	ia,code
+zergue?(?= (?:it|this|that|ca|moi|tout|le|la|les|everything)(?!\w))	zerg	*
+(?:niouke?|nyouke?|nouke)(?= (?:it|this|that|the|ca|moi|tout|le|la|les|mon|ma|everything)(?!\w))	nuke	*
+(?:yite?|yitte|hyite)(?= (?:it|this|that|the|ca|le|la|les|mon|ma)(?!\w))	yeet	*
+(?:l[ -]g[ -]t[ -]m|el[ -]gi[ -]ti[ -]em(?:me)?|elle[ -]gi[ -]ti[ -]em)	LGTM	*
+(?:re[ -]facto|refacteau|refactot|refactaux)	refacto	code
+d[ie][ -]slope?	deslop	ia,code
+(?:tek|teck|taque)[ -](?:dette|debt|dett)	tech debt	code,ia

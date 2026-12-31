@@ -1,0 +1,50 @@
+(?:i'm|im|i am) (?:so |super |really |hella |kinda |lowkey |getting )*tilted(?! (?:to|towards?|back|backwards?|forward|on|at an?|in|left|right)\b)	I'm very frustrated
+(?:(?<=he's )|(?<=hes )|(?<=she's )|(?<=you're )|(?<=youre )|(?<=i'm )|(?<=im )|(?<=they're )|(?<=he is )|(?<=bro is )|(?<=she is )|(?<=they are ))(?:(?:so|actually|completely|totally|absolutely|lowkey) washed(?=\s*(?:[.!?…)]|$)|\s+(?:bro|dude|man|lol|lmao|rn|tho|fr|ngl|tbh|today|yesterday|tonight|last night)\b)|washed(?= (?:bro|dude|lol|lmao|tho|fr|ngl|tbh|now bro)\b))	no longer as good as before
+massive l(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	huge failure
+massive w(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	huge success
+(?:(?<=is it a )|(?<=is this a )|(?<=is that a )|(?<=was it a )|(?<=was that a )|(?<=was this a ))w or (?:an? )?l(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	success or a failure
+zerg[ -]?rush(?= (?:the|this|that|these|those|my|our|your|it|his|her|their)\b)	throw massive effort all at once at
+zerg[ -]?rushed(?= (?:the|this|that|these|those|my|our|your|it|his|her|their)\b)	threw massive effort all at once at
+buff(?: up)?(?= (?:the|my|this|that|our|his|her|its) (?:first |second |last |main |whole |final |base |fire |ice |new |old )?(?:intro|introduction|conclusion|essay|cv|resume|cover letter|pitch|ending|thumbnail|title|hook|paragraph|section|script|speech|argument|prompt|stats?|damage|health|speed|character|class|weapon|sword|gun|boss|hero|champion|tower|unit|team|deck|card|build|spell|ability|enemy|enemies|player|loot|drops?|xp|economy|difficulty)\b)(?![^.!?\n]{0,60}\b(?:shin\w*|polish\w*|cloth|wax\w*|scratch\w*|sandpaper|wheel|rust\w*|varnish)\b)	strengthen
+buffing(?: up)?(?= (?:the|my|this|that|our|his|her|its) (?:first |second |last |main |whole |final |base |fire |ice |new |old )?(?:intro|introduction|conclusion|essay|cv|resume|cover letter|pitch|ending|thumbnail|title|hook|paragraph|section|script|speech|argument|prompt|stats?|damage|health|speed|character|class|weapon|sword|gun|boss|hero|champion|tower|unit|team|deck|card|build|spell|ability|enemy|enemies|player|loot|drops?|xp|economy|difficulty)\b)(?![^.!?\n]{0,60}\b(?:shin\w*|polish\w*|cloth|wax\w*|scratch\w*|sandpaper|wheel|rust\w*|varnish)\b)	strengthening
+(?<=needs a )buff(?=\s*(?:[.,;:!?…)]|$)|\s+(?:but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	boost
+(?<=need a )buff(?=\s*(?:[.,;:!?…)]|$)|\s+(?:but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	boost
+(?:^|(?<=to )|(?<=and )|(?<=please )|(?<=should )|(?<=could )|(?<=can )|(?<=they )|(?<=you )|(?<=we )|(?<=just )|(?<=gonna )|(?<=will )|(?<=i )|(?<=would )|(?<=did )|(?<=must )|(?<=don't )|(?<=didn't )|(?<=also )|(?<=then )|(?<=[.!?,;:] ))nerf(?= (?:the|my|this|that|these|those|our|his|her|its|their)\b(?! (?:guns?|darts?|blasters?|toys?|war|battle|party)))(?! my (?:kids?|son|daughter|nephew)\b)	tone down
+(?<=needs a )nerf(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	weakening
+(?<=need a )nerf(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	weakening
+(?<!who is )(?<!who was )(?<!who's )(?<!where is )(?:(?<=is )|(?<=are )|(?<=was )|(?<=were )|(?<=looks )|(?<=feels )|(?<=it's )|(?<=its )|(?<=that's )|(?<=he's )|(?<=she's )|(?<=they're ))op(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	much too powerful
+cheese(?= (?:the|this|that|my|our) (?:\w+ )?(?:boss|fight|level|exam|test|quiz|assignment|homework|system|algorithm|mission|quest|game|interview|ranking|leaderboard|final|raid|puzzle)\b)	use an easy trick to beat
+cheesed(?= (?:the|this|that|my|our) (?:\w+ )?(?:boss|fight|level|exam|test|quiz|assignment|homework|system|algorithm|mission|quest|game|interview|ranking|leaderboard|final|raid|puzzle)\b)	used an easy trick to beat
+cheesing(?= (?:the|this|that|my|our) (?:\w+ )?(?:boss|fight|level|exam|test|quiz|assignment|homework|system|algorithm|mission|quest|game|interview|ranking|leaderboard|final|raid|puzzle)\b)	using an easy trick to beat
+(?:add|put|give)(?: some| more| a bit of| a little| a lot of)? juice (?:to|into|in)(?= (?:the |my |our |this |every |each )(?:\w+ )?(?:game|combat|jump|jumping|dash|attack|attacks|animations?|movement|gameplay|platformer|shooting|gunplay|weapons?|hits?|buttons?|controls)\b(?! (?:day|night)))	add lively, satisfying feedback effects to
+juice up(?= (?:the |my |our |this |every |each )(?:\w+ )?(?:game|combat|jump|jumping|dash|attack|attacks|animations?|movement|gameplay|platformer|shooting|gunplay|weapons?|hits?|buttons?|controls)\b(?! (?:day|night)))	add lively, satisfying feedback effects to
+(?:(?<=game has )|(?<=game needs )|(?<=game lacks )|(?<=combat has )|(?<=combat needs )|(?<=combat lacks )|(?<=jump has )|(?<=jump needs )|(?<=gameplay needs )|(?<=gameplay lacks )|(?<=gameplay has ))(?:no|zero) juice	no lively, satisfying feedback effects
+(?:(?<=game has )|(?<=game needs )|(?<=game lacks )|(?<=combat has )|(?<=combat needs )|(?<=combat lacks )|(?<=jump has )|(?<=jump needs )|(?<=gameplay needs )|(?<=gameplay lacks )|(?<=gameplay has ))(?:some |more |a bit of )?juice(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	more lively, satisfying feedback effects
+(?:i[ -]frames?|iframes)(?! (?:interval|every|and p-?frames?|distance))(?=[^.!?\n]{0,40}\b(?:dodge|dodging|roll(?! (?:back|up|out))|rolling(?! (?:back|up|out))|dashing|parry|boss|invincib\w*|taking damage|takes damage|getting hit)\b)	invincibility frames
+(?:(?<=dodge )|(?<=roll ))i[ -]?frames?|(?<=dash )i[ -]frames?	invincibility frames
+(?<!should )(?<!do )i main(?= (?:a |an )?[a-z])(?! (?:is|was|are|and|or|in|on|reason|idea|point|goal|problem|issue|thing|question|branch|menu|page)s?\b)	I mostly play
+who (?:do|should) (?:you|i) main	which character should be played most
+(?:(?<=he's )|(?<=hes )|(?<=she's )|(?<=shes )|(?<=you're )|(?<=youre )|(?<=i'm )|(?<=im )|(?<=they're )|(?<=he is )|(?<=she is )|(?<=you are )|(?<=i am )|(?<=they are )|(?<=bro is )|(?<=this guy is )|(?<=this kid is ))(?:so |actually |absolutely |insanely |fucking )?cracked at(?! (?:last|least|work|night|home|school|age|this point|the thought|the idea)\b)(?! (?:the |both |one |its |his |her )?(?:edges?|corners?|seams?|sides?|top|bottom|base|joints?|screen)\b)	extremely good at
+grinding(?= (?:out )?(?:leetcode|ranked|xp|exp|rep|duolingo|anki|math|maths|practice (?:tests|exams)|past papers|exams?(?! papers?)|applications|job applications|solo ?q|elo|dailies|quests)\b)	spending many hours on
+grind(?= (?:out )?(?:leetcode|ranked|xp|exp|rep|duolingo|anki|math|maths|practice (?:tests|exams)|past papers|exams?(?! papers?)|applications|job applications|solo ?q|elo|dailies|quests)\b)	spend many hours on
+no[ -]?lif(?:ing)(?= (?:this|that|the|my|it|[a-z]+)\b)	spending all my time on
+(?<![a-z] )no shot(?= (?:you|he|she|they|this|that|it|its|it's|i|i'm|we|bro|my|the)\b)	there is no way
+(?<![a-z] )no shot(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\b)	no way
+kit(?:e|ing)(?= (?:the |a |some |those )?(?:boss|enemy|enemies|mobs?|zombies|monsters?)\b)(?! (?:the |a )?\w+ (?:gave|bought|made|sent)\b)	attack while keeping distance from
+(?:(?<=to )|(?<=can )|(?<=could )|(?<=will )|(?<=gonna )|(?<=can't )|(?<=cannot )|(?<=just )|(?<=would ))tank(?= (?:the |all the |those |some |more |a few )?(?:hits?|damage|blows?|loss(?:es)?|criticism|hate)\b)(?<!compared to tank)(?<!due to tank)(?<!relating to tank)	absorb
+(?<!police )(?<!the )(?<!a )raid(?= (?:a |an |another |the |some )?(?:small |smaller |other )?(?:streamers?|channel|stream)\b(?! (?:islands?|tunnel)))	send my viewers to
+(?<=to )100 ?(?:%|percent)(?= (?:it|the game|this game|every level)\b)	complete everything in
+(?:got|took) the dub(?=\s*(?:[.!?…)]|$)|\s+(?:bro|dude|man|lol|lmao|rn|tho|fr|ngl|tbh|today|yesterday|tonight|last night)\b)	won
+my k/?d(?: ratio)?(?! trees?\b)(?! ratio)	my kills to deaths ratio
+nerf it	make it weaker
+nerf him	make him weaker
+nerf them	make them weaker
+take the dub(?=\s*(?:[.!?…)]|$)|\s+(?:bro|dude|man|lol|lmao|rn|tho|fr|ngl|tbh|today|yesterday|tonight|last night)\b)	win
+just go next(?=\s*(?:[.!?…)]|$)|\s+(?:bro|dude|man|lol|lmao|rn|tho|fr|ngl|tbh|today|yesterday|tonight|last night)\b)	just drop it and move on
+my pb(?! ?(?:&|n j|and j|j\b|sandwich\w*|cups?|cookies?|toast|jar|jelly|recipes?|balls?))	my personal best
+(?<=a )new pb(?! ?(?:&|n j|and j|j\b|sandwich\w*|cups?|cookies?|toast|jar|jelly|recipes?|balls?))	new personal best
+(?<=a )psa 10(?= (?:card|copy|charizard|pikachu|slab|grade|version|rookie)\b)	perfect-condition (PSA 10)
+(?:(?<=is )|(?<=are )|(?<=stop )|(?<=you're )|(?<=youre )|(?<=he's )|(?<=she's )|(?<=it's )|(?<=they're )|(?<=keeps ))sandbagging(?! (?:the|our|their|my|a|homes?|houses?|against|rivers?|around|before|along|everything)\b)	deliberately performing below full ability
+(?:full )?team wipe(?! down)	full team elimination
+new game plus(?! (?:a|an|the|some|two|three|my|our|his|her)\b)	new game plus (starting over with the progress kept)
+(?<!cheese )(?<!fender )(?<!vintage )(?<!squier )(?<!guitar )strats(?![^.!?\n]{0,60}\b(?:fender|squier|guitars?|telecasters?|teles|pickups?|amps?)\b)	strategies

@@ -1,0 +1,429 @@
+@droits
+firm|strong|tough|no.?nonsense|not a pushover = the tone of a formal demand letter: courteous, unhedged, one quantified request and one clear deadline
+scary|scare them|put pressure|make them sweat|light a fire = legitimate pressure: dated facts, cited evidence, a fixed deadline and the next step named calmly, with no threats or insults
+professional|official|serious|legit = a structured letter with a subject line, reference numbers, a dated timeline, a specific request and a response deadline
+simple|plain english|for dummies|i'm clueless = everyday words, every legal term explained in one sentence, and a single step to deal with at a time
+makes no sense|legalese|gibberish|confusing = a text to restate in plain language: who must do what, by when, with which document
+nice|friendly|without a fight|keep the peace|civil = an amicable, factual request that leaves the other side a way out and still creates a paper trail
+unfair|not ok|screw\w* me|ripp\w* me off|taking the piss = a specific breach of an obligation, described through dated, verifiable facts instead of accusations
+scam\w*|sketchy|shady|dodgy|sus = concrete red flags: upfront payment, unverifiable identity, vague clauses, artificial urgency and nothing in writing
+legal|allowed to|can they do that|my rights = a straight answer on the principle, then its conditions, its exceptions and what varies by jurisdiction
+fast|quick\w*|asap|urgent = the deadline that could cost me a right first, then the shortest route with dated proof of delivery
+short|not an essay|to the point|brief = one page at most: the facts in three sentences, the request in one, the deadline in one
+airtight|bulletproof|solid|rock solid = a file backed by numbered exhibits, a timeline without gaps and no claim without supporting evidence
+free|without a lawyer|cheap|can't afford = free or low-cost remedies: mediation, ombudsman, small claims, tenant or consumer groups, legal aid clinics
+get my money back|refund me|what they owe me = a refund request stating the exact amount, supporting receipts, preferred payment method and due date
+k: demand letter, paper trail, timeline of events, supporting evidence, proof of delivery, response deadline, mediation, small claims, limitation period, contract clause
+? Which country or state is this happening in? | Where I live | lieu
+? What happened, in one sentence? | What happened to me | probleme
+? When did it start, and is there a deadline? | My key dates | date
+? What proof do you have: contract, photos, messages, receipts? | My evidence | matiere
+? What is the least you would accept? | What I want to get | but
+@bricolage
+clean|neat|crisp|tidy = sharp masked edges, even joints, no drips or roller marks, and a dust-free surface before the finish coat
+nice|good.?looking|beautiful|sharp|sick = consistent alignment, square cuts, an even finish and fixings that disappear once the job is done
+ugly|janky|botched|half.?ass\w*|looks homemade = visible finishing flaws: lap marks, uneven gaps, exposed screws, rough cuts and lines that are out of level
+pro|professional|like a pro = full surface prep, layout marked with a level, the correct anchors and drying times respected
+sturdy|solid|strong|bombproof|won't budge = fixings matched to the wall type and load, with a safety margin and the weight spread across supports
+easy|simple|beginner|i'm useless|not handy = a method with common tools, no complex cuts, and every move forgiving and tried first on scrap
+cheap|on a budget|broke|(?:tight|small|low|tiny) budget = standard materials, borrowed or rented tools, and money kept for whatever carries load or meets moisture
+quick\w*|fast|in a weekend|without taking forever = a job sequenced around real drying times, prep included, with fast-setting or quick-dry products
+modern|contemporary|sleek|minimal\w* = straight lines, matte tones, few different materials, hidden fixings and tight reveals
+cozy|cosy|warm|homey|rustic = exposed wood, warm matte colours, textured materials and indirect lighting
+lasts|durable|long.?lasting|for life = materials rated for moisture, UV and wear, with a protective topcoat and simple upkeep
+renter.?friendly|no holes|without drilling|without wrecking = a reversible installation: removable mounting strips, floor-standing or tension supports, and an undamaged surface after removal
+safe|safely|not kill myself|without getting hurt = the site safety points: power off, pipes and cables located before drilling, protective gear on, room ventilated
+wonky|crooked|uneven|wobbly|not straight = a fault in level, plumb or square, visible on a spirit level and correctable with shims
+k: surface prep, primer, spirit level, square and plumb, stud spacing, load-rated anchor, cure time, progressive sanding grits, expansion gap, topcoat
+? What are the dimensions, even roughly? | My measurements | matiere
+? What is the wall, floor or base made of? | My surface | matiere
+? Which tools do you already have? | My tools | matiere
+? What is the most you want to spend? | My budget | budget
+? Do you own or rent, and is it indoors or outdoors? | Where I'm doing the work | lieu
+@habitude
+easy|simple|low effort|chill = a two-minute minimum version, attached to something already done daily, and possible even on a bad day
+that works?|actually works?|effective|for real = a precise cue, an observable action, an immediate reward and tracking that takes one second a day
+stick|sticks|stick to it|keep it up|not fall off|not give up = consistency built for real life: a fallback version, never two misses in a row, and a restart planned in advance
+lazy|no motivation|can't be bothered|cba|unmotivated|no willpower = a start that costs too much: friction before the good action, and surroundings that favour the bad one
+fast|quick\w*|in a week|overnight = early wins within days from a single change, followed by realistic step-by-step progression
+strict|hardcore|tough love|no excuses|military = clear yes-or-no rules, a fixed time, an accountability partner, and no punishment or guilt
+gentle|no judg\w*|without the guilt|kind|not preachy = a neutral tone, with a slip treated as information and the plan adjusted rather than the person blamed
+fun|not boring|like a game|gamif\w* = visible progress, streaks to extend, small varied challenges and a reward chosen in advance
+addict\w*|hooked|can't stop|glued to = a loop of trigger, craving and relief, handled with a competing action rather than a flat ban
+i suck|i always fail|never works|hopeless = an oversized plan or a badly placed cue, so a design problem rather than a character flaw
+tired|exhausted|dead|drained|burnt? out = low energy linked to sleep debt, irregular hours or bright light in the evening
+science.?backed|proven|no bs|legit|evidence.?based = well-documented levers: implementation intentions, stimulus control, morning light exposure and a regular schedule
+perfect routine|glow up|that girl|lock\w* in|beast mode = two or three anchor habits at a stable time, with the rest flexible instead of scheduled minute by minute
+k: cue, implementation intention, habit stacking, friction, minimum viable habit, anchor habit, replacement behaviour, daily tracking, relapse plan, progression step
+? What time and place does it usually fall apart? | When and where I slip | probleme
+? What have you already tried, and why did it stop? | What I already tried | essai
+? How many minutes a day can you really give it? | My time per day | duree
+? What would change for you if it worked? | Why I want this | but
+? What do you already do every day without thinking? | My automatic daily action | matiere
+@tarif
+fair|reasonable|decent|not a rip.?off = a price covering costs, real hours and margin, in line with the local market and explainable in one sentence
+cheap|affordable|low|accessible = an entry price above break-even, on an offer with reduced scope rather than a discount
+expensive|premium|high.?end|luxury|upmarket = value-based positioning: written guarantee, short turnaround, careful finish and a round number stated without justification
+simple|clear|straightforward|easy to get = one all-in price, showing what is included, what is not, and the cost of extras
+confusing|makes no sense|messy|all over the place = an unreadable price list, to cut down to three tiers at most, comparable line by line, with no fees revealed at the end
+professional|pro|legit|serious = an itemised quote: scope, quantity, unit price, deposit, timeline, validity period and payment terms
+awkward|shy|weird asking|scared to ask|feel bad = an awkwardness to remove: the price in one plain sentence, then silence, with no apology and no unprompted discount
+lowball\w*|undersell\w*|work\w* for free|taken advantage of = a rate below the price floor, where the job costs more than it earns, hidden hours included
+make money|profitable|worth it|worth my time|make bank = positive net margin after materials, overheads, taxes and unbilled hours, expressed per hour actually worked
+scare\w* (?:people|them|clients) (?:off|away)|too expensive|lose clients = a price seen without any value reference, eased by an entry option and a benefit named before the figure
+no.?brainer|irresistible|good deal|a steal = a bundle with obvious value, an anchor price shown beside it and a genuine limit
+raise my prices|charge more|bump it up|go up = an increase announced ahead, applied to new clients first, with an effective date and a one-line reason
+haggl\w*|negotiat\w*|cheapskates?|hagglers? = a negotiation where every concession is traded for something: reduced scope, payment upfront or a longer commitment
+k: effective hourly rate, break-even point, net margin, price floor, price anchoring, scope of work, deposit, payment terms, value-based pricing, cost of delivery
+? What exactly are you selling? | What I sell | matiere
+? How long does it take, travel and prep included? | My real hours | duree
+? What does it cost you in materials or fees? | My costs | budget
+? Who are your clients, and in what area? | My clients and area | personnes
+? What have you charged so far, and how did people react? | The price I already tried | essai
+@affaires
+serious|professional|legit|credible|solid = sourced assumptions, a sober profit-and-loss forecast and risks named without spin
+killer|punchy|slick|impressive|badass = a one-sentence value proposition, one strong number per page and customer proof instead of a slogan
+convincing|compelling|sell it|persuasive = a costly problem, a demonstrated solution, measurable traction and a precise funding ask
+simple|clear|no fluff|straightforward = a single page: customer, problem, offer, acquisition channel, price, costs and next test
+bs|bullshit|buzzwords?|fluff\w*|corporate = claims without numbers or real customers, replaced with observed facts and orders of magnitude
+confusing|makes no sense|vague|all over the place = a poorly defined offer, to restate as which customer, which problem, which result, and what it replaces
+unique|original|different|stand out|innovative = a competitive edge that is hard to copy: exclusive access, lower cost, narrow specialisation or a direct relationship
+profitable|make money|make bank|cash cow = positive unit economics, acquisition cost recovered quickly and a break-even point reachable with my means
+huge|scal\w*|blow up|take off|massive = growth where each extra sale takes fewer hours, with a repeatable acquisition channel and stable retention
+small|side hustle|on the side|low risk|low key = a small-scale launch with near-zero fixed costs, presales before inventory and a maximum loss set in advance
+realistic|doable|down to earth|feasible = a conservative scenario built on plausible weekly sales, payment delays and a cash reserve
+fast|quick\w*|asap|right now = a minimum sellable product offered to first real customers before any logo, website or elaborate structure
+flop\w*|not working|sucks|nobody's buying|dead = weak product-market fit, to be located between audience, problem, price and channel
+ambitious|think big|game.?chang\w*|disrupt\w*|unicorn = an addressable market sized bottom-up, one niche won first, then expansion through verifiable stages
+k: value proposition, customer segment, unit economics, customer acquisition cost, break-even point, cash flow, competitive advantage, minimum viable product, riskiest assumption, bottom-up market sizing
+? Who would actually pay for this? | My customers | personnes
+? How much can you put in to start? | My starting money | budget
+? Have you sold or tested anything yet? | What I already tested | essai
+? Which city or country are you launching in? | Where I'm launching | lieu
+? Who is this plan for: a bank, a partner, yourself? | Who I'm showing my plan | but
+@musique
+goes hard|hard.?hitting|slaps?|bangs|filthy|nasty = a saturated 808, a dry snare, a sparse arrangement and a flow that sits just behind the beat
+banger|catchy|earworm|a hit|stuck in your head = a short melodic hook, repeated early, built on an easy interval and few words
+sad|makes? (?:you|me|people) cry|heartbreaking|melancholy = a minor key, a slow tempo, a close-mic vocal and a falling melodic line
+goosebumps|chills|powerful|emotional|epic = a gradual build, a beat of silence before the last chorus, then open vocal harmonies on the highest note
+happy|feel.?good|upbeat|sunny = a major key, a danceable tempo, off-beat chords and a gang-vocal chorus
+chill|laid.?back|mellow|lofi|lo.?fi|vibey = a moderate tempo, soft drums, seventh chords, tape texture and few words
+danceable|party|makes? you move|club|turnt = a steady four-on-the-floor pulse, a syncopated bassline, a clear build and a clean drop
+dark|creepy|spooky|sinister|moody = a low register, dissonant intervals, a sustained drone, plenty of space and long reverb
+deep|meaningful|conscious|clever = one extended metaphor held to the end, a clear point of view and a double meaning that lands in the chorus
+original|fresh|different|not generic = a concrete personal image, a structure that surprises once and an unexpected timbre in the arrangement
+cheesy|corny|cliche\w*|cringe\w* = predictable rhymes and named feelings, replaced with a lived scene, a specific object and spoken words
+funny|silly|goofy|parody = a deadpan delivery on a trivial subject, punchlines at line endings and stakes that escalate verse by verse
+flow|smooth|flows|bars|(?:(?<=so )|(?<=pure )|(?<=straight )|(?<=is ))fire = consistent syllable placement, multisyllabic and internal rhymes, planned breaths and few tongue-twisting words
+romantic|love song|cute|sweet = direct address to one person, a true intimate detail, a gentle melody and a stripped-back acoustic arrangement
+professional|well produced|polished|not amateur = an uncluttered arrangement where each instrument keeps its own register, the vocal up front and dynamics preserved
+k: hook, verse and chorus, bridge, syllable count, internal rhyme, prosody, chord progression, key, tempo in BPM, arrangement
+? What is the story or feeling behind it? | What my song is about | matiere
+? Which artist or track should it feel like? | My references | style
+? Will you sing it, gift it or release it? | What my song is for | but
+? How long should the track be? | My track length | duree
+? Do you have an instrument, a beat or software already? | What I have to make it | support
+@texte
+beautiful|well written|lovely|gorgeous = rhythmic prose, precise verbs, concrete imagery and a short sentence after each long one
+punchy|killer|slick|hits hard|badass = a clean opening line, short active sentences, the strong word at the end and zero filler
+professional|pro|serious|formal = polished standard English, a visible structure, claims backed by facts and no slang
+simple|clear|easy to read|plain = one idea per sentence, everyday words, subject and verb close together, and concrete examples
+short|concise|to the point|not a wall of text = the main point up front, paragraphs of three sentences at most and every repetition cut
+boring|too dry|(?:(?<=too )|(?<=so )|(?<=is )|(?<=feels )|(?<=looks ))flat|bland|puts me to sleep = to avoid: generalities without tension, lacking a specific detail, varied rhythm and a question that pulls the reader on
+funny|witty|hilarious|humou?r\w* = a mismatch between tone and subject, comedy in the detail and the punchline held to the end
+moving|touching|sad|heartfelt|hits you in the feels = emotion carried by a gesture or an object, with restraint and no feeling named outright
+human|natural|not ai|not robotic|doesn't sound like chatgpt = a distinct voice, spoken phrasing, an owned opinion, uneven sentence lengths and no stock phrases
+original|not generic|not cliche\w*|different|fresh = a narrow angle, an unexpected way in and new images instead of ready-made expressions
+sucks|(?:(?<=so )|(?<=really )|(?<=too )|(?<=pretty )|(?<=is ))bad|meh|trash|badly written = to avoid: repetition, weak verbs, mechanical transitions and adjectives standing in for facts
+makes no sense|confusing|messy|rambling|all over the place = a lost throughline, restored by one idea per paragraph, explicit logic and consistent terms
+warm|friendly|approachable|welcoming = direct address to the reader, a conversational but careful register, and concrete attention rather than superlatives
+convincing|persuasive|compelling|catchy|sells = a concrete benefit in the opening, one proof per claim, the main objection answered and a single call to action
+flows?|smooth|easy read|reads well = logical links without heavy connectors, varied sentence lengths and a clean read aloud
+k: angle, hook, throughline, register, active voice, concrete detail, sentence rhythm, transition, call to action, kicker
+? Who is going to read this? | My readers | personnes
+? What should they think or do afterwards? | The effect I want | but
+? Where will it be published or read? | Where my text will appear | support
+? What is the maximum length? | My maximum length | duree
+? Which fact or story absolutely has to be in it? | What I must include | matiere
+@prevenir
+professional|pro|proper|serious = an explicit subject line, the fact and new date up front, a composed tone and a named sender
+nice|kind|gentle|tactful|soft = a frank but gentle announcement, the inconvenience acknowledged in one sentence and a concrete solution right after
+not mad|without pissing (?:them|people) off|go down well|not upset = the actual inconvenience named, responsibility taken in one sentence and a choice left to the reader
+short|quick|brief|to the point = four sentences at most: what happened, what changes, what comes next, how to reach me
+simple|clear|so everyone gets it|easy to understand = one piece of information per sentence, the date written in full and next steps visible at first glance
+honest|transparent|straight up|no lies = the real cause in one sentence, with no private detail or euphemism, and uncertainty stated where it exists
+without grovel\w*|not grovel\w*|over.?apologi\w*|not desperate = one sober apology, a cause without a chain of excuses, then the solution straight away
+reassuring|not freak\w* (?:them|people) out|not worry|calm = an even tone, the exact scope of the problem, what stays the same and when the next update comes
+warm|human|personal|not robotic = a personal greeting, one line of empathy specific to their situation and no boilerplate
+cold|stiff|corporate|robotic = distance created by passive voice and stock formulas, where one first-person sentence would do
+bs|fake|pr speak|spin|weasel\w* = evasive wording, replaced with who did what, what changes and from when
+confusing|makes no sense|buried|unclear = the main news buried under explanations, moved to the first line with the date and required action
+funny|light|lighthearted|casual = a single touch of humour about myself, never about their inconvenience, after the key information
+firm|final|not up for debate|blunt = a decision stated in the present tense, a brief reason, no hypotheticals and practical next steps already set
+k: explicit subject line, lead with the news, revised date, concrete impact, single apology, alternative option, required action, point of contact, next update
+? Who are you telling, and how well do you know them? | The people I'm telling | personnes
+? What happened, in one sentence? | What I have to announce | probleme
+? What is the new date, if you know it? | My new date | date
+? What can you offer them instead? | What I can offer | matiere
+? How are you sending it: text, email, sign? | How I'm sending it | support
+@message
+natural|normal|sounds? like me|not robotic|casual = spoken register, short sentences, my own turns of phrase and nothing I wouldn't say out loud
+nice|sweet|kind|cute = a warm tone, one specific attention to the person and a request that leaves them free to say no
+not needy|not clingy|not desperate|not pushy|chill = a light message with one open question, no hidden follow-up and an easy way out for the other person
+smooth|slick|with rizz|rizz|flirty|cool = a personal opener built on a shared detail, one line of quiet confidence and no generic compliment
+funny|playful|makes? (?:her|him|them) laugh|witty = friendly teasing about something shared, a short punchline and no joke that needs explaining
+firm|blunt|direct|straight up|no bs = the fact, my boundary and my request in three present-tense sentences, without insults or sweeping blame
+cold|distant|dry|take the hint = a polite, brief reply with no emoji or question, closing the exchange without an attack
+professional|polite|respectful|proper = a suitable greeting, the reason in the first sentence, a dated request and a simple sign-off
+heartfelt|sincere|from the heart|touching|emotional = one precise memory and what it changed for me, said plainly, without superlatives or greeting-card lines
+apologi\w*|make it up to|i messed up|i fucked up|say sorry = a complete apology: the wrong named, its effect acknowledged, no "but", and a concrete repair
+no drama|without a fight|without starting shit|calmly = first-person phrasing, one specific fact, no "always" or "never", and a proposal
+short|quick|not a wall of text|not an essay = two to four sentences readable at a glance on a phone, with the request at the end
+cringe\w*|awkward|weird|creepy = an intensity too high for the relationship, a borrowed line or a compliment about looks
+passive.?aggressive|come off wrong|the wrong way|rude|sound mad = a possible subtext in writing, removed by a clearly stated intention and neutral punctuation
+beautiful|romantic|poetic|well written = one simple personal image, a detail only the two of us know and an ending left open
+k: first-person phrasing, single request, register, personal opener, neutral tone, clear boundary, open question, easy out, follow-up, sign-off
+? Who are you writing to, and what are they to you? | The person I'm writing to | personnes
+? What do you hope happens next? | What I'm hoping for | but
+? Where are you sending it: text, WhatsApp, Insta, email? | Where I'm sending it | support
+? What was the last message between you? | Our last exchange | matiere
+? How do you two normally talk to each other? | How we usually talk | style
+@nom
+cool|(?:so|looks?|really) sick|dope|slick|(?:(?<=so )|(?<=pure )|(?<=straight )|(?<=is ))fire = two stressed syllables, hard stops like k, t or p, an open vowel and a balanced look in print
+modern|trendy|fresh|current = a short real word used out of context, without a fashionable "-ly" or "-ify" suffix
+original|unique|different|stands? out = an arbitrary or suggestive name, far from the category's usual vocabulary and distinct from competitors
+catchy|memorable|easy to remember|sticks|simple = three syllables at most, one possible pronunciation, a spelling guessed by ear and a clear mental picture
+professional|serious|legit|trustworthy = a stable sound, a recognisable root, no pun or abbreviation, and at home on a contract
+fancy|classy|luxury|elegant|high.?end = long vowels and soft consonants, a surname or a real place, with no mention of price or quality
+funny|silly|goofy|punny = a pun understood on first hearing, a playful gap with the category and a joke that survives daily use
+cute|adorable|sweet|kawaii = a doubled syllable, soft m, l or b sounds, an "-ie" or "-y" ending and an image of something small
+badass|edgy|scary|dark|menacing = hard r, k or g sounds in a short word tied to night, metal or predators
+warm|friendly|homey|cozy|cosy = a first name, a nickname or a household object, sounding like a regulars' place
+generic|meh|lame|cheesy|sucks|basic = to avoid: an interchangeable descriptive name, a stock buzzword or a mash-up of expected category words
+poetic|beautiful|pretty|sounds nice = light alliteration, a rare but transparent word, and a sensory image rather than an abstract idea
+meaningful|means something|deep|has a story = a true etymology or anecdote, told in one sentence, linking the name to the project
+international|works everywhere|global|any language = stable pronunciation across languages, no rare sounds or accents, and no awkward meaning abroad
+hard to say|too long|clunky|a mouthful|confusing = to avoid: hesitation when spoken or spelled, caused by silent letters, initials or more than four syllables
+k: suggestive name, arbitrary name, portmanteau, phonetics, phone test, distinctiveness, register, semantic field, trademark availability, domain name
+? What exactly are you naming? | What I'm naming | matiere
+? Is there a word or letter it must contain? | What must be in it | matiere
+? Which names do you already love, in any field? | Names I like | style
+? Which names have you ruled out, and why? | Names I ruled out | essai
+? Where will people see it: sign, app, game, socials? | Where my name will appear | support
+@reviser
+simple|easy|for dummies|like i'm (?:5|five)|eli5 = one idea at a time, an everyday analogy, then the exact term, with no assumed prerequisites
+clear|make it click|so i get it|understandable = one concrete worked example, the reason behind each step, and the rule stated only afterwards
+i don't get it|makes no sense|i'm lost|so confused|clueless = a missing prerequisite to locate, then a restart from the last solid point without skipped steps
+fast|quick\w*|last minute|cram\w*|by tomorrow = the highest-yield topics for the exam, in short active recall sessions, without passive rereading
+remember|memori[sz]e|make it stick|by heart = active recall, spaced repetition, question-and-answer flashcards and one mnemonic per list
+effective|efficient|that works|not waste time = self-testing before rereading, interleaved practice and past mistakes revisited first
+not boring|fun|interesting|engaging = short challenges, puzzles to guess before the explanation, unusual examples and visible progress
+i suck at|i'm bad at|i'm dumb|terrible at = mistakes traced to one or two specific misconceptions, visible in worked and marked exercises
+short|cheat sheet|just the essentials|one.?pager|summary = a one-page sheet: exact definitions, formulas with units, one typical example and the classic trap
+in depth|everything|thorough|the whole thing|full = the syllabus ordered by dependency, from prerequisite to hard case, with one typical exercise per topic
+hard|exam level|real questions|challenging = exam-format questions under timed conditions, with a mark scheme, plausible distractors and separate worked answers
+mix\w* (?:them |it |things )?up|confuse|get confused|same thing to me = two neighbouring ideas to separate with a contrast table, one sorting criterion and a counterexample for each
+like a good teacher|well explained|patient|cool teacher = gradual scaffolding: a fully worked example, a partly completed one, then an independent exercise
+stress\w*|anxious|panick\w*|freaking out = an exam to tame: safe questions first, a method written in advance and practice under real conditions
+k: active recall, spaced repetition, worked example, prerequisite, common misconception, interleaved practice, scaffolding, counterexample, past-paper question, mark scheme
+? When is your test or exam? | My exam date | date
+? What grade or level are you at? | My level | matiere
+? Where exactly do you get stuck? | Where I get stuck | probleme
+? How much time a day can you study? | My study time | duree
+? What kind of test is it: multiple choice, essay, oral? | My exam format | support
+@sport
+intense|brutal|hardcore|kick my ass|beast mode = sets close to failure, one or two reps in reserve, controlled rest and form that stays clean
+easy|gentle|beginner|chill|out of shape = basic bodyweight movements, a pace that still allows talking and reduced volume in the first weeks
+quick|fast|no time|short|busy = a circuit or superset session built on compound movements, warm-up included
+effective|that works|efficient|no fluff = compound lifts, measurable progressive overload and each muscle group trained several times a week
+jacked|ripped|shredded|swole|get big|bulk\w* = a hypertrophy focus: enough weekly volume, demanding sets, progressive overload and steady protein intake
+look good|aesthetic|beach body|look hot|good shape = balanced proportions: shoulders, back and legs developed together, with open posture and a strong core
+lose weight|lose fat|lean|cut\b|lose my gut|get slim = gradual fat loss, with muscle preserved through strength work, more daily movement and no spot-reduction promise
+fun|not boring|varied|mix it up = a stable structure with exercise variations, small personal records to beat and a format that changes by day
+cardio|stamina|endurance|last longer = an easy aerobic base at conversational pace, topped up with a little interval work
+safe|without getting hurt|not wreck my|easy on (?:my|the) (?:knees|back|joints) = a specific warm-up, a pain-free range of motion, small load increases and stable positions
+stuck|plateau\w*|no results|no gains|not working = to avoid: a plateau linked to unchanged load, poor recovery or missing training records
+pro|serious|like an athlete|proper = periodised programming with logged loads, perceived exertion, a deload week and a measurable target
+stick to|consistent|motivat\w*|keep going = a realistic frequency, fixed time slots, a short backup session and recorded progress
+flexible|less stiff|mobile|loosen up = active mobility work, controlled full range of motion and progressive stretching without pain
+k: progressive overload, sets and reps, reps in reserve, rest interval, compound movement, tempo, aerobic base, interval training, specific warm-up, deload week
+? What is your goal, and by when? | My goal | but
+? How many sessions a week, and how long each? | My weekly sessions | duree
+? What equipment do you have, and where do you train? | My equipment and place | lieu
+? Any pain or old injury? | My aches and injuries | probleme
+? What training are you doing right now? | My current training | essai
+@commerce
+that works?|effective|brings? people in|kills it|crush\w* it = an action tied to one tracked number: footfall, conversion rate, average basket or repeat visits within the month
+original|unique|different|stands? out = a signature of the place: one hero product, a welcome ritual or a fixed weekly event
+cool|stylish|instagrammable|instagram.?worthy|trendy = a window with one focal point, directional lighting, a consistent palette and one spot people want to photograph
+cozy|cosy|welcoming|warm|friendly = a greeting within the first seconds, warm light, remembered names and easy circulation
+cheap|on a budget|no money|free|broke = levers that need no purchase: window, shelf placement, customer list, neighbouring partners and word of mouth
+fast|quick\w*|asap|right now|this month = an action ready within days using existing stock, measurable from the first week
+professional|pro|legit|serious = a consistent welcome, visible prices, uniform labelling, reliable hours and quick replies to reviews
+dead|empty|slow|nobody comes|ghost town = low footfall in a specific time slot, distinct from a problem of visibility, offer or price
+come back|regulars|loyal\w* = a dated reason to return: a simple loyalty scheme, a regular new arrival or the next booking made before leaving
+high.?end|premium|fancy|luxury|upscale = a tight selection, generous space around products, personal service and no discount signs
+ugly|outdated|tacky|old.?fashioned|run.?down = to avoid: an unreadable shopfront, flat lighting, piled-up posters and an offer without visible hierarchy
+not pushy|not salesy|without being annoying|not sleazy = consultative selling: an open question about use, two options at most and freedom to leave empty-handed
+sell more|make more money|boost sales|more cash = a higher average basket through add-on sales, a bundle and better placement for high-margin products
+simple|easy to run|no hassle|manageable = a short offer, a rule explained in one sentence and a workload the current team can carry at peak time
+generic|cheesy|gimmicky|lame|been done = to avoid: a promotion any neighbour could copy, unrelated to the customers, the place or the craft
+k: average basket, conversion rate, catchment area, customer retention, add-on sale, hero product, gross margin, off-peak hours, visual merchandising, word of mouth
+? What do you sell, and where? | My business | lieu
+? Who comes in today? | My current customers | personnes
+? Which day or time is too quiet? | My quiet times | probleme
+? How much can you put into it this month? | My budget | budget
+? What have you already tried? | What I already tried | essai
+@voyage
+chill|relaxed|laid.?back|not rushed|easygoing = a slow pace: one highlight a day, a single home base, free mornings and short transfers
+amazing|epic|insane|unforgettable|once in a lifetime|magical = one rare highlight per stop, timed for the best light and away from peak crowds
+authentic|local|off the beaten (?:path|track)|not touristy|the real \w+ = lived-in neighbourhoods, morning markets and short-menu places full of residents
+tourist traps?|too crowded|packed|overrated = crowds to sidestep through opening time, late afternoon, low season or a comparable site nearby
+cheap|on a budget|broke|backpack\w* = public transport, simple lodging near a station, market meals and free sights
+fancy|luxury|bougie|boujee|treat ourselves|high.?end = a characterful place to stay, a central location, private transfers and a table booked ahead
+romantic|(?<=for )couples\b(?! with)|as a couple|honeymoon = quiet spots at golden hour, a small intimate address, walkable evenings and few fixed times
+adventur\w*|wild|thrill\w*|adrenaline|outdoorsy = hiking or water routes matched to ability, stated elevation gain, watched weather and a backup option
+with (?:the )?kids|family.?friendly|with a toddler = short legs, one playground or swim a day, possible naps and meals at regular times
+beautiful|pretty|scenic|instagrammable = viewpoints chosen for the direction of light, distinctive architecture or landscape, and a real change of scenery
+good food|foodie|eat well|great eats = regional dishes in season, a covered market, small local kitchens and one memorable meal a day
+organi[sz]ed|well planned|efficient|stress.?free|no hassle = a loop itinerary grouped by neighbourhood, with connection times, bookings and daily slack
+party|nightlife|go out|get lit|wild nights = a lively district within walking distance, local going-out hours, a safe way home and late mornings
+not boring|not just museums|not lame|no old people stuff = a mix of lively neighbourhoods, outdoors, food and things to do rather than look at
+safe|not sketchy|not dodgy|secure = well-connected areas at night, well-reviewed lodging, known local scams and current official travel advice
+k: home base, loop itinerary, shoulder season, door-to-door travel time, golden hour, peak crowds, connection time, advance booking, backup plan, daily slack
+? When are you going, and for how many days? | My dates | date
+? Where are you leaving from, and how do you travel? | Where I leave from | support
+? Who is coming with you, and are there any kids? | Who I'm travelling with | personnes
+? How much do you want to spend in total? | My total budget | budget
+? What is the one thing you refuse to miss? | What I can't miss | but
+@fete
+unforgettable|epic|insane|amazing|legendary = one highlight prepared in secret, timed for when everyone is there, plus a keepsake
+stylish|classy|cool|looks? sick|aesthetic = one visual thread: two or three colours, warm dimmed light and the main table as focal point
+simple|low.?key|easy|chill|no stress = a cold buffet made the day before, self-serve drinks, a ready playlist and very little serving
+original|different|unique|not basic = a theme drawn from the guest of honour's life, carried through the invitation, the food and one activity
+lit|hype|turnt|get the party going|fun = a gradual build: soft arrival music, icebreaker, food, then a cleared dance floor and songs everyone knows
+not awkward|not cringe\w*|not embarrassing|no forced fun = optional group activities, kept short, with nobody singled out in front of the room
+not boring|not lame|not dull = a run of short sequences without dead time, one self-run activity and a space to talk
+cozy|cosy|intimate|warm|family feel = one long table or grouped seating, soft light, dishes to share and a personal word for each guest
+cheap|on a budget|broke|without breaking the bank = a potluck with assigned dishes, a free venue and spending focused on a single memorable element
+cute|girly|adorable|sweet|kawaii = pastel tones, rounded shapes, bite-size sweets and handmade details with the person's name
+fancy|elegant|upscale|bougie|boujee = a restrained palette, matching tableware, careful canapes, paced service and an announced dress code
+for (?:the )?kids|kid.?friendly|for little ones = short age-appropriate activities, early food, a quiet corner and supervision shared between adults
+surprise|in secret|without (?:her|him|them) knowing|sneaky = a believable pretext, one accomplice close to the person, an earlier guest arrival and a separate group chat
+touching|emotional|heartfelt|sentimental|make (?:her|him|them) cry = a short personal tribute: chosen photos, messages from loved ones and a few words just before the cake
+organi[sz]ed|goes smoothly|without a hitch|stress.?free = a backward timeline, one named person per task, quantities per guest and a rain plan
+k: visual thread, run of show, highlight moment, icebreaker, backward timeline, quantities per guest, buffet, allergies and diets, ambient lighting, backup plan
+? What date and time is it? | My date and time | date
+? How many people, including how many kids? | My guests | personnes
+? Where is it, and can you make noise there? | My venue | lieu
+? How much do you want to spend overall? | My budget | budget
+? Who is it for, and what do they love? | Who I'm throwing it for | style
+@cuisine
+delicious|tasty|bomb|(?:(?<=so )|(?<=pure )|(?<=straight )|(?<=is ))fire|bussin\w*|so good = seasoning balanced between salt, acid, fat and umami, with contrasting textures and accurate doneness
+easy|simple|foolproof|can't cook|beginner = few ingredients, one pan, no delicate technique and doneness cues visible to the eye
+quick|fast|no time|weeknight|lazy = a short real time, chopping included, with high-heat cooking and steps running in parallel
+cheap|broke|(?:tight|small|low|tiny) budget|on a budget = beans, eggs, seasonal produce and pantry staples, with leftovers put to use
+fancy|impressive|show off|looks good|pretty|restaurant.?quality = height on the plate, a glossy sauce, a touch of fresh green and clean plate edges
+healthy|light|clean|balanced = half a plate of vegetables, a protein source, a less refined starch and measured cooking fat
+comfort\w*|cozy|cosy|hearty|like grandma's = slow cooking, a reduced sauce, a tender texture and aromatics sweated gently at the start
+indulgent|cheesy|gooey|naughty|cheat day = a molten centre, a golden crust, a thick sauce and a touch of acid to cut the richness
+bland|no flavou?r|tasteless|missing something|boring = to avoid: a lack of salt, acidity or browning
+too dry|burnt|ruined|rubbery|gross|sucks = a temperature or timing fault, avoided through suitable heat, a checked internal temperature and resting time
+different|something new|new twist|same old|original = a classic shifted by one unexpected spice, texture or cooking method, without hard-to-find ingredients
+spicy|with a kick|some heat = toasted spices, chilli measured separately and a creamy or fatty base to round it out
+moist|fluffy|soft|tender|melt.?in.?(?:your|the).?mouth = batter barely mixed, baking stopped early, moisture preserved and air folded in gently
+crispy|crunchy|crisp = a very dry surface, a hot oven or hot fat, space between pieces and immediate serving
+picky|kid.?friendly|kids will eat|fussy = mild flavours, even pieces, a familiar texture and sauce served on the side
+k: seasoning, Maillard browning, deglazing, internal temperature, resting time, mise en place, reduction, emulsion, salt and acid balance, plating
+? How many people are you feeding? | How many I'm feeding | personnes
+? Any allergies or foods you avoid? | What we don't eat | probleme
+? How much time do you have in total? | My cooking time | duree
+? What do you already have in the kitchen? | What I already have | matiere
+? What can you cook on: oven, stove, air fryer? | What I cook with | support
+@achat
+good quality|high quality|a good one|decent|solid = a reliable model for my use, well rated over time in independent tests and repairable
+cheap|cheapest|good deal|bargain|(?:tight|small|low|tiny) budget = the lowest total cost of ownership: price, consumables, energy, upkeep and likely lifespan
+worth it|best value|bang for (?:my|the|your) buck = the point where paying more no longer brings a noticeable gain for my use
+sturdy|durable|lasts|built like a tank|bulletproof = robust build, available spare parts, a long warranty and few known failures
+stylish|nice.?looking|sleek|sexy|good.?looking = a restrained shape, careful finishing, pleasant materials and a colour that is easy to match at home
+ugly|cheap.?looking|tacky|flimsy|plasticky = thin glossy plastic, visible panel gaps, mushy buttons and imitation veneer
+simple|easy to use|for my (?:mom|mum|grandma|dad)|no fuss = use without a manual, few settings, readable physical controls and no mandatory app
+powerful|beast|a monster|insane|overkill = sustained performance, measured on my real tasks rather than on the spec sheet
+fast|smooth|snappy|doesn't lag|no lag = everyday responsiveness: launch times, enough memory, fast storage and no overheating
+quiet|silent|not loud|discreet = a noise level measured in decibels under full load, without high-pitched whine or vibration
+small|compact|lightweight|light|portable|doesn't take up space = a real measured footprint, cables and clearance included, a comfortable carrying weight and a storage spot
+scam\w*|rip.?off|get ripped off|sketchy|sus = precise red flags: unknown seller, fake was-price, clustered reviews, vague warranty, hidden subscription
+reliable|trustworthy|legit|trusted = a brand with reachable support, ongoing updates and straightforward returns
+the best|top tier|goated|goat|best one = the first choice for my exact use, with its main flaw and the case where another wins
+overwhelmed|too many options|no idea|i'm lost|clueless = a choice to narrow to three deciding criteria, translated into concrete effects, then two or three models
+k: total cost of ownership, dealbreaker, primary use case, repairability, warranty, independent testing, value for money, refurbished, compatibility, resale value
+? What is the most you want to spend? | My maximum budget | budget
+? What will you use it for, and how often? | How I'll use it | but
+? What annoys you about the one you have? | What annoys me now | probleme
+? What does it need to work with? | What I need it to fit | matiere
+? Where are you buying, and new or used? | Where I'm buying | lieu
+@resume
+short|quick|brief|tl;?dr|in a nutshell = a five-line executive summary: conclusion, two or three deciding facts, key figure
+simple|easy to understand|for dummies|plain english|eli5 = everyday words, each technical term defined at first use, with no loss of meaning or nuance
+clear|readable|organi[sz]ed|clean = an inverted pyramid, informative subheadings, one idea per point and parallel phrasing
+complete|thorough|detailed|don't miss anything|in depth = the document's structure respected, each claim with its main evidence, figures and caveats
+main points|the gist|just the important stuff|the big stuff|essentials = load-bearing ideas only: thesis, deciding arguments and consequences, without examples or digressions
+professional|pro|for my boss|serious = a neutral briefing note: one-line context, quantified findings, open points and decisions needed
+makes no sense|dense|too long|gibberish|wall of text = a dense text untangled: thesis first, steps of the reasoning next, jargon translated
+accurate|faithful|don't make (?:stuff|things) up|exact = statements attributed to their author, figures copied with unit and date, and nothing added from outside
+neutral|unbiased|objective|no opinions? = facts kept apart from opinions, each position given equal care and no judgemental adjectives
+not boring|engaging|interesting|reads well = an opening on the most surprising point, active verbs and a logical progression without mechanical listing
+pretty|nice.?looking|visual|good.?looking|aesthetic = a clear typographic hierarchy, a table where items compare, white space and sparing bold
+to study|to memori[sz]e|for (?:my|the) (?:exam|test)|study notes = a memorable study sheet: key concepts, exact definitions, dates or formulas, cause-and-effect links
+vague|generic|fluff\w*|useless|empty = generalities without information, where a name, a figure, a date or a consequence belongs
+actionable|what to do|so what|bottom line = findings that serve a decision: options, consequences, risks, deadlines and missing information
+k: executive summary, central thesis, inverted pyramid, key takeaway, fact versus opinion, key figure, open question, source attribution, caveat, compression ratio
+? Who is this summary for? | My readers | personnes
+? What do you need to decide or do with it? | What I need it for | but
+? What is the maximum length? | My maximum length | duree
+? Which part matters most to you? | What matters most to me | matiere
+? Do you know the subject well, a little or not at all? | What I already know | style
+@panne
+simple|easy|not techy|not tech savvy|for dummies = tool-free checks in order, with the exact location of each button and the expected result
+quick\w*|fast|asap|right now|urgent = a workaround that makes the device usable first, then the search for the cause
+not working|broken|messed up|screwed up|acting up|won't work = a symptom to pin down: when it appears, exact message, indicator light, sound and last thing changed
+weird|random\w*|glitchy|buggy|wonky|haywire = an intermittent fault, tied to a specific condition: heat, load, cable, network or open program
+slow|lagg\w*|sluggish|takes forever|crawling = a bottleneck to isolate between memory, nearly full storage, overheating, network and startup programs
+dead|bricked|toast|fried|won't turn on|kaput = a total lack of response, to be separated between power supply, battery, display and circuit board
+weird noise|strange noise|making a noise|rattl\w*|squeak\w*|grinding = a noise described by type, timing and rhythm, pointing to a bearing, loose part or foreign object
+hot|overheat\w*|burning smell|smells? (?:like )?burn\w*|smoking = an immediate stop signal: device powered off, unplugged and not tried again before inspection
+without losing|lose my (?:photos|files|data|stuff)|lose everything = data secured before any other step, with no premature reset, formatting or disk repair
+without breaking|not make it worse|without opening = reversible steps only, original settings noted, warranty preserved and the device kept closed
+for good|permanent\w*|once and for all|keeps happening|keeps coming back = the root cause fixed rather than the symptom, then a test under the exact conditions of the fault
+cheap|free|without paying|myself|diy = free causes ruled out first, then the price of the part compared with that of the device
+worth fixing|fix or replace|buy a new one|worth it = a trade-off between repair cost, age, replacement value and any remaining warranty
+tried everything|nothing works|at my wits.? end|losing my mind = scattered attempts, to redo by elimination: one factor changed at a time, each result noted
+makes no sense|weird message|weird code|cryptic = an error message to copy word for word, then translate into plain language with its most likely cause
+k: exact symptom, root cause, process of elimination, error message, swap test, full power cycle, backup first, intermittent fault, reversible step, warranty
+? What device is it, with brand and model? | My device | matiere
+? What exactly happens, or what message shows up? | My exact problem | probleme
+? Since when, and what changed just before? | When my problem started | date
+? What have you already tried? | What I already tried | essai
+? Are there files on it you can't afford to lose? | What I need to save | but
+@image
+beautiful|pretty|gorgeous|stunning = a readable composition with one focal point, soft directional light, a limited palette and negative space
+cool|badass|(?:so|looks?|really) sick|epic|goes hard|(?:(?<=so )|(?<=pure )|(?<=straight )|(?<=is ))fire = a bold low-angle framing, strong value contrast, a single accent colour and a clean silhouette
+realistic|looks? real|like a real photo|photorealistic|not fake = motivated light, shallow depth of field, imperfect textures, fine grain and accurate contact shadows
+cinematic|like a movie|movie.?like|film look = a wide 2.39:1 frame, motivated side light, light haze, layered depth and a two-tone colour grade
+dark|scary|creepy|spooky|moody = low-key chiaroscuro lighting, a single source, deep blacks, a partly hidden silhouette and cold desaturated tones
+cute|adorable|kawaii|sweet = rounded proportions, an oversized head, large wide-set eyes, pastel tones and diffuse light
+colou?rful|vibrant|poppy|bright|pops? = two saturated complementary colours, flat shapes, one neutral to rest the eye and readable value contrast
+clean|modern|minimal\w*|sleek = an isolated subject, generous negative space, simple geometric shapes, two or three tones and a soft shadow
+ugly|looks? off|janky|messed up = to avoid: inconsistent anatomy, light without direction, muddy colours, a cluttered background or a lost subject
+looks? ai|ai slop|ai.?looking|too smooth|plastic|generic = to avoid: textureless skin, uniform lighting, perfect symmetry and decorative blur, instead of a point of view and worn materials
+sad|melancholy|emotional|nostalgic|touching = a small subject in the frame, raking late-day light, muted tones and a restrained gesture
+cozy|cosy|warm|soft|calming = low golden light, a warm colour temperature, visible textile textures and softened edges
+dynamic|action|intense|energetic|violent|powerful = a diagonal line of action, an off-balance pose, strong foreshortening, targeted motion blur and foreground debris
+professional|luxury|high.?end|like an ad|magazine = a studio setup, a large diffused key light, a rim light, controlled reflections and a plain backdrop
+original|different|unique|not generic|not cliche = an unusual vantage point, an unexpected yet readable pairing of objects and a material foreign to the subject
+k: shot size and framing, camera angle, focal length, depth of field, key light and rim light, colour temperature, limited palette, negative space, material rendering, aspect ratio
+? What should people see first? | My main subject | matiere
+? Where will it be used, and in what format? | Where my image goes | support
+? An image, film or artist whose look you love? | My visual references | style
+? What must not appear in it at all? | What must not appear | probleme
+? What was wrong with your earlier attempts? | My failed attempts | essai

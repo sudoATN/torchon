@@ -1,0 +1,13 @@
+REGLE C'est une retouche, pas une refonte : le changement demandé, et rien d'autre.
+COEUR Retrouve d'abord l'endroit exact concerné et tout ce qui en dépend. Si le même élément apparaît ailleurs, dis-le-moi avant d'y toucher. Si un détail te paraît améliorable en passant, signale-le en une phrase, sans le faire.
+* ? \w
+C Ne modifie que ce que je demande et laisse tout le reste strictement identique.
+M Garde un moyen de revenir en arrière et montre-moi l'avant et l'après du même endroit.
+? couleur|rouge|bleu|verte?s?\b|jaune|orange|rose|violet|noir|blanc|gris|fonce|claire?s?\b
+C Vérifie que le texte reste bien lisible avec la nouvelle couleur.
+M Garde un contraste d'au moins 4,5 pour 1 (WCAG AA) entre le texte et son fond. Pense aussi aux autres états de l'élément : survolé, actif, désactivé.
+? taille|grand|petit|gros|police|deplace|agrandi|reduis
+C Vérifie que rien ne déborde ni ne se décale, sur téléphone comme sur ordinateur.
+M Respecte l'échelle de tailles et les espacements déjà en place au lieu d'introduire une valeur isolée.
+PIEGES Ne renomme rien, ne réorganise rien et ne « nettoie » rien autour. Ne me réponds pas que c'est fait sans avoir regardé le résultat.
+RELIRE en comparant l'avant et l'après, d'abord à l'endroit modifié, puis partout ailleurs

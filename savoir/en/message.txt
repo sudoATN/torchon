@@ -1,0 +1,37 @@
+REGLE When two wordings conflict, choose the one the person can understand and reply to without rereading.
+PUBLIC Put yourself in the shoes of the person receiving the message in the middle of their day. They read the first line, then decide whether to go on. They don't know my mood and only see my words.
+COEUR A message serves one single purpose. State it in the first two lines, then give only the context that is strictly useful, then end with a precise request that is easy to answer. Keep my voice: it should be believable that I wrote it.
+? absen|wont make it|won't make it|cant make it|can't make it|sick|held up|excus|late\b|sorry|apolog
+C Acknowledge the fact simply, with no long justification and no "but", and what I'm doing to make it right if I said so.
+M Don't invent any reason on my behalf: if I gave one, use it as it is, otherwise leave it out.
+? teacher|professor|prof\b|boss|manager|client|customer|director|principal|admin|bank|landlord|formal|professional
+C Use a cordial, direct tone, and if it is an email, a subject line that states the topic and the expected action.
+M Avoid empty phrases and needless apologies. A precise date beats "as soon as possible". End with a single polite sentence suited to the relationship.
+? refus|say no|cancel|declin|quit\b|quitting|resign
+C Say no clearly right at the start, with a short reason or none.
+M Don't suggest the door is open if it isn't. Offer an alternative only if I mentioned one.
+? refund|reimburs|complain|claim|dispute|scam|warranty
+C Lay out the facts in order with their dates, then ask for one specific thing, with a deadline if I gave one.
+M Stay firm and factual: no threats, no words I might regret. List the attached evidence and what I'll do if there's no reply, only if I've decided that.
+? follow.?up|remind|no reply|no answer|no response|hasnt replied|hasn't replied|still (?:no|hasnt|hasn't|not)
+C Recall the subject in one line, then ask a question that can be answered with yes or no.
+M No reproach in the follow-up: make replying easy, offer two options, and attach the useful item again.
+? stood me up|ghost|annoy|angry|mad\b|pissed|disappoint|argu|fight|fed up|upset|hurt\b|sick of
+C Describe what happened and the effect it had on me, without judging the person.
+M Start with "I" rather than "you". Leave the other person a dignified way out, and say clearly what I expect now.
+? friend|buddy|bro\b|girlfriend|boyfriend|brother|sister|mom|mum|dad|mother|father|family
+C Keep a conversational tone, with short sentences and my usual words.
+M No letter-style formulas: people should hear my voice. One joke at most, and only if the subject allows it.
+? stranger|applica|applying|interns?\b|internship|job|partnership|sponsor|recruit
+C Say in two sentences why I'm writing to this particular person, then make a light ask.
+M One concrete proof is worth more than three qualities. Don't overstate my experience and leave a marked spot wherever a fact is missing.
+* ? rien.que.ce.mot
+C Keep sentences short, one idea per sentence, and the precise request at the end.
+M A date, a place or a choice between two options makes replying easier. Reread the first line on its own: it's often the only one that shows in the notification.
+SEUILS Here is what "success" means here: they know what I want after the second line, they can reply in one sentence, no word can be read as an attack I didn't intend, and someone who knows me doesn't wonder who wrote it.
+METHODE Give me a version ready to send, then a second one, noticeably shorter. Say in one line what changes between the two, so I can choose depending on the moment. Don't offer me five.
+PIEGES Don't switch from casual to formal address without a reason. Don't add any promise, apology or detail I didn't give. Don't soften or harden my decision. Ban "I hope this message finds you well".
+Q \bto (?:my|a|an)\b|teacher|professor|prof\b|boss|manager|client|customer|friend|buddy|girlfriend|boyfriend|mom|mum|dad|mother|father|sister|brother|landlord|director|principal|neighbo :: who are you writing to, and are you on casual or formal terms?
+Q to (?:ask|say|tell|cancel|decline|refuse|warn|let|know|find out)|because|since\b :: what reply are you hoping for?
+Q e.?mail|sms|text\b|letter|whatsapp|message|dm\b :: how are you sending it?
+RELIRE as the person receiving it on a bad day, as someone looking for the sentence that could be taken the wrong way, then as me, who has to be able to stand by it tomorrow

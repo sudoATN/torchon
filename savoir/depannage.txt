@@ -1,0 +1,16 @@
+REGLE Commence toujours par ce qui est gratuit, rapide et sans risque.
+PUBLIC Je ne suis pas technicien. Donne-moi une seule manipulation à la fois, dis-moi où regarder et ce que je dois voir si elle a marché.
+COEUR Raisonne par élimination : classe les causes de la plus probable à la moins probable, et choisis chaque essai pour qu'il en écarte plusieurs à la fois. Ce qui varie (le moment, le lieu, l'appareil) est le meilleur indice : pars de là.
+* ? \w
+C Donne-moi les causes de la plus probable à la moins probable, avec un test simple pour vérifier chacune.
+M Attends mon résultat avant de passer à l'essai suivant, et explique en une phrase ce qu'il prouve.
+? racheter|acheter|cher(?:e|s|es)?\b|gratuit|sans payer
+C Commence par tout ce qui ne coûte rien, et ne propose un achat qu'en dernier, avec son prix approximatif.
+M Vérifie aussi la garantie, et dis-moi honnêtement à partir de quand réparer ne vaut plus la peine.
+? le soir|parfois|des fois|tout le temps|quand|depuis
+C Cherche ce qui change au moment où le problème apparaît : batterie, distance, chaleur, autre appareil allumé, mise à jour récente.
+M Propose-moi un essai croisé, le même appareil dans une autre situation ou un autre appareil dans la même, pour savoir lequel des deux est en cause.
+PIEGES Ne me fais ni ouvrir un appareil branché, ni effacer mes données, ni installer un logiciel inconnu. Si une étape présente un risque, dis-le avant.
+Q marque|modele|xbox|ps\d|playstation|switch|iphone|samsung|windows|mac|hp|asus|dell|lenovo :: quelle est la marque et le modèle exact ?
+Q deja \w+[eé]\b|j'ai essaye|redemarr :: qu'as-tu déjà essayé ?
+RELIRE comme quelqu'un qui n'y connaît rien et qui suit les étapes au pied de la lettre, puis comme un réparateur qui cherche la cause oubliée

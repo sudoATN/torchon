@@ -1,0 +1,8 @@
+(?:zergue|zergu|zerque|zairgue?|zaergue?|serg|sergue|cergue?)[ -]?(?:rush|rushe|reuch|reuche|reush|rache)	zerg rush	*
+(?:zergue|zairgue?|zaergue?)[ -](?:it|ite)	zerg it	*
+(?:lout|loutte?|loot|lute)[ -]?(?:tabeul|taybeul|teibeul|teyble)	loot table	jeu
+(?:drope?|droppe)[ -]?(?:raite?|reite?|rete)	drop rate	jeu
+(?:copiome|copiume|copioum|copi[ -]yum)	copium	*
+(?:spi?de|spid|speede)[ -]?(?:ronneur|runneur|reuneur)	speedrunner	jeu,stream
+(?:screene?|scrine?|skrine?)[ -]?(?:cheik|sheik|cheike)	screen shake	jeu
+(?:gueime|guem|gaime)[ -](?:file|fil|fille)(?= (?:de mon jeu|de ce jeu|du jeu|est nul|est bon))	game feel	jeu

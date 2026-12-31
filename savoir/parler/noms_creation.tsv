@@ -1,0 +1,876 @@
+Blender	logiciel 3D	blendeur|blindeur|blendaire|blinder 3d|blendeure
+Cinema 4D	logiciel 3D	cinema quatre d|cinema 4 d|cinema four d
+Autodesk Maya	logiciel 3D	autodesque maya|auto desk maya|autodesk maia
+3ds Max	logiciel 3D	3d s max|trois ds max|trois d s max|3 ds max|three ds max
+ZBrush	logiciel 3D	zed brush|z brush|zi brush|zed breuch|zbreuch
+Houdini	logiciel 3D	houdinie|oudini
+SketchUp	logiciel 3D	sketch up|sketche up|sket chup|skechup|squetch up
+Substance Painter	logiciel 3D	substance painteur|substance peinteur|substence painter
+Substance Designer	logiciel 3D	substance dizaineur|substance disaineur
+Marvelous Designer	logiciel 3D	marvelous dizaineur|marvelus designer|marvellous designer
+Mixamo	logiciel 3D	mixa mo|miksamo|mixamau
+KeyShot	logiciel 3D	kishot|ki shot
+V-Ray	logiciel 3D	vi ray|v rei|vi rei|vray
+OctaneRender	logiciel 3D	octane render|octane rendeur|octene render
+Arnold Renderer	logiciel 3D	arnold rendereur
+Twinmotion	logiciel 3D	twin motion|touine motion|twinn motion
+MagicaVoxel	logiciel 3D	magica voxel|magica voxelle
+Blockbench	logiciel 3D	block bench|bloc bench|blocbench
+Polycam	logiciel 3D	poly cam|polycame
+Meshy	logiciel 3D	meshi|mechi ai
+Tripo AI	logiciel 3D	tripo ia|tripo a i
+Sketchfab	logiciel 3D	sketch fab|squetch fab|skechfab
+Poly Haven	logiciel 3D	poly heaven|polyhaven|poly even
+TurboSquid	logiciel 3D	turbo squid|turbosquide
+Rigify	logiciel 3D	rigifail|rigifaille|riggify
+Blender MCP	logiciel 3D	blender m c p|blendeur mcp
+bevel	Blender	bevelle|bevele|beveule|bevil
+extrude	Blender	extroud|extroude
+loop cut	Blender	loupe cut|loup cut|loop cat|loupe cute|loop cute
+inset faces	Blender	insette faces
+weight paint	Blender	wait paint|ouate paint|weight painte|weit paint|ouait paint
+geometry nodes	Blender	geometrie nodes|geometry nods|geometrie node|geometry nodz
+shape keys	Blender	chepe keys|shep keys|shape kiz|shape kise
+UV unwrap	Blender	uv un wrap|uv unrap|uv un rap|u v unwrap|uv anrap
+UV map	Blender	u v map|uv mape
+UV mapping	Blender	u v mapping|uv maping
+Smart UV Project	Blender	smart u v project|smarte uv project
+Cycles Render	Blender	cycle render|cycles rendeur
+Eevee	Blender	ivi|evee|eevi|ivvi
+Grease Pencil	Blender	grease pencile|griz pencil|grise pencil|grice pencil
+armature	Blender	
+rigging	Blender	riguing|rigguing
+rig	Blender	
+skinning	Blender	skining
+retopology	Blender	re topology|retopologie|retopo logie
+remesh	Blender	re mesh|rimesh|ri mesh
+subdivision surface	Blender	subdivision surfasse|sub division surface
+subsurf	Blender	subsurfe
+modifier stack	Blender	modifieur stack|modifier staque
+mirror modifier	Blender	mirror modifieur|mireur modifier
+array modifier	Blender	aray modifier|array modifieur
+boolean modifier	Blender	boolean modifieur|bouleane modifier
+shrinkwrap	Blender	shrink wrap|shrinke wrap|chrink wrap
+edit mode	Blender	edite mode|edit maude
+object mode	Blender	objecte mode|object maude
+sculpt mode	Blender	sculpte mode|sculpt maude
+pose mode	Blender	pauze mode|pose maude
+texture paint	Blender	texture painte|texteur paint
+vertex paint	Blender	vertexe paint|vertex painte
+vertex group	Blender	vertexe group|vertex groupe
+vertex	Blender	vertexe|vert ex
+mesh	Blender	
+n-gon	Blender	n gone|ene gone|n gon
+quad	Blender	couade|quade
+low poly	Blender	lo poly|low polie|lau poly|lowpoli|low polly
+high poly	Blender	hi poly|high polie|haille poly|high polly
+topology	Blender	topologi
+edge loop	Blender	edge loupe|edje loop|edge loup
+edge flow	Blender	edge flo|edje flow
+knife tool	Blender	knife toule|naife tool
+proportional editing	Blender	proportional editingue|proportionnal editing
+snapping	Blender	snaping
+pivot point	Blender	pivote point|pivot pointe
+shade smooth	Blender	shade smousse|cheid smooth|shade smoothe|shade smouz
+auto smooth	Blender	auto smousse|auto smoothe
+shader	Blender	sheder|cheideur|shadeur
+shader editor	Blender	shader editeur|shadeur editor
+Shader Graph	Blender	shader graphe|shadeur graph
+Principled BSDF	Blender	principled b s d f|principeld bsdf|prince pold bsdf
+subsurface scattering	Blender	sub surface scattering|subsurface scatering|subsurface skatering
+roughness	Blender	roughnesse|roufness|reufnesse|roffness|roofness|rofness|ruffness|rough ness
+normal map	Blender	normale map|normal mape
+bump map	Blender	bumpe map|bump mape|bompe map
+height map	Blender	heightmap|haillete map|hait map
+displacement map	Blender	displacement mape|displaicement map
+ambient occlusion	Blender	ambiente occlusion|ambient oclusion|ambiante oclusion|embient occlusion|ambient okklusion|ambient a collusion
+HDRI	Blender	h d r i|hdr i|hache d r i
+PBR	Blender	p b r|pe be erre
+Color Ramp	Blender	color rampe|coleur ramp|colorramp
+Voronoi	Blender	voronoille|voro noi|voronoa
+Perlin noise	Blender	perline noise|perlin noize
+texture baking	Blender	texture baiking|texture beking|texteur baking
+texel density	Blender	texelle density|texel densiti
+texture atlas	Blender	texteur atlas
+keyframe	Blender	ki frame|key frame|kiframe|key freime|quille frame
+timeline	Blender	taime line|time line|taimeline
+Dope Sheet	Blender	dope chite|doppe sheet|dop sheet
+Graph Editor	Blender	graphe editor|graph editeur
+inverse kinematics	Blender	inverse kinematic|inverse quinematics
+walk cycle	Blender	ouoke cycle|walk saikeul|wok cycle
+motion capture	Blender	motion capteur|motion capcheur
+particle system	Blender	particule system|particle systeme|particules system
+rigid body	Blender	rigide body|rigid bodi|rigid baudy
+soft body	Blender	softe body
+cloth simulation	Blender	clothe simulation|clos simulation|clause simulation
+fluid simulation	Blender	fluid simulacion
+denoiser	Blender	dinoiseur|denoiseur|di noiser
+OptiX	Blender	opti x|optixe
+viewport	Blender	view port|viou port|viouporte
+outliner	Blender	aoutlaineur|outlaineur
+asset browser	Blender	asset brauseur|assette browser|asset brozeur
+bpy	Blender	b p y|be pe y
+glTF	Blender	g l t f|gl tf|j l t f
+GLB	Blender	g l b|j l b
+FBX	Blender	f b x|effe be x
+OBJ	Blender	o b j
+polygon count	Blender	polygone count|poly count|polycount
+wireframe	Blender	wire frame|ouaille frame|wailleur frame|waire frame
+hard surface	Blender	harde surface|hard surfasse
+concept art	Blender	concepte art|concept arte
+Gaussian splatting	Blender	gaussienne splatting|gaussian splating|gaussian spalding|gaussian splattering|goshen splatting|galcian splatting
+path tracing	Blender	pass tracing|path treicing|pathtracing|passe tracing|patte tracing|pate tracing
+ray tracing	Blender	raytracing|ray treicing|rai tracing|rateracing|reytracing|raytressing
+global illumination	Blender	global ilumination
+depth of field	Blender	depth of fild|def of field|depth of filde
+bokeh	Blender	bokay|bokey
+AutoCAD	CAO	auto cad|autocade|oto cad|auto cade
+Fusion 360	CAO	fusion trois cent soixante|fusion three sixty|fusion trois soixante
+SolidWorks	CAO	solid works|solide works|solideworks
+FreeCAD	CAO	free cad|fri cad|free cade
+Onshape	CAO	onne shape|onchepe
+Tinkercad	CAO	tinker cad|tinkeur cad|tinquer cad|tinker cade
+OpenSCAD	CAO	open scad|open s cad|openscade
+CATIA	CAO	catilla cao|katia cao
+Autodesk Inventor	CAO	autodesk inventeur|auto desk inventor
+BIM	CAO	b i m
+G-code	CAO	g code|gcode|j code|ji code
+STL	CAO	s t l|esse te elle
+slicer	impression 3D	slaisseur|slaiceur|slyceur
+Cura	impression 3D	ultimaker cura|kura slicer
+PrusaSlicer	impression 3D	prusa slicer|prusa slaisseur|proussa slicer
+OrcaSlicer	impression 3D	orca slicer|orca slaisseur|orka slicer
+Bambu Studio	impression 3D	bambou studio|bamboo studio|bambu stud io
+Bambu Lab	impression 3D	bambou lab|bamboo lab|bambulab
+Creality	impression 3D	crealiti|cre ality|creality ender
+Ender 3	impression 3D	endeur 3|ender trois|endeur trois
+Prusa	impression 3D	proussa|prussa 3d
+Anycubic	impression 3D	eni cubic|anicubic
+Thingiverse	impression 3D	thingi verse|singiverse|tingiverse|fingiverse
+Printables	impression 3D	printeubles|printable com
+MakerWorld	impression 3D	maker world|mekeur world
+PLA	impression 3D	p l a|pe elle a
+PETG	impression 3D	pet g|p e t g|pete g
+infill	impression 3D	infile 3d|infil
+bed leveling	impression 3D	bed levelling|bed leveline|bede leveling
+Premiere Pro	montage vidéo	premiere pros|premiere prow
+After Effects	montage vidéo	after effect|afteur effects|after effecte|aftereffect|afteur effect
+DaVinci Resolve	montage vidéo	da vinci resolve|davinci resolv|da vinci risolve|davinci risolv|de vinci resolve|divinci resolve
+Final Cut Pro	montage vidéo	finale cut|final cute pro|finale cut pro
+CapCut	montage vidéo	cap cut|cape cut|cap cute|kap cut|capcute
+Filmora	montage vidéo	filmo ra|filmorat|fil mora
+Sony Vegas	montage vidéo	soni vegas|sony vega|sonny vegas
+Kdenlive	montage vidéo	k den live|kaden live|kdenlaive|ka den live
+Shotcut	montage vidéo	shot cut|chotcut|shotte cut
+iMovie	montage vidéo	i movie|aille movie|ail movie|imovi
+HandBrake	montage vidéo	hande brake|handbreik
+FFmpeg	montage vidéo	ff mpeg|f f m peg|effe effe mpeg|ff m peg
+Descript	montage vidéo	des cript|discript
+OpusClip	montage vidéo	opus clip|opusse clip
+Remotion	montage vidéo	re motion|rimotion
+Topaz Video AI	montage vidéo	topaz video ia|topaze video ai
+Runway ML	montage vidéo	run way ml|runway m l|reunoue ml
+Kling AI	montage vidéo	kling ia|cling ai|kline ai
+Pika Labs	montage vidéo	pica labs|pika lab
+Luma Dream Machine	montage vidéo	luma drim machine|louma dream machine
+HeyGen	montage vidéo	hey gen|hey jen|heille gen|hejen
+Synthesia	montage vidéo	syntesia|sinthesia|synthesia ia
+Veo 3	montage vidéo	veo trois|veo three|vio trois
+jump cut	montage vidéo	jumpe cut|djeump cut|jump cute|jumpcut
+B-roll	montage vidéo	b roll|bi roll|be roll|b role|biroll
+motion design	montage vidéo	motion disaine|motion dizaine|motion desine
+motion tracking	montage vidéo	motion treking|motion trakin
+rotoscoping	montage vidéo	roto scoping|rotoscopingue|rotor scoping|roto scooping
+color grading	montage vidéo	color greding|coleur grading|colore grading
+color correction	montage vidéo	coleur correction
+LUT	montage vidéo	l u t|lute etalonnage
+green screen	montage vidéo	grine screen|green scrine|grin screen|green scren
+slow motion	montage vidéo	slo motion|slowmotion|slow mo
+time-lapse	montage vidéo	time lapse|taime lapse|timelapse|taim laps
+speed ramping	montage vidéo	spide ramp|spid ramping
+smooth transition	montage vidéo	smousse transition|smoothe transition
+voice-over	montage vidéo	voice over|voix sover|voisse over|voix ce over
+storyboard	montage vidéo	story board|storie board|stori board|storyborde
+frame rate	montage vidéo	freime rate|frame reit|framerate
+bitrate	montage vidéo	bit rate|bit reit
+VFX	montage vidéo	v f x|ve effe x|vi f x
+CGI	montage vidéo	c g i|ce g i|si ji aille
+codec	montage vidéo	ko dec|codek
+H.264	montage vidéo	h 264|h264|hache 264|h deux cent soixante quatre
+H.265	montage vidéo	h 265|h265|hache 265
+MP4	montage vidéo	m p 4|em pe 4|mp quatre
+1080p	montage vidéo	1080 p|mille quatre vingt p|ten eighty p
+Photoshop	photo	photo shop|fotoshop|foto shop|photo chope|photoshope
+Lightroom	photo	laite room|laitroume|lightroume|light roum
+Camera Raw	photo	camera ro|camera rau|camera rawe
+Photopea	photo	photo pea|photo pi|photopia|fotopea
+Affinity Photo	photo	affiniti photo|afinity photo
+Snapseed	photo	snap seed|snape seed|snapside|snapsid
+VSCO	photo	v s c o|visco photo|vis co
+remove.bg	photo	remove bg|remouve bg|remove b g|remove point bg
+layer mask	photo	layeur mask|leyer mask
+clipping mask	photo	cliping mask|clipping masque|clipin mask
+blend mode	photo	blende mode|blend maude
+smart object	photo	smarte object|smart objecte|smart objet
+Generative Fill	photo	generatif fill|generative fil
+ISO	photo	i s o|izo photo
+shutter speed	photo	shutter spid|chutteur speed|shuteur speed|shudder speed
+upscaling	photo	up scaling|upscaline|eupskeling|upskeling
+upscaler	photo	up scaler|upscaleur|eupskeleur
+background remover	photo	background remouveur|bagraound remover|back ground remover
+moodboard	photo	mood board|moude board|moud bord|moodborde
+JPEG	photo	j peg|ji peg|jipeg|jepeg
+PNG	photo	p n g|pe ene ge|pi n ji
+WebP	photo	web p|webpe|ouebpe
+PSD	photo	p s d|pe esse de
+SVG	photo	s v g|esse ve ge
+GIF	photo	guif
+Procreate	dessin	pro create|procreit|procrit|pro criate|procreite
+Krita	dessin	krit a|cri ta|crita|kritat
+Clip Studio Paint	dessin	clip studio pente|clippe studio paint|clip studio pain
+GIMP	dessin	guimpe logiciel|guimp|gui mp
+Inkscape	dessin	ink scape|inkscepe|inquescape|ink skape
+Adobe Illustrator	dessin	adobe illustrateur|adobe ilustrator|ilustrator
+ibis Paint	dessin	ibisse paint|ibis pente|ibispaint
+Aseprite	dessin	asprite|ase sprite|ace prite|asseprite
+Wacom	dessin	ouacom|wakom|ouacome
+Apple Pencil	dessin	apple pencile|apeul pencil|apple pensil
+pixel art	dessin	pixel arte|pixelle art|picsel art
+line art	dessin	laine art|line arte|lineart|lane art
+cel shading	dessin	sel shading|cel sheding|celle shading|sell shading
+fan art	dessin	fanne art|fan arte|fanart
+character design	dessin	caracter design|character dizaine|character disaine
+Figma	design	figmat|figuema|ficma
+FigJam	design	fig jam|figjame|figue jam
+Adobe XD	design	adobe x d|adobe ixe d|adobe ix de
+Canva	design	canvat|kanva
+Framer	design	freimeur|freimer|fremeur site
+Webflow	design	web flow|oueb flow|webflo|web flo
+Penpot	design	pen pot|penne pot|penpote
+Lottie	design	lotti|lauti|loti animation
+InDesign	design	indizaine|indesigne|in disaine
+Affinity Designer	design	affiniti designer|affinity dizaineur|affinity disaineur
+CorelDRAW	design	corel draw|corel dro|corelle draw|corel drow
+Adobe Firefly	design	adobe fire fly|adobe faille flaille|adobe firefli
+Creative Cloud	design	creative claude|creative claoude|creatif cloud
+Adobe	design	a dobe|adobi|adobbe
+Behance	design	be hance|bihance|behence|bi hance
+Material Design	design	material dizaine|materiel design|material disaine
+Midjourney	design	mid journey|mide journey|midjourne|mid journet|midjournet|mid djeurney
+Stable Diffusion	design	stabeul diffusion|stable difusion|stebeul diffusion
+ComfyUI	design	comfy ui|comfi ui|confy ui|comfy u i|comfi u i
+Leonardo AI	design	leonardo ia|leonardo a i
+Ideogram	design	ideo gram|aidio gram|ideograme
+Nano Banana	design	nano banane|nanobanana|nano bananna
+DALL-E	design	dall e|dali ia
+UI design	design	u i design|ui dizaine|you aille design
+UX design	design	u x design|ux dizaine|you ex design
+UI/UX	design	ui ux|u i u x|ux ui
+wireframing	design	wire framing|waire framing|wireframine
+mockup	design	mock up|moque up|mocup|mok up|mockeup
+design system	design	dizaine system|design systeme|disaine system
+design token	design	dizaine token|design tokene
+auto layout	design	auto layoute|auto lay out|oto layout
+glassmorphism	design	glass morphism|glace morphisme|glassmorphisme|glasse morphism
+bento grid	design	bento gride|bentau grid|bentogrid
+flat design	design	flatte design|flat dizaine|flat disaine
+dark mode	design	darque mode|dark maude|darkmode|darc mode
+light mode	design	laite mode|lightmode|lait mode
+drop shadow	design	drope shadow|drop chado|drop shado
+hover effect	design	hoveur effect|hover effecte|auveur effect
+hero section	design	hiro section|heros section|hero sexion
+landing page	design	landingue page|lending page|landing paije|landinge page
+call-to-action	design	call to action|call tout action|coltou action
+navbar	design	nav bar|nave bar|navebar
+sidebar	design	side bar|saillede bar|saidebar|saide bar
+pop-up	design	popeup|pope up|popup
+favicon	design	favi con|fave icon|fav icon|favaicon
+branding	design	brandingue|brending|brandine
+flyer	design	flailleur|flayeur|flaillere
+storytelling	design	story telling|storitelling|stori telling
+responsive design	design	responsive dizaine|responsif design|responsive disaine
+Google Fonts	typographie	google fonte|gougueul fonts|google fontes|google font
+sans-serif	typographie	sans serif|sans serife|sansserif
+monospace	typographie	mono space|monospasse|mono spasse
+Comic Sans	typographie	comique sans ms|comic sanse
+Helvetica	typographie	elvetica|helvetika
+Montserrat	typographie	mont serrat|montserrate
+Roboto	typographie	robo to|robotto
+Poppins	typographie	popine s|popins|poppinse
+Times New Roman	typographie	time new roman|times new romane|taimes new roman
+Arial	typographie	ariale police|arialle
+letter-spacing	typographie	letter spacing|letteur spacing|letter spaicing
+line-height	typographie	line height|line haillete
+kerning	typographie	querning|kernine|keurning
+Lorem ipsum	typographie	lorem ipsume|lorem hypsum|loreme ipsum
+FL Studio	musique	f l studio|effe elle studio|fl stoudio|f elle studio|eff el studio
+Ableton Live	musique	ableton laive|able ton live|abeulton live|ebeulton live|abelton live
+Ableton	musique	abeulton|ebeulton|abelton|ableten
+Logic Pro	musique	lodjic pro|logic pros
+Pro Tools	musique	pro toules|protools
+Cubase	musique	cue base|cubaze|kioubeise|cu base
+Reaper	musique	riper logiciel|reapeur
+GarageBand	musique	garage bande|garaje band
+Audacity	musique	audaciti|oda city|audassity|auda city
+Adobe Audition	musique	adobe odition|adobe audicion
+Studio One	musique	studio ouane|studio ouan
+MuseScore	musique	muse score|muze score|musescor|mouze score
+Guitar Pro	musique	guitar pros
+Suno	musique	souno|suno ia
+ElevenLabs	musique	eleven labs|eleven lab|elevene labs|ileven labs|elevenlab
+Kontakt	musique	kontakte|contakt|kon takt
+Auto-Tune	musique	auto tune|autotune|oto tune|auto tioune|ototune
+VST	musique	v s t|ve esse te|vi s t
+DAW	musique	d a w
+BPM	musique	b p m|be pe em
+beatmaker	musique	beat maker|bitmekeur|beat mekeur
+beatmaking	musique	beat making|bitmeking|beat meking
+type beat	musique	taipe beat
+sample pack	musique	sampeul pack|sample paque|sampel pack
+drum kit	musique	drome kit|drum kite|dreum kit
+hi-hat	musique	hi hat|haille hat|hihat|aille hat
+snare	musique	snaire|sner|snere
+bassline	musique	bass line|bass laine
+sidechain	musique	side chain|saide chain|saillede chaine|saidchaine
+reverb	musique	re verb|riverb|reverbe
+mastering	musique	masteringue|masterine|mastering audio
+piano roll	musique	piano role|piano rolle|pianoroll
+synthwave	musique	synth wave|sinth wave|syntheweve
+lo-fi	musique	lo fi|lofi|lau fi|low fi
+phonk	musique	fonk|phonque|fonque
+dubstep	musique	dub step|dubstepe|deubstep
+drum and bass	musique	drome and bass|drum n bass|dreum and bass
+ad-lib	musique	ad lib|adlibe|ad libe
+a cappella	musique	acapella|a capella
+SoundCloud	musique	sound cloud|saoun cloud|sound claoude|soundclaude
+Spotify	musique	spotifaille|spoti faille|spotifaye|spotifail|spoti fy
+Deezer	musique	dizeur|deezeur|di zeur|dizer
+Apple Music	musique	apeul music|apple mioussic|apple musique
+Bandcamp	musique	bande camp|bandcampe
+DistroKid	musique	distro kid|distrokide|distro quid
+Shazam	musique	cha zam|chazam
+OBS Studio	streaming	o b s studio|obs stoudio|obesse studio
+OBS	streaming	o b s|o be esse
+Streamlabs	streaming	stream labs|strim labs|streamlab|strime labs
+Elgato	streaming	elgateau
+Stream Deck	streaming	strim deck|stream deque|stream dec|streamdeck
+Twitch	streaming	touitche|twitche|touitch|twiche
+VTuber	streaming	v tuber|vi tuber|vitioubeur|vtubeur
+overlay	streaming	oveurlay|overlaye|overlei
+capture card	streaming	capture carde|capteur card
+facecam	streaming	face cam|faisse cam|faicecam|face came
+stream	streaming	strime|strimme
+streamer	streaming	strimeur|strimmeur|streameur|strimer
+VOD	streaming	v o d|ve o de
+Nightbot	streaming	night bot|naite bot|nailletbot
+subathon	streaming	sub athon|seubathon|subaton|sub a thon
+giveaway	streaming	guive away|guiveaway|giveaoue
+just chatting	streaming	juste chatting|djeust chatting|just chating|just tchatting
+speedrun	streaming	speed run|spid run|spidrun|speedrune
+speedrunner	streaming	speed runner|spidruneur|speed runneur
+Roblox	Roblox	ro blox|robe lox|roblocks|ro bloxe|robloque|robloks
+Roblox Studio	Roblox	ro blox studio|roblocks studio|robloque studio|robe lox studio|roblox stoudio
+Robux	Roblox	ro bux|robuxe|robuks|robuck s
+Luau	Roblox	lua u|luao
+Lua	Roblox	lu a script
+RemoteEvent	Roblox	remote event|rimote event|remote evente|rimaute event
+RemoteFunction	Roblox	rimote function|remote fonction
+DataStoreService	Roblox	data store service|datastore service|data stor service
+DataStore	Roblox	data stor|datastor|deta store
+LocalScript	Roblox	local scripte|locale script
+ModuleScript	Roblox	module script|module scripte|modjoule script
+ServerScriptService	Roblox	server script service|serveur script service|server scripte service
+ReplicatedStorage	Roblox	replicated storage|replicated storaje|repliqueted storage|replicate storage
+StarterGui	Roblox	starter gui|starteur gui|starter g u i|starter gooey
+StarterPlayerScripts	Roblox	starter player scripts|starter player script|starteur player scripts
+PlayerGui	Roblox	player gui|player g u i|pleilleur gui
+ScreenGui	Roblox	screen gui|scrine gui|screen g u i
+BillboardGui	Roblox	billboard gui|bilbord gui|billboard g u i
+UDim2	Roblox	u dim 2|udim deux|u dim deux|you dim two
+CFrame	Roblox	c frame|ci frame
+Vector3	Roblox	vector 3|vecteur3|vector trois|vector three
+HumanoidRootPart	Roblox	humanoid root part|humanoide root part|humanoid route part|humanoid roote part
+TweenService	Roblox	tween service|twine service|touine service
+tween	Roblox	touine|touinne
+ProximityPrompt	Roblox	proximity prompt|proximiti prompt|proximity prompte
+ParticleEmitter	Roblox	particle emitter|particule emitter|particle emiteur
+ClickDetector	Roblox	click detector|clic detector|click detecteur
+MeshPart	Roblox	mesh part|mesh parte
+RunService	Roblox	reun service|runne service
+UserInputService	Roblox	user input service|user inpute service|youzeur input service
+MarketplaceService	Roblox	marketplace service|market place service|marquette place service
+PathfindingService	Roblox	pathfinding service|path finding service|passe finding service
+leaderstats	Roblox	leader stats|lideur stats|leaderstat
+DevEx	Roblox	dev ex|dev exe roblox|dev exchange
+obby	Roblox	obi roblox|obbi|obie roblox|aubi roblox
+tycoon	Roblox	taille coune|taycoon|tycoune|taicoune|tai coon
+anti-cheat	Roblox	anti cheat|anti tchit|anticheat|anti cheate|anti chite
+Steal a Brainrot	Roblox	steal a brain rot|stil a brainrot
+Grow a Garden	Roblox	gro a garden|grow e garden|grau a garden
+Blox Fruits	Roblox	blocks fruits|blox fruit|bloxe fruits
+Adopt Me	Roblox	adopte mi|adopt mi|adopte me roblox
+Brookhaven	Roblox	brook haven|brouk haven|brookaven|brouquaven
+Murder Mystery 2	Roblox	murder mystery deux|murder mistery|meurdeur mystery|murder mystery two
+Unity	moteur de jeu	uniti|you niti|unitie|younity
+Unreal Engine	moteur de jeu	un real engine|unreal engin|unreal ingine|unrile engine|anreal engine|unreel engine
+Unreal Engine 5	moteur de jeu	ue5|u e 5|unreal engine cinq|unreal engin cinq|unreal 5
+Godot	moteur de jeu	go dot|gau dot
+GameMaker	moteur de jeu	game maker|gaime maker|game mekeur|gamemakeur
+RPG Maker	moteur de jeu	r p g maker|rpg mekeur|rpg makeur
+GDevelop	moteur de jeu	g develop|gd develop|ji develop|g developpe
+PyGame	moteur de jeu	pie game|paille game|pi game|paigame
+Three.js	moteur de jeu	three js|three j s|three point js|thri js|sri js
+Ren'Py	moteur de jeu	ren py|renpaille|rene py|ren paille
+GDScript	moteur de jeu	gd script|g d script|ji di script|gd scripte
+GameObject	moteur de jeu	game object|gaime object|game objecte
+MonoBehaviour	moteur de jeu	mono behaviour|mono behavior|mono bihevior|monobehavior
+prefab	moteur de jeu	pre fab|prefabe|prifab
+Rigidbody	moteur de jeu	rigidebody|rigid baudi
+NavMesh	moteur de jeu	nav mesh|nave mesh|nav meche
+Cinemachine	moteur de jeu	cine machine|cinemachin|sine machine unity
+TextMeshPro	moteur de jeu	text mesh pro|texte mesh pro|text meche pro
+URP	moteur de jeu	u r p
+HDRP	moteur de jeu	h d r p
+Nanite	moteur de jeu	nanaite|na nite|nanight|nannite|nanyte|nan ite
+MetaHuman	moteur de jeu	meta human|meta hiumane|metahumane
+Quixel Megascans	moteur de jeu	quixel mega scans|quixel megascan|kouixel megascans|mega scans
+CharacterBody2D	moteur de jeu	character body 2d|character body deux d|caracter body 2d
+TileMap	moteur de jeu	tile map|taile map|tailmap
+tileset	moteur de jeu	tile set|taile set
+sprite sheet	moteur de jeu	spraite sheet|spritesheet|sprite chite
+sprite	moteur de jeu	spraite
+hitbox	moteur de jeu	hit box|hite box|hitboxe|itboxe
+collider	moteur de jeu	co lider|collaideur|colaideur|collideur
+raycast	moteur de jeu	ray cast|raycaste|reille cast|raicast|re cast
+game design	moteur de jeu	gaime design|game dizaine|game disaine|guaime design
+level design	moteur de jeu	levelle design|level dizaine|level disaine|leveul design
+gameplay	moteur de jeu	game play|gaime play|guaimplay|gameplai
+game jam	moteur de jeu	gaime jam|game djam|game jame
+game dev	moteur de jeu	gaime dev|game deve|gamedev
+netcode	moteur de jeu	net code|nette code|netcaude
+matchmaking	moteur de jeu	match making|matchmeking|matche making|match meking
+state machine	moteur de jeu	stete machine|steite machine|state machin
+draw calls	moteur de jeu	dro calls|drow calls
+procedural generation	moteur de jeu	procedural generacion|procedurale generation
+playtest	moteur de jeu	play test|pleitest|playteste
+HUD	moteur de jeu	h u d
+NPC	moteur de jeu	n p c|ene pe ce|enne pi ci
+pathfinding	moteur de jeu	path finding|passe finding|pathfainding
+roguelike	moteur de jeu	rogue like|rogue laike|rauge like|roguelaike
+sandbox	moteur de jeu	sand box|sande box|sandboxe
+early access	moteur de jeu	eurli access|earli access|early acces|early axess
+battle royale	moteur de jeu	batteul royale|battle royal|batel royale|battel royal
+open world	moteur de jeu	openne world|open worlde|open weurld|openworld
+MMORPG	jeu vidéo	m m o r p g|mmo rpg|em em o r p g
+RPG	jeu vidéo	r p g|erre pe ge
+FPS	jeu vidéo	f p s|effe pe esse
+MOBA	jeu vidéo	m o b a
+PvP	jeu vidéo	p v p|pe ve pe|pi vi pi
+PvE	jeu vidéo	p v e|pe ve e|pi vi i
+DPS	jeu vidéo	d p s|de pe esse
+cooldown	jeu vidéo	coule down|couldaoune|cooldaoune|kouldown
+loot box	jeu vidéo	lootbox|loot boxe|lout box
+loot	jeu vidéo	
+gacha	jeu vidéo	gatcha|gat cha|gashapon
+battle pass	jeu vidéo	batteul pass|battle passe|battlepass|batel pass
+skin	jeu vidéo	skine
+skill tree	jeu vidéo	skil tree|skill tri|skille tree
+skill issue	jeu vidéo	skil issue|skill ichou|skill issiou|skille issue
+tier list	jeu vidéo	tierlist|tier liste|tieur list
+nerf	jeu vidéo	neurf
+spawn	jeu vidéo	spone|spaune|spawne|spaounne
+respawn	jeu vidéo	re spawn|respone|respaune|rispawn
+spawn kill	jeu vidéo	spone kill|spawnkill|spawn kil|spaune kill
+checkpoint	jeu vidéo	check point|tchek point|chek point|tchekpoint
+headshot	jeu vidéo	head shot|hed shot|hedshot|headshotte
+aimbot	jeu vidéo	aim bot|eme bot|aime bot|eimbot
+wallhack	jeu vidéo	wall hack|wal hack|ouol hack|wallhaque|wol hack
+aim assist	jeu vidéo	eim assist|aim assiste|eme assist
+crosshair	jeu vidéo	cross hair|crosse hair|crossair|cros air
+hitmarker	jeu vidéo	hitmarkeur|hite marker
+killstreak	jeu vidéo	kill streak|kil streak|kilstrike
+splitscreen	jeu vidéo	split screen|splite screen|split scrine
+crossplay	jeu vidéo	cross play|crosse play|crossplai|cross plai
+free-to-play	jeu vidéo	free to play|fri to play|free tout play|fritouplay
+pay-to-win	jeu vidéo	pay to win|pai to win|pey to win|pay tout win|pai tou ouine
+one-shot	jeu vidéo	ouane shot|one shotte|oneshot|ouan shot
+endgame	jeu vidéo	end game|ende game|endgaime
+side quest	jeu vidéo	saide quest|side queste|sidequest
+cutscene	jeu vidéo	cut sine|cutsine|cutte scene
+easter egg	jeu vidéo	isteur egg|easter eg|ister egg|easteur egg|istereg
+achievement	jeu vidéo	atchivement|achivement|a chievement|atchivemente
+leaderboard	jeu vidéo	leader board|lideur board|liderboard|leader borde|lideurbord
+lag	jeu vidéo	
+input lag	jeu vidéo	inpute lag|input lague|in put lag
+framedrop	jeu vidéo	frame drop|freime drop|frame drope
+smurf	jeu vidéo	smeurf|smeurfe
+tryhard	jeu vidéo	traille hard|traihard
+noob	jeu vidéo	noub|noube|nioube
+esport	jeu vidéo	e sport|i sport|esporte|e sports
+Steam	jeu vidéo	stiime
+Steam Deck	jeu vidéo	stime deck|steam deque|steam dec|stim deck|steamdeck
+Epic Games	jeu vidéo	epique games|epik games
+Epic Games Store	jeu vidéo	epique games store|epic game store
+Battle.net	jeu vidéo	battle net|batteul net|battle point net|batel net
+Riot Games	jeu vidéo	riote games|riot game|raillot games|raiot games
+Ubisoft	jeu vidéo	ubi soft|ubisofte|you bisoft
+Rockstar Games	jeu vidéo	rock star games|rockstar game|rokstar games
+Nintendo Switch	jeu vidéo	nintendo suitche|nintendo swich|nintendo souitch|nintendo switche
+PlayStation 5	jeu vidéo	playstation cinq|play station 5|ps 5|p s 5|pleistation 5
+PlayStation	jeu vidéo	play station|plei station|pleistation
+Xbox	jeu vidéo	x box|ixe box|ex box|iks box
+Game Pass	jeu vidéo	gaime pass|game passe|gamepass|guaime pass
+itch.io	jeu vidéo	itch io|itche io|itch point io|itch i o
+Minecraft	jeu vidéo	mine craft|maine craft|mainecraft|minecrafte
+Minecraft Forge	jeu vidéo	minecraft forje|mine craft forge
+Fabric Minecraft	jeu vidéo	fabrique minecraft|fabric mine craft
+Redstone	jeu vidéo	raide stone|redstonne|redstaune
+CurseForge	jeu vidéo	curse forge|curseforje|keurse forge|kurse forge
+Fortnite	jeu vidéo	fort nite|fort naite|fortnaite|fortenite|for naite
+UEFN	jeu vidéo	u e f n
+Valorant	jeu vidéo	valo rant|valorante|valaurant
+League of Legends	jeu vidéo	ligue of legends|lig of legends|league of legend|ligue of legend|lig of ledjends
+Teamfight Tactics	jeu vidéo	team fight tactics|tim fight tactics|teamfight tactic
+Counter-Strike 2	jeu vidéo	counter strike 2|counter strike deux
+Call of Duty	jeu vidéo	colle of duty|call of diouti|col of duty|call of duti|caul of duty|call off duty
+Call of Duty Warzone	jeu vidéo	call of duty war zone|call of duty ouarzone
+Apex Legends	jeu vidéo	apex legend|apexe legends|epex legends|apex ledjends
+Overwatch 2	jeu vidéo	over watch 2|overwatch deux|oveurwatch 2|over ouatch 2
+Overwatch	jeu vidéo	over watch|oveurwatch|over ouatch|oveur ouatch
+Rocket League	jeu vidéo	roquette league|rocket ligue|roket league|rocket lig|roquette ligue
+Rainbow Six Siege	jeu vidéo	rainbow 6 siege|rainbow six sidge|r6 siege|rainbo six siege
+GTA 5	jeu vidéo	gta cinq|g t a 5|gta v|gta five|jeteha 5
+GTA 6	jeu vidéo	gta six|g t a 6|gta vi|jeteha 6
+GTA RP	jeu vidéo	gta r p|g t a rp|jeteha rp
+FiveM	jeu vidéo	faive m
+Red Dead Redemption 2	jeu vidéo	red dead redemption deux|red dead 2|raide dead redemption|red ded redemption 2
+Cyberpunk 2077	jeu vidéo	cyber punk 2077|cyberponk 2077|cyber ponk 2077|saillebeur punk 2077
+The Witcher 3	jeu vidéo	the witcheur 3|witcher trois|the ouitcher 3|the witcher trois
+Elden Ring	jeu vidéo	elden ringue|eldene ring|eldeune ring|el den ring|eldenring
+Dark Souls	jeu vidéo	darque souls|dark saule|dark soules
+Hollow Knight	jeu vidéo	holo knight|hollo knight|hollow naite|hollow night|olo naite
+Hollow Knight: Silksong	jeu vidéo	silk song|silksongue|silque song
+Baldur's Gate 3	jeu vidéo	baldur gate 3|baldurs gate 3|baldeur gate 3|baldur's gate trois
+The Legend of Zelda	jeu vidéo	ze legend of zelda|legende of zelda|the legende of zelda
+Zelda: Breath of the Wild	jeu vidéo	bref of the wild|bress of the wild|breath of the waild
+Zelda: Tears of the Kingdom	jeu vidéo	tirs of the kingdom|tire of the kingdom
+Super Mario Bros	jeu vidéo	super mario brosse|super mario bross
+Mario Kart	jeu vidéo	mario carte|mario karte|mario cart|mario quart
+Super Smash Bros	jeu vidéo	super smash bross|super smache bros|smache bros
+Animal Crossing	jeu vidéo	animal crossingue|animal crossine|animale crossing
+Pokémon GO	jeu vidéo	pokemon gau|poquemon go|pokemone go
+Among Us	jeu vidéo	amongue us|a mongue us|among eusse|amon gus|among usse|amangue us
+Fall Guys	jeu vidéo	fol guys|falle guys|faul guys
+Genshin Impact	jeu vidéo	genchine impact|gen shin impact|genshine impact|guenchine impact|jenshin impact
+Honkai: Star Rail	jeu vidéo	honkai star rail|onkai star rail|honkaille star rail|honkai star reil
+Clash Royale	jeu vidéo	clache royale|clash royal|clashe royale|clache royal
+Clash of Clans	jeu vidéo	clache of clans|clash of clan|clash of clane|clache of clan
+Brawl Stars	jeu vidéo	braule stars|brawl star|brol stars|brole stars|braoul stars|brol star
+Geometry Dash	jeu vidéo	geometrie dash|geometry dache|geometri dash|geometrie dache
+Subway Surfers	jeu vidéo	subway surfer|subway surfeurs|sub way surfers|sebway surfers
+Terraria	jeu vidéo	tera ria|terra ria|teraria|terrariat
+Stardew Valley	jeu vidéo	star dew valley|stardiou valley|star diou valley|stardew valet
+Undertale	jeu vidéo	under tale|undertaile|eundertale|undertel|undeur tale
+Deltarune	jeu vidéo	delta rune|deltaroune|delta roune
+Cuphead	jeu vidéo	keup head|cuphed|keuphed
+Lethal Company	jeu vidéo	letal company|lethale company|lisal company|letale company|lethal compagnie
+Palworld	jeu vidéo	pal world|pale world|palworlde|pal weurld
+Helldivers 2	jeu vidéo	hell divers 2|elldivers 2|helldiver 2|hell daiveurs 2|helldivers deux
+Clair Obscur: Expedition 33	jeu vidéo	expedition trente trois|clair obscur expedition 33
+Assassin's Creed	jeu vidéo	assassin creed|assassins creed|assassin crid|assassine creed|assassin's crid
+Tomb Raider	jeu vidéo	tombe raider|tomb raideur|toumb raider|tombe raideur
+The Last of Us	jeu vidéo	ze last of us|the laste of us|the last of eusse
+God of War	jeu vidéo	god of ouar|gode of war|god of war ragnarok|god of ware
+Resident Evil	jeu vidéo	resident ivil|rezident evil|resident evile|residente evil
+Five Nights at Freddy's	jeu vidéo	five night at freddy|faive nights at freddy|fnaf|f n a f
+Left 4 Dead	jeu vidéo	lefte 4 dead|left four dead
+Dota 2	jeu vidéo	dota deux|dauta 2|dota two
+World of Warcraft	jeu vidéo	world of war craft|worlde of warcraft|world of ouarcraft|weurld of warcraft
+Hearthstone	jeu vidéo	hearth stone|heart stone jeu|artstone|harthstone|heurtstone
+Age of Empires	jeu vidéo	age of empire|eige of empires|aige of empire
+Les Sims 4	jeu vidéo	les sims quatre|les simse 4|les sim's 4|the sims 4
+EA Sports FC	jeu vidéo	e a sports fc|ea sport fc|i a sports fc|ea sports f c
+Mortal Kombat	jeu vidéo	mortal combat|mortale kombat|mortel kombat
+Sea of Thieves	jeu vidéo	si of thieves|sea of thives|sea of sives|si of sives
+Dead by Daylight	jeu vidéo	dead by day light|ded by daylight|dead bail daylight|dead baille delaite
+Balatro	jeu vidéo	bala tro|balatrau|balatreau
+TikTok	réseaux sociaux	tik tok|tic tok|tiktoc|tique tok
+TikTok Shop	réseaux sociaux	tik tok shop|tic tok shop|tiktok chope
+Instagram	réseaux sociaux	instagrame|instagramme|insta grame
+Instagram Reels	réseaux sociaux	instagram rils|insta reels|insta rils|instagram riles
+YouTube	réseaux sociaux	you tube|youtoube|iou tube|you toube|youtubbe
+YouTube Shorts	réseaux sociaux	you tube shorts|youtube chorte|youtube shorte
+YouTube Studio	réseaux sociaux	you tube studio|youtoube studio|youtube stoudio
+Snapchat	réseaux sociaux	snap chat|snape chat|snap tchat|snaptchat|snapechat
+Facebook	réseaux sociaux	face book|fece bouk|faicebook|fessebouc|facebouque
+Bluesky	réseaux sociaux	blou sky|blouskaille|bluskaille|blou skaille
+LinkedIn	réseaux sociaux	linkedine|linquedine|linkdin|lin kedin
+Pinterest	réseaux sociaux	pinte rest|pintereste|pin terest|pinterrest
+Reddit	réseaux sociaux	rediteu
+Discord	réseaux sociaux	disscord|diskord
+BeReal	réseaux sociaux	biriel|bi riel
+WhatsApp	réseaux sociaux	whats app|what's app|ouatsapp|watsap|ouats app|wats app
+Telegram	réseaux sociaux	tele gram|telegrame|telegramme app
+Messenger	réseaux sociaux	messengeur|messendjeur|messenjer|messen ger
+Mastodon	réseaux sociaux	mastodone reseau|masto don
+Linktree	réseaux sociaux	link tree|linque tree|linktri|link tri|linque tri
+Patreon	réseaux sociaux	pat reon|patreone|patrionne|pei treon
+hashtag	réseaux sociaux	hash tag|ashtag|hachetag
+For You Page	réseaux sociaux	for you paje|fore you page|foryou page
+community manager	réseaux sociaux	comunity manager|community manageur|comiouniti manager|communiti manager
+content creator	réseaux sociaux	contente creator|content criator|content creatore|content crieteur
+UGC	réseaux sociaux	u g c
+UGC creator	réseaux sociaux	u g c creator|ugc criator|ugc createur
+shadowban	réseaux sociaux	shadow ban|chado ban|shado ban|shadowbanne|chadoban
+watch time	réseaux sociaux	ouatch time|watch taime|watchtime|wotch time
+thumbnail	réseaux sociaux	thumb nail|teumbnail|sumbnail|feumbnail
+clickbait	réseaux sociaux	click bait|clic bait|clickbaite|clickbeit|clique bait
+follower	réseaux sociaux	foloweur|follo wer|followeur|foloueur|folower
+unboxing	réseaux sociaux	un boxing|eunboxing|unboxine|anboxing
+POV	réseaux sociaux	p o v|pe o ve|pi o vi
+vlog	réseaux sociaux	vlogue|v log|vlogg
+podcast	réseaux sociaux	pod cast|pode cast|podkast
+AdSense	réseaux sociaux	ad sense|adsence|ad sens google|adsens
+copyright strike	réseaux sociaux	copy right strike|copyright straique|copyrighte strike
+SEO	marketing	s e o|esse e o|es i o
+CTA	marketing	c t a|ce te a|si ti aille
+ROAS	marketing	r o a s
+MRR	marketing	m r r
+KPI	marketing	k p i|ca pe i|kei pi aille
+B2B	marketing	b 2 b|bi to bi|b to b
+B2C	marketing	b 2 c|bi to ci|b to c|be to ce
+SaaS	marketing	s a a s
+copywriting	marketing	copy writing|copiraiting|copyraiting|copi writing|copie raiting
+copywriter	marketing	copy writer|copiraiteur|copyraiteur|copi writer
+cold email	marketing	cold mail|colde email|cold imail|colde mail
+lead magnet	marketing	lide magnet|lead magnete|lid magnet
+newsletter	marketing	news letter|niouzeletteur|newsletteur|news letteur
+personal branding	marketing	personnal branding|personal brandingue|personal brending
+growth hacking	marketing	grosse hacking|grow hacking|growth haking|grofe hacking
+A/B testing	marketing	a b testing|ab testing|a b testingue|eille bi testing
+funnel	marketing	feunel|fonnel|funel|feuneul
+upsell	marketing	up sell|eup sell|upselle|upcell
+dropshipping	marketing	drop shipping|drope shipping|dropchipping|dropshiping|drop chipine
+print on demand	marketing	printe on demand|print on demande|print onne demand
+retargeting	marketing	re targeting|ritargeting|retargueting|retargetting
+benchmark	marketing	bench mark|benchmarque|benche mark|bentchmark
+pitch deck	marketing	pitche deck|pitch deque|pitch dec|pitchedeck
+go-to-market	marketing	go to market|gau to market|go tout market|go to markete
+Google Analytics	marketing	google analitics|google analytique|gougueul analytics|google analytic
+Google Search Console	marketing	google search consol|google seurch console|google serch console
+Google Ads	marketing	google adse|gougueul ads|google adze
+Facebook Ads	marketing	face book ads|facebook adse|facebook adze
+SEMrush	marketing	sem rush|semreuch|semruche|sem reuch
+Mailchimp	marketing	mail chimp|mail chimpe|meil chimp|mailchimpe
+HubSpot	marketing	hub spot|heub spot|hubspote|eub spot
+Brevo	marketing	brevo mail|bre vo mail
+Shopify	marketing	shopifaille|chopifaille|shopi fy|chopify|shopifail|shopifaye
+WooCommerce	marketing	woo commerce|wou commerce|ouou commerce
+Etsy	marketing	etsi|etsie
+Fiverr	marketing	fiveur|faiveur|faive er
+Upwork	marketing	eup work|upworke|upweurk
+Product Hunt	marketing	producte hunt|product hunte|product eunte|producthunt
+Gumroad	marketing	gum road|gumrode|geum road
+Microsoft Word	bureautique	microsoft worde|microsoft weurd|micro soft word|word microsoft
+Microsoft Excel	bureautique	microsoft exel|microsoft exelle|micro soft excel
+Excel	bureautique	exel|exelle|ekcel
+PowerPoint	bureautique	power point|pawer point|powerpointe|pover point|paoueur point
+Microsoft Teams	bureautique	microsoft team|microsoft timse|microsoft tims|micro soft teams
+Microsoft Outlook	bureautique	microsoft out look|microsoft aoutlouk|microsoft outlouk|micro soft outlook
+OneNote	bureautique	ouane note|ouan note|one notte
+OneDrive	bureautique	one drive|ouane drive|ouan draive|one draive
+SharePoint	bureautique	share point|cher point microsoft|shere point|chaire point
+Microsoft 365	bureautique	microsoft trois cent soixante cinq|microsoft 3 6 5
+Microsoft Copilot	bureautique	microsoft co pilot|microsoft copilote|microsoft copaillelote
+Power BI	bureautique	power b i|pawer bi|power bihaille
+Google Docs	bureautique	gougueul docs|google dox|google doks
+Google Sheets	bureautique	google sheet|google chite
+Google Slides	bureautique	google slide|google slaides|google slaide|gougueul slides
+Google Drive	bureautique	google draive|gougueul drive|google drayve
+Google Forms	bureautique	google form|google forme|google formes|gougueul forms
+Google Calendar	bureautique	google calendeur|google calendare
+Google Meet	bureautique	gougueul meet
+Google Chrome	bureautique	google chrom|google crome|gougueul chrome|google krome
+LibreOffice	bureautique	libre office|libre offis|libreofice
+Notion AI	bureautique	notion ia|nocheune ai
+Obsidian	bureautique	obsidiane notes|obsidianne
+Trello	bureautique	trelo|trelleau|trellau
+Asana	bureautique	a sana|assana app|asanna
+Airtable	bureautique	air table|aire table|airteibeul|airtaibeul|er table
+ClickUp	bureautique	clickeup
+Evernote	bureautique	ever note|evernotte|eveurnote|evere note
+Miro	bureautique	miro board|mirobord
+Adobe Acrobat	bureautique	adobe acrobate|adobe akrobat|a dobe acrobat
+iLovePDF	bureautique	i love pdf|aille love pdf|ilove pdf|ail love pdf
+PDF	bureautique	p d f|pe de effe|pi di f
+CSV	bureautique	c s v|ce esse ve
+spreadsheet	bureautique	spread sheet|spred sheet|spredchite|spredshit
+template	bureautique	tem plate|templete|templaite
+to-do list	bureautique	to do list|todo list|tou dou liste|todoliste
+mind map	bureautique	mainde map|mind mape|mindmap|maind map
+Zapier	bureautique	zapieur|za pier|zapi eur
+DeepL	bureautique	dip l|deep l|dipelle|deep elle|dipeul
+Grammarly	bureautique	gramarly|gramarli|grammar ly|gramerly
+Netflix	application	net flix|nette flix|netflixe|netflics
+Disney+	application	disney plus|disnet plus|disnai plus|dizney plus
+Prime Video	application	praime video|praille me video
+Crunchyroll	application	crunchy roll|crunchi roll|crounchyroll|creunchy role|crunchyrole
+Gmail	application	g mail|jimail|jimeil|dji mail
+Google Maps	application	google map|google mapse|gougueul maps|google mapes
+Waze	application	ouaize|waize
+Uber Eats	application	uber eat|uber itse|ubereats
+Vinted	application	vin ted|vintede|vinnted|vine ted
+Leboncoin	application	le bon coin|lebon coin|le boncoin
+PayPal	application	pay pal|pei pal|peipal|paypale|pai pal
+Revolut	application	revolutte
+Duolingo	application	duo lingo|duolinguo|duo linguo|douolingo
+Kahoot	application	ka hoot|ca hoot|kahout|kaout quiz
+Quizlet	application	quizlette|couizlet|kuizlet
+Anki	application	anqui|ankie
+Pronote	application	pronotte
+Moodle	application	moudeul|moudle|mou deule|moodel
+Goodnotes	application	goudnote
+Shein	application	
+Temu	application	temou
+AliExpress	application	ali express|ali expresse|aliexpresse|alli express
+Airbnb	application	air bnb|aire bnb|er bi ene bi|erbienbi
+Dropbox	application	drope box|dropboxe|dropeboxe
+WeTransfer	application	wi transfer
+Bitwarden	application	bit warden|bitwardene|bit ouarden
+VLC	application	v l c|ve elle ce|vi elle ci
+WinRAR	application	win rar|ouine rar|ouinrar
+ShareX	application	
+AnyDesk	application	eni desk|anidesk|any desque
+AirDrop	application	air drop|aire drop|airdrope|er drop apple
+AirPods	application	air pods|aire pods|air pode|erpods|airpod
+iCloud	application	i cloud|aille cloud|ail cloud|i claoude
+FaceTime	application	faisse time|facetaime|face taime
+App Store	application	appe store|app stor
+Google Play Store	application	google play stor|google plei store
+GPU	matériel	g p u|ge pe u|ji pi you|dji pi iou
+CPU	matériel	c p u|ce pe u|si pi you
+VRAM	matériel	v ram|vi ram|v rame|ve ram
+SSD	matériel	s s d|esse esse de
+RTX	matériel	r t x|erre te x|erre te ixe
+RTX 4070	matériel	r t x 4070|rtx quarante soixante dix|rtx 40 70|rtx forty seventy
+RTX 4090	matériel	r t x 4090|rtx quarante quatre vingt dix|rtx forty ninety|rtx 40 90
+RTX 5070	matériel	r t x 5070|rtx cinquante soixante dix|rtx 50 70|rtx fifty seventy
+RTX 5090	matériel	r t x 5090|rtx cinquante quatre vingt dix|rtx fifty ninety|rtx 50 90
+GeForce	matériel	ge force|gi force|j force|jiforce|gee force
+NVIDIA	matériel	n vidia|envidia|in vidia|ene vidia|nvidea
+AMD Radeon	matériel	a m d radeon|amd radeone|amd radion|amd radeonne
+AMD Ryzen	matériel	a m d ryzen|amd raizen|amd rizen|amd raillezen
+Ryzen	matériel	raizen|raillezen|rai zen|ry zen
+Intel Core i7	matériel	intel core i 7|intel i7|intel i 7|intel core i sept
+MacBook	matériel	mac book|mac bouk|maque book|macbouk|mac bouc
+MacBook Pro	matériel	mac book pro|mac bouk pro|macbouk pro|mac bouc pro
+MacBook Air	matériel	mac book air|mac bouk air|mac bouc air|macbook aire
+iMac	matériel	i mac|aille mac|ail mac
+Mac mini	matériel	maque mini|macmini|mac minie
+iPad	matériel	i pad|aille pad|ipade
+iPhone	matériel	i phone|aille phone|aifone
+macOS	matériel	mac os|mac o s|maque os|mac oh esse
+iOS	matériel	i o s|aille o s|ail o s
+Windows 11	matériel	windows onze|ouindows 11|windo 11
+Android	matériel	andro id|androide google
+Samsung Galaxy	matériel	samsoung galaxy|samsung galaxi
+Raspberry Pi	matériel	raspberry paille|rasberry pi|raspberri pi|rasbery paille
+Arduino	matériel	ardu ino|ardouino|arduinau|ard uino
+ESP32	matériel	esp 32|e s p 32|esp trente deux
+USB-C	matériel	usb c|u s b c|usb ce|usbc
+HDMI	matériel	h d m i|hache de m i
+Bluetooth	matériel	blue tooth|blou tousse|bloutouf|bloutouss|blutouss|blue toute
+Wi-Fi	matériel	wi fi|oui fi|ouifi|we fi|wifi
+overclocking	matériel	over clocking|oveurclocking|overcloking|overcloque ing
+OLED	matériel	o led|o l e d|oh led
+DLSS	matériel	d l s s|de elle esse esse|dl ss
+FSR	matériel	f s r
+DLC	matériel	d l c|de elle ce|di elle si
+VR	matériel	v r|ve erre
+Logitech	matériel	logi tech|logiteque|logitec|lodjitech
+Razer	matériel	raizeur|reizeur|raizer|reizer
+Corsair	matériel	corsaire gaming|cor sair
+DualSense	matériel	duale sense|douol sense|dualsence
+joystick	matériel	joy stick|joistick|djoystick|joystique
+webcam	matériel	web cam|ouebcam|web came|webcame
+smartphone	matériel	smart phone|smarte phone|smartphonne|smart fone
+blueprint	moteur de jeu	blou print|blueprinte|blouprinte
+NVMe	matériel	n v m e|nvm e|nv me
+Autodesk Revit	CAO	auto desk revit|autodesque revit
+Microsoft Paint	bureautique	micro soft paint|microsoft pente
+rendering	Blender	rendeuring|renderingue
+sculpting	Blender	sculptingue|skulpting
+UV editing	Blender	u v editing|uv editingue
+modpack	jeu vidéo	mod pack|modepack|modpaque
+resource pack	jeu vidéo	ressource pack|resource paque
+boss fight	jeu vidéo	bosse fight|boss faillete
+ragequit	jeu vidéo	rage quit|rageuquit|ragequite|reidge quit
+cheat code	jeu vidéo	tchit code|chit code|cheate code
+speedrunning	jeu vidéo	spidrunning|speed running
+Slack	bureautique	slaque|slacke
+Fresnel	rendu 3D	fresnell|fraisnel|freznel|fresnelle
+albedo	rendu 3D	albeido|albido|albeedo|al bedo|albeddo
+triplanar mapping	rendu 3D	tri planar mapping|trip planar mapping|triplaner mapping|tri planer mapping|triplanaire mapping
+stochastic	rendu 3D	stoastic|stocastic|stokastic|sto castic|stowastic|stochastik
+stochastique	rendu 3D	stoastique|stocastique|stokastique
+caustics	rendu 3D	costics|caustix|kostics|costicks|kaustics
+anti-aliasing	rendu 3D	anti alazy|antialazy|anti aliazing|anti alyasing|anti alising|anti alaising|anti aliasine
+denoising	rendu 3D	dinoising|denoysing|denoizing|dinoysing
+tessellation	rendu 3D	tesselation|teselation|tessalation|tesselacion|tessellacion
+bounding volume hierarchy	rendu 3D	bounding volume hierarky|bounding volume hirarchy|bonding volume hierarchy|bounding volume iraki
+physically based rendering	rendu 3D	physical base rendering|physically base rendering|physical based rendering|physically bass rendering|physicaly based rendering|fiscally based rendering
+screen space reflections	rendu 3D	screen base reflections|screens base reflections|screen spice reflections|screen spaced reflections
+horizon-based ambient occlusion	rendu 3D	horizonbased ambient occlusion|horizon base ambient occlusion
+horizon-based occlusion	rendu 3D	horizonbased occlusion|horizon base occlusion
+planar reflections	rendu 3D	planer reflections
+translucency	rendu 3D	transfluency|translusency|transluency|translucensy
+photogrammetry	rendu 3D	photo grammetry|photogramatry|photo gramatry|photogrametry
+signed distance field	rendu 3D	sign distance field|signed distance feel|sine distance field
+tone mapping	rendu 3D	tonne mapping|tone maping|toan mapping
+chromatic aberration	rendu 3D	chromatic abberation|chromatic a beration|chromatic iberation|chromatic abberration
+anisotropic filtering	rendu 3D	an isotropic filtering|anisotropique filtering|anis o tropic filtering|anisotropic filter ring
+mipmap	rendu 3D	mip map|mitt map|mitmap
+frustum culling	rendu 3D	frustrum culling|frustum calling|frustrum calling|frustum cooling
+backface culling	rendu 3D	back face culling|back face calling|backface calling|back phase culling
+occlusion culling	rendu 3D	occlusion calling|occlusion cooling|occlusion colling
+vertex shader	rendu 3D	vertex sheder|vertexe shader|vertex chaider
+fragment shader	rendu 3D	fragment sheder|fragment chaider
+compute shader	rendu 3D	compute sheder|compute chaider
+toon shader	rendu 3D	toun shader|toon sheder
+OpenGL	rendu 3D	open g l|opengiel|open gi el
+DirectX	rendu 3D	direct ix|directix
+WebGL	rendu 3D	web g l|webgiel
+WebGPU	rendu 3D	web g p u
+HLSL	rendu 3D	h l s l
+GLSL	rendu 3D	g l s l
+OpenEXR	rendu 3D	open e x r|open exr
+Radeon	rendu 3D	raid eon|raydeon|ray deon
+kitbashing	rendu 3D	kit bashing
+ZRemesher	rendu 3D	z remesher|zed remesher|zee remesher
+DynaMesh	rendu 3D	dyna mesh|dina mesh|dinamesh
+metalness	rendu 3D	metalnesse
+displacement	rendu 3D	displaicement|displacemant
+Monte Carlo	rendu 3D	monty carlo
+BRDF	rendu 3D	b r d f
+SSAO	rendu 3D	s s a o
+SSGI	rendu 3D	s s g i
+HBAO	rendu 3D	h b a o
+FXAA	rendu 3D	f x a a
+MSAA	rendu 3D	m s a a
+SVGF	rendu 3D	s v g f
+TLAS	rendu 3D	t l a s
+BVH	rendu 3D	b v h
+realism	rendu 3D	realisticism
+chroma key	montage vidéo	croma key|kroma key
+ProRes	montage vidéo	pro rez|prorez|pro ress
+NVENC	montage vidéo	n v enc|nv enc|env enc
+HEVC	montage vidéo	h e v c
+arpeggiator	musique	arpeggio ator|arpegiator|arpegeator|our peggy ater
+LUFS	musique	l u f s|loofs
+LFO	musique	l f o|elle f o
+aperture	photo	apperture|aperature|apeture|a perture
+PCIe	matériel	p c i e|pci e
+DDR5	matériel	d d r 5|ddr five|d d r five
+RTX 4080	matériel	rtx 40 80|rtx forty eighty
+RTX 5080	matériel	rtx 50 80|rtx fifty eighty
+undervolting	matériel	under volting

@@ -1,0 +1,350 @@
+(?<![\w'] )(?:(?:et |bon |ah |sinon |aussi )*)rien a voir(?: avec ca)?(?: mais)?(?=,| )(?! dans| avec| ici| la)	autre sujet
+(?:ca|sa) (?:ne |n')?passe ou (?:quoi|pas|bien|non)	est-ce que ça convient
+(?:ca|sa) (?:ne |n')?joue ou (?:quoi|pas|bien|non)	est-ce que ça convient
+(?:ca|sa) (?:ne |n')?marche ou (?:quoi|pas|bien)	est-ce que ça marche
+(?:c'est|cest) bon ou (?:quoi|pas|bien)	est-ce que c'est bon
+(?:c'est|cest) faisable ou (?:quoi|pas|bien|non)	est-ce que c'est faisable
+(?:c'est|cest) possible ou (?:quoi|pas|non)	est-ce que c'est possible
+(?:ca|sa) (?:ne |n')?vaut le coup ou (?:quoi|pas|non)	est-ce que ça vaut la peine
+(?:ca|sa) (?:ne |n')?vaut le coup	ça vaut la peine
+(?:ca|sa) (?:ne )?vaut pas le coup	ça n'en vaut pas la peine
+tu (?:peux|sais) (?:le |la )?faire (?:ca |sa )?ou (?:quoi|pas)	est-ce que tu peux le faire
+t'en es capable ou (?:quoi|pas)	est-ce que tu en es capable
+t'as (?:compris|pige|capte) ou (?:quoi|pas)	est-ce que tu as compris
+tu (?:comprends|piges|captes) ou (?:quoi|pas)	est-ce que tu comprends
+t'as (?:fini|termine) ou (?:quoi|pas)	est-ce que tu as fini
+oui ou merde	oui ou non
+tu vois (?:ce que je veux dire|le genre|le truc|le delire|le tableau)(?: ou pas)?(?! d[eu]| d'| qu| ou| la| en| a| sur| dans)	tu comprends l'idée
+tu vois l'idee	tu comprends l'idée
+si tu vois ce que je veux dire	si tu comprends mon idée
+(?:vas-y|vas y|vazy|allez) (?:balance|envoie|envoi|crache|lache)(?: la sauce| le morceau| tout)?(?=\s*(?:[.,;:!?…]|$))	vas-y, donne-moi le résultat
+envoie la sauce	donne tout ce que tu as
+balance(?:-moi| moi)(?= (?:le |la |les |l'|un |une |des |ton |ta |tes |du |\d))	donne-moi
+envoie(?:-moi| moi) (?:du lourd|du pate)	donne-moi quelque chose d'impressionnant
+(?:lache|fais) (?:un )?effort	applique-toi davantage
+(?:arrache|defonce|dechire)(?:-| )toi	donne le meilleur de toi-même
+ponds(?:-moi| moi)(?= un| une| le| la| des)	écris-moi
+torche(?:-moi| moi)(?= un| une| le| la)	écris-moi vite
+fais(?:-moi| moi) (?:rever|kiffer)	impressionne-moi
+(?:epate|bluffe|choque)(?:-| )moi	impressionne-moi
+surprends(?:-| )moi	propose quelque chose d'inattendu
+lache(?:-| )toi(?=\s*(?:[.,!?]|$| sur))	sois très créatif
+(?:t'as|tu as) carte blanche	tu es libre de choisir
+(?:c'est|cest) toi qui vois	je te laisse décider
+a toi de voir	je te laisse décider
+(?:au|o) feeling	selon ton intuition
+fais(?:-le| le) (?:nickel|aux petits oignons)	fais-le de façon impeccable
+aux petits oignons(?=\s*(?:[.!?]|$))	très soigné
+(?:lache|lachez) rien(?=\s*(?:[.,!?]|$))	n'abandonne pas
+(?:ne |n')?lache pas l'affaire	n'abandonne pas
+(?:tu peux )?me filer	me donner
+(?:file|filez)(?:-moi| moi)(?! un coup de main)	donne-moi
+(?:ca|sa) (?:te|vous) (?:dit|tente)(?= (?:de |d'))	est-ce que tu as envie
+j'ai besoin d'un coup de (?:pouce|main)	j'ai besoin d'aide
+(?:donne|file|filer|donner)(?:-moi| moi)? un coup de pouce	aide-moi
+(?:t'aurais|tu aurais) pas(?= (?:un |une |des |le |la ))	aurais-tu
+(?:t'as|tu as) pas(?= (?:une? (?:petite? |bonne? |autres? )?(?:idee|truc|astuce|conseil|exemple|solution|piste|nom|titre|lien|modele|site|recette|plan|moyen|proposition|suggestion|technique|methode)|des (?:idees|trucs|astuces|conseils|exemples|pistes|noms|liens|solutions|recettes))\b)	aurais-tu
+(?:t'inquiete|t'inquietes)(?: pas)?(?: gros| frere| frero)?(?=\s*(?:[.,;:!?…]|$))	ne t'inquiète pas
+(?:recommence|reprends|refais) (?:tout a zero|tout de zero|de zero)	recommence entièrement
+on (?:repart|recommence|reprend) de zero	on recommence entièrement
+(?:repartir|recommencer|reprendre) de zero	recommencer entièrement
+(?:vire|degage|degage|jarte|tej)(?:-| )(?:moi )?(?:ca|sa)	enlève ça
+(?:vire|jarte|degage|tej)(?:-| )moi(?= (?:le |la |les |l'|ce |cet |cette |ces |tout))	enlève
+(?:vire|jarte|degage)(?= (?:(?:le|la|les|ce|cet|cette|ces) (?:fond|titre|texte|menu|bouton|boutons|cadre|bordure|bordures|ombre|ombres|logo|image|images|son|musique|pub|pubs|phrase|phrases|mot|mots|emoji|emojis)))	enlève
+y aller (?:mollo|molo|doucement)	être modéré
+(?:n'en|en) (?:fais|fait) pas (?:trop|des caisses|des tonnes|tout un plat)	reste sobre
+pas besoin d'en faire (?:trop|des caisses|des tonnes)	reste sobre
+sans en faire (?:trop|des caisses|des tonnes)	en restant sobre
+(?:ca|sa) (?:ne |n')?pique (?:les yeux|aux yeux)	c'est désagréable à regarder
+(?:ca|sa) (?:ne |n')?(?:fait|me fait) (?:mal|saigner)(?: les| aux) yeux	c'est désagréable à regarder
+(?:ca|sa) (?:ne |n')?fait (?:cheap|bas de gamme)	ça a l'air de mauvaise qualité
+(?:ca|sa) (?:ne |n')?fait (?:amateur|pas pro|pas serieux)	ça manque de professionnalisme
+(?:ca|sa) (?:ne |n')?fait (?:tres |trop |vachement )?pro	ça a l'air professionnel
+(?:ca|sa) (?:ne |n')?fait (?:trop )?(?:ia|robot|chatgpt)	ça sent le texte écrit par une machine
+(?:ca|sa) (?:ne |n')?(?:sent|pue) l'ia(?: a plein nez)?	ça se voit que c'est écrit par une IA
+(?:ca|sa) (?:ne |n')?manque de (?:peps|punch|patate|pep's)	ça manque d'énergie
+(?:ca|sa) (?:ne |n')?manque de (?:gueule|caractere|personnalite)	ça manque de personnalité
+(?:ca|sa) (?:ne |n')?a de la gueule	c'est très beau
+(?:ca|sa) (?:ne |n')?(?:n'a|a) (?:aucune|pas de) gueule	c'est laid
+qui a de la gueule	très réussi
+(?:ca|sa) (?:ne |n')?en jette(?: grave)?	c'est impressionnant
+qui en jette(?: grave)?	impressionnant
+(?:un truc|quelque chose) de (?:propre|carre|clean)	quelque chose de soigné
+(?:c'est|cest) (?:carre|carre dans l'axe|carre dans l'axe)(?=\s*(?:[.,;:!?…]|$))	c'est parfait
+propre(?: et|,) sans bavures?	parfaitement soigné
+est au poil(?=\s*(?:[.,;:!?…]|$))	est parfait
+j'y connais (?:que dalle|que tchi|quedalle|walou|fichtre rien)	je n'y connais rien
+(?:je |j')(?:ne )?(?:sais|y connais) rien (?:du tout )?(?:a|en|au)(?= (?:code|maths|blender|dessin|musique|cuisine|info|informatique|montage))	je suis débutant en
+j'y (?:pige|capte|comprends|bite) (?:rien|que dalle|que tchi|walou|quedalle)	je n'y comprends rien
+(?:je )?comprends (?:que dalle|que tchi|walou|quedalle)	je ne comprends rien
+on (?:comprend|pige|capte|bite) (?:rien|que dalle|que tchi)	on ne comprend rien
+on (?:voit|entend) (?:que dalle|que tchi)	on ne distingue rien
+j'ai (?:rien compris|rien suivi|compris que dalle)	je n'ai rien compris
+(?:ca|sa) (?:ne |n')?(?:sert|servait) a (?:que dalle|que tchi|rien du tout)	c'est inutile
+(?:ca|sa) (?:ne )?sert a rien	c'est inutile
+(?:ca|sa) (?:ne |n')?veut (?:rien|que dalle) dire	ça n'a aucun sens
+(?:ca|sa) (?:ne |n')?(?:n'a|a) (?:ni queue ni tete|aucun sens)	c'est incohérent
+ni queue ni tete	aucun sens
+(?:ca|sa) (?:ne )?ressemble a rien	c'est raté
+(?:ca|sa) (?:ne )?change (?:rien|que dalle)	ça ne change rien
+(?:ca|sa) (?:ne )?(?:rime|mene) a rien	ça n'a pas d'intérêt
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:que dalle|que tchi|quedalle|walou)	il n'y a rien
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:pas|plus) photo(?=\s*(?:[.,;:!?…]|$)| entre)	la différence est évidente
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:pas de|aucun) (?:souci|soucis|blem|lezard|malaise)	il n'y a pas de problème
+qui cloche	qui ne va pas
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:rien|que dalle) qui (?:va|marche|fonctionne)	rien ne fonctionne
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) moyen(?= de (?!transport)| d')	est-il possible
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:pas|aucun) moyen	c'est impossible
+(?:j'arrive|j'y arrive) (?:pas|plus|a rien)(?: du tout)?(?=\s*(?:[.,;:!?…]|$))	je n'y arrive pas
+(?:j'en|jen) sais (?:foutrement |fichtrement )?rien	je n'en sais rien
+qu'est-ce que j'en sais	je n'en sais rien
+(?:va|allez) savoir(?: pourquoi)?(?=\s*(?:[.,;:!?…]|$))	je ne sais pas pourquoi
+(?:je )?(?:sais|savais) (?:plus|pas) (?:ou|ou) donner de la tete	je suis débordé
+(?:ca|sa) (?:ne |n')?me dit (?:rien du tout|rien|que dalle)(?=\s*(?:[.,;:!?…]|$))	ça ne m'évoque rien
+(?:ca|sa) (?:ne |n')?me (?:dit|botte|branche|chauffe)(?: bien| grave| trop)?(?=\s*(?:[.,;:!?…]|$))	ça me plaît
+(?:ca|sa) (?:ne )?me (?:botte|branche|chauffe|emballe) pas(?: trop| du tout| des masses)?	ça ne me plaît pas
+je (?:ne )?dis pas non(?: a)?	j'accepte volontiers
+(?:c'est|cest|ce n'est) pas (?:mon delire|mon truc|mon dada|ma tasse de the|ma came)	ça ne me plaît pas
+(?:c'est|cest) (?:mon delire|mon kif)	ça me plaît beaucoup
+(?:c'est|cest|ce n'est) pas demain la veille	ce n'est pas près d'arriver
+(?:c'est|cest|ce n'est) pas (?:sorcier|bien sorcier|la mort|de la science|le bout du monde)	ce n'est pas difficile
+(?:c'est|cest|ce n'est) pas (?:ouf|foufou|fou fou|folichon|jojo|la folie|dingue|terrible|brillant|glorieux|fameux|top)(?=\s*(?:[.,;:!?…]|$))	c'est décevant
+(?:c'est|cest|ce n'est) pas (?:deg|degueu|mal du tout|cochon|pique des vers)	c'est plutôt bien
+(?:c'est|cest|ce n'est) pas (?:bete|con|idiot|debile)(?=\s*(?:[.,;:!?…]|$))	c'est une bonne idée
+(?:c'est|cest|ce n'est) pas trop tot(?=\s*(?:[.,;:!…]|$))	enfin
+(?:c'est|cest) (?:pas|plus) (?:mon probleme|mes oignons|mes affaires)	ça ne me concerne pas
+(?:c'est|cest) (?:tout sauf|loin d'etre)(?= (?:[a-z]))	ce n'est pas du tout
+(?:c'est )?(?:pas|plus) question(?= de | d')	je refuse
+(?:c'est |il est )?hors de question(?= de | d')	je refuse
+(?:c'est |il est )?hors de question que	je refuse que
+(?:il en est |c'est )?hors de question(?=\s*(?:[.,;:!?…]|$))	je refuse
+(?:jamais de la vie|meme pas en reve|plutot crever|meme pas en reve)	certainement pas
+tu peux toujours courir(?=\s*(?:[.,;:!?…]|$))	n'y compte pas
+comme un cheveu sur la soupe	de façon inattendue et déplacée
+(?:c'est|cest) (?:de la merde|de la daube|de la bouse|a chier|nul a chier|eclate au sol|claque au sol|eclate|claque|perave|pourrave|naze|nase|degueulasse|degueu|du caca|une purge|une daube|une bouse)(?=\s*(?:[.,;:!?…]|$))	c'est très mauvais
+(?:c'est|cest) (?:du grand n'importe quoi|n'importe quoi|du nimp|nimp|du delire)(?=\s*(?:[.,;:!?…]|$))	c'est absurde
+(?:c'est|cest) (?:bidon|du bidon|du pipeau|du bullshit|du mytho)	c'est faux
+(?:c'est|cest) (?:abuse|n'imp|trop abuse|grave abuse)	c'est exagéré
+(?:c'est|cest) (?:une honte|la honte|la hchouma|la tehon)	c'est honteux
+(?:c'est|cest) (?:le bordel|le zbeul|le foutoir|la foire|le souk|le boxon|le bronx|le dawa|un bordel|un merdier|un foutoir)(?=\s*(?:[.,;:!?…]|$))	c'est très désordonné
+(?:c'est|cest) la (?:merde|panade|mouise|hess|deche|deche)	c'est une situation difficile
+(?:c'est|cest) (?:l'enfer|un enfer|un calvaire|la croix et la banniere)(?=\s*(?:[.,;:!?…]|$))	c'est très pénible
+(?:c'est|cest) (?:de la bombe|de la frappe|une frappe|une masterclass|le feu|une pepite|une claque|une merveille|dar|trop dar)(?=\s*(?:[.,;:!?…]|$))	c'est excellent
+(?:c'est|cest) (?:trop |grave |vraiment )?(?:style|chanme|styley)(?=\s*(?:[.,;:!?…]|$))	c'est très réussi
+(?:c'est|cest) (?:le |la )(?:goat|best|top du top|creme de la creme)(?=\s*(?:[.,;:!?…]|$))	c'est le meilleur
+(?:c'est|cest) (?:pile|exactement|pil poil) (?:ca|ce que je voulais|ce qu'il me faut|ce qu'il fallait)	c'est exactement ce que je voulais
+(?:c'est|cest) (?:ultra |super |trop |hyper )?(?:simple|facile) comme bonjour	c'est très facile
+(?:c'est|cest) (?:du gateau|les doigts dans le nez|un jeu d'enfant|fastoche|easy|ez|izi)	c'est très facile
+(?:c'est|cest) (?:une autre paire de manches|pas de la tarte|pas du gateau|pas une mince affaire|un sacre morceau|chaud patate|trop chaud|super chaud|hyper chaud)(?=\s*(?:[.,;:!?…]|$))	c'est difficile
+(?:c'est|cest) (?:le minimum syndical|le b\.a\.-ba)(?=\s*(?:[.,;:!?…]|$))	c'est le minimum attendu
+(?:c'est|cest) (?:la totale|le pompon|la cerise sur le gateau|le comble)(?=\s*(?:[.,;:!?…]|$))	c'est le pire de tout
+(?:c'est|cest) (?:kif kif|du pareil au meme|bonnet blanc et blanc bonnet|la meme chanson|le meme combat|chou vert et vert chou)	c'est la même chose
+(?:c'est|cest) (?:dead|d'ead|perdu d'avance|foutu d'avance)(?=\s*(?:[.,;:!?…]|$))	c'est impossible
+(?:c'est|cest) (?:du chinois|de l'hebreu|du charabia)	c'est incompréhensible
+(?:pour moi |pour nous )?c'est (?:du chinois|de l'hebreu) pour moi	je n'y comprends rien
+(?:c'est|cest) (?:chiant a mourir|chiant|mou du genou|soporifique|rasoir|barbant)	c'est ennuyeux
+(?:c'est|cest) (?:relou|soulant|saoulant|gonflant|gavant|chiant a force|penible a force|casse couilles|casse-couilles|casse pieds|casse-pieds)	c'est très agaçant
+(?:c'est|cest) (?:tire par les cheveux|capillotracte)	c'est peu crédible
+(?:c'est|cest) (?:cousu de fil blanc|vu et revu|du rechauffe|deja vu mille fois)	c'est trop prévisible
+(?:c'est|cest) (?:bateau|cul-cul|cucul la praline|cucul|gnangnan|nunuche)	c'est banal et mièvre
+(?:c'est|cest) (?:barre|barre) (?:en couille|en couilles|en sucette)	c'est devenu n'importe quoi
+(?:c'est|cest) (?:que dalle|peanuts|trois fois rien|que tchi)	c'est très peu
+(?:ca|sa) (?:ne |n')?(?:part|partait|est parti) (?:en couille|en couilles|en live|en vrille|en sucette|en cacahuete|en steak|en freestyle)	ça tourne mal
+(?:ca|sa) (?:ne |n')?(?:rame|lag|lague|laggue|saccade)(?: grave| a mort| trop| sa mere| comme pas possible)*	c'est très lent
+(?:ca|sa) (?:ne |n')?(?:bug|beug|beugue|bugge|bogue|buggue|deconne|merde|foire|cafouille)(?: grave| a mort| trop| sa mere| de partout| dans tous les sens)*	ça dysfonctionne
+(?:ca|sa) (?:ne |n')?(?:mouline|charge dans le vide)	ça charge sans fin
+(?:ca|sa) (?:ne |n')?(?:a )?(?:crash|crashe|plante|freeze)(?: grave| a mort| tout le temps| non stop| sans arret)+	ça plante sans cesse
+(?:ca|sa) (?:ne |n')?(?:m'a|ma) (?:pete dans les mains|lache|claque dans les doigts|claque entre les doigts)	c'est tombé en panne
+a (?:rendu l'ame|passe l'arme a gauche|clamse)	ne fonctionne plus
+(?:ca|sa) (?:ne |n')?(?:douille|coute une blinde|coute un bras|coute la peau des fesses|coute les yeux de la tete|coute bonbon)	c'est très cher
+(?:coute|coutent|couter) (?:bonbon|un rein|une fortune|la peau du cul)	coûter très cher
+(?:ca|sa) (?:ne |n')?(?:le fait|passe) (?:creme|creme|nickel|easy|tranquille|large)	ça convient très bien
+(?:ca|sa) (?:ne |n')?(?:vole|va) pas (?:haut|bien haut|chercher loin|casser des briques)	c'est médiocre
+(?:ca|sa) (?:ne )?casse (?:pas des briques|pas la baraque|pas trois briques)	c'est ordinaire
+(?:ca|sa) (?:ne |n')?(?:me )?(?:donne|file|fout) (?:la gerbe|la nausee|envie de vomir|envie de gerber)	ça me dégoûte
+(?:ca|sa) (?:ne |n')?(?:me )?(?:file|fout|donne) (?:les jetons|la trouille|les chocottes|la frousse|les boules)	ça me fait peur
+(?:ca|sa) (?:ne |n')?(?:me )?(?:fout|met|donne) (?:le seum|la rage|la haine|les nerfs|en rogne|hors de moi)	ça me met en colère
+(?:ca|sa) (?:ne |n')?(?:me )?(?:rend|rends) (?:dingue|ouf|fou|chevre|maboul|marteau)	ça m'exaspère
+(?:ca|sa) (?:ne |n')?(?:me )?(?:court sur le haricot|tape sur les nerfs|tape sur le systeme|sort par les yeux|pompe l'air|fait chier|les brise|emmerde)(?: grave| a force)?	ça m'exaspère
+(?:ca|sa) (?:ne |n')?(?:me )?(?:fait|faisait) (?:une belle jambe|ni chaud ni froid)	ça m'est égal
+(?:ca|sa) (?:ne |n')?(?:me )?(?:fait|a fait) (?:trop |grave )?(?:marrer|golri|rire de ouf)	ça me fait rire
+(?:ca|sa) (?:ne |n')?(?:me )?(?:trotte|tourne) dans la tete	j'y pense sans arrêt
+(?:ca|sa) (?:ne |n')?(?:saute|creve) (?:aux|les) yeux	c'est évident
+(?:ca|sa) (?:ne |n')?(?:tient|tenait) (?:pas|plus) debout	c'est incohérent
+(?:ca|sa) (?:ne |n')?(?:traine en longueur|traine|n'en finit pas|dure trois plombes)(?=\s*(?:[.,;:!?…]|$))	c'est trop long
+(?:ca|sa) (?:ne |n')?(?:urge|presse grave)	c'est urgent
+(?:ca|sa) (?:ne |n')?(?:craint|sent le sapin|sent le roussi)(?=\s*(?:[.,;:!?…]|$))	ça s'annonce mal
+(?:ca|sa) (?:ne |n')?(?:depasse les bornes|depasse l'entendement)(?=\s*(?:[.,;:!?…]|$))	c'est inacceptable
+(?:ca|sa) (?:ne |n')?(?:date de mathusalem|remonte a mathusalem|date grave|date vachement|date)(?=\s*(?:[.,;:!?…]|$))	c'est très ancien
+(?:ca|sa) (?:ne |n')?donne quoi(?=\s*(?:[.,;:!?…]|$))	quel est le résultat
+(?:(?<![\s\S])|(?<=salut )|(?<=wesh )|(?<=yo )|(?<=coucou )|(?<=hey )|(?<=salut, )|(?<=wesh, )|(?<=yo, )|(?<=coucou, ))(?:ca|sa) (?:dit|raconte) quoi(?=\s*(?:[.,;:!?…]|$))	comment ça va
+j'en ai (?:marre|assez|ma dose|ras la casquette|ras le cul|plein les bottes|plein les couilles|plein la tete|soupe)(?: de ouf| grave| a force)?	j'en ai vraiment assez
+(?:tu me|vous me) (?:pretends|prends|prenez) pour un (?:con|idiot|debile|pigeon|abruti|jambon)(?: ou quoi)?	tu me sous-estimes
+tu te (?:fous|fou|fout|fiches|paies|payes) (?:de moi|de ma gueule|ma tete|du monde)(?: ou quoi| la| serieux| serieux)?	ta réponse n'est pas sérieuse
+(?:c'est|cest) du foutage de gueule	ce n'est pas sérieux
+(?:c'est|cest) quoi (?:ce bordel|cette merde|cette blague|ce delire|ce bins|ce cirque|cette daube|ce foutoir)	qu'est-ce que ce résultat raté
+(?:c'est|cest) quoi (?:le bail|les bails|le delire)(?=\s*(?:[.,;:!?…]|$))	qu'est-ce qui se passe
+(?:c'est|cest) quoi (?:le souci|le probleme|le blem|le hic|le schmilblick)	quel est le problème
+(?:je|j') ?(?:vais|suis en train de|ai failli) (?:peter|pete) (?:un cable|un plomb|une durite|les plombs|un boulon)	je suis à bout de nerfs
+(?:je suis|chuis|j'suis) (?:a bout|a cran|au bout du rouleau|au bout de ma vie|a deux doigts de craquer|mort de fatigue)(?=\s*(?:[.,;:!?…]|$))	je suis épuisé
+(?:je suis|chuis|j'suis) (?:ko|creve|naze|claque|lessive|rince|vanne|hs|en pls)(?=\s*(?:[.,;:!?…]|$))	je suis épuisé
+(?<!quand )(?<!lorsque )(?<!si )(?<!que )(?:je suis|chuis|j'suis) (?:sous l'eau|dans le jus|a la ramasse|deborde de ouf|charrette|dans le rush)(?=\s*(?:[.,;:!?…]|$))	je suis débordé
+(?:je suis|chuis|j'suis) (?:dans la merde|dans la mouise|dans la panade|dans de beaux draps|mal barre|dans la sauce|dans le petrin|dans la hess)	je suis dans une situation difficile
+(?:je suis|chuis|j'suis) (?:deg|degoute|dg|trop deg|grave deg|trop degoute|dans le seum|en seum)(?=\s*(?:[.,;:!?…]|$))	je suis très déçu
+(?:je suis|chuis|j'suis) (?:refait|trop refait|aux anges|sur un petit nuage|trop content|joice)(?=\s*(?:[.,;:!?…]|$))	je suis ravi
+(?:je suis|chuis|j'suis) (?:a fond|a fond la caisse|a donf|deter|trop deter|chaud patate|chaud bouillant|a bloc|remonte a bloc|chaud)(?=\s*(?:[.,;:!?…]|$))	je suis très motivé
+(?:je suis|chuis|j'suis) (?:paume|largue|a l'ouest|perdu de chez perdu|a la rue|completement paume|completement largue|a cote de la plaque)(?=\s*(?:[.,;:!?…]|$))	je suis perdu
+(?:je suis|chuis|j'suis) (?:fauche|a sec|sans un rond|fauche comme les bles)(?=\s*(?:[.,;:!?…]|$))	je n'ai plus d'argent
+(?:t'es|tu es) (?:relou|chiant|lourd|penible|casse-couilles|casse couilles|gonflant|saoulant|soulant)(?: serieux| la| en vrai)?(?=\s*(?:[.,;:!?…]|$))	tu m'agaces
+(?:t'es|tu es) (?:a cote de la plaque|a l'ouest|a la ramasse|hors sujet|a la masse)	tu n'as pas compris ma demande
+(?:t'as|tu as) (?:rien|que dalle) (?:compris|pige|capte|bite|suivi)(?: du tout)?	tu n'as rien compris
+(?:t'as|tu as) (?:tout|completement) faux(?=\s*(?:[.,;:!?…]|$))	tu t'es complètement trompé
+(?:t'as|tu as) (?:tout|completement) (?:foire|rate|pete|nique|casse|bousille|flingue|defonce|casse)	tu as tout abîmé
+(?:t'as|tu as) (?:merde|foire|deconne|chie|fait de la merde|fait n'importe quoi|chie dans la colle)(?=\s*(?:[.,;:!?…]|$))	tu t'es trompé
+(?:t'as|tu as) (?:gere|assure|tout dechire|cartonne|tue ca|tout tue|mis bien)(?: grave| de ouf| la)?(?=\s*(?:[.,;:!?…]|$))	tu as très bien travaillé
+(?:j'ai|ai) (?:tout )?(?:merde|foire|deconne|chie dans la colle)(?=\s*(?:[.,;:!?…]|$))	je me suis trompé
+tu (?:geres|assures|dechires)(?: grave| de ouf| trop| sa race)?(?=\s*(?:[.,;:!?…]|$))	tu es très fort
+tu (?:fais|fait) (?:chier|suer)	tu m'agaces
+tu (?:te|m') ?(?:repetes|radotes)	tu répètes la même chose
+tu (?:radotes|tournes en boucle|tournes en rond)	tu répètes la même chose
+tu (?:abuses|charries|exageres)(?: grave| trop| la| de ouf| un peu)*(?=\s*(?:[.,;:!?…]|$))	tu exagères
+(?:faut|il faut) pas (?:deconner|abuser|pousser)(?: non plus)?	il ne faut pas exagérer
+(?:arrete|arretes|arretez) (?:tes conneries|de deconner|ton cirque|tes salades|ton cinema)	sois sérieux
+(?:arrete|arretes) de (?:raconter|dire) (?:de la merde|des conneries|des salades|n'importe quoi)	ne dis pas de choses fausses
+(?:raconter|dire) (?:de la merde|des conneries|des salades|n'importe quoi)	dire des choses fausses
+(?:dis|racontes) (?:de la merde|des conneries|des salades|n'importe quoi)	dis des choses fausses
+(?:bouge|magne|grouille|active)(?:-| )(?:toi|ton cul|toi le cul|ton boule)(?: un peu)?(?: le cul| les fesses)?	dépêche-toi
+(?:pour|depuis) (?:la enieme|la centieme|la millieme|la 100e|la 1000e|la mille et unieme) fois	encore une fois
+des plombes	très longtemps
+j'ai (?:une faim de loup|les crocs|la dalle|trop la dalle|grave la dalle|l'estomac dans les talons)	j'ai très faim
+j'ai (?:trop |grave )?(?:la haine|la rage|les nerfs)	je suis furieux
+j'ai (?:trop |grave )?(?:le seum|les boules|les glandes)	je suis très frustré
+j'ai (?:les jetons|la trouille|les chocottes|la frousse|la petoche|la boule au ventre)	j'ai peur
+j'ai (?:la tete dans le cul|la tete dans le seau|la tete en vrac|la tete en compote|le cerveau en compote|le cerveau en bouillie|le cerveau qui fume)	je suis très fatigué
+j'ai (?:du pain sur la planche|un taf de ouf|une tonne de taf|une montagne de taf|un taf monstre)	j'ai beaucoup de travail
+j'ai (?:deux mains gauches|2 mains gauches)	je suis maladroit
+j'ai (?:pas|plus) (?:la tete a ca|la tete a sa|le coeur a ca)	je n'ai pas envie
+j'ai (?:pas|plus) (?:un rond|une thune|un sou|un radis|un kopeck|une tune)	je n'ai pas d'argent
+j'ai (?:pas|plus) (?:toute la journee|que ca a faire|que ca a foutre|que sa a faire)(?=\s*(?:[.,;:!?…]|$))	je suis pressé
+j'ai (?:galere|trime|chie|bave)(?: grave| sa race| sa mere| comme un fou| comme pas possible)*(?=\s*(?:[.,;:!?…]|$))	j'ai eu beaucoup de mal
+j'en (?:chie|bave)(?: grave| de ouf| sa mere)?	j'ai beaucoup de mal
+je (?:galere|patauge|pedale dans la semoule|pedale dans la choucroute)(?: grave| de ouf| trop| a mort| sa race| sa mere| completement)*	j'ai beaucoup de mal
+on (?:galere|patauge|pedale dans la semoule)(?: grave| de ouf| trop| a mort)*	on a beaucoup de mal
+je (?:flippe|stresse|psychote|balise|angoisse)(?: grave| de ouf| trop| a mort| sa race| sa mere| ma race)+	je suis très inquiet
+(?<!que )je (?:bloque|coince|bute)(?: grave| de ouf| trop| completement)*(?= sur | la[,. ]|\s*[.,!?]|$)	je n'arrive pas à avancer
+(?:je |j')(?:kiffe grave|kiffe trop|adore trop|adore grave|adore vraiment|surkiffe|sur kiffe|kiffe)	j'adore
+je (?:deteste|hais)(?: grave| trop| de ouf)+	je déteste vraiment
+(?:me suis|m'suis) (?:fait avoir|fait arnaquer|fait carotter|fait pigeonner|fait entuber|fait enfler|fait rouler|fait plumer)	me suis fait escroquer
+(?:me suis|m'suis) (?:fait virer|fait lourder|fait degager)	me suis fait renvoyer
+(?:me suis|m'suis) (?:fait tej|fait larguer|fait jeter|fait plaquer|fait recaler|pris un rateau|pris un vent)(?! d)	me suis fait rejeter
+(?:me suis|m'suis) (?:vautre|plante|rate|foire|ramasse|viande|loupe)(?: grave| de ouf| comme une merde| completement)*(?=\s*(?:[.,;:!?…]|$))	me suis complètement raté
+(?:me suis|m'suis) (?:enerve|vener|emballe|emporte) (?:pour rien|tout seul)	me suis énervé sans raison
+m'a (?:mis un vent|foutu un vent|ghoste|laisse en vu|mis en vu|laisse en plan)	ne m'a pas répondu
+m'a (?:pris le chou|pris la tete|casse les pieds|casse les couilles|soule|saoule|gave)	m'a beaucoup agacé
+m'a (?:remonte les bretelles|passe un savon|engueule)(?: grave)?(?=\s*(?:[.,;:!?…]|$))	m'a fortement réprimandé
+m'a (?:mis la misere|mis une branlee|mis une raclee|roule dessus|mis une fessee)(?=\s*(?:[.,;:!?…]|$))	m'a largement battu
+(?:ne )?(?:te|vous) (?:casse|casses|cassez|prends|prend) pas la tete	va au plus simple
+sans (?:se|me|te) (?:casser|prendre) la tete	simplement
+sans prise de tete	sans complication
+(?:c'est|cest|ce n'est) pas la peine(?= de | d')	c'est inutile
+(?:pas la peine)(?= de | d')	inutile
+(?:a la derniere bourre|en last minute)	au dernier moment
+(?:a|en) (?:vue de nez|la louche|gros a la louche)	de façon approximative
+(?:au )?grand max(?:imum)?(?! d)	au maximum
+(?:a|en) (?:la one again|la va-vite|la va vite|la rache)	sans aucun soin
+vendre du reve	faire de belles promesses
+(?:ca|sa) (?:ne |n')?(?:vend|vendait) du reve	ça donne très envie
+(?:avoir|ayant) (?:le cul entre deux chaises)	hésiter entre deux options
+(?:a|au) la con	sans intérêt
+(?:ou|et) (?:un truc|un machin|un bail) (?:dans le genre|du genre|comme ca|dans ce gout-la|dans ce gout la)	ou quelque chose de semblable
+et (?:tout le tralala|tout le tintouin|tout le toutim|tout le bazar|tout le bordel|tout le bataclan|patati et patata|tout et tout|tout ca tout ca|toussa toussa)	et tout ce qui va avec
+(?:toussa toussa|tout ca tout ca|tutti quanti)	et ainsi de suite
+(?:une|des) (?:chiee|tripotee|flopee|ribambelle|palanquee|floppee)(?= de | d')	énormément
+(?:un poil|un chouia|un chouya|un tantinet|un tout petit poil)(?= (?:plus|moins|trop))	un peu
+pousser (?:le truc|le delire) (?:a fond|jusqu'au bout|au max|plus loin)	aller au bout de l'idée
+on (?:part|est parti|reste) (?:la-dessus|la dessus|sur ca)	c'est d'accord pour cette version
+(?:rien de tel|y a pas mieux) (?:que|pour)	c'est idéal pour
+(?:bref|enfin bref|bref bref),? (?:tu m'as compris|t'as compris|tu vois|t'as capte|passons)	bref
+(?:laisse|laissez) (?:beton|pisser)	laisse tomber
+(?:lache|lachez)(?:-| )(?:moi )?(?:l'affaire|la grappe|les baskets)	n'insiste pas
+(?:on s'en|je m'en|osef|on sen|jm'en|jmen) (?:branle|cogne|tamponne|contrefous|contrefiche|contrefout|moque|carre|bat l'oeil)(?: completement| grave| royal)?	ça n'a pas d'importance
+(?:rien|j'en ai rien|jen ai rien|on en a rien|n'en ai rien) a (?:foutre|cirer|battre|faire|carrer|peter|secouer)(?=\s*(?:[.,;:!?…]|$))	ça m'est égal
+au pire(?=,? (?:on|tu|je) )	si nécessaire
+(?:t'abuses|t'abuse|t'as abuse|tabuses)(?: grave| de ouf| trop| la)*	tu exagères
+tu en fais (?:trop|des caisses|des tonnes)	tu exagères
+en faire (?:des caisses|des tonnes)	exagérer
+je te (?:laisse|donne|file) carte blanche	je te laisse choisir librement
+(?:allez|bon|vas-y),? accouche(?: un peu)?(?=\s*(?:[.,;:!?…]|$))	allez, dis-le
+(?:vas-y |vas y |va )?(?:mollo|molo)(?= (?:avec |sur ))	vas-y doucement
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) moyen (?:que tu|qu'tu)	est-il possible que tu
+je (?:ne )?(?:suis|serais) pas contre(?= une? | d'| qu)	j'accepterais
+(?:n'a|a) rien a voir(?: du tout)? avec la choucroute	est sans rapport
+(?:ca|sa) (?:ne |n')?(?:n'a|a) rien a voir(?: du tout)?(?=\s*(?:[.,;:!?…]|$))	c'est sans rapport
+(?<=[,.!?] )rien a voir(?: du tout)?(?=\s*(?:[.,;:!?…]|$))	c'est sans rapport
+reglo	honnête
+part (?:en couille|en couilles|en live|en sucette|en cacahuete|en steak)	tourne mal
+partent (?:en couille|en couilles|en live|en sucette|en cacahuete|en steak|en vrille)	tournent mal
+est partie? (?:en couille|en couilles|en live|en sucette|en cacahuete|en steak|en vrille)	a mal tourné
+sont parties? (?:en couille|en couilles|en live|en sucette|en cacahuete|en steak|en vrille)	ont mal tourné
+(?:partir) (?:en couille|en couilles|en live|en sucette|en cacahuete|en steak|en vrille)	mal tourner
+(?:ok|oki|oui|ouais|parfait|nickel|cool|super|alors),? (?:ca|sa) (?:ne |n')?(?:roule|joue)(?=\s*(?:[.,;:!?…]|$))	c'est d'accord
+(?:ca|sa) (?:ne |n')?(?:joue|roule) pour (?:moi|nous)	ça me convient
+(?<=si )(?:ca|sa) (?:ne |n')?(?:joue|roule) pour toi	ça te convient
+(?<!si )(?:ca|sa) (?:ne |n')?(?:joue|roule) pour toi	est-ce que ça te convient
+tout (?:roule|baigne)(?=\s*(?:[.,;:!?…]|$))	tout va bien
+(?:ca|sa) (?:ne |n')?(?:baigne|gaze)(?=\s*(?:[.,;:!?…]|$))	tout va bien
+(?:ca|sa) (?:ne |n')?me sort par (?:les oreilles|les trous de nez|les yeux)	j'en ai vraiment assez
+tu me (?:casses|brises|pompes) (?:les couilles|les noix|les burnes|l'air)	tu m'agaces
+(?:ca|sa) (?:ne |n')?fait (?:mille|cent|100|1000|36|trente-six|trente six|cinquante|je sais pas combien de) fois que	ça fait de très nombreuses fois que
+(?:trois|3|quatre|4) plombes	beaucoup trop longtemps
+depuis (?:des plombes|des lustres|mathusalem|perpete|belle lurette)	depuis très longtemps
+il (?:ne )?(?:pige|capte|bite) (?:rien du tout|rien|que dalle|que tchi)	il ne comprend rien
+elle (?:ne )?(?:pige|capte|bite) (?:rien du tout|rien|que dalle|que tchi)	elle ne comprend rien
+me (?:casser|prendre) (?:la tete|le cul|la nenette)	me compliquer la vie
+te (?:casser|prendre) (?:la tete|le cul|la nenette)	te compliquer la vie
+se (?:casser|prendre) (?:la tete|le cul|la nenette)	se compliquer la vie
+en (?:moins de deux|deux temps trois mouvements|un claquement de doigts|deux coups de cuillere a pot|deux sec|2-2)(?=\s*(?:[.,;:!?…]|$))	très rapidement
+noyer le poisson	fuir la question
+chercher (?:midi a quatorze heures|midi a 14h|midi a 14 heures|la petite bete)	compliquer les choses
+j'ai le cul entre deux chaises	j'hésite entre deux options
+(?:cent|100|mille|1000|10x|100x|1000x)(?: fois)? mieux	beaucoup mieux
+(?:cent|100|mille|1000|10x|100x|1000x)(?: fois)? (?:meilleur|meilleure)	bien meilleur
+de (?:guedin|fou furieux|psychopathe|ouf malade)(?=\s*(?:[.,;:!?…]|$))	extraordinaire
+puissance mille(?=\s*(?:[.,;:!?…]|$))	à l'extrême
+j'ai (?:completement |carrement )?zappe	j'ai oublié
+t'as (?:completement |carrement )?zappe	tu as oublié
+(?:zappe|skip|skippe)(?= (?:le |la |les |l'|cette |ce ))	saute
+on (?:part|va partir|reste) sur(?= (?:un |une |du |des |quelque chose ))	on choisit
+pars sur(?= (?:un |une |du |des |quelque chose ))	choisis
+(?:allez|bon|et),? (?:au boulot|au taf|au charbon|au turbin)(?=\s*(?:[.,;:!?…]|$))	allez, mets-toi au travail
+(?:merci|bravo|wow|gg|franchement|incroyable),? (?:t'es|tu es) (?:un tueur|une machine|un monstre|un boss|le boss|un genie|le goat|un crack|un dieu|une legende|le meilleur|la meilleure|au top|un amour)(?=\s*(?:[.,;:!?…]|$))	bravo, tu es excellent
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:un hic|un couac|comme un probleme|comme un hic|un truc qui cloche|un truc qui va pas|quelque chose qui cloche|un truc pas net|un truc louche|un bail chelou)	il y a un problème
+j'en ai aucune (?:foutue )?idee	je n'en ai aucune idée
+j'ai aucune (?:foutue )?idee	je n'ai aucune idée
+je (?:ne )?suis pas (?:trop |hyper |tres |super )?(?:fan|chaud|emballe)(?: plus que ca)?(?=\s*(?:[.,;:!?…]|$))	ça ne me plaît pas beaucoup
+(?:(?<=logo )|(?<=titre )|(?<=design )|(?<=site )|(?<=style )|(?<=intro )|(?<=introduction )|(?<=phrase )|(?<=accroche )|(?<=affiche )|(?<=truc )|(?<=texte ))qui (?:tue|bute|arrache|poutre|decoiffe|en met plein la vue)(?: tout| sa race| sa mere| grave)?(?=\s*(?:[.,;:!?…]|$))	impressionnant
+(?:(?<=titres )|(?<=logos )|(?<=phrases )|(?<=couleurs )|(?<=effets )|(?<=visuels )|(?<=images ))qui (?:claquent|dechirent|arrachent|petent|tuent)(?: tout| sa race| sa mere| grave)?(?=\s*(?:[.,;:!?…]|$))	qui impressionnent
+sors(?:-moi| moi) (?:un truc|quelque chose)	fais-moi un truc
+pondre(?= (?:un texte|un discours|un mail|un message|un resume|un article|un plan|un script|une lettre|une histoire|une dissert|un expose))	rédiger
+fais (?:peter|pete)(?= (?:la liste|la suite|la reponse|la recette|la version|les idees|le code|le texte|le resultat|le resume))	donne-moi
+(?:s'est|sest) (?:barre|fait la malle|natchave)(?=\s*(?:[.,;:!?…]|$))	est parti
+(?:ne )?raconte pas (?:de la merde|des conneries|des salades|n'importe quoi)	ne dis pas de choses fausses
+(?:c'est|cest) (?:lunaire|hallucinant|un truc de fou|un truc de malade|un truc de dingue)	c'est incroyable
+(?:c'est|cest) (?:du vol|du racket|du vol pur et simple)(?=\s*(?:[.,;:!?…]|$))	c'est beaucoup trop cher
+en (?:mettre|mets|foutre) plein la vue	impressionner
+(?:arrete|arretes) (?:de me|de m') ?(?:saouler|souler|casser les couilles|casser les pieds|prendre la tete|gonfler)	laisse-moi tranquille
+(?:arrete|arretes) de (?:me |m')?(?:poser|demander) (?:mille|36|cinquante|cent) questions	pose moins de questions
+(?:pose|poses)(?:-moi| moi)? pas (?:mille|36|cinquante|cent) questions	pose très peu de questions
+(?:je vais|jvais) pas (?:te faire un dessin|y passer la nuit|y passer dix ans|y passer 10 ans)	je veux aller vite
+(?:besoin|faut) (?:que je |de )?te faire un dessin	tu comprends
+(?:ne )?fais pas (?:genre|semblant) (?:que |de )?(?:t'as compris|comprendre)	ne prétends pas avoir compris
+(?:au|a) (?:ras des paquerettes)	d'un très mauvais niveau
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:du|un max de|un tas de|plein de) (?:boulot|taf|taff|travail)(?=\s*(?:[.,;:!?…]|$))	il reste beaucoup de travail
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) (?:du mieux)	c'est mieux qu'avant
+(?:il y a|il n'y a|y a|n'y a|y'a|ya) pas (?:de quoi en faire un fromage|mort d'homme|le feu(?: au lac)?)	ce n'est pas grave
+(?:ca|sa) (?:me |m')?arrange pas(?: du tout)?	ça ne me convient pas
+(?:m'a|ma) tape(?= (?:ma|mon|mes) )	m'a pris
+(?:t'a|ta) tape(?= (?:ta|ton|tes) )	t'a pris
+prendre un coup de jus	prendre une décharge électrique
+(?<=\d )bornes?(?! (?:wifi|de recharge|electr|d'))	km
+en zero deux	très vite

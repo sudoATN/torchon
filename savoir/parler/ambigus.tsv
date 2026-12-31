@@ -1,0 +1,903 @@
+(?:(?:at|atte|hat|a)[ -](?:the|ze|zi|zeu|di)[ -](?:end|hand|ende|ainde|aine[ -]de)[ -](?:of|off|ove)[ -](?:the|ze|zi|zeu)[ -](?:day|dei|d['’]e|des|dey|daye))	at the end of the day	*
+(?:(?:as|asse|az|has|a|hasse|ase)[ -]?(?:soon|soune?|sounne|sous[ -]ne|soone|soun)[ -](?:as|az|asse|has|asse[ -]se)[ -](?:possibeule?|possibole|possibel|possible|posse[ -]ibeul|possibles))	as soon as possible	*
+(?:(?:never|neveur|naiveur|nevere|nevers|neuve[ -]heure|nevair)[ -](?:mainde?|maind|maille[ -]nde?|mine[ -]de|main[ -]de|minde|mailnde?|maille[ -]ne[ -]de)|nevermainde?|nevers[ -]mind|neveur[ -]mind)	never mind	*
+(?:(?:itse|eat['’]s|it[ -]s['’]|itz|hit['’]s|hitse)[ -]?(?:ok|okay|oke|okey|au[ -]quai))	it's okay	*
+(?:(?:last|laste|l['’]aste|lasse[ -]te|lost)[ -](?:but|bat|bot|butte?|beute?)[ -](?:not|note|notte|naute)[ -](?:liste?|least|lists|lit|liest|liste)(?<!last but not least))	last but not least	*
+(?:(?:prouve|proufe?|prouffe|proof|pouf|prof|preuve)[ -](?:of|off|ove)[ -](?:concepte?s?|qu['’]on[ -]cept|conceptes)(?<!proof of concept))	proof of concept	*
+(?:(?:skill|skil|skile|squille|ski[ -]le|ce[ -]quille|esquille)[ -]?(?:ichou|y[ -]choux?|ichu|ishou|ichoue|hichou|his[ -]you))	skill issue	*
+(?:(?:aille|ail|aie|ai|aye|eille)[ -]?(?:don['’]?te?|donte?|d['’]onte|dount)[ -]?(?:know|no|nau|now|naux|knew)|(?:aille?|ail|aye)[ -]?(?:donno|dunno|denno)|aidonno)	I don't know	*
+(?:(?:oh?|au|haut|eau|ho|aux)[ -](?:maille?|my|mail|mai|maye|mye)[ -](?:god|gode|gad|gaude|gode[ -]de|godde|gadde|got)|omaille[ -]?gad|omaille[ -]?god)	oh my god	*
+(?:(?:tout?|tou|to|tu|two|toute)[ -](?:bi|be|bee|bie)[ -](?:honneste?|onest|onneste?|au[ -]nest|honeste|hoquet|on[ -]est|haunest|honest)|toubi[ -]honest)	to be honest	*
+(?:(?:in|ine|inne|hine|hin)[ -](?:rial|riol|riel|ril|real|rile|rille)[ -](?:laille?[ -]?fe?|laife?|laff|life|laillfe))	in real life	*
+(?:(?:djeuste?|jeuste?|juste|just|djust)[ -](?:ine?|inne|hine|in)[ -](?:case|kaise|kesse|quai[ -]se|queisse|caisse|kaisse|quesse|keisse))	just in case	*
+(?:(?:ouane?|wane?|wan|won|ouanne|one)[ -](?:mort|mor|maure|more|mord)[ -](?:taime?|time|taille[ -]me|thym|tam|taim|team)(?<!one more time))	one more time	*
+(?:(?:kip|kippe|quipe|quip|kipe|qui[ -]pe)[ -](?:going?|go[ -]ingue?|goine|gowing|goingue)|keep[ -](?:goine|goingue|go[ -]ingue))	keep going	*
+(?:(?:so|sau|sofa|seau)[ -]?(?:far|phare|fare?|fort|phar|fart)[ -](?:so|sau|saut|seau)[ -]?(?:good|goude?|goudde|gode)(?<!so far so good)|sofa[ -]so[ -]?(?:good|goude?))	so far so good	*
+(?:(?:work|ouorque|worque|wok|ouork|orque)[ -](?:in|ine|un|hine|inne)[ -](?:progresse|progres|progresses|progress|prog[ -]resse)(?<!work in progress))	work in progress	*
+(?:(?:aoute?|out|oute|aout)[ -](?:of|off|ove)[ -](?:the|ze|de|zeu)[ -](?:boxe|box|bosse|bocks)(?<!out of the box))	out of the box	*
+(?:data[ -]cit|datsit|zat['’]?s[ -]it|dat['’]s[ -]it|dats[ -]it|zatsit|datte[ -]s['’]it|that[ -]site[ -]it|d['’]ats[ -]it)	that's it	*
+(?:(?:baille|bail|baie|by|bye|bay|baye)[ -](?:the|ze|zeu|de|zi|da)[ -](?:way|ouais|ouai|ouaie|wei|wey|weille)|baizeway|bailleze[ -]way)	by the way	*
+(?:(?:let['’]?s|letse|lettse|lets[ -]se)[ -]?(?:gau|gaux|gault|goh|goe)|lesgau|letsgau|lettsgo|lessgau|l['’]ets[ -]go|lettes[ -]go|laitse[ -]go)	let's go	*
+(?:(?:steppe|step|stepe|stp|stape|steppes)[ -](?:by|baille?|bail|bye|bai|bi|baie|bay)[ -](?:steppe|stepe|step|stape|steppes))	step by step	*
+(?:(?:eni|enni|enny|haini|ani|henni|enne[ -]y|anni)[ -]?(?:way|ouais|ouai|wei|wey|ouaie)|any[ -](?:ouais?|wei|wey|ouaie)|eniouais|eniway)	anyway	*
+(?:(?:no|nau)[ -](?:probleme|problaime|prob[ -]lem|probleim|problemme|proble[ -]aime)|nau[ -]problem)	no problem	*
+(?:(?:ouatt?e?|what|watt?|ouat|whatte|watte|houat)[ -](?:the|ze|de|zeu|da)[ -](?:fuck|feuke?|feuque|phoque|fucke|feuk))	what the fuck	*
+(?:(?:ouatt?e?|watt?|ouat|whatte|watte)[ -](?:the|ze|de|zeu)[ -](?:hell|elle?|aile|el|helle)|what[ -](?:the|ze)[ -](?:elle|el|aile|helle))	what the hell	*
+(?:(?:ouaille?|waille?|wai|ouaye|whaille|oua[ -]i)[ -](?:not|note|notte|notes|naute)|why[ -](?:notte|naute))	why not	*
+(?:(?:aille?|ail|aye|eille)[ -](?:mine|mean|minne|mi[ -]ne|mines|mihne))	I mean	*
+(?:(?:ouelle?|wel|ouel|welle|houel)[ -](?:done|don|donne|deune|dan|d['’]onne)|well[ -]d['’]onne)	well done	*
+(?:(?:hall|al|haul|ole|olle?|haule|aul)[ -](?:right|raille?[ -]?te?|raite?|rite|raillt)|olraite?|oraite|all[ -]raite?)	all right	*
+(?:(?:gaime?|guem|game|geme|gueime)[ -]?(?:changeur|tchenjeur|chain[ -]jeur|chene[ -]jeur|tchengeur|cheinjeur|chanjeur))	game changer	*
+(?:(?:feune?|feunne)[ -](?:facte?|fakt|faque[ -]te|facts)|fun[ -](?:facte|fakt|faque[ -]te))	fun fact	*
+(?:(?:lette|laite?|lettre|let|lete)[ -](?:mi|me|my)[ -](?:no|nau|know|naux)(?<!let me know))	let me know	*
+(?:(?:it|itte|eat|hit|hite|ite)[ -](?:ouorque?s?|ouorkse?|oueurkse?|weurkse?|worque[ -]se|woks|ouarks))	it works	*
+(?:(?:chek|tchek|check|chec|tcheque|cheque)[ -](?:dis|zis|this|dix|ziss|disse)[ -](?:aoute?|out|oute|aout)(?<!check this out))	check this out	*
+(?:(?:raille?[ -]?te?|raite?|wright|reight|raillte)[ -](?:now|naou|nao|naw|naoue|nahou)|right[ -](?:naou|nao|naoue))	right now	*
+(?:(?:notte|nott|naute)[ -](?:bad|bade|badde|bas[ -]de)|not[ -](?:bade|badde))	not bad	*
+(?:(?:aille?|ail|aye|eille)[ -](?:love|leuve|lauve|lov|louve|leuv)[ -]?(?:it|itte|eat|hit))	I love it	*
+(?:(?:donte?|d['’]onte|d['’]honte|donn?te|dounte?)[ -](?:worry|worri|ouorri|woris|ouari|ouori|wori|oueurri)|don['’]t[ -](?:worri|ouorri|ouari|ouori|wori))	don't worry	*
+(?:(?:ouat['’]?s|ouatte?[ -]s|ouate[ -]se|watts|wats|what['’]?s|ouats)[ -]?(?:eup|heup|uppe|sup)|(?:ouat['’]?s|ouats|watts|wats)[ -]up|ouatsup|watsup)	what's up	*
+(?:(?:up|hop|eup|heup)[ -](?:tout?e?|to|two|tou)[ -](?:dete|date|deite|dette|daite?|dait|deyte)(?<!up to date))	up to date	*
+(?:(?:pleugue?|plugue|plague|plug|plogue|pleg)[ -](?:and|end|hand|en|ainde?|ende|in|hein)[ -](?:play|plait|plaie|plet|pley)(?<!plug and play))	plug and play	*
+(?:(?:goude?|gode|good|gouda)[ -](?:vaibe?s?|vaille?[ -]be?s?|vailbes?)|goude?[ -]vibes?)	good vibes	*
+(?:(?:bac|baque|back|bague)[ -](?:tout?e?|to|two|tou)[ -](?:bac|baque|back|bague)(?<!back to back))	back to back	*
+(?:(?:l['’]eau|lo|lau|loh)[ -](?:cost|coste|kost|coaste)|low[ -](?:coste|kost))	low cost	*
+(?:waged[ -]paint|wedge[ -]paint|weight[ -]painte|ouate[ -]paint|ouete[ -]paint|wait[ -]painte|weit[ -]paint|oueit[ -]paint)	weight paint	*
+(?:ouate?[ -]?(?:ever|evere|eveur|evers)|whatevere|whateveur|wat[ -]ever|ouatte[ -]ever|wateveur|ouatevere?)	whatever	*
+(?:(?:of|off|ove|hof|offe|ov)[ -](?:coursse|cours|corse|kors|corce|coursses)|ofcourse|of[ -]cource)	of course	*
+(?:(?:fort|for|faux|fore|fors)[ -](?:riol|rial|riel|rile|riole|riyol|rieul|real|rille))	for real	*
+(?:(?:iou|yu|iu)[ -](?:no|nau|know|naux|now)|you[ -]nau)	you know	*
+(?:(?:goude?|gouda|gode|good|goudde)[ -](?:djob|jobe|djobe|jaube)|(?:goude?|gode|goudde)[ -]job)	good job	*
+(?:(?:senque?|sanque?|thanque?|fanque?|fank|sank|senk|tanque|tank|zank|tsank)[ -](?:you|iou|yu|youx|iu))	thank you	*
+(?:plize?|plise|plyse|pleaze|please[ -]se)	please	*
+(?:(?:hall|al|haul|ole|olle|aul)[ -](?:goude?|good|goudde)|all[ -]goude?)	all good	*
+(?:(?:maille?|mai|mye|maye)[ -](?:bad|bade|badde)|my[ -](?:bade|badde))	my bad	*
+(?:(?:no|nau)[ -](?:ouais|ouai|ouaie|wei|wey|ouait)|nau[ -]way|nos[ -]way)	no way	*
+(?:(?:aille?|ail|aye|eille)[ -](?:guess|guesse|guest|gaisse|guesses|gesse|guece))	I guess	*
+(?:(?:beste|baisse|bestes)[ -](?:of|off|offe|hof|ove)|best[ -](?:off|offe|hof))	best of	*
+(?:(?:meuste?|must|muste|musth|moeuste|mustes)[ -]?(?:ave|hav|haveu|avve)|(?:meuste?|muste|moeuste)[ -]have)	must-have	*
+(?:(?:maike?|meque?|maique|meik|mek|make|meke)[ -](?:sense|sens|sensse|sence|cens)(?<!make sense))	make sense	*
+(?:(?:treuste?|trusste|truste|trusse|treust)[ -](?:mi|me|mie)|trust[ -](?:mi|mie))	trust me	*
+(?:(?:tou|toux|tout|toue|toute)[ -](?:meutche?|much|meuche?|mutch|muche)|toumeutche?)	too much	*
+(?:(?:fille|phil|fil|fiel|fihl|feel)[ -](?:fri|frie|phree|frii)|(?:phil|fihl)[ -]free)	feel free	*
+(?:(?:ave|have|hav|haveu|aveu)[ -](?:feune?|feun|feunn)|(?:ave|haveu|aveu)[ -]fun)	have fun	*
+(?:(?:teque?|taique?|teike?|tek|teick)[ -](?:care|quer|caire?|kere?|carre|quere)|take[ -](?:caire|quer|kere?))	take care	*
+(?:(?:scie|sciez|ci|si|sie)[ -](?:iou|youx)|scie[ -]you)	see you	*
+(?:(?:cheute?|cheutte?|chatte|chotte|shute|shutte|choute|chute)[ -](?:up|eup|heup))	shut up	*
+(?:(?:beste?|bestes)[ -](?:practis(?:se)?|pratisse?s?|pratices?|practisses?|praktisses?)|beste[ -]practices?|baisse[ -]practices?)	best practices	*
+(?:(?:youze?|youse|yuz|iouz|youz|youce)[ -](?:case|caisse|kaisse|kesse|queisse|quesse|kaise)s?)	use case	*
+(?:(?:frome?|fromme|from|fromm|frum)[ -]?(?:skratch|scratche|cratche?|scrache|scrach|crache|squatch|scratcht)|(?:frome|fromme|forme|rhum|fromm)[ -]scratch)	from scratch	*
+(?:(?:ouine|winne|huine)[ -](?:ouine|winne|win|huine))	win-win	*
+(?:(?:principal|principe|principeul|principled|prince[ -]pole|principe[ -]led)[ -]b[ -]?s[ -]?d[ -]?f)	Principled BSDF	3d
+(?:(?:npm|n[ -]p[ -]m|haine[ -]pm|enpm)[ -](?:rune?|ronne|rhum|reune|rennes|ronde)[ -](?:dev|deve|d['’]ev|devs))	npm run dev	code
+(?:(?:replicated|repliquer?[ -]ted|re[ -]pli[ -]que[ -]ted|replique(?:e|er)?[ -]et|ripliqueted|repliqueted|repli[ -]kate[ -]ed)[ -](?:storage|stockage|storedge|stor[ -]age))	ReplicatedStorage	jeu,code
+(?:fichiers?[ -](?:point[ -]|dot[ -])?(?:envie|en[ -]v|anv|env|enve|haine[ -]v|un[ -]v|e[ -]n[ -]v))	fichier .env	code
+(?:sub[ -]?surface[ -](?:scatering|scatterine|scataring|scaterine|scatter[ -]ring|skatering)|sous[ -]surface[ -]scattering|subsurf[ -]face[ -]scattering)	subsurface scattering	3d
+(?:h[ -]d[ -]r[ -](?:i|aille|ail)|hdr[ -](?:i|aille|ail)|achedeairi|hdrail|hdraille)	HDRI	3d
+(?:consoles?[ -](?:point[ -]|dot[ -]|poing[ -])?(?:logue|loc|loge|lock)|console[ -](?:point|dot)[ -]log|console[ -]l['’]eau[ -]g|qu['’]on[ -]sole[ -]log)	console.log	code
+(?:clef?[ -](?:happy|hapi|api[ -]aille|a[ -]pi|epi|ha[ -]pi|a[ -]p[ -]i)|happy[ -]key|a[ -]pi[ -]key)	clé API	code,ia
+(?:l['’]happy|l['’]hapi|l['’]a[ -]pi|l['’]a[ -]p[ -]i|la[ -]happy|l['’]ha[ -]pi|l['’]ei[ -]pi[ -]aille?)	l'API	code,ia
+(?:(?:async|asynque|a[ -]sync|assinque|essinc|asynchrone)[ -](?:await|a[ -]ouate?|a[ -]ouaite?|a[ -]wait|a[ -]weight|ahouate|a[ -]wet|et[ -]weight|awaite))	async/await	code
+(?:(?:n[ -]p[ -]m|aine[ -]pm|haine[ -]pm|enpm|enne[ -]pm|m[ -]pm)[ -]install(?:e|er)?|npm[ -](?:installe|in[ -]stalle))	npm install	code
+(?:(?:vaibe?|vaille?[ -]be|vague|vibes|vibe|vive|vaille[ -]?be|waib|bibe)[ -](?:coding|codine|codigne|code[ -]ing|codingue))	vibe coding	code,ia
+(?:(?:server|serveur|serveurs?|sir[ -]ver)[ -]?scripte?[ -](?:service|servisse|cervice))	ServerScriptService	jeu,code
+(?:(?:starter|starteur|star[ -]ter)[ -]?(?:gui|guy|goui|gouille|guille|gouilli|gou[ -]i))	StarterGui	jeu,code
+(?:humanoide?[ -]?(?:root|route|rout|roux[ -]te|routes|rut|routte)[ -]?parte?)	HumanoidRootPart	jeu,code
+(?!(?:cool down)(?!\w))(?:(?:coule?|cool|coul|could|cou[ -]le)[ -]?(?:daoune?|don|dawn|down|d['’]aoune|daun|daone))	cooldown	jeu,code
+(?!(?:voiceover)(?!\w))(?:(?:voice|voix[ -]ce|voysse|voisse|voie[ -]ce)[ -]?(?:over|auvert?|ovaire|hover|au[ -]vert|aubert)|voix[ -]sauver|voie[ -]sauver|voix[ -]over)	voice over	video
+(?:(?:time|taille[ -]me|taime?|thym|tam)[ -]?(?:lapse|laps|labs|lapce|l['’]apse|lapsse))	timelapse	video
+(?:(?:story|stori|storie|store[ -]i|storry)[ -]?(?:telline|telling|tellingue|teline|tellin|taille[ -]ing))	storytelling	video,reseaux
+(?:(?:user|youzeur|useur|yuser|youser|use[ -]heure|usere)[ -](?:friendly|frendly|friend[ -]lit|friendli|frenly|frendli|friand[ -]lit|frindly))	user friendly	design,code
+(?:(?:niouse?|news?|niouz|nous|niou[ -]ce|nuise)[ -]?(?:letteur|l['’]etteur|lettre|laiteur|laitteur|leteur|l['’]aiteur|letter))	newsletter	reseaux
+(?:(?:faille[ -]?ne?|fine|fin|faine|file|phaene|faille|faune)[ -]?(?:tuning|tioune[ -]ing|touning|tiouning|tounine|tuning[ -]gue|tuninge|tunine))	fine-tuning	ia
+(?:(?:faille[ -]?ne?|fine|fin|faine|faille)[ -]?(?:tuner|tiouner|touner|tuneur|tune[ -]heure))	fine-tuner	ia
+(?:(?:data|datta|d['’]at[ -]a)[ -]?(?:sept|7|sete|sette|zette|set))	dataset	ia,code
+(?:machine[ -](?:leurning?|l['’]?earning|lurning|learnine|lerning|leurnine|l['’]heure[ -]ning|leurnigne|heurning|leur[ -]nine|l['’]oeur[ -]ning))	machine learning	ia
+(?:(?:dip|dipe|deep|type|di[ -]pe|diple)[ -]?(?:leurning?|l['’]?earning|lurning|learnine|lerning|leurnine|learning|leurnigne))	deep learning	ia
+(?:(?:ai|ail|aille|ia|a[ -]i|i[ -]a)[ -](?:slope|slop|slaupe|s['’]lop))	AI slop	ia
+(?:(?:tout?|tu|to|tou|toute|two|tout[ -]de)[ -](?:doux?|do|dou|douce)[ -]listes?|(?:toudou|todo|tout[ -]doux)[ -]?listes?)	to-do list	bureau,code
+(?:k[ -]p[ -]i|ka[ -]pi[ -](?:aille|ail|ai)|kepi|qu['’]a[ -]pi[ -]aille|cape[ -]i|quai[ -]pi[ -]ail)	KPI	bureau,reseaux
+(?:a[ -]sape?|azape?|a[ -]zap|assape|hasap|eille[ -]sap|a[ -]s[ -]a[ -]p)	ASAP	bureau
+(?:l['’]eau[ -]polie?s?|lo[ -]polie?s?|low[ -]pauli|l['’]eau[ -]paulie?|lopoli)	low poly	3d,jeu
+(?:(?:you|yu|iou|uve?)[ -](?:vi[ -])?mape?|u[ -]v[ -]mappe?|you[ -]vi[ -]mappe)	UV map	3d
+(?:geometr(?:y|ie)[ -](?:notes?|nodz|nods|noudes?|nodes?)|jeometry[ -]nodes?|geo[ -]metri[ -](?:nodes?|notes?))	Geometry Nodes	3d
+(?:subdivision[ -](?:sur[ -]face|surfasse|sur[ -]fesse|surf[ -]esse|surfaisse))	subdivision surface	3d
+(?:arret[ -]modifier|a[ -]ray[ -]modifier|haret[ -]modifier|arret[ -]modifieur|aray[ -]modifier|errez[ -]modifier)	array modifier	3d
+(?:edite[ -]mode|edith[ -]mode|et[ -]dit[ -]mode|edit[ -]maud|edit[ -]mod|edite[ -]mod)	Edit Mode	3d
+(?:normale[ -]mapp?e?|nord[ -]mal[ -]map|normal[ -]mapp?e|normol[ -]map|normals[ -]map)	normal map	3d,jeu
+(?:vertisse|vertis|verre[ -]tisse|vertissise|vert[ -]y[ -]six|vertissis|vertice)	vertices	3d
+(?:colaideur|collaideur|co[ -]?laille[ -]deur|colline[ -]deur|collide[ -]heure|collaidere|col[ -]aideur)	collider	3d,jeu
+(?:rigide?[ -](?:bodie|baudi|bodi|baudy|boddy|bodhi)|rigide[ -]body|rigi[ -]de[ -]body)	rigid body	3d,jeu
+(?:ritopo|retaupo|re[ -]topo|ri[ -]topo|retopeau|re[ -]taupe[ -]au)	retopo	3d
+(?:f[ -]b[ -]x|effe[ -]baie[ -]x|f[ -]bi[ -]x|ef[ -]bi[ -]ex|fbix|efbix)	FBX	3d,jeu
+(?:(?:dep|dept|depse|dette|def|depths|deps|depte)[ -](?:of|off)[ -](?:field|fil|filde?|fild)|depth[ -](?:off|ove)[ -]field|depth[ -]of[ -]fil)	depth of field	3d,video
+(?:l['’]elo|l['’]elogue|l['’]e[ -]log|les[ -]logues?|les[ -]loges?|l['’]elog)	les logs	code
+(?:effets?[ -](?:rover|over|auvert|hovert|auver|ovaire|au[ -]vert|hauver|aubert))	effet hover	code,design
+(?:(?:use|youze?|yuz|iouz|yous)[ -](?:effect|effet|effecte|ifect|if[ -]ect))	useEffect	code
+(?:side[ -]barre|said[ -]bar|saille[ -]de[ -]barr?e?|cidre[ -]bar|saidbar|said[ -]barre|saillede[ -]bar)	sidebar	code,design
+(?:drop[ -](?:daoune?|don|donne|dawn|d['’]aoune|dan|daun)|dropdone|dropdaoune|drope[ -]down)	dropdown	code,design
+(?:toule?[ -]tip|toultip|tool[ -]tipe?|tout[ -]le[ -]tip|toul[ -]tipe|toolt[ -]hip)	tooltip	code,design
+(?:c[ -]t[ -]a|ci[ -]ti[ -](?:ei|e|ai)|si[ -]ti[ -](?:ei|e|ai)|cetea|ceteha)	CTA	code,design,reseaux
+(?!(?:deployment)(?!\w))(?:diploiement|di[ -]ploy[ -]?ment|diploy[ -]?ment|deploy[ -]?ment|di[ -]ploiement)	déploiement	code
+(?!(?:and point)(?!\w))(?:(?:and|hand|aine|ende|haine|onde|en[ -]de|enne)[ -]pointe?|end[ -]pointe|endepoint)	endpoint	code
+(?:ei[ -]pi[ -](?:ai|aille?|i)|eille[ -]pi[ -]aille|hapi|a[ -]p[ -]i)	API	code,ia
+(?:if[ -](?:else|elle[ -]se|elles|hells|elce)|ife[ -]else|hif[ -]else|if[ -]l['’]s)	if/else	code
+(?:l[oa]c[ae]le?[ -](?:hoste?|oste?|haust|hostie|au[ -]ste)|local[ -](?:host|hoste|oste?|haust|hausse[ -]te)|loque[ -]al[ -]host|localoste?|localehost)	localhost	code
+(?:re[ -]?facteur[ -]?ingue?|rifactoring|refacto[ -]ring|refactorine|refacteurine|re[ -]factoring)	refactoring	code
+(?:paille?[ -]?pe?(?:[ -]|)(?:laine|line|plaine)|pipe[ -](?:laine|line|ligne)|paip[ -]line|paillepelaine|payepe[ -]line)	pipeline	code,3d,video
+(?!(?:time out)(?!\w))(?:(?:taille[ -]me?|time|taime?|thym|tam)[ -](?:out|aoute?|oute)|taillemaoute|taimaoute?|taille[ -]maoute?)	timeout	code,stream
+le[ -]jeu[ -]crache(?! d)	le jeu crash	jeu
+(?!(?:over flow)(?!\w))(?:(?:over|auvert|au[ -]vert|auver|hover|ovaire|hauver)[ -]?(?:flow|flo|flot|flau))	overflow	code,design
+(?:(?:over|auvert|au[ -]vert|auver|hover|ovaire)[ -](?:lait|lay|les|laie|laye)|overlait|overlai|auverlay)	overlay	stream,video,design,code
+(?!(?:fall back)(?!\w))(?:(?:fol|folle?|fall|faule|fault|phall|faux[ -]le)[ -](?:back|bac|baque)|folbac|fallebaque|faulebac)	fallback	code
+(?:(?:darque|dard|darc|d['’]arc|parc|dark|dac|arc)[ -](?:mode|maud|mod|mods)|darkmod)	dark mode	code,design
+(?:(?:laite?|laille[ -]te|light|laithe|l['’]aide|lailte)[ -](?:mode|maud|mod))	light mode	code,design
+(?:(?:l['’]anding|landine?|landigne|l['’]ending|lending|landingue|lan[ -]ding|l['’]endine|landing|lanne[ -]ding|lande[ -]ingue)[ -](?:page|peige|paige|pedge|pege|peche))	landing page	code,design,reseaux
+(?!(?:log in)(?!\w))(?:loguine?|logue[ -]in|l['’]eau[ -]guine|lo[ -]guigne|loguigne|log[ -](?:hine|inne|in)|loggine?|l['’]auguine)	login	code,design
+(?:(?:saille[ -]ne|saine|sine|signe|saigne|sign|saillene)[ -](?:up|hop|eup|heup)|saille[ -]?nope)	sign up	code,design
+(?:(?:open|au[ -]pen|haut[ -]pen|aux[ -]peines|open[ -]ne|auppen|hope[ -]and)[ -](?:source|sourse|sauce|sorce|soars|saurse))	open source	code,ia
+(?:(?:remote|rimote|rimotte|re[ -]moat|re[ -]mote|remotte|ri[ -]mode|re[ -]mode)[ -](?:event|evente|evenement|evan|ivent|evant|events))	RemoteEvent	jeu,code
+(?:(?:aime|haime|emme|aim|hem|eme)[ -]?(?:assiste?|a[ -]cist|assis|assit))	aim assist	jeu
+(?:(?:et[ -]de|hede?|heed|aide|ede?|hedde|head|haide|hed|raide)[ -]?(?:shot|choute?|chotte?|choc|chaud|chotes?))	headshot	jeu
+(?:grainde?|graind|graillnde?|graillende?|grande[ -]in[ -]de|grin[ -]de)	grind	jeu
+(?:(?:bosse?|baus|beauce)[ -](?:faille[ -]?te|faillite|fighte?|fayt))	boss fight	jeu
+(?:(?:open|au[ -]pen|haut[ -]pen|auppen|opene)[ -](?:ouorlde?|wolrd|word|wold|oueurlde?|ouord|world|vorld|ouarld))	open world	jeu
+(?:(?:sand|sang[ -]de|sande|san|cendre|sandre)[ -]?(?:boxe|box|bosse|bocks))	sandbox	jeu,code
+(?:(?:batt?eule?|battel|battre|battle|bat[ -]elle|batteur)[ -]royale?|bateau[ -]royale)	battle royale	jeu
+(?:(?:gaime?|guem|game|gueime|geme)[ -](?:over|au[ -]vert|auvert?|ovaire|hover|auver|aubert))	game over	jeu
+(?:(?:levelle|l['’]evelle?|leveul|l['’]eveul|level|le[ -]velle|l['’]evel|levele)[ -](?:design|dizaine|disaine|designe))	level design	jeu
+(?:(?:levelle|leveul|l['’]evel|l['’]eveul|level|le[ -]velle)[ -]?(?:up|hop|eup|heup|app|eupe))	level up	jeu
+(?:(?:spide?|speed|spide|spi[ -]de|spid|speede)[ -]?(?:rune?|ronne|rhum|reune|roune|rone|run))	speedrun	jeu,stream
+(?:(?:leader|lideur|lider|laideur|lead[ -]heure|leaders)[ -]?(?:borde?|board|bored|bore|borne))	leaderboard	jeu
+(?:n[ -]p[ -]c|haine[ -]pc|aine[ -]pc|enne[ -]pc|en[ -]?pissi|n[ -]pc|m[ -]pc)	NPC	jeu
+(?:(?:pay|paille|paie|pai|pays|pey)[ -](?:tout?e?|two|to|tou|tu)[ -](?:win|ouine?|winne?|wine|oui))	pay to win	jeu
+(?:(?:free|fri|frit|frite)[ -](?:to|tout?e?|two|tou)[ -](?:play|plait|plaie|plet)|fritoplait)	free to play	jeu
+(?:(?:eurly|hourly|early|eurli|heure[ -]ly|airely|orly|eureli)[ -](?:acces|access|axesse|accesse|axes))	early access	jeu
+(?:(?:ister|hister|easter|is[ -]terre|istere|isterre|hysteres?)[ -]?(?:egg?|aigue|eggue|eigue|egue))	easter egg	jeu
+(?!(?:knock back)(?!\w))(?:(?:nok|noque|knock|nock|noc|no[ -]que)[ -]?(?:back|bac|baque))	knockback	jeu
+(?:(?:hit|hite|it|eat|ite|hitte|i[ -]te|itte)[ -]?(?:box|boxe|bosse|bock|bocks))	hitbox	jeu
+(?:(?:traille?|try|trail|trahi|tray|troie|traye)[ -]?(?:harde?|arde?|hart|are[ -]de)|traillard)	tryhard	jeu,stream
+(?:(?:taille|time|taime?|thym|tam|temps|thaim)[ -]?(?:laine|line|ligne|me[ -]line|me[ -]laine|lailne)|taillemeline|taimlaine)	timeline	video,3d
+(?:(?:colore?|color|couleur|colour)[ -](?:greding|gredine|gradine|grading|grade[ -]ing|greidine|gredigne))	color grading	video
+(?:l[ -]u[ -]t|luth|lutte[ -]lut|leut)	LUT	video
+(?:(?:mochionne?|motion|mocheune|mouchon|mot[ -]chien|mochon|moche[ -]ion)[ -](?:design|dizaine|designe|disaine))	motion design	video,design
+(?:(?:story|storie|stori|store[ -]i|storry)[ -]?(?:borde?|bored|board|bore|borne))	storyboard	video
+(?:(?:slow|slot|slo|sloe|slau)[ -](?:mochionne?|motion|mocheune|mot[ -]chien|mochon))	slow motion	video
+(?!(?:fed in)(?!\w))(?:(?:feide?|fade|fed|faide|fait[ -]de)[ -]?(?:in|inne|hine|hin|ine))	fade in	video,musique
+(?!(?:fed out)(?!\w))(?:(?:feide?|fade|fed|faide|fait[ -]de)[ -]?(?:aoute?|out|oute|aout))	fade out	video,musique
+(?:(?:type|taipe?|taille[ -]pe|taille)[ -](?:bite?|bitte|beat|bide))	type beat	musique
+(?:(?:auto|oto|haute|otto|aux[ -]tau|hauto)[ -]?(?:tioune?|tune?|toune?|thune|tonne|tchoune|tune))	Auto-Tune	musique
+(?:(?:side|said|saille[ -]de|site|cidre|saide|saillede)[ -]?(?:chaine?|chene|tchene|chain|cheine|tchaine))	sidechain	musique
+(?:v[ -]s[ -]t|vi[ -]est[ -]si|vi[ -]esse[ -]ti|vest[ -]t|ve[ -]esse[ -]te)	VST	musique
+(?:b[ -]p[ -]m|baie[ -]pm|bi[ -]pi[ -]emm?e?|bepeme|be[ -]pe[ -]aime)	BPM	musique
+(?:(?:l['’]eau|lo|lot|low|lau)[ -](?:faille?|fi|fail|fille|fie|fye|file)|lofaille?|lofail)	lo-fi	musique
+(?:(?:moud|mode|moude|mood|mou[ -]de|moon|mud)[ -]?(?:borde?|bored|board|bore|bort))	moodboard	design
+(?:(?:hiro|iro|hero|heros|eros|hiero|hier[ -]au|hirot)[ -](?:section|sexion))	hero section	design,code
+(?:(?:colle?|call|col|cole|cool)[ -](?:tout?e?|to|two|tou|tu)[ -](?:action|axion|acheune|actione))	call to action	design,reseaux,code
+(?:(?:pixel|pixelle?|pique[ -]selle?)[ -](?:parfait|perfecte|perfait|perfect|peurfect|perfet))	pixel perfect	design,code
+(?:v[ -]o[ -]d|veaudet|veodet?|vehaudet|ve[ -]oh[ -]des)	VOD	stream
+(?!(?:set up)(?!\w))(?:c['’]est[ -](?:tup|teup|tuppe)|(?:set|sept|cette|cet|seth|sete)[ -]?(?:tup|hop|up|eup|heup|tuppe|teup|tape[ -]up)|settup|setuppe|setoupe)	setup	stream,jeu,code
+(?:(?:fesses?|faisse|fais[ -]ce|feice|face|fece|phase)[ -]?(?:cam|came|camme|kam))	facecam	stream,video
+(?:au[ -]bs|haut[ -]b[ -]s|o[ -]b[ -]s|eau[ -]bs|aube[ -]s|au[ -]b[ -]s|obesse)	OBS	stream
+(?:(?:just|juste|djeuste?|jeust)[ -](?:chatting|chatine|chatigne|tchatting|chat[ -]ting|tchatine|chatin))	Just Chatting	stream
+(?:i[ -]r[ -]l|hier[ -]l|ire[ -]l|i[ -]air[ -]l|aille[ -]air[ -]elle|hi[ -]r[ -]l)	IRL	stream
+(?!(?:shout out|shut out)(?!\w))(?:(?:chou[ -]?t|shout|chaout|choute?|chat|shut|chaoute|shoute?)[ -]?(?:aoute?|out|oute|aout))	shoutout	stream,reseaux
+(?:(?:aille?[ -]pe|haipe|aipe|haille|hype|hip|haille[ -]pe)[ -](?:train|traine|trene))	hype train	stream
+(?:(?:strime?|stream|strimme)[ -](?:dec|deque|d['’]ec|deck|d['’]eck|dek|decque))	Stream Deck	stream
+(?:(?:ouatche?|watche?|ouate|ouache|wash|wache|vache)[ -](?:time|taime?|thym|taille[ -]me|tam|team|taim))	watch time	reseaux,video
+(?:(?:communiti|commu[ -]nity|communaute|community|comme[ -]unity|communitie)[ -](?:manager|manageur|menadgeur|manadjeur|menageur|manger))	community manager	reseaux
+(?:(?:maille[ -]?nde?|mainde?|maind|mine[ -]de|minde?)[ -]?(?:set|sept|sette|cette|7))	mindset	reseaux,bureau
+(?!(?:give away)(?!\w))(?:(?:guive?|give|gif|guiv|guiffe)[ -]?(?:a[ -]way|a[ -]ouais|away|aouais|aouay|awe|a[ -]wei|ahouais))	giveaway	reseaux,stream
+(?:(?:fort|for|faux|fore|phare|four)[ -](?:you|yu|iou|riou|yous)[ -](?:page|peige|paige|pedge))	For You Page	reseaux
+(?:p[ -]o[ -]v|pi[ -]?o[ -]?vi|pi[ -]au[ -]vi|peovey|piovi|peove)	POV	reseaux,video
+(?:un[ -](?:pronte|prom|prune[ -]te|promptte|prome|plomb[ -]te))	un prompt	ia
+(?:l[ -]l[ -]m|ellelm|elle[ -]elle[ -]m|elle[ -]l[ -]m|hell[ -]elle[ -]m|l[ -]elle[ -]m)	LLM	ia
+(?:r[ -]a[ -]g|rague|ragg)	RAG	ia
+(?:(?:chaine?|chene|tchene|cheine)[ -](?:of|off|ove)[ -](?:sote?|sotte?|faute|sort|taute|tote|thaute|thote|sauts?|sought))	chain of thought	ia
+(?:(?:contexte?|context)[ -](?:windows?|windo|ouine[ -]dos?|winde[ -]au|ouindo|wind[ -]o|window))	context window	ia
+(?:(?:texte?|text)[ -](?:tout?e?|to|two|tou|tu)[ -](?:spiche?|spitche?|speech|speeche|spich))	text to speech	ia
+(?:(?:gel|jelle|jail|djel|gele|jaile|gelle|geai[ -]le)[ -]?(?:break|brique|breque|brec|brek|brake|brick))	jailbreak	ia
+(?:m[ -]c[ -]p|aime[ -]c[ -]?p|em[ -]ci[ -]pi|emme[ -]c[ -]?p|aime[ -]ces[ -]p|emcp)	MCP	ia,code
+(?:(?:dead|dede?|did|daide|det|dad|daille[ -]de|ded)[ -]?(?:laine|line|ligne)|dedelaine|dailaine|dead[ -]l['’]aine)	deadline	bureau
+(?:(?:fide?|fit|fid|feed|phid|fie[ -]de)[ -]?(?:back|bac|baque|bague))	feedback	bureau,design,code
+(?:(?:brain|brenne?|braine|brein|brin|bren|train|brune)[ -]?(?:storming|stormine|storme[ -]ingue|stormigne|stormin|stormingue))	brainstorming	bureau
+(?:(?:spred|spread|spraid|sprede|spray[ -]de|spreid)[ -]?(?:chite?|shit|cheat|sheet|chiite|shite))	spreadsheet	bureau
+(?:(?:maille?|mail|mile|maillele?|maille[ -]le|milles?)[ -]?(?:stone|stonne|staune|stounes?))	milestone	bureau,code
+(?:fais[ -]un[ -](?:comite|comit))	fais un commit	code
+(?:faire[ -]un[ -](?:comite|comit))	faire un commit	code
+repos[ -]git[ -]?hub	repo GitHub	code
+sur[ -]le[ -]repos	sur le repo	code
+dans[ -]le[ -]repos	dans le repo	code
+(?:sur[ -](?:obese|aube[ -]es))	sur OBS	stream
+(?:la[ -]meche(?! de cheveu)(?! de perceuse)(?! de bougie)|le[ -]meche|l['’]ameche)	le mesh	3d
+(?:une[ -]meche(?! de cheveu)(?! de perceuse)(?! de bougie)|un[ -]meche)	un mesh	3d
+(?:haie[ -]polie?s?|aille[ -]polie?s?|hi[ -]poli|high[ -]police|ail[ -]poli)	high poly	3d,jeu
+(?:you[ -]vi|yu[ -]vi|iou[ -]vi|uves?)	UV	3d
+(?:un[ -]wrape?|un[ -]rap|anne[ -]rap|hun[ -]rap|an[ -]rap|anrap|unrap|onrap|ounrap|ennrape?)	unwrap	3d
+(?!(?:white paint)(?!\w))(?:wait[ -]paint|wet[ -]paint|wade[ -]paint|white[ -]paint|huit[ -]paint)	weight paint	3d
+(?:riguine|riguing|rigine|riguigne|rigin|ri[ -]guine|reguine|rigging[ -]gue)	rigging	3d,jeu
+(?:(?<!mange du )(?<!manger du )(?<!burger au )(?<!sauce )(?<!fromage )cheddar(?! (?:fondu|rape|cheese|et du|sauce))|chez[ -]deur|chedeur|shadeur|cheideur|chaideur|chaideure|shade[ -]heure|cheddeur)	shader	3d,jeu,code
+(?!(?:shedding)(?!\w))(?:chez[ -]ding|chedding|cheding|chaiding|shedding|shadine)	shading	3d
+(?:note[ -]tri|node[ -]tri|note[ -]tree|nod[ -]tri|noud[ -]tri)	node tree	3d
+(?:bevelle|bevele|bevelles|bev[ -]elle|bevol|bevaile|un[ -]bible)	bevel	3d
+(?:extrud|extroude|extroud|ex[ -]trude|extra[ -]rude|extreude|exter[ -]rude)	extrude	3d
+(?:loup[ -]cut|loup[ -]cute|loop[ -]cute|loupe[ -]cut|lock[ -]cut|loop[ -]cat|loupe[ -]cute|loup[ -]cat|lou[ -]cut|loup[ -]kate)	loop cut	3d
+(?:edge[ -]lock|edge[ -]loupe?|hedge[ -]loop|aide[ -]loop|age[ -]loop|edje[ -]loop|hedge[ -]loupe)	edge loop	3d
+(?:bouline|boulean|boule[ -]ian|bouleane|boulianne|bouliane|bool[ -]ian)	boolean	3d,code
+(?:remeche|re[ -]meche|ri[ -]meche|rimeche|rimech|ri[ -]mesh|re[ -]mesh)	remesh	3d
+(?:vox[ -]elle|voxelle|vaux[ -]elle|vocsel|vauxel|voxele)	voxel	3d,jeu
+(?:boune|baune|bonne[ -]armature)	bone	3d
+(?:qui[ -]frame|quai[ -]frame|ki[ -]frame|kiffe[ -]frame|key[ -]fram|clef?[ -]frame|kifram|kiframe|kit[ -]frame|key[ -]freme|qui[ -]freme)	keyframe	3d,video
+(?:qui[ -]frames|quai[ -]frames|ki[ -]frames|clef?[ -]frames|kiframes|key[ -]fremes)	keyframes	3d,video
+(?:dope[ -]shit|dope[ -]chite|dop[ -]shit|dope[ -]chute|dope[ -]cheat|dop[ -]chite|doppe[ -]sheet)	Dope Sheet	3d
+(?:view[ -]porte|viou[ -]port|viouporte?|vu[ -]port|vioupor|vue[ -]porte|viou[ -]porte|view[ -]pore)	viewport	3d
+(?!(?:reindeer)(?!\w))(?:rendeur|rend[ -]heure|reindeer|render[ -]heure|renne[ -]deur|randeur|rindeur|renndeur)	render	3d
+(?:rendeurine|randering|rendeuring|rendering[ -]gue|rinderine|renderine)	rendering	3d
+(?:evie|ivi|hi[ -]vi|ivie|evi|ivy[ -]render)	Eevee	3d
+(?:bekine|becquine|beking|bequine|beiking|baikine|baie[ -]king)	baking	3d
+(?:bombe[ -]map|beump[ -]map|beumpe[ -]map|boum[ -]map|bump[ -]mapp?e|pompe[ -]map|bum[ -]map)	bump map	3d
+(?:dis[ -]?plaissement|displaisment|displacemente|displace[ -]mente|dix[ -]?placement|disque[ -]placement|displessement)	displacement	3d
+(?:rafnesse?|rafnaisse|rouf[ -]?ness|raffe[ -]naisse|raf[ -]naisse|rough[ -]naisse|reufnesse?|refnaisse|rof[ -]?ness|rug[ -]ness)	roughness	3d
+(?:texture[ -](?:painte|pinte))	texture paint	3d
+(?:verre[ -]texte?|vert[ -]?texe?|ver[ -]?texe?|vertexe|vertexte|verre[ -]tex|verte[ -]ex)	vertex	3d
+(?:chez[ -]smooth|shade[ -](?:smousse|mousse|smout|smouth|smoose)|chaise[ -]smooth|chede[ -]smooth|shed[ -]smooth|cheddar[ -]smooth)	Shade Smooth	3d
+(?:snappine|snapine|snap[ -]pingue|snape[ -]ping|snappigne|snap[ -]ping)	snapping	3d
+(?:guizmo|gismo|guise[ -]mot|guismo|gizmau)	gizmo	3d,jeu
+(?:ouaille(?:e|re|heure)?[ -]frame|waille[ -]frame|why[ -]frame|wild[ -]frame|wire[ -]freme|wire[ -]fram|ouailleur[ -]frame|wailleur[ -]frame|wire[ -]femme)	wireframe	3d,design
+(?:n[ -]gone|haine[ -]gone?|engone|aine[ -]gon|n[ -]gaune|haine[ -]gonne|enne[ -]gone?|engon)	n-gon	3d
+(?:ad[ -]on|ade[ -]on|adde[ -]on|haddone?|hadonne|addone)	add-on	3d,code,jeu
+(?:art[ -]surface|arde[ -]surface|hard[ -]surfasse|harde[ -]surface|ard[ -]surface|hart[ -]surface)	hard surface	3d
+(?:bloc[ -]?a?out|bloc[ -]aoute|blocaoute|block[ -]aoute|bloc[ -]oute|bloque[ -]aout)	blockout	3d,jeu
+(?!(?:retracing)(?!\w))(?:raie[ -]tracing|ret[ -]?racing|raye[ -]tracing|re[ -]tracing|ray[ -]tracine|ray[ -]tressing|raille[ -]tracing|rey[ -]tracing|ray[ -]trassing)	ray tracing	3d,jeu
+(?:colou?re?[ -]rampe?s?|couleur[ -]ramp|colo[ -]ramp)	ColorRamp	3d
+(?:shape[ -]qui|chez[ -]peki|chaipe[ -]qui|shep[ -]qui|shape[ -]ki|chepe[ -]qui|shape[ -]quai|chaipe[ -]key|shape[ -]kit)	shape key	3d
+(?:wok[ -]cycle|work[ -]cycle|walque[ -]cycle|ouoque[ -]cycle|walk[ -]saikeul|ouok[ -]cycle)	walk cycle	3d,jeu
+(?:mot[ -]cap|mo[ -]cap|moque[ -]cap|mocape|moquape)	mocap	3d,jeu,video
+(?:des[ -]logues?|des[ -]loges|d['’]elogue)	des logs	code
+(?:(?:rover|over|auver|hovert|auvert|aubert|ovaire|hauver)[ -](?:effect|effet|effecte)s?)	hover effect	code,design
+(?:web[ -](?:ouque|houque|houke?|ouke?)|webouque|webrock|ouebe?[ -](?:hook|ouk|rock))	webhook	code
+(?:un[ -]rock|un[ -]ouk|un[ -]houk|un[ -]houque|un[ -]ouque|un[ -]roc)	un hook	code,reseaux
+(?!(?:le roc)(?!\w))(?:le[ -]rock|le[ -]roc)	le hook	code
+(?:les[ -]rocks|les[ -]ouks?|les[ -]houques?)	les hooks	code,reseaux
+(?:(?:use|youze?|yuz|iouz|yous)[ -](?:steak|stait|stade|stete|tate|estate|steite|state))	useState	code
+(?:futter|fouteur(?! d)|foot[ -]?heure|foutteur|fouter|foot[ -]eur|foutere)	footer	code,design
+(?:hedeur|het[ -]deur|et[ -]deur|haideur|heder|eideur|edeur|headeur|elle[ -]deur|haide[ -]heure)	header	code,design
+(?:l['’]aideur|l['’]edeur|l['’]eder|le[ -]aideur|l['’]hedeur|le[ -]laideur)	le header	code,design
+(?:nave[ -]barr?e?|nav[ -]barr?e|navre[ -]barre?|naf[ -]bar|nappe[ -]bar|navebarre?|navbarre)	navbar	code,design
+(?:pope[ -]up|pop[ -]hop|pop[ -]eup|popeup|pop[ -]heup|poppe[ -]up|popeuppe)	popup	code,design
+(?:pas[ -]ding|paddine|pading|pad[ -]dingue|paddigne|pas[ -]dine|padine|padde[ -]ingue)	padding	code,design
+(?:mardgine|mar[ -]gin|mardjine|mare[ -]gin|marge[ -]in|marjine)	margin	code,design
+(?:flexe?[ -]boxe?|flex[ -]bosse|flexe[ -]box|flaix[ -]box|fleck[ -]box|flex[ -]bocks|flexe[ -]bosse)	Flexbox	code,design
+(?:zed[ -]?index|zi[ -]index|zed[ -]indexe|z[ -]indexe|said[ -]index|zet[ -]index)	z-index	code,design
+(?:border[ -](?:radiusse|radieux|radis|radius|rayus)|bordeur[ -]radius|bordure[ -]radius|bordeur[ -]radieux)	border-radius	code,design
+(?:drope?[ -](?:chado|chadow|chateau|shado|chadeau)|drope[ -]shadow)	drop shadow	design,video
+(?:responsif|response?[ -]ive|respond?[ -]sive|risponsive|responsable[ -]design|responsivve|ris[ -]ponsive)	responsive	code,design
+(?:(?:brique|brec|breque|braque|breik|brake|brek|brick)[ -]pointe?s?|break[ -]pointe|brequepoint)	breakpoint	code,design
+(?:front[ -](?:ende|hand|haine|tende|ainde)|fronte[ -](?:end|and|ende)|frontende|frontainde)	front-end	code
+(?:(?:bac|baque|bague|backe)[ -](?:end|and|ende|hand)|back[ -](?:ende|ainde)|bacaine|baquende)	back-end	code
+(?:(?:foule|fool|ful|foul|fulle)[ -](?:stack|stake?|stac|staque)|full[ -](?:staque|stac|stake))	full-stack	code
+(?:for[ -](?:loupe?|loope)|fort[ -](?:loop|loupe?)|fore[ -]loop|phare[ -]loop)	for loop	code
+(?:while[ -]loupe?|wild[ -](?:loop|loupe?|lock)|ouaille?le?[ -](?:loop|loupe?)|waille[ -]loop)	while loop	code
+(?:comit|commite|comitte|comme[ -]it|come[ -]it|kommit)	commit	code
+(?!(?:pouch)(?!\w))(?:pouche|puche|pouch|pouche[ -]er|poush)	push	code
+(?:(?:git|guitte?|gite|guide|kit)[ -](?:pouche?|pouce|pousse|puche|bush|poche|poush))	git push	code
+(?:(?:poule?|pool|poul|poulle|pulle?)[ -](?:re|ri)(?:quest|queste|quete|cueste))	pull request	code
+(?:(?:merde|meurge|merch|merdge|mairge)[ -](?:request|requete|riquest)|merge[ -](?:requete|riquest))	merge request	code
+(?:ribase|ribaise|re[ -]baise|ri[ -]base|rebaise|ribeise|rebeise|ri[ -]baise)	rebase	code
+(?:(?:git|guitte?|gite|guide)[ -](?:ignore|ignor|ignorer|hignor))	.gitignore	code
+(?:ripo|reppo|repot|rippo|ripeau|re[ -]pot)	repo	code
+(?!(?:billed)(?!\w))(?:bilde?|billede?|bulde?|buildeu|bil[ -]de|billd)	build	code,jeu
+(?:dibeugue?|debeugue?|debeug|di[ -]bug|dibug|dibugge)	debug	code
+(?!(?:fetche|vetch)(?!\w))(?:fetche|feche|faitche|fetsch|fet[ -]che|faiche|vetch)	fetch	code
+(?:tauken|toquen|tokene|toquenne|to[ -]ken|to[ -]quen|tokenne|taux[ -]ken|tocken)	token	code,ia
+(?:taukens|toquens|tokenes|to[ -]kens|tockens|tokennes)	tokens	code,ia
+(?!(?:a sink)(?!\w))(?:a[ -]sync|assinque|a[ -]sink|asynque|assync|essinc|a[ -]cinque|ei[ -]sync)	async	code
+(?!(?:a wait|a weight)(?!\w))(?:a[ -]ouaite?|a[ -]wait|ahouaite?|a[ -]weight|awaite|a[ -]ouate|ahouate)	await	code
+(?:colle?[ -]?back|call[ -]bac|colbac|cole[ -]?back|call[ -]baque|colle[ -]bac|colbaque)	callback	code
+(?:paille[ -]lode?|pay[ -]load|pelaude|paye[ -]loa?d|paille[ -]load|payeloade?|pei[ -]load|pays[ -]load)	payload	code
+(?:a[ -]ray|aray|harray|arrai|haray|arrey|arreille|hareille)	array	code
+(?:(?:andefined|un[ -]define|undefine|un[ -]difaine|in[ -]defined|undifaind|un[ -]defined|undefaine|andifaine|hun[ -]define)d?)	undefined	code
+(?:(?:try|traille?|trail|trahi|troie)[ -](?:catche?|ketch|cache|catsch))	try/catch	code
+(?:propse|propz|prop['’]s|proppes|propses)	props	code
+(?:le[ -]steak|le[ -]stait|le[ -]steite|le[ -]stete)	le state	code
+(?:re[ -]rendeur|ri[ -]?render|rire[ -]ender|ri[ -]rendeur|rerendeur|re[ -]render|rirendeur)	re-render	code
+(?!(?:lay out)(?!\w))(?:lay[ -]?aoute?|laille[ -]?a?oute?|lait[ -]?a?out|leille[ -]oute?|les[ -]?aoutes?|le[ -]yaoute|lay[ -]out|layoute)	layout	code,design,3d
+(?:tempelette|tame[ -]plate|temps[ -]plate?|tem[ -]plate|templait|tam[ -]plate|temple[ -]ate|template[ -]te|templete)	template	code,design,video
+(?:frame[ -](?:wok|orque|ouorque|rock|worque|oueurke?|ouarque)|fraime[ -]?(?:work|wok)|frein[ -]work|fremework|freme[ -]work)	framework	code
+(?:laille?[ -]brairie|laibrary|lie[ -]brary|laille[ -]brary|live[ -]rary|laibrairie|libre[ -]airy)	library	code
+(?:(?:midol|middle|midi|mideul|midle|midel)[ -](?:wear|ware|ouaire?|where|ouere?)|mideulouaire|middleouaire)	middleware	code
+(?:data[ -](?:baise|base|beise|basse|bays|bes)|databaise|databeise|datta[ -]base)	database	code
+(?:ri[ -]?facteur|refacteur|re[ -]facteur|rifactor|refacteure|re[ -]factor)	refactor	code
+(?:snipette|snipet|snip[ -]pet|snipete|snippette|sni[ -]pette)	snippet	code
+(?:(?:boiler|boileur|boyleur|boilure|boilaire|bouilleur)[ -](?:plate|plaite?|plete|pleite)|boileurplate)	boilerplate	code
+(?:fitch?eure?|fi[ -]?tcheur|ficheur|fit[ -]?cheur|fiture|feacher|fitchure|fitcher|fichure|fit[ -]chaire)	feature	code,jeu
+(?:rilisse|rilice|ri[ -]?lise|ri[ -]lease|rilize|rilease|re[ -]lease)	release	code,musique,jeu
+(?:(?:hot|hotte|ot|haute|otte)[ -](?:fixe?|phix|ficse)|hotfixe)	hotfix	code,jeu
+(?:(?:work|wok|ouorque|worque|walk|orque|rock|ouok|oueurk)[ -](?:flow|flot|flaux|flo|flau)|workflo|workflot|work[ -]flow)	workflow	code,ia
+(?!(?:run time)(?!\w))(?:(?:rune|ronne|rhum|run|reune|ronde)[ -](?:time|taime?|thym|tahm|taim|tam))	runtime	code
+(?:(?:ca|sa)[ -]crache(?! d))	ça crash	code,jeu
+(?:(?:staque|stack|stac|steak)[ -](?:tresse|treize|trace|traisse|trece))	stack trace	code
+(?!(?:scrawl)(?!\w))(?:scrol|escrol|scrole|skrolle?|scraulle?|scroule|s['’]crole|scrawl)	scroll	code,design,reseaux
+(?:slaille[ -]?deur|slideur|slaideur|sly[ -]deur|slide[ -]heure|ce[ -]laideur|slailleder|slaider)	slider	code,design,jeu
+(?:tog(?:u)?el|toggel|togueule?|togeul|toguelle|togle|tog[ -]all|toguole)	toggle	code,design,jeu
+(?:(?:chez|chec|tchek|cheque|chek|chaque|tcheque)[ -]boxe?|check[ -](?:boxe|bosse|bocks)|checkboxe)	checkbox	code,design
+(?:in[ -]?poute?|inepoute?|imput|impoute|hine[ -]pout|in[ -]put|innepoute)	input	code,design
+(?:a?oute?[ -]?poute?|aoute[ -]put|out[ -]pout|aoute[ -]pout|aout[ -]put|outpoute)	output	code,ia
+(?:(?:pleice|plaise|plaisse|place|plaice|palace|plesse)[ -]?(?:holder|holdeur|older|eulder|holdaire|oldeur))	placeholder	code,design
+(?:parsine|par[ -]sing|parsigne|pare[ -]singe|parsingue)	parsing	code
+(?:reg[ -]ex|rejexe?|regexe|re[ -]?jecs|redjex|regueks|reguex|rejets[ -]ex)	regex	code
+(?:(?:krone|crohn|crone|chrome|crome|cron|clone|crane)[ -](?:jobe?|djob|jaube))	cron job	code
+(?:(?:web|ouebe?)[ -](?:soquette|soket|sockette|chaussette|socket|saucket|soquet)s?|webe[ -]socket|websoquette)	WebSocket	code
+(?:(?:remote|rimote|rimotte|remotte)[ -](?:function|fonction|fonctionne|feunction))	RemoteFunction	jeu,code
+modules?[ -]scripte?s?	ModuleScript	jeu,code
+(?:locale?[ -]scripte?s?|loco[ -]script)	LocalScript	jeu,code
+(?:(?:screen|scrine?|skrine?|green)[ -]?(?:gui|guy|goui|gouille|guille))	ScreenGui	jeu,code
+(?:(?:tween|twine|touine?|twin|tweene|tuine|twenn)[ -]?(?:service|servisse|cervice))	TweenService	jeu,code
+(?:(?:gaime?|guem|game|gueime|gemme|geme)[ -](?:passe?s?|pace))	game pass	jeu
+(?:(?:work|wok|ouorque|orque|worque)[ -]?(?:space|spaisse|spece|spesse))	Workspace	jeu,code
+(?:(?:raie|ray|rai|raille|rey|raye)[ -]?(?:caste|cast|cask|kaste))	raycast	jeu,code
+(?:spone?|spaune?|spoune?|espone|sponne|s['’]pone|spowne|spaunne)	spawn	jeu
+(?:(?:re|ri|res)[ -]?(?:spone?|spaune?|sponne|pone)|responne|rispoune)	respawn	jeu
+(?:neurfer|nairfer|ner[ -]fer|nair[ -]fer|nerfaire|nerpher)	nerfer	jeu
+(?:beuffer|beufer|beuf[ -]et)	buffer	jeu
+(?:debeuffe?|debeuf|dibeuffe?|dibeuf|de[ -]?boeuf|di[ -]boeuf)	debuff	jeu
+(?:(?:guem|game|gaime?|gueime|geme|gain)[ -]?(?:plait|plaie|plet|plai|plaid|ple))	gameplay	jeu
+(?:chiate|tchiate|chitee|shite|tchite|chi[ -]te|shi[ -]te)	cheaté	jeu,stream
+(?:chiater|chiter|tchiter|shiter|tchi[ -]ter|chit[ -]er)	cheater	jeu,stream
+(?:chiteur|tchiteur|chiateur|shiteur|chi[ -]teur)	cheateur	jeu,stream
+(?:(?:chite|tchite|shit|chic|sheet|chiite|shite|cheap)[ -]codes?)	cheat code	jeu
+(?:laggue|l['’]ague|lague|l['’]hague|lagg)	lag	jeu,stream
+(?!(?:lout)(?!\w))(?:loute|lout|l['’]oute|louttes?|loutes)	loot	jeu
+(?:squine|skine|scine|squinne|skinne|skeen|ce[ -]quine)	skin	jeu
+(?:squile|skile|skil|squille|skille|ce[ -]quille|esquille)	skill	jeu
+(?:noube|nube|noub|nou[ -]be|noobe|gnoube)	noob	jeu
+(?:dji[ -]?dji|gi[ -]gi|j[ -]j)	GG	jeu,stream
+(?:(?:aime|eme|haime|emme|aim|hem)[ -]?(?:bote?|botte|bott)|aimebotte)	aimbot	jeu
+(?:(?:ouane?|wane?|won|ouanne|ouan|wan|one)[ -](?:shot|choute?|chotte?|choc|chaud|shotte))	one shot	jeu,ia
+(?:kil|kile|un[ -]quille|quil)	kill	jeu
+(?:hileur|hilleur|hi[ -]leur|hiler|ileur|hilheur|hile[ -]heure|hillere?)	healer	jeu
+(?:(?:batt?eule?|battel|battle)[ -](?:passe|pass|pace))	battle pass	jeu
+(?:ranquede?|rankede?|ranqued|rente[ -]?quede?|renn?kede?|renquede?|ran[ -]?ked|rinquede?|rinked)	ranked	jeu
+(?:matche?[ -]?(?:mekine|maikine|maquigne|mekin|meking|marking|maikin|mequine|making|maquine|mequin))	matchmaking	jeu
+(?:tail(?:le)?[ -]?c(?:ou|oo)ne?|taicoune?|tycoune|taille[ -]?koune?|type[ -]coon|taille[ -]?quoune|taicoon|ty[ -]coon|tayecoune)	tycoon	jeu
+(?:obbi|obbie|aubi|obie|obis|au[ -]bi|obbis|oby)	obby	jeu
+(?:robuxe|robeux|robucks|rob[ -]eux|robe[ -]ux|robuks|ro[ -]bucks|robeuxe|roobux)	Robux	jeu
+(?:(?:pache|patche|batch|bache)[ -](?:notes?|nottes?|nautes?|notz)|patch[ -](?:nottes?|nautes?))	patch notes	jeu
+(?:(?:crosse?|croce|cross)[ -]?(?:air|erre|aire|her|heure|hair|herre))	crosshair	jeu
+(?:(?:cut|cute|cat|cotte|kat|coute|catte)[ -]?(?:sine|scene|signe|cine|cene))	cutscene	jeu,video
+(?:gliche|glitche|glich|gli[ -]tche|glitsch|glitse)	glitch	jeu,video
+(?:(?:rege|rage|reige|raije|redge)[ -](?:quitte?|kit|couitte?|quite|cuite|kwit))	rage quit	jeu,stream
+(?:(?:jump|djeumpe?|dump|jambe|jeumpe?)[ -](?:cute?|cat|coute|kate|cote|cutte))	jump cut	video
+(?:(?:bi|bee|b|bie)[ -](?:rolle?|role|rol|raule)|biroll?e?)	B-roll	video
+(?:foot[ -]?age|foutage(?! de gueule)|fou[ -]tage|foutedge|foutaje|foutidge)	footage	video
+(?:(?:grine?|green|crine|grain|grins|grinne)[ -](?:scrine?|screen|skrine?|skreen|crine))	green screen	video,stream
+(?:(?:mochionne?|motion|mocheune|mochon)[ -](?:bleue?|bleure?|blair|blurre|beurre|blur|bleur))	motion blur	video,3d,jeu
+(?:(?:teumbe?|sombre|feum|tombe|thumb|seum|sum|tum|sam|thumbe|some|feumbe|sambe)[ -]?(?:nail|naille|nele|nel|neille))	thumbnail	video,reseaux
+(?:(?:slow|slot|slo|slau)[ -](?:mot|mo|maux|mots|mau))	slow mo	video
+(?:prisette|pri[ -]?set|pre[ -]?set|prissette|pressette|presete)	preset	video,musique,design
+(?:(?:up|eup|hop|hub|heup)[ -]?(?:scale|squelle|skele|skaile|scail|squele|scaille))	upscale	video,ia,design,3d
+(?!(?:bitte)(?!\w))(?:beate|bitte|bitt|le[ -]bite|bi[ -]te)	beat	musique
+(?:mon[ -](?:bite|bit|bide))	mon beat	musique
+(?!(?:un bide)(?!\w))(?:un[ -](?:bite|bit|bide))	un beat	musique
+(?:(?:bite?|beat|bitte|biteu)[ -]?(?:maker|mekeur|meilleur|makeur|mequeur|maiqueur))	beatmaker	musique
+(?:(?:dreum|drome|drum|dromme|drhum|trum)[ -](?:kite?|quitte?|kitte))	drum kit	musique
+(?:quique|kique|le[ -]quick|un[ -]quick|kicke)	kick	musique
+(?:snair|snere|snaire|snerre|sner|ce[ -]naire|sneur)	snare	musique
+(?:(?:haie|aille|hi|ail|aie|haille|high|ailles)[ -]?(?:hate|hatte?|ate|hat|atte)|haillat)	hi-hat	musique
+(?!(?:baseline|base line)(?!\w))(?:(?:basse|base|bass|bace|baisse)[ -]?(?:laine|line))	bassline	musique
+(?:sampeule?|sampole|samp[ -]le|semple|sampel|saint[ -]pole|sampelle)	sample	musique
+(?:une[ -](?:lock|loope))	une loop	code,musique,video
+(?:la[ -](?:loupe|lock|loope))	la loop	musique,video
+(?:reveurbe?|riveurbe?|riverbe?|river[ -]be|reverbe|rivers[ -]be|reveurb)	reverb	musique
+(?!(?:delaye)(?!\w))(?:dilaie?|dilay|di[ -]lay|dilet|delaye|di[ -]laie|dilais)	delay	musique
+(?:master(?:e)?[ -]?(?:ring|ine|ingue|igne|in)|maste[ -]ring|masterigne)	mastering	musique
+(?!(?:plug in)(?!\w))(?:(?:plague|pleugue?|plug|plugue|plogue|plegue|pleug)[ -]?(?:in|ine|hine|inne|ins))	plugin	musique,code,video
+mon[ -]flot	mon flow	musique
+(?:un[ -](?:fit|fite|fitte))	un feat	musique
+(?:(?:fri|free|frit|frites?|frise)[ -]?(?:style|staille?|taille|stile|stael|staile|steil)|fristaile)	freestyle	musique
+(?:(?:plait|plaie|pley|plais|play|plet|pleille?)[ -]?liste?|plelist)	playlist	musique
+(?:coveure?|co[ -]vert|cauver|cove[ -]heure|covere|coveurs)	cover	musique
+(?:rimixe?|ri[ -]mixe?|re[ -]mixe?|remixe|rimiks)	remix	musique
+(?:you[ -]aille?|yu[ -]ai|iou[ -]aille?|you[ -](?:i|ail|aie)|yu[ -]aille?|u[ -]i)	UI	design,code,jeu
+(?:you[ -]?(?:ex|x|ixe|exe)|yu[ -]ex|iou[ -]ex|u[ -]x|ioux)	UX	design,code
+(?:(?:moque|mot|mock|moc|mauque|mo|mok|mook|mokke)[ -]?(?:cup|eup|up|hop|heup|kup)|mocup)	mockup	design
+(?:brandine|brandigne|brande[ -]ingue|bran[ -]ding|brandingue|brendine|brand[ -]ingue|bras[ -]ding)	branding	design,reseaux
+(?:gredient|gradiante?|greidient|greidiante?|gredianne|grey[ -]?dient|greydiante?)	gradient	design
+(?:(?:bac|bague|back|baque|backe)[ -]?(?:ground|graounde?|round|graound|grande?|groune?d?|grounde|graoune?))	background	design,code,video
+(?:strime?|strimme|s['’]trime|esstrime|strym)	stream	stream,jeu
+(?:faulot?|folot?|follo|folow|foulow|phollow|faux[ -]lot|pholo)	follow	stream,reseaux
+(?:(?:follo|folo|faulo|follow|folow|fallo)[ -]?(?:weurs|wers|heures|eurs|ueurs|hoeurs)|faux[ -]loueurs|foloueurs|folloueurs)	followers	stream,reseaux
+(?:(?:hun|anne|an)[ -]?(?:follow|folo|faulot?|follo|folow)|unfolo|en[ -]folo)	unfollow	stream,reseaux
+(?:un[ -]raide|un[ -]rede)	un raid	stream
+(?:imot[et]?e?|hi[ -]mote|i[ -]motte|emotte|imotte|hemote|et[ -]mote|ymote|i[ -]mote)	emote	stream,jeu
+(?:laive|laille[ -]ve|l['’]aive|lailve|laivve|lyve|laeve)	live	stream,reseaux
+(?:haipe|aille[ -]pe|haille[ -]pe|aipe|hailpe|haype|a?iype)	hype	stream,jeu,reseaux
+(?:(?:bite?|bitte|bit|beat)[ -]?(?:rate|raite|ret|rete|raide|reite))	bitrate	stream,video
+(?:(?:hache|ache|hash|hashe|asse)[ -]?(?:tague?|tac|taque)|achetague?|hastague?|ashtague?)	hashtag	reseaux
+(?:storie|stori|storry|store[ -]y|stories[ -]y)	story	reseaux
+(?:souaipe?|swaipe?|souaille[ -]pe|suaipe|swype|soiepe)	swipe	reseaux,design,code
+(?:trainde?|traind|trin[ -]de|trende|trande|trainte|traine[ -]de|trinde)	trend	reseaux
+(?:trendine|traindine|trainding|trandine|trendingue|trindingue|traine[ -]dingue)	trending	reseaux
+(?:(?:cliqu?e?|clic|click|klik)[ -]?(?:baite|bette?|bete|bait|bet|beite|bete|beth|bec))	clickbait	reseaux,video
+(?:ri[ -]poste?|ripost|ripauste|re[ -]pauste|re[ -]poste)	repost	reseaux
+(?:(?:ri|re)[ -]?(?:touite?|tweet|twit|twitte)|retouite?)	retweet	reseaux
+(?:poste[ -](?:instagram|insta))	post Instagram	reseaux
+(?:di[ -]aime|dix[ -]aime|di[ -]em|dix[ -]m|deeme)	DM	reseaux
+(?:(?:en|hun|anne|un|on|an)[ -]?(?:boxing|boxine|boxigne|boxingue))	unboxing	reseaux,video
+(?:craindge|crinje?|crinche|cringue|crin[ -]?ge|krinj|craindje|crinnge|craing)	cringe	reseaux,stream
+(?:(?:glow|glo|glau|globe|glu|gros)[ -](?:up|hop|eup|heup))	glow up	reseaux
+(?:vlogue?|v[ -]log|velogue|vlo[ -]gue|vlok|velog|vlaugue)	vlog	reseaux,video
+(?:(?:drop|drope|dropp)[ -]?(?:chipine|chipping|chipie|shopping|shipping|chiping|chipigne|chippine|shippine))	dropshipping	reseaux,bureau
+(?!(?:prompte)(?!\w))(?:pronte|prom[ -]te|prompte|brompte?|prompt[ -]te|promphte|prompteu|promte)	prompt	ia
+(?:prontes|promtes|proms|prom[ -]tes)	prompts	ia
+(?:pronting|prompetine|prompte[ -]?ing|promptine|pronpting|promptigne|promting|prontine)	prompting	ia
+(?:(?:aime|em|un|im|hein|en|am|hem)[ -]?bed(?:dings|dines|ingues))	embeddings	ia
+(?:(?:fiou|few|phew|feu|fioue|view|fiew|fu)[ -]?(?:shot|chotte?|choute?|shotte))	few-shot	ia
+(?:zero[ -]?(?:chotte?|choute?|shotte|shot))	zero-shot	ia
+(?:(?:benche?|bain|banc|beinche|binche?|pinch|penche|beunche)[ -]?(?:marque|marc|mark))	benchmark	ia,code,bureau
+(?:(?:chek|tchek|check|cheque|chec|tcheque)[ -]?(?:pointe|point))	checkpoint	ia,jeu
+(?!(?:guardrail|guard rail)(?!\w))(?:(?:garde?s?|guard|gart)[ -]?(?:rails?|raille?s?|reilles?|relles?|rels?|reles?)|gardrels?)	guardrails	ia
+(?:(?:toule?|tool|tout)[ -](?:calling|collingue|colling|caulling|coaling|collin|cauline)|toule?[ -]colline|tool[ -]colline)	tool calling	ia
+(?:cide|la[ -]side|le[ -]side|sied)	seed	ia,jeu
+(?:(?:sub|seube?|sob|subbe)[ -]?(?:agent|ageant|agence|eigent|egent))	sub-agent	ia
+(?:mitingue?|mitine|mi[ -]ting|mythe[ -]ingue|meetigne|mit[ -]ingue|mittingue|mittine)	meeting	bureau
+(?:slaides?|slailles?[ -]de|slaids|sclaides)	slides	bureau
+(?!(?:follow up)(?!\w))(?:(?:follow?|faulo|folo|faulot|follo)[ -](?:up|hop|eup|heup))	follow-up	bureau
+(?:(?:rode|raude?|road|rote|robe|rhode|rod)[ -]?(?:map|mappe|mape))	roadmap	bureau,code
+(?:(?:on|one|honne|onne)[ -]?(?:boarding|boardine|bording|bordine|bordingue|bordigne))	onboarding	bureau,design
+(?:copi?e?y?[ -]?(?:paste|peste|paiste|pesta|pessete))	copier-coller	bureau,code
+(?:(?:scrine?|screen|skrine?|skreen|crine)[ -]?(?:shot|chotte?|choute?|choc|chaud|chote|shotte))	screenshot	bureau,code,design,jeu
+(?:(?:bac|back|bague|baque|backe)[ -]?(?:logue|log|loge|logues))	backlog	bureau,code
+(?:tampelaite|tem[ -]pelette|tempelaite)	template	bureau
+(?:laisse[ -]go|laits[ -]go|less[ -]go|lesse[ -]go|lesgo)	let's go	jeu,stream,code,musique,video
+(?:bon[ -](?:rock|roc|ouk|houk))	bon hook	code,reseaux
+une[ -]loupe	une loop	musique
+un[ -]commis	un commit	code
+(?:dernier[ -](?:comite|commis))	dernier commit	code
+son[ -]flot	son flow	musique
+(?:(?:aime|em|un|im|hein|en|am|hem)[ -]?bed(?:ding|dine|ine|ingue|igne))	embedding	ia
+(?:meche(?! de cheveu)(?! de perceuse)(?! de bougie)|maiche|mesche|meich)	mesh	3d
+meches(?! d)	meshs	3d
+(?:rigue|rigge|rigg)	rig	3d,jeu
+(?:cheddars|chedeurs|shadeurs|cheideurs|chaideurs)	shaders	3d,jeu,code
+(?!(?:nods)(?!\w))(?:noudes|nodz|nods|naudes)	nodes	3d
+(?:beke|beick|beik|becke|baique|baike)	bake	3d
+(?:bequer|beiker|baiquer|baiker|beker|bekker)	baker	3d
+(?:assette|acette|hacette|assete|assaite)	asset	3d,jeu
+(?:assettes|acettes|assetes|hacettes|assaites)	assets	3d,jeu
+(?:bloume?|blume|bloome)	bloom	3d,jeu
+(?:hovert|hauver|hoveur|oveur|houver)	hover	code,design
+(?:houkes?|houks|ouks|houques)	hooks	code,reseaux,video
+(?:houk|houque|ouque|ouk)	hook	code,reseaux,video
+(?:beutone?|botton|batton|beuton|beutton)	bouton	code,design
+(?:comiter|comitter|commitee)	commiter	code
+(?:meurge|merdge|mairge|meurdge|merdje|merje|murge)	merge	code
+(?:meurger|merdger|mairger|meurdger)	merger	code
+(?:forque|phoque|faurke?|foreque)	fork	code
+(?:beugue|bugge|beug)	bug	code,jeu
+(?:stringue|strine|streeng|estring|strigne)	string	code
+(?:couerie|coueri|kweri|queri|couirie|cueri|couairie|cwerry)	query	code
+(?:scoupe|scaupe|skope)	scope	code
+(?!(?:tread)(?!\w))(?:sred|srede?|trede?|threade?|tread|traide|seraide|cerede)	thread	code,reseaux
+(?:crashe|krache)	crash	code,jeu
+(?!(?:twine)(?!\w))(?:touine?|twine|tweene|tuine|touinne)	tween	jeu,code
+(?:nerent|nerff|neurfe?|nairfe?|nerphe|neirf)	nerf	jeu
+(?:beuffe?|beufe?|beufff)	buff	jeu
+(?:cleutche?|cluche|clotche|klutch|clutche|cleuch|cleuche)	clutch	jeu
+(?:reuche|reush|rushe)	rush	jeu
+(?:smousse|smouth|smoose|smout|smouse|smoothe)	smooth	design,video,3d,jeu
+(?:dreums|drommes|drumz|dreumes|droms)	drums	musique
+(?:flau|flowe)	flow	musique
+(?:drille|drylle|drile)	drill	musique
+(?:trape|trapp)	trap	musique
+(?:kline?|clyne|klin|clinne|cleane)	clean	design,code
+(?:strimeu?r|strimmeu?r|strimere)	streamer	stream,jeu
+(?:seubs?|subbes?|sobes|seubes?)	subs	stream
+(?!(?:chil)(?!\w))(?:tchille?|tchil|chille|chil|tchile)	chill	stream,jeu,musique
+(?:rils|riles|rilles|rills|rilz)	reels	reseaux,video
+(?:fide|fiede|fidde|phide)	feed	reseaux
+(?:ritche?|ritsch)	reach	reseaux
+(?:touite?|twitte|touitte)	tweet	reseaux
+(?:wrappeur|vrappeur|rappeure)	wrapper	code
+fresno(?=[ ,]+(?:specular|speculaire|reflect\w*|reflexions?|effects?|shaders?|terms?|nodes?|highlights?|factor|falloff|lens|equation|coefficient|rim|glow|mask|approximation|speculaire|schlick))	Fresnel	3d,rendu,jeu
+(?<=effet )fresno	Fresnel	3d,rendu,jeu
+(?:(?<=schlick )|(?<=specular )|(?<=reflections )|(?<=reflection ))fresno(?!,? (?:california|calif|ca|city|state|county)(?!\w))	Fresnel	3d,rendu,jeu
+(?:alto|aldo|al[ -]?beto|all[ -]?bedo)(?=[ ,]+(?:base[ -]colou?r|maps?|textures?|channel|pass)(?!\w))	albedo	3d,rendu
+(?:trip|tripe|tri|triple)[ -](?:planar|planer|planner|plan our)?[ -]?mapp?ing(?! (?:app|site|website|tool|my|the|our|for))	triplanar mapping	rendu
+trip[ -](?:planar|planer|planner)(?= (?:projection|texture|texturing|shader|material|node))	triplanar	3d,rendu
+(?:rate|raid|rat|rey|raye|ret)[ -]?racing(?=[ ,]+(?:rate|ray|hardware|inline|bvh|reflect|shadow|path|core|gpu|shader|global|in unreal|in blender))	ray tracing	3d,rendu,jeu
+(?:rate|raid|ra|rat|wray|raise|race)[ -]?tracing(?! (?:back|his|her|my|your|their|the|a|an|this|paper)(?!\w))	ray tracing	3d,rendu,jeu
+(?<=hardware )(?:rate|raid|rat)[ -]?racing	ray tracing	3d,rendu,jeu
+(?:rate|raid)[ -]quer(?:y|ies)(?=[ ,]+(?:inline|bvh|ray|rate|ra|tlas|hardware|shader))	ray queries	3d,rendu
+(?:patch|pat|pass)[ -]tracing(?! (?:events?|data|context|spans?|headers?|ids?|info|paper|service|requests?|back|his|her|my|your|their|the|a|an|this|paper)(?!\w))	path tracing	3d,rendu,jeu
+global[ -]illuminat(?:ed|ing|or)	global illumination	3d,rendu,jeu
+ssrrt	SSR RT	3d,rendu,jeu
+high[ -]z(?=[ ,]+(?:ssr|buffer|occlusion|culling|tracing|pyramid|trace|screen))	Hi-Z	3d,rendu,jeu
+(?<=nrd style )noising	denoising	3d,rendu
+ray[ -]trace(?= (?:reflections?|shadows?|global|lighting|ambient|caustics|translucency))	ray traced	rendu
+important[ -]sampling	importance sampling	rendu
+blue[ -]nose(?= sampling| dither| texture)	blue noise	3d,rendu
+reflection[ -](?:probs|robes|pros|props)	reflection probes	3d,rendu,jeu
+(?:cubed|cub|cue|cuban)[ -]maps	cube maps	rendu
+(?:loomen|lumin|loumen|loo[ -]men|lou[ -]men|lumene)(?=[ ,]+(?:global|gi|reflect|nanite|max|lighting|in unreal|and nanite|et nanite))	Lumen	rendu,jeu
+re[ -]stir(?= (?:di|gi|pt)(?!\w))	ReSTIR	3d,rendu,jeu
+(?:vulcan|volcan)(?= (?:api|renderer|driver|drivers|backend|sdk|shader|shaders|pipeline))	Vulkan	rendu,jeu,code
+(?:becking|beking|bequing|beiking)	baking	3d,rendu
+(?:godo|goddo|go[ -]dough|good[ -]dough|god[ -]oh)(?= (?:engine|project|script|scene|scenes|4|editor|node|nodes))	Godot	jeu,code
+(?:bouquet|boca|bokay)(?= (?:effect|blur|balls|background blur)(?!\w))	bokeh	photo,3d,rendu,video
+(?:(?<=effet )|(?<=flou ))(?:bouquet|boquet)(?! (?:de |d'|final|garni|a ))	bokeh	photo,3d,rendu,video
+(?<=flou )bocal	bokeh	photo,3d,rendu,video
+light[ -]room(?= (?:presets?|classic|catalog|catalogue|mobile))	Lightroom	*
+after[ -]affects(?! (?:me|you|us|him|her|them|the|my|your|our|their|his|it|people|everyone)(?!\w))	After Effects	video
+colou?r[ -](?:greeting|grating|graiding|gradin)(?! (?:cards?|cheese|papers?)(?!\w))	color grading	video
+(?:laura|l'aura)(?= (?:adapters?|weights|fine[ -]?tuning(?! (?:the|her|a|my|our|its)(?!\w)))(?!\w))	LoRA	ia
+(?:(?<=train a )|(?<=trained a )|(?<=training a )|(?<=entraine un )|(?<=entraine une )|(?<=entrainer un )|(?<=entrainer une ))(?:laura|lora|l'aura)(?= (?:on|with|using|from|sur|avec|a partir de) (?:(?:my|this|these|our|his|her|mon|mes|ma|ces|ce|cette|des|\d+) )?(?:\w+ )?(?:face|faces|style|photos?|images?|pictures?|pics|visage|character|drawings|dessins|selfies|dataset|flux|sdxl|comfyui)(?!\w))	LoRA	*
+(?:(?<=train a )|(?<=trained a )|(?<=training a )|(?<=entraine un )|(?<=entraine une )|(?<=entrainer un )|(?<=entrainer une ))(?:laura|lora|l'aura)(?=\s*(?:[.,;:!?]|$)| (?:with|using|from|avec|a partir de)(?!\w))	LoRA	ia
+hugging[ -](?:phase|fase|faith|fays)	Hugging Face	ia,code
+a[ -]genetic(?= (?:coding|loop|framework|swarm)(?!\w))	agentic	ia
+tolkiens?(?= (?:limit|budget|count|usage|per second|costs?)(?!\w))	token	ia
+(?:tolkens?|toe[ -]kens)	tokens	ia
+engine[ -](?:x|ex)(?= (?:config|conf|server|proxy|reverse|container|block)(?!\w))	Nginx	code
+veet(?= (?:config|dev|js|project|build|plugin|server)(?!\w))	Vite	code
+(?:jason|jayson)(?= (?:file(?! (?:a|an|the|it|this|that|these|his|her|my|your|our|their|for)(?!\w))|files(?! (?:his|her|a|the|my|your|for|with|their))|format|schema|object(?! to)|payload|response|array|parser|output|string(?! quartet)|data(?! (?:science|scientist|analyst|engineer)))(?!\w))	JSON	code,ia
+sequel(?= (?:query|queries|database|databases|server|injection|statement|statements)(?!\w))	SQL	code
+(?:a|ay|eh)[ -](?:sink|sync)(?= (?:await|function|functions)(?!\w))	async	code
+envy[ -]me(?= (?:ssd|drive|drives|slot)(?!\w))	NVMe	*
+(?<=amd )(?:risen|rise[ -]in|rison|rizen|raisin)	Ryzen	*
+(?:risen|rizen|rison)(?= [3579] \d{4}x?(?!\w))	Ryzen	*
+(?:gee|jee|g|ji)[ -]?force(?= (?:rtx|gtx)(?!\w))	GeForce	*
+(?:(?<=on )|(?<=via )|(?<=with )|(?<=using )|(?<=sur )|(?<=avec )|(?<=nvidia ))(?:gee|jee|g|ji)[ -]?force(?= (?:now|experience)(?!\w))	GeForce	*
+(?:base)(?= (?:drop|boost|boosted|guitar|drum)(?!\w))	bass	musique
+(?<=808 )base(?! stations?(?!\w))	bass	musique
+zurg(?= (?:it|everything|this|that|them|rush|tout|toute|tous|ca|moi)(?!\w))	zerg	*
+zurg(?:ing|in)	zerging	*
+zurged	zerged	*
+(?:xerg|zerk|sirg)[ -]rush	zerg rush	*
+(?:sworm|swarme|suarme?|souarme?|swourm)	swarm	*
+(?:swam|swan|swamp)(?= (?:of |with )?(?:\w+ )?(?:ai |sub-?)agents)	swarm	ia
+(?:gaunt[ -]let(?! (?:him|her|them|me|us|it|the|my|your)(?!\w))|gauntlette|gontlet|gauntlit)	gauntlet	*
+(?:gone[ -]let|gant[ -]let|gantlet|gondolet)(?= loop)	gauntlet	*
+(?:ouane?|wan|wonne)[ -]?(?:shot|chotte|shotte)(?! of)	one-shot	*
+(?:foul|foule|full)[ -]sende	full send	*
+temporar(?:il)?y(?=[ -](?:denois|de-nois|anti|upscal|reproject|accumul|filter)\w*(?!\w)(?! (?:the|my|your|this|that|it)(?!\w)))	temporal	rendu
+(?<!un )(?<!le )(?<!ce )(?<!du )(?<!les )(?<!des )(?<!petit )(?<!gros )(?<!grand )(?<!mon )(?<!ton )(?<!son )(?<!en )(?<!au )(?<!chaque )(?<!de )tas(?=[ ,]{1,2}(?:and |et )?bl?as(?!\w))	TLAS	rendu
+(?:(?<=tas )|(?<=tas, )|(?<=tlas )|(?<=tlas, )|(?<=tas and )|(?<=tlas and )|(?<=tas et ))(?<!un tas )(?<!un tas, )(?<!un tas et )(?<!le tas )(?<!le tas, )(?<!le tas et )(?<!ce tas )(?<!ce tas, )(?<!ce tas et )(?<!du tas )(?<!du tas, )(?<!du tas et )(?<!les tas )(?<!les tas, )(?<!les tas et )(?<!des tas )(?<!des tas, )(?<!des tas et )(?<!petit tas )(?<!petit tas, )(?<!petit tas et )(?<!gros tas )(?<!gros tas, )(?<!gros tas et )(?<!grand tas )(?<!grand tas, )(?<!grand tas et )(?<!mon tas )(?<!mon tas, )(?<!mon tas et )(?<!ton tas )(?<!ton tas, )(?<!ton tas et )(?<!son tas )(?<!son tas, )(?<!son tas et )(?<!en tas )(?<!en tas, )(?<!en tas et )(?<!au tas )(?<!au tas, )(?<!au tas et )(?<!chaque tas )(?<!chaque tas, )(?<!chaque tas et )(?<!de tas )(?<!de tas, )(?<!de tas et )bas	BLAS	rendu
+b l a s	BLAS	rendu
+(?:(?<=install )|(?<=configure )|(?<=restart )|(?<=reload )|(?<=setup )|(?<=set up )|(?<=behind )|(?<=with )|(?<=using )|(?<=running )|(?<=installer )|(?<=configurer )|(?<=derriere )|(?<=avec )|(?<=sur )|(?<=via ))engine[ -]?(?:x|ex)(?! (?:and|or|et|ou|vs|versus|to|with) (?:an |a |the )?(?:engine|moteur|y)(?!\w))	Nginx	code
+engine[ -](?:x|ex)(?= (?:on|sur) (?:ubuntu|debian|linux|centos|docker|my server|mon serveur|my vps|mon vps)(?!\w))	Nginx	*
+cell[ -]shading(?! (?:in|on) (?:excel|my sheet|the sheet|google|the table))	cel shading	rendu,jeu,3d
+(?:(?<=drawn in )|(?<=dessin en )|(?<=dessine en )|(?<=style )|(?<=anime )|(?<=personnage en )|(?<=toon ))cell[ -]shading(?! (?:in|on) (?:excel|my sheet|the sheet|google|the table))	cel shading	*
+(?<!notre )(?<!votre )(?<!leur )(?<!ce )(?<!du )(?<!au )(?<!tout )(?<!seul )(?<!our )(?<!your )(?<!their )(?<!his )(?<!her )(?<!a )(?<!real )(?<!vrai )(?<!le )(?<!un )(?<!mon )(?<!ton )(?<!son )(?<!the )(?<!first )premier pro(?! (?:player|players|joueur|gamer|league|team|gaming))	Premiere Pro	video
+direct x(?= (?:1[012]|9|raytracing|ray tracing|api|driver|drivers|error)(?!\w))	DirectX	*
+planner reflections	planar reflections	rendu
+display cement	displacement	3d,rendu
+system prom	system prompt	ia
+prom engineering	prompt engineering	ia
+kwen(?= (?:\d|coder|model|max|vl))	Qwen	*
+(?:(?<=utilise )|(?<=use )|(?<=using )|(?<=run )|(?<=running )|(?<=lance )|(?<=install )|(?<=installe )|(?<=modele )|(?<=model ))kwen	Qwen	*
+(?:(?<=avec )|(?<=with ))kwen	Qwen	ia,code
+(?:(?<=nvidia )|(?<=install )|(?<=avec )|(?<=with ))?(?:cooda|kouda)(?= (?:gpu|cores?|version|drivers?|toolkit|kernels?|out of memory|error|\d))	CUDA	code,ia
+(?:(?<=effet )|(?<=du )|(?<=un )|(?<=le )|(?<=reflections ))frenn?el	Fresnel	3d,rendu,jeu
+frenn?el(?=[ ,]+(?:specular|speculaire|reflect\w*|reflexions?|effects?|shaders?|terms?|nodes?|highlights?|factor|falloff|equation|coefficient|rim|glow|mask))	Fresnel	3d,rendu,jeu
+deep sikh(?= (?:api|model|models|coder|r1|v3|v4|prompt)(?!\w))	DeepSeek	ia,code
+da ?vinci (?:result|resolved)(?= (?:project|timeline|studio|export|color|node|nodes|fusion|free|version)(?!\w))	DaVinci Resolve	video
+get rebase(?= (?:main|master|onto|origin|interactive|dev|develop|command)(?!\w))	git rebase	code
+plainer reflections	planar reflections	rendu
+under vaulting(?= (?:my|the|a) (?:cpu|gpu|card|graphics|processor)(?!\w))	undervolting	*
+vibe (?:coating|quoting)	vibe coding	ia,code
+metal ness	metalness	3d,rendu
+shatter speed	shutter speed	photo
+(?:(?<=the )|(?<=and )|(?<=with )|(?<=ai )|(?<=tracing )|(?<=svgf ))de[ -]noising	denoising	3d,rendu
+cuban eddies	Kubernetes	code
+oh llama(?= (?:server|model|models|api|run|serve)(?!\w))	Ollama	ia,code
+(?:(?<=ouvre )|(?<=ouvrir )|(?<=lance )|(?<=open )|(?<=in )|(?<=using )|(?<=use )|(?<=adobe )|(?<=dans )|(?<=sur )|(?<=avec )|(?<=via ))premier pro(?! (?:player|players|joueur|joueurs|gamer|league|team|gaming|match|contrat|contract|event|game|season)(?!\w))	Premiere Pro	*
+premier pro(?= (?:project|projet|timeline|cc|20\d\d|plugin|template)(?!\w))	Premiere Pro	*
+(?:reno|renaud|renaux|reneau)(?=[ -](?:clio|megane|captur|twingo|scenic|kangoo|austral)(?!\w))	Renault	*
+(?:(?<=un[ -])|(?<=une[ -])|(?<=la[ -])|(?<=le[ -])|(?<=ma[ -])|(?<=mon[ -])|(?<=sa[ -])|(?<=son[ -])|(?<=ta[ -])|(?<=ton[ -])|(?<=notre[ -]))(?:reno|renaud|renaux|reneau)(?=[ -](?:zoe|trafic|espace|master)(?!\w))	Renault	*
+(?:(?<=une[ -])|(?<=la[ -])|(?<=ma[ -])|(?<=sa[ -])|(?<=ta[ -])|(?<=cette[ -])|(?<=notre[ -]))audit(?=[ -](?:a[1-8]|q[2-8]|tt|rs\d?|r8|quattro|e-tron)(?!\w)(?![ -](?:reports?|results?|review|audit|rapport|plan|20\d\d)))	Audi	*
+audit(?=[ -](?:a[1-8]|q[2-8]|tt|rs\d?|r8|quattro|e-tron)(?!\w)(?![ -](?:reports?|results?|review|audit|rapport|plan|20\d\d)))	Audi	auto
+citron(?=[ -](?:c[1-6]|ds[3-7]?|picasso|xsara|saxo|berlingo)(?!\w))	Citroën	*
+porche(?=[ -](?:911|9[ -]11|gt3|carrera|boxster|cayman)(?!\w))	Porsche	*
+(?:(?<=la[ -])|(?<=une[ -])|(?<=ma[ -])|(?<=sa[ -]))porche(?![ -](?:d['’]|de[ -](?:l['’]|la[ -](?:maison|voiture|mairie|ferme|gare))))	Porsche	auto
+(?<!we[ -])(?<!i[ -])(?<!they[ -])(?<!you[ -])(?<!to[ -])(?<!don't[ -])(?<!he[ -])(?<!she[ -])(?<!will[ -])(?<!can[ -])breaks?(?=[ -](?:pads?|fluid|discs?|rotors?|calipers?|pedals?)(?!\w))	brake	*
+(?:(?<=my[ -])|(?<=the[ -])|(?<=new[ -])|(?<=front[ -])|(?<=rear[ -]))breaks(?=[ -](?:are[ -](?:squeaking|squealing|grinding|worn|making)|squeak|squeal|on[ -]my[ -](?:car|bike|truck)))	brakes	*
+tired[ -]pressure	tire pressure	auto
+(?:lissing|lizing|lising|leasine|li[ -]zing|leazing)	leasing	auto,argent
+(?:(?<=en[ -])|(?<=la[ -])|(?<=in[ -])|(?<=the[ -])|(?<=a[ -])|(?<=de[ -])|(?<=sa[ -])|(?<=ma[ -])|(?<=his[ -])|(?<=her[ -])|(?<=my[ -]))paul[ -]position	pole position	auto,sport
+(?:treding|traidine|tredine|tredingue|treyding|tradingue|treiding)	trading	argent
+(?:tredeur|traideur|treydeur|treideur)	trader	argent
+(?:ou?alette?|walette?|ouallet|wallette|ouolette?|wallete)	wallet	argent
+cache[ -]flow	cash flow	argent,-code
+coin[ -]base	Coinbase	argent,-jeu
+(?:coin[ -]baise|coine[ -]base|quoin[ -]base|coinne[ -]base)	Coinbase	*
+(?:steaking|steakine|stake[ -]ing|stekine)	staking	argent
+(?:revolute|rev[ -]au[ -]lut|rivolut|revoluthe)	Revolut	argent
+(?:(?<=sur[ -])|(?<=carte[ -]))(?:revolue|revolu|revolute)	Revolut	*
+(?:(?<=compte[ -]))revolute	Revolut	*
+(?:(?<=compte[ -]))revolue?	Revolut	argent
+(?:(?<=mon[ -])|(?<=un[ -])|(?<=ton[ -]))(?:livrer|livrez|livrais)[ -]a(?!\w)	livret A	*
+(?:more|mort|mor)[ -]ga(?:ge|uge)	mortgage	argent
+(?:index|indexe)[ -]funs?(?!d)	index fund	argent
+(?:edge|hedge|edge)[ -]fun(?!d)|edge[ -]fund	hedge fund	argent
+(?:(?<=mon[ -])|(?<=ton[ -])|(?<=son[ -])|(?<=votre[ -])|(?<=my[ -])|(?<=your[ -]))i[ -]ban(?!\w)	IBAN	*
+(?:(?<=mon[ -])|(?<=un[ -])|(?<=ton[ -])|(?<=le[ -]))(?:ribe|ribbe|ribb)	RIB	*
+(?:(?<=mon[ -]compte[ -])|(?<=ton[ -]compte[ -]))(?:amelie|a[ -]me[ -]lit|amely)	Ameli	*
+(?:(?<=un[ -]compte[ -])|(?<=le[ -]compte[ -]))(?:a[ -]me[ -]lit|amely)	Ameli	*
+(?:(?<=un[ -]compte[ -])|(?<=le[ -]compte[ -]))amelie	Ameli	sante,admin
+amelie(?:[ -]point[ -]|\.)fr	ameli.fr	*
+(?:(?<=of[ -])|(?<=some[ -])|(?<=my[ -])|(?<=with[ -])|(?<=buy[ -])|(?<=drink[ -])|(?<=take[ -])|(?<=your[ -]))way(?=[ -]protein(?!\w))	whey	*
+(?:(?<=of[ -])|(?<=some[ -])|(?<=my[ -])|(?<=with[ -])|(?<=buy[ -])|(?<=drink[ -])|(?<=take[ -])|(?<=your[ -]))weigh[ -]protein	whey protein	*
+(?:new[ -]monia|numonia|neumonia|pneu[ -]monia)	pneumonia	*
+(?<=theoreme[ -]de[ -])(?:tales|talesse|thaless|talece|ta[ -]laisse|talles|tallesse)	Thalès	*
+loi[ -]d['’](?:aume|ome|hom|om|hohm|aumes)	loi d'Ohm	*
+loi[ -]d['’]homme	loi d'Ohm	ecole
+(?<=effet[ -])(?:jules|joul|joules)	Joule	ecole
+(?<=loi[ -]de[ -])(?:colombe?|coulon|coulombe|collomb)	Coulomb	ecole
+(?<=pivot[ -]de[ -])(?:gosse|gausse|goss|gosses|gauss[ -]e)	Gauss	*
+(?:fibo[ -]nacci|fibonatchi|fibonachi|fibonnacci|fibo[ -]nachi|fibonaci|fibonacchi|fibo[ -]natchi)	Fibonacci	*
+(?:four[ -]year|foyer|furrier|fourrier|four[ -]ye|fourier[ -]e)[ -]transform(?![ -](?:plan|program|programme|project|strategy|journey)(?!\w))	Fourier transform	*
+transformee[ -]de[ -](?:fourrier|fou[ -]rier|fourriere|four[ -]ye)	transformée de Fourier	*
+(?:remand|reman|rie[ -]man|riman)[ -]sum	Riemann sum	*
+raymond[ -]sum(?![ -]up)	Riemann sum	ecole
+(?:remand|reman|rie[ -]man|riman)[ -]sums	Riemann sums	*
+avocado(?:['’]?s)?[ -]number(?![ -](?:\d|one|two|three|of))	Avogadro's number	ecole
+(?:pie[ -]thagoras|pithagoras|pi[ -]thagoras|pythagorus)	Pythagoras	*
+co[ -]sign(?=[ -]of)	cosine	ecole
+(?:(?<=recette[ -]de[ -])|(?<=recette[ -]du[ -])|(?<=bol[ -]de[ -])|(?<=bols[ -]de[ -])|(?<=soupe[ -]de[ -]))ramenes?	ramen	*
+(?:a[ -]sigh|assai|a[ -]sai|assaille|a[ -]sahi|asai)[ -]bowl	açaí bowl	*
+(?:(?<=cup[ -]of[ -])|(?<=cups[ -]of[ -])|(?<=grams[ -]of[ -])|(?<=tablespoons[ -]of[ -])|(?<=pound[ -]of[ -]))flower(?![ -](?:petals?|seeds?|buds?|tea|water|syrup|extract|arrangements?|bouquets?|heads?|bulbs?|food|pots?|essence|honey))	flour	*
+(?:motsarella|mozarella|mozza[ -]rella|motza[ -]rella|motzarella)	mozzarella	*
+(?:pana[ -]cotta|panna[ -]cota|pane[ -]a[ -]cotta|panne[ -]a[ -]cotta|panacotta|panne[ -]cotta)	panna cotta	*
+(?:crem[ -]bruley|creme[ -]brulay|krem[ -]brulay|creme[ -]bruley)	crème brûlée	*
+(?:silantro|cylantro|cilentro)	cilantro	*
+numero[ -](?:de[ -])?(?:cirette?|cirer|si[ -]ret|si[ -]raie|cirrhet)	numéro SIRET	*
+numero[ -](?:de[ -])?(?:sirenne|si[ -]rene|si[ -]reine|sirene(?![ -]d))	numéro SIREN	admin,bureau
+(?:serfa|cerfat|serfat|ser[ -]fa|serfas)	Cerfa	admin
+(?<=sur[ -])le[ -]bon[ -]coin(?![ -](?:de|du|des|pour|ou|d['’]|(?:gauche|droite?|haut|bas|inferieur|superieur|en)(?!\w)))	Leboncoin	*
+(?:(?<=chez[ -])|(?<=a[ -])|(?<=at[ -]))(?:lidle|lidel)	Lidl	*
+(?:(?<=chez[ -]))(?:l['’]idle|lidol)	Lidl	*
+(?<=chez[ -])(?:ikeya|hikea|ikaya|il[ -]kea|i[ -]kea)	IKEA	*
+(?<=sur[ -])(?:vain[ -]ted|vinte[ -]d|vintaide|vinthed|vintide|vin[ -]tete|vinteud)	Vinted	*
+(?<=sur[ -])(?:chi[ -]in|shi[ -]in|shien|she[ -]in|chi[ -]ine|chi[ -]hine)	Shein	*
+(?:(?<=commande[ -]sur[ -])|(?<=commander[ -]sur[ -])|(?<=achete[ -]sur[ -])|(?<=acheter[ -]sur[ -])|(?<=robe[ -]sur[ -])|(?<=robes[ -]sur[ -])|(?<=vetements[ -]sur[ -]))shine	Shein	*
+(?<=sur[ -])(?:temou|temoue|teemou|te[ -]mou|tes[ -]mous)	Temu	*
+(?:(?<=sur[ -])|(?<=commande[ -])|(?<=commander[ -])|(?<=livreur[ -]))(?:uber[ -]it|hubert[ -]it|hubert[ -]eats?|uber[ -]hits?|uber[ -]ites|uber[ -]heats)	Uber Eats	*
+(?:scouate?|skwat|scwat|squoite)	squat	sport
+(?:scouates?|skwats|scouats)	squats	sport
+(?:poule|pool|poules|pools|poulle)[ -]ups?	pull-ups	sport
+(?:pouche|pushe|pouch|poush|pooch)[ -]ups?	push-ups	sport
+(?:(?<=was[ -])|(?<=is[ -])|(?<=clearly[ -])|(?<=flagged[ -])|(?<=were[ -])|(?<=not[ -]))of[ -]side(?!s)	offside	sport
+(?:pley|plaie|plai|plait)[ -]offs?	play-offs	sport
+(?:penaltie|penaliti|penalti|peine[ -]alti)	penalty	sport
+(?:cotche|kotche?|kautche|cautche)	coach	sport
+(?:bi[ -]real|birial|birielle|bi[ -]rial)	BeReal	*
+(?:tredz|fredz|thredz|treds)	Threads	reseaux
+(?:collabe|colabe)	collab	reseaux
+(?:monnetiser|mon[ -]etiser|monnaitiser)	monétiser	reseaux
+(?:haiteur|heteur|hayteur)	hater	reseaux,jeu
+(?:haiteurs|heteurs|hayteurs)	haters	reseaux,jeu
+(?:chortes|shortes|chorts)	Shorts	reseaux,video
+(?:(?:(?<=une[ -])|(?<=derniere[ -])|(?<=prochaine[ -])|(?<=nouvelle[ -])|(?<=petite[ -]))op[ -]date|eup[ -]?date?|up[ -]?daite|eup[ -]dette|hop[ -]date|up[ -]dete|heup[ -]date|up[ -]date)	update	+
+(?:up[ -]dater|eup[ -]?dater|up[ -]?daiter)	updater	+
+(?:eup[ -]?load|up[ -]?lode|up[ -]?laude|eup[ -]?laude|hop[ -]load|up[ -]load|hup[ -]load)	upload	+
+(?<!is[ -])(?<!are[ -])(?<!was[ -])(?<!were[ -])(?<!goes[ -])(?<!go[ -])(?<!went[ -])(?<!be[ -])(?<!it[ -])(?<!been[ -])(?<!breaks[ -])(?<!break[ -])(?:da(?:ou|w)ne?[ -]?loa?de?|down[ -]?lode|daoun[ -]lod|dawn[ -]load|down[ -]load|doune[ -]?load)	download	+
+(?:lodeur|laudeur|lodere)	loader	code,design,jeu
+(?:loadine|lodigne|loding|lo[ -]ding|lau[ -]ding|lodingue|loadingue)	loading	+
+(?:loading|loadine|lodine|lodigne|lo[ -]ding|loding)[ -](?:scrine?|skrine?|screene|scrin|crine)	loading screen	*
+(?:spineur|spinneur|spinaire|spi[ -]neur|spinere)	spinner	code,design,jeu
+(?:settingue|setine|cetting|settine|settigne)	setting	+
+(?:setings|settines|cettings|settingues|setines|se[ -]tings)	settings	+
+(?:ri[ -]?sa[iy]ze?|risaise|resaize|ri[ -]size|resaise|re[ -]size)	resize	code,design
+(?:pri[ -]?viou|priview|previou|pre[ -]viou|pri[ -]view|pre[ -]view)	preview	+
+(?:ri[ -]?viou|riview|re[ -]viou|reviou|ri[ -]view)	review	+
+(?:tchek|tchec|tcheck|tchecke|tcheke)	check	+
+(?:(?<=fais[ -]un[ -])|(?<=faire[ -]un[ -])|(?<=fait[ -]un[ -])|(?<=refais[ -]un[ -]))tcheque	check	*
+(?:tchequer|tcheker|tchecker|chekker)	checker	*
+(?:ouor|ouer|weur|woar)di(?:ng|ne|gne|ngue)|wordi(?:ne|gne|ngue)	wording	+
+(?:ney?mine|naimine|nai[ -]ming|neyming|neiming|naimingue|nemingue)	naming	+
+(?:trailleur|tre[iy]ll?eu?r|trelleur|trayleur|treleur|treyleur)	trailer	video,jeu,reseaux
+(?:tizeure?|ti[ -]zeur|tizere?|teezer)	teaser	video,jeu,reseaux
+(?:ouiche?|wiche?|ouish|whish|huiche|ouitche)[ -]?liste?|wish[ -]?liste	wishlist	*
+(?:lonche|lontch|launche|lonsh)	launch	+
+(?:dev|deve)[ -](?:logue|loge|laug)|devlogue	devlog	jeu,code,reseaux
+(?:(?<=un[ -])|(?<=mon[ -])|(?<=le[ -])|(?<=premier[ -])|(?<=my[ -])|(?<=a[ -])|(?<=new[ -]))dev[ -]lock(?![ -](?:files?|screen|mode|step))	devlog	jeu,code,reseaux
+(?:praicine|pra[iy][ -]cing|praille[ -]sing|praicingue|praizing|praicing)	pricing	+
+(?:tchek|tcheck|tcheque)[ -]?(?:aoute?|oute)|check[ -]?(?:aoute|oute)	checkout	+
+(?:(?<=le[ -])|(?<=un[ -])|(?<=du[ -])|(?<=au[ -])|(?<=page[ -])|(?<=bouton[ -])|(?<=mon[ -])|(?<=de[ -]))check[ -]?aout	checkout	+
+(?:saille[ -]?nine?|saine[ -]in|signe[ -]in|saigne[ -]in|sa[iy]nine)(?![ -](?:extremis|fine))	sign in	code,design
+(?:youzeur|you[ -]zeur|yuzeur|iouzeur|youseur|youzer|yuzer|iouzer)	user	+
+(?:youzeurs|you[ -]zeurs|yuzeurs|iouzeurs|youseurs|youzers|yuzers)	users	+
+(?:youzeur|useur|yuzeur|user|youser)[ -]?(?:naime|neme|nem|neime)	username	+
+(?:passe?|pas)[ -]?(?:ouorde?|weurde?|worde|ouerde?|oueurde)	password	+
+(?:foule?|full|fool|foulle)[ -]?(?:scrine?|skrine?|scrin|crine)|(?:foule|foul|fool)[ -]screen	full screen	*
+(?:foule|foul|foulle|fool)[ -]ecran	full écran	*
+(?:bac|baque|back|bak)[ -]?(?:eup|heupe?|upe)	backup	+
+(?:claoude?|klaoude?|cla[ -]oud|clahoude?)	cloud	*
+(?<=stockage[ -])claude(?![ .-]?(?:md|code|desktop|opus|sonnet|haiku|fable|pro|max|projects?|projet|cowork|gratuit)(?!\w))	cloud	*
+(?:(?<=dans[ -]le[ -])|(?<=vers[ -]le[ -]))claude(?=[.,;:!?](?!\w)|$|[ -](?:et|pour|avec|google|drive|onedrive|icloud|automatiquement|directement|comme|public|prive|puis|chaque|toutes?|tous)(?!\w))	cloud	*
+(?:(?<=demande[ -]a[ -])|(?<=demander[ -]a[ -])|(?<=demandes[ -]a[ -])|(?<=dire[ -]a[ -])|(?<=dis[ -]a[ -])|(?<=avec[ -])|(?<=que[ -]))cloud(?=[ -](?:de|pour|comment|si|il|fasse|puisse|me|va|peut)(?!\w)|[.,!?](?!\w)|$)	Claude	ia,code
+claude[ -](?:aikou|haicou|haikou|aiku|a[ -]eu[ -]coup|ai[ -]coup|aicou)	Claude Haiku	*
+claude[ -](?:aux?[ -]puces?|opusse|o[ -]pus|aux?[ -]pus|opuce)	Claude Opus	*
+claude[ -](?:fabeul|fabel|feibeul|phable)	Claude Fable	*
+(?:(?<=dans[ -])|(?<=sur[ -])|(?<=ouvre[ -])|(?<=utilise[ -])|(?<=sous[ -])|(?<=code[ -]avec[ -])|(?<=coder[ -]avec[ -])|(?<=fait[ -]avec[ -])|(?<=faire[ -]avec[ -])|(?<=developpe[ -]avec[ -])|(?<=bosse[ -]avec[ -])|(?<=travaille[ -]avec[ -])|(?<=programme[ -]avec[ -]))curseur(?=[.,;:!?](?!\w)|$|[ -](?:et|pour|je|j|il|ou|comme|ca|c|tu|on|mais|puis|plutot|depuis|au[ -]lieu)(?!\w))	Cursor	code,ia
+(?:(?<=dans[ -])|(?<=avec[ -])|(?<=sur[ -])|(?<=with[ -])|(?<=in[ -])|(?<=use[ -])|(?<=using[ -])|(?<=utilise[ -])|(?<=google[ -])|(?<=from[ -])|(?<=via[ -])|(?<=ouvre[ -])|(?<=open[ -]))anti[ -]gravit[ye]	Antigravity	code,ia,-jeu,-3d
+antigraviti	Antigravity	code,ia
+(?:love[ -]able|lovabel|lauvabeul|lovebeul|lovabol)	Lovable	code,ia
+(?:(?<=sur[ -])|(?<=via[ -])|(?<=avec[ -]))(?:vers[ -](?:celle?|elle|sel)|verre[ -]celle?|vert[ -]sel)	Vercel	code
+(?:soupa|supa|supper)[ -]?(?:baise|bace|beise|bes)	Supabase	*
+(?:(?<=sur[ -])|(?<=avec[ -])|(?<=dans[ -]))super[ -]base	Supabase	code
+(?:straille[ -]pe?|strype|stra[ -]ipe)	Stripe	*
+(?:nocheune?|naucheune?|nochionne?|nauchion|noshion)	Notion	*
+(?:(?<=sur[ -])|(?<=avec[ -])|(?<=dans[ -]))(?:canevas(?![ -](?:html|js|2d|de|en|vide|blanc|vierge)(?!\w))|camva|canvat|kenva|kanva)	Canva	design,reseaux
+(?:(?<=sur[ -])|(?<=dans[ -])|(?<=fichier[ -])|(?<=tableau[ -])|(?<=avec[ -]))(?:excelle(?![ -](?:par|dans|en|a|sur|aussi|vraiment)(?!\w))|exelle|ecsel|exel|excell)	Excel	*
+(?:(?<=sur[ -])|(?<=dans[ -])|(?<=document[ -])|(?<=fichier[ -]))(?:ouorde?|ouerde|weurde?|worde|wourde)	Word	*
+(?!power[ -]point(?!\w))(?:paoueur|paoure|pawer|poweur|paouer|power)[ -](?:point|pointe|poing)	PowerPoint	*
+(?:de|di)[ -](?:ploie|ploi|ploille)	déploie	+
+(?:de|di)[ -](?:ployer|ploiller|ploille?r)|diployer|deploiller|deploille?r	déployer	+
+(?:(?<=mon[ -])|(?<=ton[ -])|(?<=notre[ -])|(?<=le[ -]))repos(?=[ -](?:git|github|est[ -](?:public|prive)|public|prive)(?!\w))	repo	code
+(?:ridemi|rideme|redemi|rideumi|ri[ -]dmi|ride[ -]mi)	README	code
+(?:(?<=vide[ -]le[ -])|(?<=vider[ -]le[ -])|(?<=clear[ -]the[ -])|(?<=videz[ -]le[ -]))cash(?![ -](?:registers?|drawers?|box|boxes|balance|flow|machine|from|out|du[ -](?:tiroir|coffre)|de[ -]la[ -]caisse)(?!\w))	cache	code
+(?:cita|citea|ci[ -]ti[ -]ai)	CTA	design,code,reseaux
+(?:tchek|tcheck|tchec)[ -]?boxe?	checkbox	*
+(?:toggeul|togeul|toggueul|togueul)	toggle	+
+(?:(?<=le[ -])|(?<=un[ -])|(?<=mon[ -])|(?<=du[ -]))fetche	fetch	code
+(?:(?<=fais[ -]un[ -])|(?<=fait[ -]un[ -])|(?<=faire[ -]un[ -]))(?:poule|poul|pule)(?![ -](?:au|a[ -]la|en|de[ -]laine))	pull	code
+(?:mape|mapp|(?:(?<=la[ -])|(?<=une[ -])|(?<=ma[ -])|(?<=ta[ -])|(?<=sa[ -])|(?<=cette[ -])|(?<=notre[ -])|(?<=de[ -])|(?<=sur[ -])|(?<=nouvelle[ -])|(?<=petite[ -])|(?<=grande[ -])|(?<=autre[ -])|(?<=chaque[ -])|(?<=premiere[ -])|(?<=meme[ -]))mappe)	map	jeu
+(?:mapes|(?:(?<=les[ -])|(?<=des[ -])|(?<=mes[ -])|(?<=ses[ -])|(?<=tes[ -])|(?<=ces[ -])|(?<=nos[ -])|(?<=deux[ -])|(?<=trois[ -])|(?<=quatre[ -])|(?<=cinq[ -])|(?<=nouvelles[ -])|(?<=autres[ -])|(?<=petites[ -])|(?<=grandes[ -]))mappes)	maps	jeu
+(?:lideres?|lideure?|leadere|lydeur)[ -]?(?:borde?|board)	leaderboard	*
+(?:(?<=du[ -])|(?<=un[ -])|(?<=gros[ -])|(?<=de[ -]))leg(?![ -](?:day|press|curl|extension|gauche|droite?|armor|room|de[ -]l['’]armure|du[ -](?:perso|joueur|boss|monstre))(?!\w))	lag	jeu
+(?:lobbi|lobbie|laubi|lau[ -]bi|lo[ -]bi)	lobby	jeu
+(?:damaje|dameige|damedge|dameidge|da[ -]midge)	damage	jeu
+(?:reinge|rendge|reindge|rainge|reynge)	range	jeu
+(?:(?<=le[ -])|(?<=un[ -])|(?<=du[ -])|(?<=mon[ -]))(?:dache|dasche|dashe)	dash	jeu
+(?:craouche?|crouche|kraoutche?|craoutche?)	crouch	jeu
+(?:sta[ -]mina|stam[ -]ina|staminat|stamena)	stamina	jeu
+(?:elth|helth|helfe?|helse|elthe)[ -]?bar(?:re)?	health bar	jeu
+camera[ -](?:cheque|chek|shek|cheik|sheik|cheke|sheke|shaike)	camera shake	jeu,video,3d
+(?:screen|scrine|skrine)[ -](?:cheque|chek|cheik|shek|cheke|shaike)	screen shake	*
+(?:(?<=la[ -])|(?<=une[ -])|(?<=par[ -])|(?<=chaque[ -])|(?<=premiere[ -])|(?<=prochaine[ -]))(?:oueve|oueive|ouaive|waive|weive|weve)s?	wave	jeu
+(?:tch[ou]n[ck]e?|tchonque?|tchunque|cheunke?|chunque)	chunk	jeu
+(?:tch[ou]n[ck]e?s|tchonques|tchunques|cheunkes|chunques)	chunks	jeu
+(?:ott?e|hotte|ote)[ -]barr?e?(?![ -](?:la|le|les|l['’]|ma|mon|un|une|et|notre)(?!\w))	hotbar	jeu
+(?:rendome|randaume|randome|ren[ -]dom|rendoume)	random	+
+(?:ri[ -]?birthe?|ri[ -]?beurt?h?e?|ribeurse|ri[ -]?beurf|rebirthe|re[ -]birth|rebeurt?h?e?)	rebirth	jeu
+(?:ri[ -]?ouar?de?|riwarde?|rewarde|ri[ -]ward|re[ -]?ouarde)	reward	jeu
+(?:ri[ -]?ouar?des|riwardes?|rewardes|ri[ -]wards)	rewards	jeu
+(?:eup[ -]?gr[ea][iy]?de?|up[ -]?graide|up[ -]?gred|hup[ -]grade|op[ -]grade|up[ -]grade|up[ -]?gre[iy]?de)	upgrade	+
+(?:eun[ -]?locke?|unloque|unloc|hun[ -]?lock|enlock|anlock)	unlock	jeu
+(?:rague|ragg|rak)[ -]?(?:dolle?|dole|daule)|rag(?:dolle|dole)	ragdoll	*
+(?:rogue?|rog|rauge)[ -]?(?:la[iy]que|laike|laille[ -]que|la[iy]ke)	roguelike	jeu
+(?:souls?|sols|saules?)[ -]?(?:la[iy]que|laike|laille[ -]que|la[iy]ke)	soulslike	jeu
+(?:taoueur|taower|toweur|(?<!la[ -])(?<!une[ -])(?<!cette[ -])(?<!chaque[ -])(?<!ma[ -])(?<!sa[ -])(?<!ta[ -])(?<!notre[ -])(?<!des[ -])(?<!les[ -])tour|taoure|tawer)[ -](?:defense|defence|difense|defens)	tower defense	jeu
+(?:chouteur|shouteur|choutere)	shooter	jeu
+(?:(?<=jeu[ -])|(?<=jeux[ -]))(?:in[ -]die|indi|inde(?![ -](?:contre|pakistan|australie|angleterre|vs)(?!\w))|in[ -]di|indie[ -]e)	indé	*
+(?:(?<=le[ -])|(?<=du[ -])|(?<=un[ -]))(?:laure|lor|lorre)	lore	jeu
+(?:indi|in[ -]die|indi[ -]e)[ -]game	indie game	*
+(?:(?<=le[ -])|(?<=la[ -])|(?<=un[ -])|(?<=une[ -])|(?<=du[ -])|(?<=mon[ -]))(?:goui|gouille|gou[ -]i|guye|g[ -]u[ -]i)	GUI	jeu,code
+(?:(?<=le[ -])|(?<=un[ -])|(?<=du[ -])|(?<=ce[ -])|(?<=dernier[ -]))(?<!je[ -]le[ -])(?<!on[ -]le[ -])(?<!tu[ -]le[ -])(?<!il[ -]le[ -])(?<!elle[ -]le[ -])(?<!qui[ -]le[ -])(?<!ils[ -]le[ -])(?<!nous[ -]le[ -])(?<!vous[ -]le[ -])(?<!me[ -]le[ -])(?<!te[ -]le[ -])(?:bosse|beauce|bausse)	boss	jeu
+(?:sky|ska[iy]|skaille|scaille)[ -](?:boxe?|bocks|bosse)|ski[ -](?:boxe|bocks)|(?:(?<=la[ -])|(?<=une[ -])|(?<=ma[ -])|(?<=ta[ -]))ski[ -]box(?![ -](?:pour|de|sur)(?!\w))|(?:ska[iy]|sky)boxe	skybox	jeu,3d
+no[ -]clipe?(?=[ -](?:mode|hacks?|glitch|command|cheats?|script|through|bug|exploit|detection)(?!\w))	noclip	jeu
+(?:(?<=mode[ -])|(?<=script[ -])|(?<=hack[ -])|(?<=le[ -])|(?<=du[ -])|(?<=en[ -])|(?<=anti[ -])|(?<=un[ -])|(?<=of[ -])|(?<=using[ -])|(?<=use[ -]))no[ -]clipe?	noclip	jeu
+no[ -]clipe	noclip	jeu
+fort[ -]nights?(?![ -](?:ago|later|holiday|long|or|guard))|fortnights?(?=[ -](?:skins?|battle|map|game|server|lobby|v-?bucks|item|saison|season|creative)(?!\w))	Fortnite	jeu
+(?:(?<=play[ -])|(?<=playing[ -])|(?<=played[ -])|(?<=like[ -])|(?<=joue[ -]a[ -])|(?<=jouer[ -]a[ -])|(?<=jouait[ -]a[ -])|(?<=joues[ -]a[ -])|(?<=sur[ -])|(?<=comme[ -]))fortnights?	Fortnite	jeu
+(?:filine|filingue|filigne|fee[ -]ling|philing|fillingue|feelingue)	feeling	!
+(?:ta[iy]min(?:e|gue)|taimigne|taille[ -]ming|tayming|thaiming)	timing	!
+(?:feune?)	fun	!
+(?:ouirde?|wirde|ouierd|ouird)	weird	!
+(?:kioute|kyoute|cioute)	cute	!
+(?:feike|feique|phaique|feyque|feick|feyke?)	fake	!
+(?:fake|feike|fec|fek|feque|feique)[ -](?:niouse?|niouze?|niousse)	fake news	*
+(?:va[iy]be|waibe|vaillebe|vailbe)	vibe	!
+(?:va[iy]bes|waibes|vaillebes|vailbes)	vibes	!
+(?:(?<=la[ -])|(?<=ma[ -])|(?<=notre[ -])|(?<=ta[ -])|(?<=votre[ -])|(?<=leur[ -]))time?(?![ -](?:machine|magazine|line|lapse|square|code|table|out|zone|frame|sheet|stamp|to|limit|capsule|boxing|management|manager|slot|warp))	team	bureau,jeu,stream,code,reseaux
+(?:leveule|leveul|levole)	level	!
+(?:breinstorm|brenstorm|braine[ -]storme?|bren[ -]storme?|brain[ -]storme)	brainstorm	!
+(?:(?<=le[ -])|(?<=un[ -])|(?<=du[ -]))(?<!je[ -]le[ -])(?<!on[ -]le[ -])(?<!tu[ -]le[ -])(?<!il[ -]le[ -])(?<!elle[ -]le[ -])(?<!qui[ -]le[ -])(?<!ils[ -]le[ -])(?<!nous[ -]le[ -])(?<!vous[ -]le[ -])(?<!me[ -]le[ -])(?<!te[ -]le[ -])(?:briffe|brif)	brief	bureau,design,reseaux
+debrif	débrief	!
+(?:after|afteur)[ -](?:ouork|wok|weurk|ouoque)	afterwork	*
+(?:nette?|net)[ -]?(?:ouorkine?|workine|weurking|ouorking)	networking	!
+(?:frit|fry|frille|fri)[ -]?(?:lance|lanse|lans|lence)	freelance	bureau,design,code
+(?:couqui|cooki|coukie?|kouki|couckie?)	cookie	!
+(?:couquis|cookis|coukies?|koukis|couckies?)	cookies	!
+(?:breunche?|brounche|breunsh)	brunch	!
+(?:beurgueur|burgueur|beurgeur|beurre[ -]gueur)	burger	!
+(?:beurgueurs|burgueurs|beurgeurs|beurre[ -]gueurs)	burgers	!
+(?:choppine|chaupine|shoppine|shopingue|choppingue)	shopping	!
+ouikende?	week-end	*
+quioute	cute	*
+(?:ouiquende?|wikende?|ouique[ -]end|wik[ -]end|ouic[ -]end)	week-end	!
+(?:snikeurs?|snikers|snickeurs|sniqueurs?)	sneakers	!
+(?:creuche|creush|creusche|kreuche)	crush	!
+(?:strimine?|strimigne|striming|strimming|strimingue)	streaming	!
+(?:(?<=ray[ -]tracing[ -])|(?<=ray[ -]tracing,[ -])|(?<=path[ -]tracing[ -])|(?<=path[ -]tracing,[ -]))(?:rate|raid)[ -]quer(?:y|ies)	ray queries	3d,rendu
+back[ -]tracing(?=,?[ -](?:denois\w+|samples[ -]per[ -]pixel|integrator|renderer|global[ -]illumination|with[ -]next[ -]event)(?!\w))	path tracing	3d,rendu
+(?:(?<=monte[ -]carlo[ -])|(?<=bidirectional[ -])|(?<=unbiased[ -])|(?<=ray[ -]tracing[ -]and[ -])|(?<=ray[ -]tracing[ -]or[ -])|(?<=ray[ -]tracing[ -]vs[ -])|(?<=ray[ -]tracing[ -]et[ -])|(?<=ray[ -]tracing[ -]ou[ -]))back[ -]tracing(?![ -](?:the|a|an|my|his|her|their|this|your|le|la|les|to|from))	path tracing	3d,rendu
+traileure?	trailer	=,video,jeu
+(?:gueime|gueme|guem|gaime|geme|gaym)[ -]?(?:play|plait|plaie|plet|pley)	gameplay	*
+(?:(?<=le[ -])|(?<=un[ -])|(?<=mon[ -])|(?<=du[ -])|(?<=ce[ -])|(?<=ton[ -]))(?:prompte|promte|prempte)	prompt	*
+(?:guite|guitte|jit|gitte|guit)[ -]hub|git[ -]aube	GitHub	*
+(?:(?<=sur[ -])|(?<=on[ -])|(?<=to[ -])|(?<=from[ -]))(?:guide|guet|get)[ -]hub	GitHub	code
+(?:(?<=sur[ -])|(?<=on[ -])|(?<=to[ -])|(?<=from[ -]))guy[ -]tube	GitHub	code
+pouche(?=[ -](?:sur[ -](?:git|guit|la[ -]branche|main|le[ -]repo)|le[ -]code|ta[ -]branche|ma[ -]branche|la[ -]branche))	push	*
+(?:rie|ri|rhi)[ -]act	React	code,design
+consol[ -](?:logue?|loge)	console.log	*
+(?:(?<=la[ -])|(?<=une[ -])|(?<=ma[ -])|(?<=ta[ -]))brenche	branche	code
+(?:chate|tchate|tchatte)[ -]?bott?e?|chat[ -]bote	chatbot	*
+(?:checke|tcheke|tcheck|tchek)[ -]aoute	checkout	*
+(?:gougueule|gouguel|gougel|gougle|gougeul|gougueul)	Google	*
+(?:google|gougueule|gouguel|gougle)[ -](?:mite|mitte|mitt)	Google Meet	*
+no[ -]cheune?	Notion	*
+(?:k|ka|kei|que)[ -]pi[ -]aille	KPI	*
+(?:(?<=le[ -])|(?<=un[ -])|(?<=mon[ -])|(?<=extrait[ -]))(?:ca[ -]bis|k[ -]bisse|cabis)	Kbis	*
+(?:lead|leed|leader)[ -]her[ -]board	leaderboard	jeu,code,design
+(?:loot|loute|lout)[ -](?:bocks|bosse|boxe)	loot box	*
+(?:(?<=the[ -])|(?<=a[ -])|(?<=this[ -])|(?<=my[ -]))j[ -]son	JSON	*
+(?:(?<=with[ -])|(?<=in[ -])|(?<=using[ -])|(?<=use[ -])|(?<=avec[ -])|(?<=dans[ -])|(?<=sur[ -])|(?<=for[ -])|(?<=sous[ -])|(?<=from[ -])|(?<=the[ -]))(?:on|un|an)[ -]real[ -]engine|(?:un|an)[ -]real[ -]engine(?![ -](?:sounds?|noise|parts?|recordings?|block)(?!\w))	Unreal Engine	*
+open[ -](?:ay|hey)[ -]eye	OpenAI	*
+open[ -]a[ -]eye	OpenAI	ia,code
+(?:chat[ -](?:gee[ -]pee[ -]tee|gee[ -]p[ -]t|g[ -]p[ -]tea|gbt|gpd|gpti|jbt)|chad[ -]gpt)	ChatGPT	*
+(?<=on[ -])get[ -]hub|get[ -]hub(?=[ -](?:pages|repo|repository|actions|issues|account)(?!\w))	GitHub	*
+(?:(?<=a[ -])|(?<=the[ -]))cool[ -]down(?=[ -](?:to|on|of|timer|between|for)(?!\w))	cooldown	jeu
+set(?:ape|appe|oppe)	setup	!
+ri[ -]mote[ -](?:event|evente|ivente?)	RemoteEvent	*
+(?:tumenail|tumnail|teumenail|tomnail|feumnail|tumnaille|feumenail)	thumbnail	!
+rtx[ -]30[ -]60	RTX 3060	*
+rtx[ -]30[ -]70	RTX 3070	*
+rtx[ -]30[ -]80	RTX 3080	*
+rtx[ -]40[ -]60	RTX 4060	*
+rtx[ -]40[ -]70	RTX 4070	*
+rtx[ -]40[ -]80	RTX 4080	*
+rtx[ -]40[ -]90	RTX 4090	*
+rtx[ -]50[ -]60	RTX 5060	*
+rtx[ -]50[ -]70	RTX 5070	*
+rtx[ -]50[ -]80	RTX 5080	*
+rtx[ -]50[ -]90	RTX 5090	*
+frame[ -]raite?	frame rate	*
+data[ -](?:stoire|stor|storre)	DataStore	jeu,code
+vs[ -](?:caude|codde)	VS Code	*
+(?:(?<=dans[ -])|(?<=sur[ -])|(?<=avec[ -])|(?<=in[ -])|(?<=on[ -])|(?<=with[ -])|(?<=ouvre[ -])|(?<=open[ -])|(?<=use[ -])|(?<=using[ -])|(?<=utilise[ -]))vs[ -]cod	VS Code	code,-jeu
+(?:pi|pe|pee|pay)[ -](?:di|dee|de)[ -](?:effe?|eff|aif)	PDF	*
+(?:(?<=fichier[ -])|(?<=fichiers[ -])|(?<=en[ -]))j[ -]son(?=[ -](?:est|qui|mal|valide|invalide|avec|du|de|pour)(?!\w))	JSON	*
+(?:ouin|ouine|uin|win)(?:dose|dauze|dause|doze|dauz)	Windows	*
+(?:ple|plai|plei|plaie|plee)[ -](?:station|stationne|stechion|stechen)	PlayStation	*
+(?:beemdoublevai|bemedoublev[ae]i?|bemdoubleve|bee[ -]em[ -]double[ -](?:you|u)|be[ -]em[ -]double[ -](?:you|u|ve))	BMW	*
+(?:(?:reale|rial|real[ -]de)[ -]madride?|real[ -]madride)	Real Madrid	*
+wi[ -](?:fye|fie|faille|phi)	Wi-Fi	*
+bouillab(?:esse|aise|aisse|ess)	bouillabaisse	*
+magnesi(?:ome|omme|eum|oms)	magnésium	*
+tirr?amiss?[uo]u?	tiramisu	*
+drag[ -](?:n|an|and|en|une?)[ -](?:drope|droppe|drops?|drobe)(?=[ -](?:upload|zone|area|feature|menu|list|des?|pour|sur|for|to|on|images?|files?|fichiers?)(?!\w))	drag and drop	*
+hom[ -]paige|home[ -]paige	home page	*
+ibuprofins?	ibuprofen	*
+(?:(?<=sur[ -])|(?<=avec[ -])|(?<=on[ -])|(?<=to[ -]))ver[ -](?:selle|celle|cel|sel|sell)	Vercel	*
+lay[ -](?:oute|aoute?|haoute?|hout)(?![ -](?:the|of|your|my|his|her|a|an|all|in|on|for)(?!\w))	layout	*
+(?:(?<=the[ -])|(?<=this[ -])|(?<=page[ -])|(?<=new[ -])|(?<=le[ -])|(?<=un[ -])|(?<=mon[ -])|(?<=grid[ -])|(?<=du[ -])|(?<=ce[ -])|(?<=web[ -])|(?<=site[ -])|(?<=current[ -])|(?<=whole[ -])|(?<=nouveau[ -]))lay[ -]out(?![ -](?:the|your|my|his|her|a|an|all|some|three|two)(?!\w))	layout	*
+(?:(?<=un[ -])|(?<=le[ -])|(?<=du[ -])|(?<=petit[ -])|(?<=leger[ -]))gloe	glow	*
+(?:tche[ -]que|tchek|tcheck|cheque)[ -]pointe?s	checkpoints	*
+(?:tche[ -]que|tchek|tcheck)[ -]pointe?	checkpoint	*
+profil(?:e)?[ -](?:service|servisse)(?=[ -](?:pour[ -]les[ -]sauvegarde|pour[ -]sauvegarde|roblox|dans[ -]roblox|on[ -]roblox|in[ -]roblox|to[ -]save))	ProfileService	*
+photo[ -]chopp?e(?![ -](?:la|le|les|l|un|une|des|du|de[ -]la|son|sa|ses|mon|ma|mes|quelqu|tout)(?!\w))	Photoshop	*
+poli[ -]gones	polygones	*
+(?:perplexe|perplexi|perplex)[ -](?:ity|iti|itee|hity)	Perplexity	*
+deep[ -](?:sique|sic|sik|seeque|siik)	DeepSeek	*
+(?:conteste|contexte|contest)[ -](?:window|ouindo|windo)(?![ -](?:display|sill|closes?|closed|opens?|opened|ends?|ended|starts?|runs?|from|is[ -](?:open|closed|over))(?!\w))	context window	ia
+(?:(?<=le[ -])|(?<=un[ -])|(?<=mon[ -])|(?<=du[ -])|(?<=en[ -]))rague	RAG	*
+dark[ -](?:mowed|maude|moude|mohd)	dark mode	*
+bordd+ers?[ -]radius	border radius	*
+dokk?ers?(?![ -](?:street|strasse|van|stepway|lodgy))	Docker	=,code
+pithon(?=[ -](?:scripts?|code|library|function|file|class|programs?|app|package|script|et|and|plante|crashes|pour|for)(?!\w))	Python	*
+(?:(?<=en[ -])|(?<=script[ -])|(?<=code[ -])|(?<=in[ -]))pithon	Python	*
+fine[ -](?:toon|tone|tuhn|toun)(?=[ -](?:a|an|the|my|this|our|un|le|mon|small)(?!\w))	fine-tune	ia,code
+(?:o[ -]lama|oh[ -]lama|au[ -]lama(?=[ -](?:en[ -]local|locally|run|serve)(?!\w)))(?=[ -](?:and|et|locally|en[ -]local|to|pour|on|with|avec|serve|run)(?!\w))	Ollama	ia,code
+row(?:blocks|blox|block|blocs)	Roblox	*
+(?:conteste|contexte)[ -](?:ouindow?|windo|window)	context window	*
+fine[ -]toon(?=[ -](?:a|an|the|my|this|our)(?!\w))	fine-tune	*
+(?:(?<=sur[ -])|(?<=via[ -])|(?<=par[ -])|(?<=on[ -])|(?<=un[ -])|(?<=le[ -])|(?<=reunion[ -])|(?<=appel[ -]))google[ -]mit(?![ -](?:courses?|class|classes|research|opencourseware)(?!\w))	Google Meet	*
+dark[ -]mod	dark mode	code,design,-jeu
+micros[ -]entreprises?	micro-entreprises	*
+(?:(?<=sur[ -])|(?<=appli[ -])|(?<=application[ -])|(?<=via[ -])|(?<=dans[ -])|(?<=messagerie[ -]))ecole[ -]direct	École Directe	*
+(?:(?<=%[ -]de[ -])|(?<=pourcent[ -]de[ -])|(?<=euros[ -]de[ -])|(?<=francs[ -]de[ -])|(?<=%[ -])|(?<=percent[ -])|(?<=du[ -]))cache[ -]back(?![ -]end)	cashback	*
+(?:(?<=manger[ -]un[ -])|(?<=mange[ -]un[ -])|(?<=recette[ -]de[ -])|(?<=recette[ -]du[ -])|(?<=commander[ -]un[ -])|(?<=commande[ -]un[ -])|(?<=fais[ -]un[ -])|(?<=faire[ -]un[ -])|(?<=cuisiner[ -]un[ -]))pad[ -]taille(?![ -](?:\d|xs|s|m|l|xl|xxl|unique|adulte|enfant|standard)(?!\w))	pad thaï	*
+(?<!the[ -])(?<!this[ -])(?<!that[ -])(?<!a[ -])(?<!no[ -])(?<!best[ -])(?<!only[ -])(?<!one[ -])(?<!same[ -])(?<!any[ -])(?<!which[ -])(?<!other[ -])(?<!every[ -])(?<!either[ -])(?<!my[ -])(?<!in[ -])(?<!by[ -])way(?=[ -]protein[ -](?:powder|shakes?|isolate|concentrate|bars?)(?!\w))	whey	*
+(?:(?<=un[ -])|(?<=le[ -])|(?<=de[ -])|(?<=du[ -])|(?<=des[ -]))pad[ -]taille(?=[ -](?:et[ -](?:un|une|des)|au|aux|avec|crevettes?|poulet|boeuf|maison|vegetarien|vegan)(?!\w))	pad thaï	*

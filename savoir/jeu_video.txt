@@ -1,0 +1,49 @@
+REGLE Quand deux décisions s'opposent, choisis celle qui rend l'action principale plus agréable à répéter.
+PUBLIC Pense au joueur pendant ses trente premières secondes : il ne lit rien, il appuie partout, et il décide tout de suite s'il reste. Il doit comprendre quoi faire en le faisant (teaching through level design), sans panneau d'explication.
+COEUR Commence par la boucle de jeu (core loop) : agir, voir l'effet, être récompensé, avoir envie de recommencer. Fais une première version où seule cette boucle existe et où elle est déjà amusante, avec des formes simples. N'ajoute du contenu et du décor qu'ensuite : aucun décor ne sauve une action principale ennuyeuse.
+? ressent|impact|coup|frapp|punch|poids|puissan|satisf|waouh|wow|explos|boum|attrap
+C Rends le moment fort physique : bref arrêt sur impact (hit stop), légère secousse de caméra (screen shake) et son net, tous déclenchés au même instant.
+M Garde ces effets pour les moments qui comptent : s'ils accompagnent tout, on ne les sent plus. Dose-les selon l'importance de l'événement, et fais-les précéder d'une courte attente, car c'est la tension d'avant qui donne sa force à l'impact.
+? tranquille|calme|relax|chill|zen|cosy|detend
+C Garde un rythme calme : aucune punition brutale, aucune urgence imposée, et des sons doux qui laissent de la place au silence.
+M L'ambiance vient de petites choses qui vivent seules : la lumière qui change lentement, l'eau, le vent, un animal au loin. Le joueur peut s'arrêter sans rien perdre.
+? glisse|savon|trop lent|trop vite|rattrap|sprint|vitesse|controle|maniab|lourd|raide|mou\b|repond pas|conduite|voiture|vaisseau|course
+C Règle d'abord la maniabilité : adhérence, accélération et freinage dans une seule table de valeurs, avec une réponse immédiate à la commande.
+M Change une valeur à la fois et essaie-la à basse puis à haute vitesse. Le véhicule ou le personnage doit rester prévisible : on accepte une erreur qu'on a comprise, jamais une commande qui n'obéit pas.
+? saut|plateforme|parkour|nerveux|rapide|reflexe|combat|esquiv
+C Rends les commandes indulgentes : tolérance de saut (coyote time) et mémoire des touches (input buffering), pour que rien ne semble « raté » à tort.
+M Ces aides doivent rester invisibles : le joueur se sent meilleur, sans savoir pourquoi. L'animation s'adapte à la commande, jamais l'inverse.
+* ? dur\b|difficil|facile|equilibr|trop fort|trop faible|progress !! tranquil|calme|relax|chill|zen|cosy|corrige|bug|repare
+C Construis une vraie courbe de difficulté, avec tous les réglages réunis dans une table facile à modifier.
+M Introduis une seule nouveauté à la fois : d'abord sans danger, puis avec, puis mélangée à ce qui est connu. Alterne tension et repos, et vérifie que chaque échec apprend quelque chose.
+? ennemi|monstre|boss|zombie|mechant|robot ! boss|ennemi|monstre
+C Annonce chaque attaque ennemie par un signe lisible (telegraphing), pour que perdre paraisse juste.
+M Donne à chaque type d'ennemi une silhouette reconnaissable de loin et un comportement différent, géré par une machine à états (state machine) simple : attendre, poursuivre, attaquer, se retirer.
+? rare|coffre|loot|recompens|collection|skin|butin
+C Rends chaque niveau de rareté reconnaissable de loin par un signe constant : même lumière, même son, même silhouette.
+M Le moment de la découverte se met en scène : une attente, un indice, puis la révélation. Affiche les chances d'obtention, évite les doublons frustrants, et n'y attache aucun paiement sans me le demander.
+* ? eau|lac|mer\b|peche|poisson|mouill|reflet|pluie|realiste|beau|graphi|lumiere|ambiance|decor
+C Obtiens l'ambiance par la lumière : une source principale nette, un brouillard volumétrique léger et un étalonnage unique.
+M S'il y a de l'eau, la réflexion plane (planar reflection) lui convient, mais elle oblige à dessiner la scène presque deux fois : garde-la pour une surface, à résolution réduite, et prévois une version simple pour les machines modestes. Une seule heure du jour bien réglée vaut mieux que cinq moyennes.
+? multi|en ligne|serveur|amis|coop|pvp|roblox ! multi|en ligne
+C Fais décider le serveur (server authoritative) de tout ce qui compte : position, dégâts, argent, objets.
+M Le jeu du joueur envoie des intentions, jamais des résultats, et le serveur vérifie chacune d'elles. Montre l'action tout de suite à l'écran, puis corrige en douceur si le serveur répond autrement.
+? rame|lag|fluide|fps|optimis|lent\b
+C Mesure d'abord ce qui coûte (profiling), puis corrige le point le plus lourd avant de toucher au reste.
+M Fixe un budget par image, puis utilise les niveaux de détail (LOD) et le réemploi d'objets (object pooling) là où la mesure le justifie. Donne-moi les chiffres avant et après.
+* ? son\b|sons\b|musique|bruit|audio|moteur ! son|musique
+C Soigne le son autant que l'image : un retour sonore clair pour chaque action, avec de légères variations de hauteur.
+M Laisse de la place : baisse la musique quand un événement important se produit, et vérifie le jeu les yeux fermés, puis sans le son.
+* ? camera|vue|angle|premiere personne|troisieme
+C Traite la caméra comme une commande à part entière : elle montre où aller avant que le joueur se pose la question.
+M Elle suit avec un léger retard, anticipe la direction du mouvement (look-ahead) et ne tremble qu'aux instants forts. Rien d'important ne doit se passer hors du cadre.
+* ? interface|menu|hud|score|vie\b
+C Réduis l'affichage à ce qui sert à la prochaine décision, et montre le reste dans le monde du jeu (diegetic UI).
+M Une barre ou un nombre n'apparaît que s'il change un choix. Les informations rares s'effacent d'elles-mêmes, et tout reste lisible sur un petit écran.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies en jouant : on comprend l'action principale sans lire en moins de trente secondes, chaque commande reçoit une réponse visible ou sonore dans le dixième de seconde, le jeu reste fluide au moment le plus chargé, et l'on a envie de refaire une partie sans que rien nous y pousse.
+METHODE Avance par versions jouables, jamais par morceaux inachevés : la boucle seule, puis la sensation, puis la variété, puis l'habillage. À chaque version, dis-moi quoi essayer et ce que je dois ressentir. Si une version n'est pas amusante, on la corrige avant de continuer.
+PIEGES N'empile pas les fonctions : ni boutique, ni publicité, ni mode en ligne, ni monde ouvert si je ne les ai pas demandés. Ne copie aucun jeu existant ; si l'un d'eux t'inspire, dis ce qui y plaît et trouve une autre façon de le produire. Ne me réponds pas « ça marche » : lance le jeu, joue, et dis-moi ce que tu as constaté.
+Q roblox|unity|unreal|godot|web|navigateur|pc\b|mobile|telephone|tel\b|console|switch :: sur quelle machine et avec quel outil le jeu doit-il tourner ?
+Q comme|genre|style|inspire :: quel jeu ou quel moment précis te donne la sensation que tu cherches ?
+Q solo|seul|multi|amis|coop :: joue-t-on seul ou à plusieurs ?
+RELIRE comme un joueur qui n'a rien lu et qui a trente secondes, comme un concepteur qui cherche ce qu'on peut retirer sans rien perdre, puis comme quelqu'un qui y joue pour la cinquantième fois

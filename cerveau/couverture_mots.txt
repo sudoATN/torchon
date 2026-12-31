@@ -1,0 +1,651 @@
+# Une ligne = une idee, dans les deux langues, sans accents, forme de base. « _ » : plusieurs mots. « A <> B » : contraires. Lu une seule fois par couverture.py.
+# --- demander, ecrire, dire
+ecrire rediger redaction rediges pondre composer formuler write draft compose word pen reecrire rewrite
+creer faire_un fabriquer construire monter generer realiser concevoir produire coder developper programmer bricoler pondre make create build generate design produce develop craft code whip_up put_together come_up set_up
+donner fournir filer balancer proposer presenter lister sortir envoyer give provide supply offer share list propose suggest suggerer
+expliquer explication explain explanation clarifier detailler decrire describe walk_through comprendre understand clarify
+montrer afficher voir show display present visible illustrer
+dire annoncer informer prevenir avertir signaler preciser indiquer communiquer raconter mentionner tell say inform notify warn let_know mention state announce specify advise report indicate conseiller parler talk
+demander poser_la_question ask request inquire enquire question questionner
+repondre reponse answer reply respond response
+aider aide coup_de_main assister help assist support hand aid
+chercher trouver rechercher recherche find search look look_for locate recherche
+verifier controler checker check verify make_sure ensure s'assurer assurer confirm confirmer double-check inspecter inspect tester test examiner review relire
+comparer comparaison comparatif compare comparison versus vs difference
+resumer resume synthese synthetiser recapituler summarize summarise summary recap sum_up tl;dr
+traduire traduction translate translation
+corriger reparer regler fixer debugger resoudre fix repair correct solve debug patch sort_out resolve address correction depanner rectifier
+ameliorer optimiser booster perfectionner improve enhance optimize optimise better boost upgrade polish not_suck get_better meilleur mieux
+apprendre etudier reviser enseigner learn study revise teach revision learning cours lesson lecon
+choisir selectionner choix decider choose select pick decide option selection
+planifier organiser prevoir organisation planning plan schedule organise organize agenda programme program calendrier calendar emploi_du_temps timetable
+conseil astuce avis tuyau suggestion recommandation recommander conseiller advice tip hint recommendation recommend opinion
+idee suggestion piste idea thought
+exemple modele echantillon example sample instance template patron gabarit
+liste enumerer list inventaire checklist
+etape phase step stage
+# --- changer, bouger
+ajouter rajouter mettre inserer inclure incorporer integrer add include insert put incorporate deja_dedans dedans insertion
+enlever retirer supprimer virer effacer oter degager eliminer remove delete drop cut erase get_rid take_out strip wipe purge jeter throw suppression
+changer renommer rename modifier modification editer change modify edit alter adjust ajuster adapter adapt adaptation tweak toucher touch
+remplacer remplacement echanger substituer replace swap substitute exchange switch au_lieu instead a_la_place
+garder conserver laisser intact tel_quel tels_quels untouched as_is maintenir preserver keep retain leave maintain preserve stay rester stick
+deplacer bouger decaler reporter repousser reporte decale move shift postpone reschedule push_back delay retard differer defer avancer
+annuler annulation cancel call_off scrap abandonner annule
+commencer demarrer debuter lancer debut start begin launch kick_off beginning demarrage ouvrir_sur open_on premiere premieres first
+finir terminer achever conclure fin finish end conclude wrap_up complete done boucler termine ending
+arreter stopper cesser stop quit halt cease
+continuer poursuivre continue carry_on keep_going
+ouvrir ouverture open opening
+fermer fermeture close closed shut closing se_close
+allumer activer activation enable activate turn_on switch_on active
+eteindre desactiver couper disable deactivate turn_off switch_off mute
+augmenter monter hausser accroitre increase raise grow rise augmentation hausse go_up monte
+baisser diminuer reduire decrease reduce lower cut shrink reduction baisse attenuer tone_down
+agrandir enlarge bigger grossir
+raccourcir abreger ecourter shorten trim condenser court short brief bref concis concise courte
+rallonger allonger prolonger etendre extend lengthen stretch longer long longue lengthy
+copier dupliquer dupliquer copy duplicate dupe duplication doublon dup clone
+partager diffuser share spread
+envoyer expedier transmettre send ship forward deliver livrer mail_out livraison delivery expedition shipping
+recevoir obtenir receive get obtain
+telecharger download upload televerser charger load
+publier poster post publish upload mettre_en_ligne publication
+fusionner combiner regrouper assembler merge combine join rassembler reunir gather
+trier classer ranger ordonner sort order arrange rank tri classement tidy
+separer diviser split separate divide partager
+relier connecter lier link connect lien connexion connection
+installer installation setup install set_up mettre_en_place
+reinstaller reinstall
+redemarrer relancer restart reboot relaunch reset
+nettoyer nettoyage laver clean cleaning wash cleanup menage lavage
+utiliser employer se_servir use using utilise usage utilisation via
+essayer tenter try attempt tentative essai trial
+prendre emporter embarquer take bring carry ramener apporter amener
+venir arriver come arrive arrivee arrival viendre show_up
+partir quitter s'en_aller leave depart go depart departure sortir
+revenir rentrer retourner return come_back retour back
+aller se_rendre go travel deplacement
+marcher fonctionner tourner work run function operate marche working fonctionnement fonctionnel
+echouer planter bugger rater foirer fail crash break bug failure echec plantage buguer deconner casse broken en_panne panne hors_service down erreur error glitch issue probleme problem souci trouble marche_pas ne_marche fonctionne_pas dysfonctionnement nope
+bloquer coincer coince bloque stuck block blocked freeze frozen jam blocage impossible prevent empecher
+attendre patienter wait hold attente waiting patience
+acheter achat courses prendre buy purchase shopping get acheteur procurer
+vendre vente revendre sell sale selling vendeur refourguer
+payer verser regler paiement payment pay paid versement cotiser cotisation reglement financer
+rembourser remboursement refund reimburse recuperer reclamer money_back get_back rendre recouvrer
+prelever debiter prelevement charge debit bill facturer
+couter cost prix price tarif cout pricing rate montant cher expensive coutant
+gagner remporter win earn gain victoire
+perdre perte lose loss lost egarer
+offrir cadeau gift present offer donate don
+louer location rent rental lease loyer locatif
+reserver reservation resa book booking reserve
+commander commande order
+inviter invitation convier invite
+rencontrer voir_quelqu'un rendez-vous rdv rencard date meet meeting appointment rendezvous rencontre reunion reu entrevue
+appeler telephoner coup_de_fil call phone ring appel telephone tel portable mobile smartphone cell numero
+contacter joindre contact reach reach_out get_in_touch
+remercier merci thank thanks gratitude remerciement
+excuser excuse pardon apologize apologise sorry apology desole regretter
+feliciter congratulate congrats bravo felicitation
+aimer adorer kiffer apprecier like love enjoy fond appreciate
+detester hair hate dislike can't_stand detest
+vouloir desirer souhaiter want wish desire
+savoir connaitre know knowledge connaissance
+croire penser think believe feel soupconner suspect suspecter presumer probablement probably likely
+oublier forget omettre omit
+rappeler rappel remind reminder relance relancer follow_up recall
+manger bouffer repas graille eat food nourriture bouffe meal feed plat dish
+cuisiner cuisine cook cooking kitchen cuire cuisson
+boire drink boisson beverage
+dormir sleep sommeil dodo endormi asleep sieste nap
+conduire conducteur drive driver chauffeur rouler driving volant
+voler piquer chourer voleur steal theft stolen rob taxer vol chourave chouraver derober cambriolage burglary
+defoncer casser detruire abimer destroy wreck break ruin damage niquer bousiller smash deteriorer degat endommager shred dechirer
+ecouter entendre listen hear audio son sound bruit noise sonore
+regarder mater visionner watch look view spectateur viewer
+lire lecture read reading
+jouer jeu game play partie joueur player gamer
+gueuler crier hurler scream shout yell screaming cri engueuler
+mourir mort die death dead tuer kill deceder
+naitre naissance birth born accouchement
+marier mariage noces wedding marriage marry epouser fiancailles engagement fiance
+divorcer divorce separation rupture breakup break_up larguer
+demenager demenagement move moving relocate
+voyager voyage trip travel journey vacances holiday vacation sejour stay
+garer parking stationner park stationnement parallel_parking creneau
+renouveler renouvellement renew renewal refaire redo again encore
+declarer declaration declare claim report
+demarche formalite procedure formality paperwork
+resilier desabonner desabonnement unsubscribe cancel terminate resiliation
+grandir pousser planter plant grow planting jardiner jardin garden gardening jardinage potager
+detailler detail detaille detailed precis precise exact precision accurate
+animer animation animate anime animated
+dessiner dessin draw drawing sketch illustration croquis illustrer
+filmer tourner film shoot video videos movie clip vlog rush rushes footage youtube film cinema
+monter montage edit editing cut
+photographier photo picture image pic photos photography visuel visual shot cliche
+imprimer impression print printing imprimante printer
+exporter export
+sauvegarder sauvegarde enregistrer enregistrement save backup record recording store stocker
+deployer deploiement deploy deployment mise_en_production prod production
+compiler compile build
+securiser securite secure security safe safety protect proteger protection surete safely
+# --- qualites
+facile simple easy straightforward basique basic plain simplement easily simplicite
+difficile dur complique hard difficult tough complicated complex complexe
+rapide vite rapidement urgent urgence fast quick quickly urgent asap immediat immediatement hurry immediately tout_de_suite right_away soon bientot des_que_possible vitesse speed prompt presse
+lent lentement slow slowly lenteur ramer lag laggy
+grand gros enorme big large huge massive giant geant immense great
+petit retrecir retreci retrecis shrink minuscule mini small little tiny smaller reduit
+nouveau neuf recent new recent latest fresh derniere_version
+vieux ancien old age used aged precedent previous former ancienne occasion
+beau joli belle pretty nice beautiful lovely gorgeous elegant classe classy esthetique stylish magnifique
+moche laid degueulasse ugly gross
+drole marrant rigolo funny humour humor humoristique hilarant fun joke blague humorous amusing amusant comique vanne
+triste sad tristesse sadness
+heureux content happy glad ravi joie joy pleased
+enerve fache vener angry mad furieux upset agace pissed colere rage frustre
+gene embarrasse awkward weird embarrassed bizarre etrange strange mal_a_l'aise
+penible relou chiant lourd saoulant annoying irritating tedious pain ennuyeux boring desagreable agacant frustrant frustrating heavy insistant pushy
+creve fatigue tired exhausted epuise epuisant exhausting killing
+malade maladie sick ill illness sante health medical medicament
+calme tranquille paisible chill relax quiet calm peaceful detendu relaxed cool pose silence silent doux soft
+vivant anime alive lively vibrant ambiance atmosphere mood vibe dynamique
+gentil sympa bienveillant kind nice friendly aimable chaleureux warm cordial amical chaleur froid cold pas_froid agreable pleasant bon_moment good_time super genial
+poli courtois respectueux polite courteous respectful politesse vouvoyer vouvoiement
+formel professionnel pro formal professional soutenu corporate serieux serious
+decontracte casual informal familier tutoyer tutoiement informel
+honnete franc honest frank sincere frankly honnetement
+clair clairement clear clearly lisible readable legible clarte
+cacher cache hide hidden dissimuler masquer discret discreet
+gratuit free gratuitement offert
+pas_cher moins_cher less_expensive least_expensive abordable economique bon_marche cheap affordable inexpensive budget economie economical low-cost
+important essentiel crucial key primordial principal main important essential major
+obligatoire necessaire requis mandatory required necessary devoir must compulsory imperatif obligatoirement
+possible faisable feasible possible doable
+prefere favori favorite favourite preference prefer preferer
+identique pareil meme same identical similar similaire semblable alike
+different autre different other distinct
+seul alone solo single unique only seulement uniquement lonely
+ensemble together groupe group groupes jumele
+separe separement apart separated separately
+vide empty blank desert
+plein rempli full complet complete entier whole entire integral entierement totalite
+haut top high elevated superieur up upper
+bas bottom low inferieur down lower
+chaud hot warm chauffer heat heating chauffage chaleur
+froid cold frais chilly fresh gel frost gelee
+sale crade dirty tache stain
+sec dry seche
+mouille wet humide pluie rain pleuvoir averse rainy
+blanc white
+noir black dark sombre fonce
+rouge red
+bleu blue
+vert green
+jaune yellow
+rose pink
+gris grey gray
+violet purple mauve
+dore or gold golden
+marron brun brown
+couleur color colour teinte
+long_terme durable lasting sustainable
+interieur dedans inside indoor inner
+exterieur dehors outside outdoor outer
+devant front avant face
+derriere arriere behind back background rear arriere-plan
+gauche left
+droite right
+milieu centre centrer center middle centre central
+cote side bord edge
+pres proche near close nearby voisin neighbour neighbor
+loin far distance distant
+mal bad badly mauvais pourri nul poor poorly awful negatif negative terrible merdique mauvaise_qualite crappy suck
+bon bien good fine well okay ok correct correctement properly correctly
+fier proud fierte
+seule_fois once
+# --- gens
+patron boss manager chef superieur responsable directeur directrice supervisor head
+collegue coworker colleague collaborateur equipe team staff equipier
+client cliente customer client clientele guest
+fournisseur supplier vendor
+prof professeur enseignant maitresse teacher tutor instit professor maitre
+eleve etudiant student pupil ecole school lycee college classe class high_school universite university fac etablissement
+ami pote copain copine friend buddy mate pal amie reuf frerot
+copine meuf nana petite_amie girlfriend fille girl compagne femme wife epouse woman dame lady fiancee
+copain mec petit_ami boyfriend homme man guy mari husband epoux monsieur bonhomme garcon boy gars type dude compagnon fella personne
+enfant gosse gamin mome kid child children bebe baby minot petit toddler fils son bambin
+mere maman daronne mother mom mum mommy
+pere papa daron father dad daddy
+parent daron parents
+frere brother bro frangin
+soeur sister frangine sis
+grand-mere mamie mamy grandma grandmother granny nana meme
+grand-pere papi papy grandpa grandfather
+famille family proches relatives
+voisin neighbour neighbor voisinage
+proprietaire proprio landlord landlady owner bailleur hote host
+locataire coloc colocataire colocation tenant roommate flatmate flatshare
+medecin docteur toubib doctor physician gp
+avocat lawyer attorney juriste
+police flic keuf poulet gendarme cop officer commissariat
+gens monde personne people person everyone everybody tout_le_monde folks someone quelqu'un user utilisateur users individu
+debutant novice beginner newbie noob starter new_to nouveau premier_projet first_time jamais_fait initier
+expert specialiste expert specialist pro
+reparateur technicien plombier artisan repairman technician plumber handyman electricien
+retraite retirement retire retired
+invite guest convive
+public audience auditoire readers lecteur spectateurs
+# --- lieux
+maison baraque chez_moi domicile home house logement place piaule
+appartement appart flat apartment studio logement
+chambre room bedroom piece piaule
+bureau office desk travail taf boulot job work travailler emploi boite entreprise company firm societe workplace business employeur poste position
+magasin boutique shop store commerce enseigne
+ville city town village commune
+rue street road route chemin
+quartier neighbourhood neighborhood area district coin secteur
+campagne countryside nature
+salle lieu endroit local venue room place spot location hall
+restaurant resto cafe bistrot diner
+hotel hebergement accommodation auberge gite lodging airbnb lodge hostel
+aeroport airport avion plane vol flight fly
+gare train station rail
+plage beach mer sea ocean
+montagne mountain rando randonnee hike hiking
+hopital hospital clinique clinic
+banque bank bancaire
+suisse switzerland swiss chf
+france french francais frances
+anglais english angleterre england
+# --- temps
+jour journee day daily quotidien quotidiennement jours tous_les_jours every_day
+semaine week weekly hebdomadaire hebdo semaines
+mois month monthly mensuel mensuellement
+an annee year yearly annuel ans annual
+heure hour hourly h heures horaire
+minute min minutes mn
+seconde sec second seconds s secondes
+matin morning matinee am
+midi noon lunch dejeuner lunchtime
+apres-midi aprem afternoon
+soir soiree evening night tonight nuit diner dinner ce_soir pm
+demain tomorrow
+hier yesterday
+aujourd'hui today ce_jour maintenant now actuellement currently present
+week-end weekend we samedi_et_dimanche
+date day jour deadline echeance delai due limite
+toujours always constamment constantly tout_du_long permanent constant tout_le_temps continuel all_the_time encore still
+jamais never
+souvent often frequent frequemment regulierement regularly
+parfois sometimes occasionally de_temps_en_temps
+avant before prior auparavant earlier prealable
+apres after ensuite then later puis suivant next une_fois
+pendant durant during while au_cours lorsque lors
+fois time times reprise
+anniversaire anniv birthday bday b-day
+noel christmas xmas
+duree length duration dure last lasting durer longueur
+# --- choses de tous les jours
+argent thune fric tune ble oseille money cash moula monnaie dough coin coins sou finances
+euro euros eur € balles
+franc francs balle chf
+livre quid pound gbp pounds sterling £
+dollar buck usd dollars $
+pour_cent percent pourcent %
+budget depense spend spending expense depenser
+facture invoice bill quittance recu receipt ticket
+voiture bagnole caisse auto car vehicle vehicule tire gamos automobile
+velo bicyclette bike bicycle vtt cycling cycle becane
+scooter scoot moto motorcycle motorbike scooter bike deux-roues
+bus minibus car van coach navette shuttle
+chien clebs toutou dog puppy chiot clebard cleps
+chat chaton cat kitten matou minou
+animal bete pet pets animaux animals compagnie
+canape sofa couch
+lit bed plumard
+frigo refrigerateur fridge refrigerator
+four oven
+table desk
+ordinateur ordi pc computer laptop portable machine poste mac
+ecran screen display monitor moniteur
+clavier keyboard
+souris mouse
+casque headphones ecouteurs earbuds headset
+micro microphone mic
+internet web online net en_ligne
+site website webpage page site_web web_site
+appli application app software logiciel programme program outil tool
+fichier file document doc dossier folder paperasse papier paper files paperwork record
+mot_de_passe mdp password passcode code_d'acces credentials
+compte account profil profile
+message msg texto sms text dm mot note mp messages
+mail email e-mail courriel mel courrier letter lettre
+texte text paragraphe paragraph contenu content ecrit copy
+phrase sentence line ligne
+mot word terme term vocabulaire words
+titre title heading intitule headline
+sujet topic subject theme objet about propos concernant regarding theme
+article post billet blog blogpost
+discours speech toast allocution eloge talk presentation expose slide diapo deck powerpoint
+annonce ad advert advertisement listing pub publicite advertising annoncer commercial promo promotion flyer tract sponsor
+affiche poster flyer pancarte sign panneau affichette
+carte card map menu plan
+livre book bouquin roman novel ebook
+chanson song music musique track zik morceau tune son titre sonore
+fete party soiree teuf celebration celebrer feter bash celebrate
+spectacle show concert gig performance representation event evenement festival evenementiel
+exposition expo exhibition exhibit
+cadeau gift present cadeaux
+vetement fringue sape clothes clothing outfit tenue habit wear porter garment merch merchandising
+chaussure shoe pompe basket sneaker godasse shoes boots trainers
+sac bag valise suitcase luggage bagage backpack sac_a_dos packing
+cle key clef keys
+porte door gate
+fenetre window
+mur wall
+arbre tree
+fleur flower bouquet
+pomme_de_terre patate potato potatoes frite
+fromage cheese raclette
+viande meat charcut charcuterie barbaque porc pork cold_cuts
+poisson fish seafood
+legume vegetable veggie veg
+gateau cake dessert patisserie sucre sugar sweet
+pain bread
+lait milk laitier dairy lactose
+oeuf egg eggs
+noix nut nuts cacahuete peanut arachide
+vin wine
+biere beer
+eau water flotte
+vegetarien vegetarian vege veggie vegan vegetalien
+allergie allergique allergic allergy intolerance intolerant supporte_pas ne_supporte
+recette recipe
+sport gym salle_de_sport workout exercice exercise fitness musculation entrainement training train practice muscu
+regime diet
+match game partie rencontre
+tournoi tournament competition compet contest concours championnat
+billet ticket place entree entry seat siege
+permis licence license driving_licence
+papiers documents id carte_d'identite identity passport passeport
+assurance insurance assureur insurer insured assurer
+impot tax taxe taxes fisc
+contrat contract accord agreement
+emploi cv resume curriculum job_application candidature
+lettre_de_motivation cover_letter
+entretien interview embauche
+conge day_off off time_off leave vacances repos rest pause break
+salaire paie salary wage pay
+exam examen controle test quiz interro partiel epreuve ds
+devoir homework dm exercice assignment
+note grade mark score
+question interrogation ask
+raison cause pourquoi why reason motif because car
+solution remede answer fix
+resultat result outcome
+but objectif goal aim target cible viser aspire vise
+niveau level lvl rank grade
+regle rule reglement consigne instruction
+style ton tone voice registre manner
+taille size dimension grandeur scale
+poids weight kg kilo peser
+quantite nombre number amount combien how_many how_much total quantity somme sum
+moitie half demi
+qualite quality
+liste_de_courses shopping_list
+colonne column
+tableau table array spreadsheet excel tableur
+donnee data donnees base_de_donnees database bdd db
+bouton button
+lien link url
+image_de_fond background fond
+menu burger_menu nav navigation navbar
+telephone_mobile mobile phone smartphone mobiles
+serveur server hosting hebergeur host
+corps body
+defilement scroll scrolling defiler
+images_par_seconde fps framerate frames
+parametre reglage setting settings option configuration configurer config configure setup configured
+mise_a_jour maj update upgrade updating actualiser actualisation refresh actualiser
+fonctionnalite feature option fonction function
+notification alerte alert notif
+utilisateur user users
+version release edition
+abonne follower subscriber abonnement subscription sub abonnes s'abonner subscribe inscrit
+commentaire comment remarque remark feedback retour
+reseau network social reseaux
+sensible sensitive confidentiel confidential private prive privacy secret personnel personal prives
+personnage character hero perso avatar
+ennemi enemy mob monstre monster zombie
+arme weapon gun sword epee
+argent_du_jeu coins currency monnaie gold
+salon lobby hub lounge living_room
+objet item thing article product produit
+magique magic
+reapparaitre respawn reapparition spawn apparaitre appear apparition
+brouillard fog brume mist
+feuillage foliage vegetation
+bourdonnement hum buzz ronflement
+reverberation reverb echo
+eclair zigzag lightning
+mousse foam
+armure armor armour
+planche board
+video_courte short reel tiktok
+serre greenhouse
+tombe grave tombstone
+balloon ballon
+lapin rabbit bunny
+cage enclos crate enclosure
+caisse_claire snare
+voix_off voiceover narration voice voix
+emoji smiley emoticone emoticon emojis
+signature signer sign
+enseigne logo brand marque branding
+mediation arbitrage
+reduction rabais remise discount promo soldes
+stock inventaire inventory
+usine factory
+climat weather meteo temps
+bruyant noisy loud tapage bruit loudly fort volume
+vol_de_nuit night_flight
+absence absent away missing manquer rater miss
+retard late en_retard delay retarde behind
+dispo disponible available availability libre free disponibilite
+occupe busy pris
+inclus compris included y_compris including with avec
+environ genre a_peu_pres about around approximately roughly approximativement vers
+maximum max grand_max tops at_most pas_plus no_more_than limite plafond not_more up_to jusqu'a moins_de less_than under maximale sans_depasser ne_depasse not_exceed within
+minimum min at_least au_moins minimale pas_moins no_less plus_de more_than
+actuel current actuellement presently existing
+connecter login log_in sign_in se_connecter connexion authentification
+mise_en_page layout disposition
+apparence look design aspect style appearance
+chemin path route
+erreur_reseau network_error
+faux wrong false incorrect
+vrai true real reel vraiment authentique
+tradition traditionnel traditional
+bouquet_final finale
+insomnie insomnia
+retoucher retouch photoshop
+propre clean soigne neat net
+mince thin fin slim
+epais thick
+lourd heavy
+leger light lightweight
+dormir_chez sleepover
+couvrir cover remplacer
+rota roster planning
+sponsoriser sponsor sponsorship parrainer
+sentiment feeling feel ressentir
+accident crash
+attacher attache tied locked chained lock verrouiller
+hasard random pif au_hasard randomly
+profiler profile mesurer measure
+gouter snack
+bourre drunk
+fumer smoke fumeur smoker clope cigarette smoking non-fumeur
+interdire interdit forbid forbidden prohibited ban defendu banned
+autoriser autorise allow allowed permis permit ok okay permettre can
+eviter avoid
+hors_sujet off-topic
+bienvenue welcome
+au_revoir goodbye farewell adieu depart
+prier please s'il_te_plait
+exploser explosion explode boom blast bang detonation
+impossible hors_de_question c_mort out_of_the_question no_way c'est_mort inacceptable unacceptable
+sembler ressembler paraitre look seem resemble appear sound
+penalite penalty punition punishment pain douleur consequence
+provocant edgy provocative choquant shocking agressif aggressive
+reclamer demander ask_for request insister
+poteau post pole
+vouvoyer formel vous
+prenom name nom surnom username pseudo nickname nommer called
+separe distinct distinguer marked separate
+argot slang
+jargon termes_techniques technical_terms technique technical mot_complique big_word
+million millions
+peur effrayer effrayant scared scare scary fear afraid frighten frightening frightened terrifiant terrifying flipper angoisse craindre crainte frayeur
+terrain court pitch field
+repetition repeter rehearsal rehearse practice
+inquiet inquieter souci worry worried anxious anxieux stress stresser stressed nerveux nervous angoisse
+surprise surprendre etonner surprising unexpected
+encourager motiver motivation motivate encourage encouragement
+blesser blessure injury injured hurt wound mal pain douleur fracture broken
+dos back lombaire
+ventre estomac stomach belly
+tete head crane
+genou knee
+epaule shoulder
+main hand poignet wrist
+dent tooth teeth dentiste dentist
+enceinte pregnant grossesse pregnancy
+bruler burn brulure
+odeur sentir smell odor scent parfum perfume
+gout saveur taste flavor flavour
+epice spicy pimente piquant
+invitation invite faire-part
+decoration deco decorer decorate decor
+peindre peinture paint painting
+bois wood wooden
+verre glass gobelet cup
+assiette plate vaisselle dishes
+serviette towel napkin
+couteau knife
+outil bricolage diy
+colis paquet package parcel box carton boite
+adresse address
+horaire hours schedule opening_hours
+essence gas petrol carburant fuel
+panneau sign
+frontiere border douane customs
+etranger foreign foreigner abroad
+langue language idiome
+histoire story conte tale recit history narrative
+fin ending denouement
+heros hero protagoniste protagonist
+auteur author ecrivain writer
+journaliste journalist reporter
+journal newspaper diary
+citation quote devis estimate
+preuve proof evidence
+mensonge mentir lie lying
+verite truth
+dispute conflit conflict argument fight bagarre querelle
+plainte plaindre complain complaint reclamation raler
+menacer menace threat threaten
+punir punishment punition
+chance luck opportunity occasion opportunite
+risque danger dangerous risk risky dangereux
+avantage benefit advantage pro perk
+inconvenient drawback downside disadvantage con
+loi law legal juridique
+droit right rights
+amende fine ticket pv contravention
+voisin_du_dessus upstairs
+etage floor
+escalier stairs staircase
+toit roof
+jardin yard backyard garden
+piscine pool swimming
+nager swim natation
+courir run running course_a_pied jogging
+marche walk walking balade promenade stroll promener
+danser dance dancing danse
+chanter sing singing chant
+rire laugh laughter rigoler
+pleurer cry tears larmes
+silencieux silent quietly
+dire_du_bien compliment praise
+naturel natural naturally
+robot robotic robotique
+remuneration remunerer salary
+ferme firm firmly fermement strict
+occupe taken busy
+affecter impact affect consequence casser
+moderne modern contemporain
+ancienne vintage retro
+luxe luxury luxueux haut_de_gamme high-end premium
+brillant shiny bright lumineux clair light
+rond round circle cercle
+carre square
+fleche arrow
+liste_d'attente waitlist
+mannequin model
+trou hole
+mairie town_hall city_hall commune municipalite
+courrier post letter mail
+fievre fiebre fever febrile fievreux
+urgence emergency er
+veterinaire veto vet
+croquette kibble pet_food
+percutant claque punchy catchy accrocheur memorable
+deconnecter disconnect drop couper decrocher decharger drain vider
+recadrer rogner crop cadrer
+reformuler rephrase reword word paraphraser reformulation
+poli polite nice gentil kind
+# --- contraires : un ordre qui devient l'autre est une faute
+cacher <> montrer
+garder <> enlever
+deplacer <> garder
+garder <> perdre
+ajouter <> enlever
+ouvrir <> fermer
+allumer <> eteindre
+augmenter <> baisser
+commencer <> finir
+acheter <> vendre
+agrandir <> petit
+raccourcir <> rallonger
+accepter <> refuser
+aimer <> detester
+marcher <> echouer
+avant <> apres
+maximum <> minimum
+gauche <> droite
+interieur <> exterieur
+ensemble <> separer
+formel <> decontracte
+changer <> garder
+autoriser <> interdire
+venir <> partir
+gratuit <> payer
+continuer <> arreter
+accepter accept agree dire_oui valider approve
+refuser refuse decline reject dire_non turn_down
+# --- ajouts du deuxieme tour
+typo typos faute fautes coquille spelling_mistake spelling_error orthographe misspelling
+bullet bullets bullet_point bulleted puce puces list liste
+menage tri ranger trier nettoyer clean tidy
+daron pere papa dad father daddy old_man
+daronne mere maman mom mum mother
+trick tip astuce tricks tips ruse combine
+wifi wi-fi wi_fi
+verrouiller lock locked verrouille
+deverrouiller unlock unlocked deverrouille
+verrouiller <> deverrouiller

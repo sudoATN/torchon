@@ -1,0 +1,203 @@
+beveler	bevel	biseauter les arêtes
+extruder	extrud	extruder la forme, l'étirer
+unwrapper	unwrapp	déplier la surface en 2D
+unwraper	unwrap	déplier la surface en 2D
+rigger	rigg	créer le squelette d'animation
+riguer	rigu	créer le squelette d'animation
+remesher	remesh	recalculer le maillage
+retopologiser	retopologis	refaire un maillage propre
+baker	bak	précalculer les textures ou lumières
+renderer	render	calculer l'image finale
+denoiser	denois	supprimer le bruit de l'image
+keyframer	keyfram	poser des images clés
+tweener	tween	animer entre deux états
+looper	loop	faire tourner en boucle
+merger	merg	fusionner
+kitbasher	kitbash	assembler des morceaux existants
+scaler	scal	changer l'échelle
+rescaler	rescal	remettre à la bonne échelle
+upscaler	upscal	augmenter la résolution
+downscaler	downscal	réduire la résolution
+resizer	resiz	redimensionner
+cropper	cropp	recadrer
+croper	crop	recadrer
+trimmer	trimm	couper le début ou la fin
+splitter	splitt	diviser en plusieurs parties
+spliter	split	diviser en plusieurs parties
+tracker	track	suivre le mouvement
+rotoscoper	rotoscop	détourer image par image
+storyboarder	storyboard	dessiner le découpage des plans
+blurrer	blurr	rendre flou
+blurer	blur	rendre flou
+glitcher	glitch	buguer visuellement
+photoshoper	photoshop	retoucher avec Photoshop
+photoshopper	photoshopp	retoucher avec Photoshop
+redesigner	redesign	refaire le visuel
+wireframer	wirefram	dessiner la structure des écrans
+prototyper	prototyp	faire un prototype
+brander	brand	donner une identité de marque
+rebrander	rebrand	refaire l'identité de marque
+relooker	relook	refaire l'apparence
+masteriser	masteris	finaliser le son
+sampler	sampl	réutiliser un extrait sonore
+autotuner	autotun	corriger la voix à l'Auto-Tune
+beatboxer	beatbox	imiter des percussions à la bouche
+remixer	remix	faire un remix
+freestyler	freestyl	improviser
+sidechainer	sidechain	baisser un son sous un autre
+quantizer	quantiz	recaler sur le rythme
+quantiser	quantis	recaler sur le rythme
+streamer	stream	diffuser en direct
+restreamer	restream	rediffuser en direct
+livestreamer	livestream	diffuser en direct
+lagger	lagg	ralentir, saccader
+laguer	lagu	ralentir, saccader
+lager	lag	ralentir, saccader
+freezer	freez	se figer
+crasher	crash	planter
+buguer	bugu	avoir un bug
+hoster	host	héberger
+modder	modd	modifier un jeu
+baner	ban	exclure définitivement
+débanner	débann	lever l'exclusion
+unbanner	unbann	lever l'exclusion
+kicker	kick	expulser
+unmuter	unmut	réactiver le son
+démuter	démut	réactiver le son
+donater	donat	faire un don
+streamsniper	streamsnip	espionner le direct d'un adversaire
+clipper	clipp	extraire un court passage vidéo
+highlighter	highlight	mettre en avant
+spammer	spamm	envoyer en masse
+spamer	spam	envoyer en masse
+spawner	spawn	apparaître dans le jeu
+respawner	respawn	réapparaître après la mort
+despawner	despawn	disparaître du jeu
+looter	loot	ramasser des objets
+farmer	farm	répéter pour gagner des ressources
+grinder	grind	jouer longtemps pour progresser
+nerfer	nerf	affaiblir, rendre moins puissant
+upgrader	upgrad	améliorer
+crafter	craft	fabriquer un objet
+rusher	rush	foncer, se dépêcher
+tryharder	tryhard	jouer à fond
+ragequitter	ragequitt	quitter la partie par colère
+ragequiter	ragequit	quitter la partie par colère
+speedrunner	speedrunn	finir le plus vite possible
+speedruner	speedrun	finir le plus vite possible
+clutcher	clutch	renverser une situation désespérée
+carryer	carry	porter toute l'équipe
+smurfer	smurf	jouer sur un compte secondaire
+snowballer	snowball	creuser l'avance rapidement
+ganker	gank	attaquer à plusieurs par surprise
+flanker	flank	attaquer par le côté
+peeker	peek	jeter un œil à découvert
+strafer	straf	se déplacer latéralement
+dasher	dash	faire une ruée rapide
+dodger	dodg	esquiver
+one-shoter	one-shot	tuer en un seul coup
+oneshoter	oneshot	tuer en un seul coup
+headshoter	headshot	tuer d'un tir à la tête
+quickscoper	quickscop	tirer aussitôt après avoir visé
+bunnyhopper	bunnyhopp	enchaîner les sauts pour accélérer
+teamkiller	teamkill	tuer un coéquipier
+spawnkiller	spawnkill	tuer dès la réapparition
+trashtalker	trashtalk	provoquer verbalement
+troller	troll	provoquer pour rire
+stacker	stack	empiler, cumuler
+stuner	stun	étourdir l'adversaire
+stunner	stunn	étourdir l'adversaire
+playtester	playtest	tester le jeu en jouant
+pinger	ping	signaler, notifier
+split-pusher	split-push	attaquer seul une autre voie
+cheater	cheat	tricher
+wallhacker	wallhack	tricher en voyant les murs
+déranker	dérank	perdre son rang
+deranker	derank	perdre son rang
+rollbacker	rollback	revenir à la version précédente
+raytracer	raytrac	calculer la lumière par rayons
+raycaster	raycast	lancer un rayon de détection
+liker	lik	mettre un j'aime
+disliker	dislik	mettre un je n'aime pas
+unliker	unlik	retirer son j'aime
+unfollower	unfollow	ne plus suivre
+retweeter	retweet	repartager un tweet
+tweeter	tweet	publier sur X
+reposter	repost	republier
+screener	screen	faire une capture d'écran
+screenshoter	screenshot	faire une capture d'écran
+screenshotter	screenshott	faire une capture d'écran
+scroller	scroll	faire défiler
+doomscroller	doomscroll	faire défiler sans fin
+swiper	swip	balayer du doigt
+stalker	stalk	espionner un profil
+ghoster	ghost	ne plus répondre
+buzzer	buzz	devenir viral
+snapchatter	snapchatt	envoyer sur Snapchat
+instagrammer	instagramm	publier sur Instagram
+tiktoker	tiktok	publier sur TikTok
+vlogger	vlogg	filmer son quotidien
+vloguer	vlogu	filmer son quotidien
+unboxer	unbox	déballer devant la caméra
+shadowbanner	shadowbann	rendre invisible sans prévenir
+shadowbaner	shadowban	rendre invisible sans prévenir
+hashtaguer	hashtagu	ajouter des hashtags
+taguer	tagu	identifier quelqu'un
+tagger	tagg	identifier quelqu'un
+détaguer	détagu	retirer l'identification
+spoiler	spoil	dévoiler la suite
+bookmarker	bookmark	mettre en favori
+pinner	pinn	épingler
+retargeter	retarget	recibler les visiteurs
+benchmarker	benchmark	comparer les performances
+pitcher	pitch	présenter une idée en bref
+dropshipper	dropshipp	vendre sans stock
+dropshiper	dropship	vendre sans stock
+upseller	upsell	vendre une offre supérieure
+booster	boost	augmenter, renforcer
+releaser	releas	sortir, publier
+leaker	leak	divulguer avant l'heure
+uploader	upload	mettre en ligne
+downloader	download	télécharger
+reuploader	reupload	remettre en ligne
+unlocker	unlock	débloquer
+overclocker	overclock	pousser la fréquence du processeur
+undervolter	undervolt	réduire la tension du processeur
+airdropper	airdropp	envoyer par AirDrop
+airdroper	airdrop	envoyer par AirDrop
+faceswapper	faceswapp	échanger les visages
+faceswaper	faceswap	échanger les visages
+swapper	swapp	échanger
+swaper	swap	échanger
+deepfaker	deepfak	truquer le visage par IA
+morpher	morph	transformer progressivement
+colorgrader	colorgrad	étalonner les couleurs
+backuper	backup	sauvegarder
+unzoomer	unzoom	dézoomer
+skipper	skipp	passer, sauter
+skiper	skip	passer, sauter
+soloter	solot	battre seul
+cosplayer	cosplay	se déguiser en personnage
+roleplayer	roleplay	jouer un rôle
+collaber	collab	collaborer avec un créateur
+collabber	collabb	collaborer avec un créateur
+baiter	bait	appâter
+clickbaiter	clickbait	attirer par un titre trompeur
+outpainter	outpaint	étendre l'image avec l'IA
+inpainter	inpaint	remplacer une zone par IA
+feater	feat	collaborer sur un morceau
+crossposter	crosspost	publier sur plusieurs réseaux
+min-maxer	min-max	optimiser au maximum ses statistiques
+autoclicker	autoclick	cliquer automatiquement
+bodyblocker	bodyblock	bloquer avec son corps
+backstabber	backstabb	attaquer dans le dos
+onetaper	onetap	tuer d'une seule balle
+one-taper	one-tap	tuer d'une seule balle
+prefirer	prefir	tirer avant de voir l'ennemi
+wallbanger	wallbang	tirer à travers un mur
+noscoper	noscop	tirer sans viser à la lunette
+voxeliser	voxelis	convertir en voxels
+shazamer	shazam	identifier une musique
+googler	googl	chercher sur Google
+binge-watcher	binge-watch	regarder d'une traite
+bingewatcher	bingewatch	regarder d'une traite

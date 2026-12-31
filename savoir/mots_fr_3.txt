@@ -1,0 +1,361 @@
+@modele3d
+realistes?|photorealistes?|comme en vrai|plus vrai que nature = des proportions prises sur de vrais objets, des arêtes biseautées, une rugosité qui varie d'un endroit à l'autre et une usure placée là où l'on touche
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|qui claque|qui en jette = une silhouette lisible en ombre chinoise, des formes exagérées mais cohérentes, et peu de matières, bien contrastées
+low.?poly|minimalistes? = des facettes assumées, une couleur unie par matière, aucune texture bruitée et une silhouette qui se lit de loin
+cartoon|mignon\w*|kawaii = des formes rondes et un peu trapues, des détails grossis, des couleurs franches et des bords bien adoucis
+cosy|chaleureu(?:x|se|ses)|douillet\w* = une lumière basse et chaude venue de lampes visibles, du bois, des tissus à la trame visible et des objets posés un peu de travers
+sombres?|glauques?|lugubres?|(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur = une seule source de lumière visible, des noirs encore détaillés, de la poussière dans l'air et des surfaces humides ou écaillées
+modernes?|epuree?s?|sobres?|design = des volumes simples, des joints fins et réguliers, peu de matières et une grande lumière douce venue d'un seul côté
+(?:vieux|vieille)(?! (?:voisin\w*|ami\w*|pote\w*|oncle|tante|pere|mere|homme|femme|dame|monsieur|prof\w*|chien\w*|chat\w*)\b)|abimee?s?|usee?s?|rouillee?s? = des coups sur les arêtes, de la crasse dans les creux, des teintes passées au soleil et des réparations visibles
+(?:hyper |ultra |tres )?detaillee?s? = des détails regroupés près de ce qu'on regarde, des vis, des joints et des coutures à la bonne taille, et de grandes zones calmes autour
+futuristes?|science.?fiction|cyberpunk = des panneaux découpés comme s'ils se démontaient, des câbles qui partent et arrivent quelque part, des lumières petites et utiles
+en plastique|(?:fait|trop) plastique|trop (?:propres?|lisses?) = à éviter : des surfaces parfaitement lisses, des reflets identiques partout, des arêtes vives et une lumière sans direction
+k: échelle réelle, biseau, rugosité, densité de texture, rendu en gris, dépliage UV, volume fermé, occlusion ambiante, normales
+? Avec quel logiciel, et quelle version ? | Mon logiciel 3D | support
+? À quoi va servir le modèle : image, jeu, animation ou impression ? | L'usage du modèle | but
+? Quelles sont les dimensions réelles ? | Les dimensions réelles | matiere
+? Quel style veux-tu : réaliste, stylisé ou très simple ? | Le style voulu | style
+? Qu'as-tu déjà modélisé, et qu'est-ce qui ne te plaît pas ? | Ce qui existe déjà | essai
+
+@agents
+parfaits?|parfaites?|impeccables?|nickel = chaque point de la demande prouvé par un essai refait par un autre agent, sans aucun défaut grave encore ouvert
+vite|rapides?|rapidement = les tâches indépendantes lancées ensemble, les autres dans l'ordre, et aucun agent qui en attend un autre sans raison
+autonomes?|tout seuls?|sans moi = les choix courants tranchés et notés sans demander, les choix qu'on ne peut pas défaire gardés pour la personne
+serieu(?:x|se|ses)|rigoureu(?:x|se|ses)|a fond = des fichiers relus en entier, des essais nouveaux à chaque tour et aucune affirmation sans la commande qui la prouve
+reguliers?|regulierement|souvent = un point court à chaque étape terminée, avec ce qui est prouvé, ce qui a échoué et ce qui reste
+organisee?s?|bien ranges?|carres? = un seul plan partagé, un responsable par fichier et un dossier de brouillon différent pour chaque agent
+malins?|intelligents?|futee?s? = le travail coupé là où les morceaux se touchent le moins, et le plus gros risque essayé en premier
+simples?|pas (?:trop )?complique\w* = le moins d'agents possible pour ce travail, avec une consigne qui tient en une page chacun
+surs?|fiables?|solides? = un contrôle fait par quelqu'un d'autre que l'auteur, une copie avant tout changement et un retour en arrière possible
+partout|dans tous les sens|n'importe quoi = à éviter : deux agents sur le même fichier, des consignes qui se contredisent et des résumés que personne n'a vérifiés
+k: consigne autonome, fichier réservé, critère d'arrêt vérifiable, relecture croisée, preuve, point d'étape, retour en arrière
+? À quoi verra-t-on que le travail est vraiment fini ? | Ce qui prouve que c'est fini | but
+? Que n'ont-ils pas le droit de toucher ? | Interdit de toucher | probleme
+? Avec quel outil lances-tu les agents ? | Mon outil d'agents | support
+? Y a-t-il une limite de temps ou de dépense ? | Ma limite | budget
+? Qu'est-ce qui a déjà été essayé ? | Déjà essayé | essai
+
+@videoia
+cinematographiques?|comme au cinema|comme un (?:vrai )?film = un objectif et une distance choisis pour chaque plan, une lumière venue d'une source visible et un mouvement de caméra lent, qui a une raison
+realistes?|comme en vrai|credibles? = des gestes petits et lents, une lumière ordinaire, une peau et des tissus marqués, et un léger bruit d'image de téléphone ou de caméra
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|qui claque|badass = une palette de deux couleurs, un contre-jour franc, un cadre bas et une seule action nette
+dynamiques?|nerveu(?:x|se|ses)|qui bouge|punchy = un seul mouvement rapide par plan, une caméra qui suit le sujet de près et la coupe placée en plein geste
+epiques?|grandioses?|de ouf|incroyables? = un personnage tout petit dans un décor immense, une caméra qui recule lentement et du vent dans les tissus
+droles?|marrant\w*|rigolo\w* = une situation absurde jouée très sérieusement, un plan fixe et une réaction qui arrive une seconde trop tard
+tristes?|touchant\w*|emouvant\w* = un visage de près, un geste retenu, une lumière de fin de journée et presque aucun mouvement de caméra
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|creepy = une menace à peine visible au fond, une caméra qui avance trop lentement et un son grave et continu
+beau|beaux|belles?|magnifiques?|sublimes? = une heure et une météo précises, une seule source de lumière et de la profondeur entre le premier plan et le fond
+sombres?|dark = une seule lampe ou une seule fenêtre dans le cadre, des noirs encore lisibles et un sujet détaché du fond par un bord éclairé
+k: une action par plan, mouvement de caméra unique, image de départ, description répétée, durée du plan, son décrit
+? Avec quel générateur, et de quelle durée par plan ? | Mon générateur vidéo | support
+? Combien de temps doit durer la vidéo finie ? | La durée totale | duree
+? Est-ce que le même personnage revient dans plusieurs plans ? | Mon personnage | personnes
+? Où sera-t-elle publiée, en hauteur ou en largeur ? | Le format final | but
+? Quelle ambiance cherches-tu, avec un exemple ? | L'ambiance voulue | style
+
+@automate
+simples?|basiques?|pas (?:trop )?complique\w* = un seul déclencheur, le moins d'étapes possible et des noms d'étapes qui disent ce qu'elles font
+fiables?|solides?|qui (?:ne )?(?:casse|plante) (?:pas|jamais) = un nouvel essai en cas de panne du service, une alerte si cela échoue encore et aucun élément traité deux fois
+tout seule?s?|automatiquement|sans rien faire = un déclencheur à heure fixe ou à l'arrivée d'un élément, et un message seulement quand quelque chose cloche
+rapides?|vite|instantanee?s?|tout de suite = un déclenchement à l'arrivée de l'élément plutôt qu'une vérification toutes les quinze minutes
+propres?|clean|bien ranges? = des noms de fichiers construits toujours de la même façon, un dossier par état et un journal de ce qui a été traité
+gratuite?s?|pas cher|sans payer = le nombre d'actions par mois compté dès le départ et comparé à la limite de l'offre gratuite
+surs?|securisee?s? = des clés gardées dans les réglages du service, des droits limités au nécessaire et aucun effacement définitif
+intelligente?s?|malins?|futee?s? = des règles écrites et lisibles pour les cas courants, et un dossier à vérifier à la main pour les cas douteux
+discrete?s?|pas de spam|sans spammer = un seul résumé regroupé à heure fixe au lieu d'un message pour chaque élément
+bordel|bazar|le chaos|n'importe quoi = à éviter : des doublons, des noms de fichiers qui changent et des éléments perdus sans que personne ne le sache
+k: déclencheur, relance sans doublon, alerte en cas d'échec, essai à blanc, journal, limite de l'offre, clés hors du texte
+? Quels services ou logiciels faut-il relier ? | Les services à relier | support
+? Qu'est-ce qui doit la déclencher, et combien de fois par jour ? | Le déclencheur | date
+? Que doit-il se passer quand un élément est bizarre ou incomplet ? | Les cas bizarres | probleme
+? Qui doit être prévenu si elle échoue, et comment ? | Qui prévenir | personnes
+? Peux-tu payer un abonnement, ou faut-il rester gratuit ? | Mon budget | budget
+
+@tableur
+simples?|basiques?|pas (?:trop )?complique\w* = une seule feuille de saisie, peu de colonnes, des listes déroulantes et aucune macro
+clairs?|claires?|lisibles?|propres?|clean = des en-têtes figés, des nombres alignés à droite avec leur unité, une couleur réservée aux cases à remplir
+joli\w*|beau|belles?|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey) = peu de traits, une seule couleur d'accent, des lignes aérées et les totaux bien détachés
+automatiques?|tout seule?s?|automatiquement = des formules qui s'étendent aux nouvelles lignes et un résumé qui se met à jour sans rien recopier
+complets?|completes?|detaillee?s? = les données d'un côté, les calculs de l'autre et une page de résumé qui répond aux questions qu'on se pose vraiment
+pros?|professionnel\w*|serieu(?:x|se|ses) = des hypothèses regroupées dans des cases nommées, des unités écrites et une ligne de contrôle qui doit tomber à zéro
+rapides?|vite|en deux clics = une saisie possible au clavier, une ligne par entrée et la date remplie sans effort
+fiables?|sans erreurs?|justes? = une vérification de saisie sur chaque colonne et un total calculé de deux façons
+bordel|bazar|on comprend rien|brouillon = à éviter : des cases fusionnées, plusieurs informations dans une case et des chiffres tapés dans les formules
+evoluti(?:f|fs|ve|ves)|qui dure|pour longtemps = une année en plus sans refaire de feuille, une colonne de date et des catégories tenues dans une liste à part
+k: une ligne par saisie, données et calculs séparés, case nommée, liste déroulante, tableau croisé, contrôle du total, nombre en texte
+? Avec quel logiciel : Excel, Google Sheets ou un autre, et dans quelle langue ? | Mon tableur | support
+? Quelles colonnes as-tu déjà, avec une ligne d'exemple ? | Mes colonnes | matiere
+? À quelle question le tableau doit-il répondre ? | Ce que je veux savoir | but
+? Qui le remplira, et combien de fois par semaine ? | Qui le remplit | personnes
+? Quelle période doit-il couvrir ? | La période couverte | date
+
+@diapos
+simples?|epuree?s?|sobres?|minimalistes? = une phrase et une seule image ou un seul chiffre par écran, avec beaucoup de vide autour
+pros?|professionnel\w*|serieu(?:x|se|ses)|corporate = une grille identique partout, des titres en phrases complètes et des sources écrites en petit
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|qui claque|waouh|wow = une grande image pleine page aux moments clés, un très gros chiffre seul et des écrans calmes entre les deux
+modernes?|clean = un fond uni, une police très lisible, une couleur d'accent réservée à ce qu'il faut regarder
+convaincant\w*|percutant\w*|qui (?:donne envie|marque) = le problème de la salle d'abord, une preuve par affirmation et la demande précise à la fin
+droles?|fun|marrant\w* = une image décalée au bon endroit, une seule blague par partie et aucune décoration inutile
+courte?s?|rapides?|vite fait = une idée par minute de parole et un ordre qu'on peut couper au milieu sans perdre l'essentiel
+claire?s?|facile a comprendre|simple a comprendre = des mots de la salle, un schéma avant les détails et un seul message par graphique
+pas (?:trop )?(?:chiant|ennuyeu)\w*|qui endort pas = une question posée tôt, un exemple vrai avant la théorie et un changement de rythme toutes les trois diapositives
+chargee?s?|trop de texte|des paves? = à éviter : des paragraphes à l'écran, des listes de six points et un orateur qui lit ses diapositives
+k: titre qui conclut, une idée par écran, notes de l'orateur, graphique à un message, fil des titres, version à lire seul
+? Qui sera dans la salle, et que sait-elle déjà ? | Mon public | personnes
+? Que doivent-ils décider ou retenir à la fin ? | Ce qu'ils doivent retenir | but
+? Combien de temps vas-tu parler ? | Mon temps de parole | duree
+? Le document sera-t-il présenté à l'oral ou lu sans toi ? | Présenté ou lu seul | support
+? Quels chiffres ou exemples vrais as-tu ? | Mes chiffres et exemples | matiere
+
+@electronique
+simples?|basiques?|pour debutants? = des modules tout faits, une plaque d'essai sans soudure et une seule alimentation
+petite?s?|compacte?s?|minuscules? = une carte de petit format, des fils courts et la place de la batterie prévue dès le début
+sur (?:batterie|piles?)|autonomes?|sans fil|portables? = une mise en veille entre deux mesures et une consommation calculée pour chaque pièce
+fiables?|solides?|qui tien(?:t|ne) = des soudures à la place de la plaque d'essai, un condensateur près des moteurs et un redémarrage automatique si le programme se bloque
+precis(?:e|es)?|exacte?s? = un capteur étalonné contre une vraie référence, plusieurs mesures moyennées et des fils loin des moteurs
+pas chere?s?|low.?cost|avec trois fois rien = des pièces courantes, une seule carte et la liste complète avec les résistances et les connecteurs
+connectee?s?|sur (?:mon |le )?(?:telephone|wifi) = une carte avec Wi-Fi intégré, une reconnexion automatique et un fonctionnement correct sans réseau
+exterieur|dehors|sous la pluie|etanches? = un boîtier étanche avec passe-fils, une aération contre la buée et une alimentation protégée
+silencieu(?:x|se|ses)|sans bruit = un pilotage à haute fréquence, un moteur découplé du boîtier et aucun ventilateur
+beau|belles?|joli\w*|propres? = des fils de même longueur, un boîtier fermé et des voyants qu'on peut éteindre
+k: tension logique, courant par broche, masse commune, résistance de tirage, condensateur de découplage, module testé seul, schéma broche par broche
+? Quelle carte et quelles pièces as-tu déjà ? | Mon matériel | support
+? Comment sera-t-il alimenté ? | Son alimentation électrique | matiere
+? Où sera-t-il installé ? | L'endroit prévu | lieu
+? As-tu déjà soudé ou programmé ? | Mon niveau | essai
+? Combien veux-tu dépenser au plus ? | Mon budget | budget
+
+@jeuderole
+droles?|fun|marrant\w* = des personnages qui prennent au sérieux un problème ridicule, des conséquences inattendues et de la place pour les idées des joueurs
+(?:aventure|histoire|scenario|campagne|partie|quete|ambiance|ton|truc|soit) (?:(?:tres|assez|plutot|bien|vraiment|un peu) )?(?:sombres?|dark|glauques?) = un choix où chaque issue coûte quelque chose, un lieu qui a une histoire et un ennemi qui a ses raisons
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|horreur = une menace qu'on entend avant de la voir, des ressources qui s'épuisent et une sortie qui se ferme
+epiques?|grandioses?|de ouf = un enjeu qui dépasse le groupe, un lieu qui s'effondre pendant l'affrontement et un choix final sans bonne réponse
+simples?|faciles?|pour debutants? = une seule règle nouvelle par scène, un but clair dès la première minute et trois pistes au plus
+durs?|difficiles?|hardcore|costauds? = des ennemis qui se servent du terrain, une horloge qui avance et une fuite toujours possible
+mysterieu(?:x|se|ses)|intrigant\w*|enquete = trois indices pour chaque vérité, un témoin qui ment pour une raison simple et une fausse piste qui se referme vite
+courte?s?|en une soiree|one.?shot = un début au milieu de l'action, trois scènes, et une fin qui reste possible même si l'on en saute une
+immersi(?:f|fs|ve|ves)|dans l'ambiance = deux sens décrits par lieu, un objet à toucher sur la table et des noms faciles à dire
+pas (?:trop )?(?:chiant|ennuyeu|lent)\w*|sans temps mort = un événement prêt à tomber dès que la table hésite et aucune scène où un seul joueur agit longtemps
+k: situation plutôt que récit, règle des trois indices, but de chaque personnage, horloge, texte à lire, coup de pouce prévu
+? Avec quelles règles joues-tu ? | Mes règles de jeu | support
+? Combien de joueurs, et quelle expérience ont-ils ? | Mes joueurs | personnes
+? Combien de temps doit durer la partie ? | La durée de la partie | duree
+? Quelle ambiance leur plaît ? | L'ambiance voulue | style
+? Qu'est-ce qu'il ne faut surtout pas mettre dans l'histoire ? | À ne pas mettre | probleme
+
+@stream
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|qui claque|badass = une seule forme reprise partout, une couleur d'accent et des coins de cadre plutôt qu'un cadre entier
+simples?|epuree?s?|sobres?|minimalistes?|clean = un cadre fin autour de la caméra, un seul texte à l'écran et rien au centre
+gaming|gamer|neon|rgb = un fond presque noir, un seul néon et des angles coupés, sans lumière qui clignote en continu
+mignon\w*|kawaii|cute|cosy = des formes arrondies, des teintes douces, une petite mascotte dans un coin et une animation lente
+pros?|professionnel\w*|comme les (?:grands|gros) = les mêmes marges sur chaque scène, des transitions de moins d'une seconde et une scène d'attente soignée
+animee?s?|qui bouge|dynamiques? = une boucle lente et discrète, et un vrai mouvement seulement quand quelqu'un s'abonne
+fluides?|sans lag|qui rame pas|stable = une cadence tenue plutôt qu'une image plus fine, et un débit réglé sous la vitesse d'envoi mesurée
+belle qualite|bonne qualite|hd|nets?|nettes? = une image à la taille d'envoi réelle, un éclairage devant le visage et un encodage confié à la carte graphique
+bon son|son (?:propre|clair|net) = un micro proche de la bouche, un filtre de bruit léger et une musique bien sous la voix
+charge\w*|trop de trucs|sapin de noel = à éviter : des alertes au centre, plusieurs compteurs à la fois et un cadre qui mange l'image
+k: zone libre, fond transparent, lisible sur téléphone, débit montant, encodage matériel, enregistrement d'essai, voix devant
+? Sur quel jeu ou quel type de direct ? | Mon type de direct | but
+? Avec quel logiciel, et sur quel ordinateur ? | Mon logiciel et mon PC | support
+? Quelle vitesse d'envoi as-tu mesurée ? | Ma vitesse d'envoi | matiere
+? Quelles couleurs ou quelle ambiance a ta chaîne ? | L'ambiance de ma chaîne | style
+? Qu'est-ce qui ne va pas aujourd'hui ? | Ce qui ne va pas | probleme
+
+@jardin
+facile|faciles|sans entretien|peu d'entretien = des plantes vivaces adaptées au lieu, un sol couvert de paillage et un arrosage rare mais profond
+beau|belles?|joli\w*|magnifiques? = trois hauteurs, les mêmes plantes répétées par groupes et une floraison qui se relaie de saison en saison
+naturel\w*|sauvages?|champetres? = des plantes du pays, une partie qu'on laisse monter en graines et aucune ligne droite
+fleurie?s?|colore\w*|plein de couleurs = des floraisons qui se suivent du printemps à l'automne et deux ou trois teintes qui reviennent
+petite?s?|minuscules? = des plantes grimpantes, des pots profonds et une seule chose par bac
+ombragee?s?|a l'ombre|sombres?|sans soleil = des feuillages clairs, des plantes de sous-bois et aucune plante à fruits qui réclame six heures de soleil
+bio|sans produits?|sans chimie|ecolos? = du compost, des plantes associées, un ramassage à la main et un filet plutôt qu'un traitement
+productifs?|pour manger|qui donne\w* beaucoup = des semis étalés toutes les deux semaines, des légumes à récolte continue et une place occupée toute l'année
+qui survi\w*|que je tue pas|increvables? = des plantes grasses ou des vivaces rustiques, un pot percé et un arrosage seulement quand la terre est sèche
+malades?|qui meur\w*|jaunissent|triste = à vérifier d'abord : la terre à deux doigts de profondeur, la couleur des racines et la lumière reçue
+k: zone de climat, exposition, sol drainant, distance de plantation, dernière gelée, paillage, taille adulte, plante toxique
+? Dans quelle région, et à quelle altitude ? | Ma région | lieu
+? Combien d'heures de soleil reçoit l'endroit ? | Le soleil reçu | matiere
+? En pleine terre, en bac ou en pot, et de quelle taille ? | La place disponible | support
+? Combien de temps par semaine peux-tu y passer ? | Mon temps par semaine | duree
+? Y a-t-il des enfants ou des animaux qui y vont ? | Enfants et animaux | personnes
+
+@animal
+calmes?|plus calme|se calme\w* = une dépense adaptée à son âge, un endroit à lui où personne ne le dérange et le calme récompensé avant qu'il s'agite
+obeissant\w*|qui (?:ecoute|obei\w*)|sage = un seul mot par ordre, des séances de trois minutes et une récompense donnée dans la seconde
+propres?|proprete = des sorties à heures fixes, un nettoyage qui enlève vraiment l'odeur et jamais de punition après coup
+heureu(?:x|se|ses)|epanou\w* = de quoi mâcher, chercher et se cacher chaque jour, et des contacts qu'il choisit lui-même
+seule?s?|quand (?:on|je) (?:part|sor|suis pas)\w* = des absences de quelques secondes d'abord, allongées seulement tant qu'il reste détendu
+peur\w*|craintifs?|craintives?|stressee?s? = une distance où il reste calme, un rapprochement très lent et aucune contrainte
+agressi(?:f|fs|ve|ves)|mord\w*|griffe\w* = des signaux d'avertissement repérés tôt, une mise à distance et un avis de vétérinaire avant tout exercice
+vite|rapidement|en une semaine = un progrès compté en jours sans incident, avec un seul changement à la fois
+vieux|vieille|agee?s? = des efforts plus courts, un sol qui ne glisse pas et un contrôle des douleurs avant de parler de caractère
+naturel\w*|maison|fait maison = une ration vérifiée par un vétérinaire, sans oignon, raisin, chocolat ni os cuits
+k: douleur cachée, récompense immédiate, même règle pour tous, signaux de stress, désensibilisation, enrichissement, transition alimentaire
+? Quel animal, quel âge et quelle taille ? | Mon animal | matiere
+? Depuis quand, et qu'est-ce qui a changé à ce moment-là ? | Le début du problème | date
+? Mange-t-il, boit-il et dort-il comme d'habitude ? | Son état général | probleme
+? Qu'as-tu déjà essayé ? | Déjà essayé | essai
+? Qui vit avec lui à la maison ? | Qui vit avec lui | personnes
+
+@budget
+simples?|pas (?:trop )?complique\w* = trois ou quatre grandes catégories, un seul montant libre par semaine et cinq minutes de suivi
+realistes?|qui tien(?:t|ne)|tenables? = un peu d'argent pour les plaisirs, une marge pour l'imprévu et des montants tirés de vraies dépenses
+vite|rapidement|le plus vite possible = les plus grosses dépenses fixes renégociées d'abord, avant de compter les cafés
+serree?s?|a l'euro pres|fauchee?s?|en galere = le loyer, la nourriture et les transports d'abord, puis une dépense repoussée et une aide à demander
+sans (?:me |se )?priver|sans souffrir = des dépenses oubliées supprimées, celles qui font plaisir gardées et une épargne partie dès la paie
+automatiques?|tout seul = des virements programmés le jour de la paie vers un compte séparé
+a deux|en couple|commun = un compte pour les dépenses partagées, une part selon les revenus et de l'argent libre pour chacun
+clairs?|visuels?|lisibles? = une seule page, le reste à vivre écrit en gros et l'écart avec le mois dernier
+prudents?|surs?|sans risque = une réserve de quelques mois disponible tout de suite avant tout placement
+bordel|bazar|je comprends rien|au feeling = à éviter : des montants devinés, des abonnements oubliés et des paiements en plusieurs fois qui s'empilent
+k: reste à vivre, dépenses annuelles ramenées au mois, coût total du crédit, réserve d'urgence, charge fixe, taux
+? Combien te reste-t-il après le loyer et les factures ? | Ce qui me reste | budget
+? Pour quel but, et pour quand ? | Mon but et ma date | date
+? As-tu des dettes ou des paiements en plusieurs fois ? | Mes dettes | probleme
+? Qui dépend de ce budget ? | Les personnes concernées | personnes
+? Qu'as-tu déjà essayé qui n'a pas tenu ? | Déjà essayé | essai
+
+@photo
+belles?|beaux?|jolie?s?|magnifiques? = une lumière douce venue de côté, un fond simple et un seul sujet bien détaché
+pros?|professionnel\w*|comme un pro = la même lumière et la même distance pour toute la série, un fond uni et des lignes droites
+nettes?|nets?|pas floues? = une vitesse assez haute pour le mouvement, un appareil calé et une mise au point sur l'œil ou le détail important
+fond flou|effet bokeh|flou derriere = un sujet loin de son fond, un appareil proche du sujet et la plus grande ouverture disponible
+naturel\w*|pas pose\w*|sur le vif = des gestes en cours, une lumière de fenêtre et plusieurs vues prises sans prévenir
+de nuit|sombres?|quand il fait noir = un appareil posé, un déclenchement au retardateur et une lumière qui existe déjà dans la scène
+lumineuses?|claire?s?|bien eclairee?s? = un sujet tourné vers la fenêtre, un carton blanc en face pour adoucir les ombres et les lampes éteintes
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|originale?s?|qui claque = un point de vue très bas ou très haut, une ombre franche et beaucoup de vide d'un côté
+qui bouge|en mouvement|action|sport = une vitesse rapide, une rafale courte et de l'espace laissé devant le sujet
+moches?|jaunes?|ternes?|plates? = à éviter : le plafonnier, le flash de face et deux lumières de couleurs différentes
+k: direction de la lumière, une seule couleur de lumière, vitesse, ouverture, sensibilité, mise au point, série constante
+? Avec quel appareil ou quel téléphone ? | Mon appareil | support
+? À quoi serviront les photos ? | L'usage des photos | but
+? Où, et à quelle heure les prends-tu ? | Le lieu et l'heure | lieu
+? Qu'est-ce qui ne va pas sur celles que tu as déjà faites ? | Le défaut actuel | probleme
+? Quelle ambiance veux-tu ? | L'ambiance voulue | style
+
+@cadeau
+originale?s?|pas banal\w*|qui change = un lien précis avec une habitude ou une histoire partagée, introuvable dans une liste de cadeaux
+utiles?|pratiques?|qui sert = une chose qu'elle utilise déjà chaque semaine, en nettement mieux
+droles?|marrant\w*|fun = une plaisanterie qu'elle seule comprendra, jointe à un objet qui sert vraiment
+touchant\w*|emouvant\w*|qui fait pleurer = un souvenir commun rendu visible, avec quelques lignes écrites à la main
+personnalisee?s?|personnels?|unique = un détail que toi seul connais, discret, plutôt qu'un prénom imprimé en gros
+petite?s?|symboliques?|une bricole = une très bonne version d'une petite chose, plutôt qu'une version médiocre d'une grande
+classe|chics?|luxe|elegant\w* = une matière qui vieillit bien, aucune marque visible et un emballage soigné
+fait maison|faits? main|diy = un projet qui se termine en une soirée, avec une belle matière et une finition simple
+de derniere minute|pour demain|vite = une expérience réservée en ligne, annoncée par un mot écrit à la main
+bateau|cliche\w*|nuls? = à éviter : le coffret tout fait, l'objet à message et l'équipement que cette personne possède déjà
+k: habitude réelle, consommable, moment à vivre, matériel déjà possédé, possibilité d'échange, mot écrit à la main
+? Que fait cette personne de son temps libre, précisément ? | Ce qu'elle aime faire | matiere
+? Combien veux-tu dépenser ? | Mon budget | budget
+? Pour quand te le faut-il ? | La date | date
+? Quel cadeau lui a déjà plu, ou déplu ? | Cadeaux passés | essai
+? Qui est cette personne pour toi ? | La personne | personnes
+
+@enquete
+serieu(?:x|se|ses)|solides?|fiables? = des sources d'origine ouvertes et datées, deux confirmations indépendantes et les limites de chaque étude
+completes?|complets?|approfondie?s?|a fond = les avis opposés, les chiffres les plus récents et ce que personne n'a encore mesuré
+rapides?|vite|en bref = la réponse en trois phrases, les trois sources les plus sûres et ce qui reste incertain
+neutres?|objecti(?:f|fs|ve|ves)|sans parti pris = le meilleur argument de chaque camp, dit dans ses propres mots, puis ce que montrent les faits
+recente?s?|a jour|actuel\w* = une date écrite pour chaque chiffre et une recherche de ce qui a changé depuis
+simples?|facile a comprendre = une idée par paragraphe, un ordre de grandeur parlant et aucun terme sans son explication
+scientifiques?|etudes? = des synthèses d'études avant une étude isolée, avec le nombre de personnes suivies
+chiffree?s?|des chiffres = des chiffres avec leur année, leur pays et la façon dont ils ont été comptés
+locale?s?|en france|en belgique|en suisse|chez nous = des sources officielles du pays, et une mention claire quand le chiffre vient d'ailleurs
+bidons?|fake|n'importe quoi|douteu(?:x|se|ses) = à éviter : un communiqué recopié, un classement payé par une marque et un chiffre sans auteur
+k: source d'origine, date, sources indépendantes, avis contraire, établi ou discuté, méthode, lien ouvert
+? À quoi va servir cette recherche ? | L'usage de la recherche | but
+? Quel pays et quelle période faut-il couvrir ? | Pays et période | lieu
+? Que sais-tu déjà, et qu'est-ce qui te fait douter ? | Ce que je sais déjà | essai
+? Quelle longueur doit avoir le résultat ? | La longueur | duree
+? Y a-t-il des sources que tu refuses ou que tu imposes ? | Les sources | matiere
+# ---------- la question de secours (27/12) : « ! » sert quand l'IA n'a rien ecrit de bon ; « !! » passe toujours devant, car sans elle la reponse serait fausse. question | etiquette | exemples | mots que la demande doit contenir
+@droits
+!! Dans quel pays ou quelle région ça se passe ? | Mon pays | France, Belgique, Québec
+@jardin
+!! Dans quelle région, et à quelle altitude ? | Ma région | bord de mer, Alpes à 900 m | quand|moment|periode|date|mois|saison|plant(?:er|ation)|sem(?:er|is)|recolt\w*|taill\w*|gel\w*|hiver\w*|potager
+@message
+! Où l'envoies-tu : SMS, WhatsApp, Insta, e-mail ? | Où je l'envoie | par SMS, par e-mail
+@prevenir
+! Tu l'envoies par où : SMS, e-mail, affiche ? | Où je l'envoie | par e-mail, une affiche sur la porte
+@bug
+! Peux-tu coller le code en cause, ou le message d'erreur ? | Le code ou l'erreur | | code|scripts?|fonctions?|css|html|js|javascript|typescript|python|react|next\w*|php|sql|lua|api|webhook|tailwind|site|page
+@script
+! Peux-tu coller une vraie ligne de tes données ? | Une ligne de mes données | | csv|excel|json|xml|fichiers?|donnees|colonnes?|lignes?|tableau
+@jeuneuf
+! Avec quel outil le fais-tu, et on y joue sur quoi ? | Mon outil et ma plateforme | Roblox sur téléphone, Unity sur PC
+@jeuvivant
+! Avec quel outil est fait ton jeu ? | L'outil de mon jeu | Roblox, Unity, Godot
+@application
+! Sur quel appareil doit-elle marcher en premier ? | L'appareil que je vise | iPhone, ordinateur
+@cuisine
+! Qu'est-ce que tu as déjà à la maison ? | Ce que j'ai déjà | rien encore, des pâtes et des œufs
+@voyage
+! Tu pars quand, et combien de jours ? | Mes dates | 4 jours fin mai, deux semaines en août
+@fete
+! Où ça se passe, et peut-on y faire du bruit ? | Le lieu de ma fête | chez moi avec des voisins, une salle louée
+@achat
+! Combien veux-tu mettre au maximum ? | Mon budget maximum | 100, 500
+@cadeau
+! Quel cadeau lui a déjà plu, ou déplu ? | Cadeaux passés | un livre, un parfum jamais ouvert
+@panne
+! C'est quel appareil, avec la marque et le modèle ? | Mon appareil | un four Bosch de 2015, je ne trouve pas le modèle
+@reviser
+! C'est quand, ton contrôle ou ton examen ? | La date de mon examen | lundi, dans trois semaines | controles?|examens?|interros?|oral|bac|brevet|concours|partiels?|tests?
+@sport
+! As-tu une douleur ou une ancienne blessure ? | Mes douleurs | aucune, un genou fragile | sport\w*|muscu\w*|muscles?|entrain\w*|cour(?:ir|se)|marathon|halteres?|abdos|pompes|yoga|natation|gym|maigrir|poids|seances?
+@video
+! Où sera-t-elle publiée, et quelle durée vises-tu ? | Où je publie ma vidéo | TikTok en 20 secondes, YouTube en 8 minutes
+@affiche
+! Elle sera imprimée ou partagée en ligne ? | L'usage de mon affiche | imprimée en A3, sur Instagram
+@logo
+! Où le verra-t-on surtout : enseigne, tissu, écran, peau ? | Où on verra mon logo | sur une enseigne, sur Instagram
+@site
+! Quelles photos et quel logo as-tu déjà ? | Ce que j'ai déjà | trois photos et un logo, rien encore
+@post
+! Sur quel réseau vas-tu le publier ? | Le réseau que j'utilise | Instagram, LinkedIn
+@annonce
+! Comment les gens doivent-ils te joindre ? | Comment me joindre | par SMS, sur Facebook
+@lettre
+! Quel poste vises-tu, et dans quelle entreprise ? | Le poste que je vise | vendeur chez Decathlon, apprenti dans un garage
+@discours
+! Combien de temps veux-tu parler ? | Mon temps de parole | 2 minutes, 5 minutes
+@diapos
+! Combien de temps vas-tu parler ? | Mon temps de parole | 5 minutes, 20 minutes
+@tableur
+! Quelles colonnes as-tu déjà, avec une ligne d'exemple ? | Mes colonnes | date et montant, aucune
+@photo
+! Avec quel appareil ou quel téléphone ? | Mon appareil | un iPhone 13, un vieux Canon
+@animal
+! Qu'as-tu déjà essayé ? | Ce que j'ai déjà essayé | rien, le gronder
+@habitude
+! À quel moment de la journée ça coince ? | Quand je bloque | au réveil, après le travail
+@tarif
+! Combien de temps ça te prend, trajets et préparation compris ? | Mon temps réel | 2 heures, une journée
+@affaires
+! Dans quelle ville ou quel pays tu te lances ? | Où je me lance | Paris, Lyon
+@commerce
+! Quel jour ou quel moment est trop calme ? | Mes moments creux | le mardi soir, tout janvier
+@budget
+! Combien te reste-t-il après le loyer et les factures ? | Ce qui me reste | 300, rien
+@modele3d
+! Avec quel logiciel, et quelle version ? | Mon logiciel 3D | Blender 4.2, Fusion 360
+@videoia
+! Avec quel générateur, et de quelle durée par plan ? | Mon générateur vidéo | Veo en 8 secondes, Kling en 5
+@automate
+! Quels services ou logiciels faut-il relier ? | Les services à relier | Gmail et Google Sheets, Notion
+@electronique
+! Quelle carte et quelles pièces as-tu déjà ? | Mon matériel | une Arduino Uno, un ESP32 et deux capteurs
+@musique
+! Tu as déjà un instrument, une prod ou un logiciel ? | Ce que j'ai pour composer | une guitare, Ableton, rien | compos\w*|prods?|beats?|instru\w*|melodies?|accords?|morceaux?|mix\w*|mastering|son
+@bricolage
+! Quels outils as-tu déjà ? | Mes outils | juste un tournevis, une perceuse et une scie
+@histoire
+! Quelle longueur veux-tu ? | La longueur que je veux | une page, dix minutes à voix haute
+@jeuderole
+! Combien de joueurs, et quelle expérience ont-ils ? | Mes joueurs | 3 débutants, 5 habitués
+@quiz
+! Où y jouera-t-on : téléphone, grand écran, papier ? | Où on jouera à mon quiz | sur téléphone, sur papier
+@texte
+! Où sera-t-il publié ou lu ? | Où paraîtra mon texte | sur mon blog, dans un dossier d'école
+@image
+! Où va servir l'image, et dans quel format ? | Où ira mon image | en fond d'écran, sur une couverture de livre

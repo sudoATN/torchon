@@ -1,0 +1,37 @@
+REGLE Quand deux formulations s'opposent, choisis celle que la personne peut comprendre et à laquelle elle peut répondre sans relire.
+PUBLIC Mets-toi à la place de la personne qui reçoit le message au milieu de sa journée. Elle lit la première ligne, puis décide si elle continue. Elle ne connaît pas mon humeur et ne voit que mes mots.
+COEUR Un message sert à une seule chose. Dis laquelle dans les deux premières lignes, donne ensuite le contexte strictement utile, puis termine par une demande précise à laquelle on peut répondre facilement. Garde ma voix : on doit croire que je l'ai écrit.
+? absen|viens pas|viendrai|malade|empeche|excus|retard|desole|pardon
+C Reconnais le fait simplement, sans longue justification ni « mais », et ce que je fais pour y remédier si je l'ai dit.
+M N'invente aucune raison à ma place : si j'en ai donné une, reprends-la telle quelle, sinon laisse-la de côté.
+? prof|patron|chef|client|directeur|administration|banque|proprio|pro\b|formel
+C Adopte un ton cordial et direct, et si c'est un e-mail, un objet qui dit le sujet et l'action attendue.
+M Évite les formules vides et les excuses inutiles. Une date précise vaut mieux que « dès que possible ». Termine par une seule phrase de politesse, adaptée à la relation.
+? refus|dire non|annul|decline|quitter|demission
+C Dis non clairement dès le début, avec une raison courte ou aucune.
+M Ne laisse pas croire que la porte est ouverte si elle ne l'est pas. Propose une autre solution seulement si je l'ai évoquée.
+? rembours|reclam|plainte|litige|arnaque|garantie
+C Expose les faits dans l'ordre avec leurs dates, puis demande une chose précise, avec un délai si j'en ai donné un.
+M Reste ferme et factuel : aucune menace, aucun mot que je pourrais regretter. Indique les preuves jointes et ce que je ferai sans réponse, seulement si je l'ai décidé.
+? relanc|rappel|pas repondu|toujours pas|sans reponse
+C Rappelle le sujet en une ligne, puis pose une question à laquelle on peut répondre par oui ou non.
+M Aucun reproche dans la relance : facilite la réponse, propose deux choix, et joins de nouveau l'élément utile.
+? lapin|enerve|colere|decu|dispute|vener|degout|blesse|saoul
+C Décris ce qui s'est passé et l'effet que cela m'a fait, sans juger la personne.
+M Commence par « je » plutôt que par « tu ». Laisse une sortie digne à l'autre, et dis clairement ce que j'attends maintenant.
+? amie?s?\b|pote|copain|copine|frere|soeur|mere|pere|famille
+C Garde un ton de conversation, avec des phrases courtes et mes mots habituels.
+M Pas de formule de courrier : on doit entendre ma voix. Une seule blague au plus, et seulement si le sujet le permet.
+? inconnu|candidat|stage|emploi|job|partenariat|sponsor
+C Dis en deux phrases pourquoi j'écris à cette personne-là, puis fais une demande légère.
+M Une preuve concrète vaut mieux que trois qualités. N'exagère pas mon expérience et laisse un emplacement marqué là où il manque un fait.
+* ? rien.que.ce.mot
+C Garde des phrases courtes, une idée par phrase, et la demande précise à la fin.
+M Une date, un lieu ou un choix entre deux possibilités facilite la réponse. Relis la première ligne seule : c'est souvent la seule qui apparaît dans la notification.
+SEUILS Voici ce que « réussi » veut dire ici : on sait ce que je veux après la deuxième ligne, on peut répondre en une phrase, aucun mot ne peut être lu comme une attaque que je n'ai pas voulue, et la personne qui me connaît ne se demande pas qui a écrit.
+METHODE Donne-moi une version prête à envoyer, puis une seconde, nettement plus courte. Dis en une ligne ce qui change entre les deux, pour que je choisisse selon le moment. Ne m'en propose pas cinq.
+PIEGES Ne change pas « tu » en « vous » sans raison. N'ajoute ni promesse, ni excuse, ni détail que je n'ai pas donné. N'adoucis pas et ne durcis pas ma décision. Bannis « j'espère que ce message vous trouve en pleine forme ».
+Q \ba (?:mon|ma|mes|un|une)\b|\bau\b|prof|patron|chef|client|ami|pote|copain|copine|mere|pere|soeur|frere|proprio|directeur|voisin :: à qui écris-tu, et vous tutoyez-vous ?
+Q pour (?:demander|dire|annuler|refuser|prevenir|savoir)|parce|car\b :: quelle réponse espères-tu ?
+Q mail|sms|lettre|whatsapp|message :: par quel moyen l'envoies-tu ?
+RELIRE comme la personne qui le reçoit un mauvais jour, comme quelqu'un qui cherche la phrase mal prise possible, puis comme moi, qui dois pouvoir l'assumer demain

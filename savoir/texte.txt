@@ -1,0 +1,46 @@
+REGLE Quand deux formulations s'opposent, choisis la plus simple et la plus précise.
+PUBLIC Écris pour une seule personne réelle, pas pour « le public ». Demande-toi ce qu'elle sait déjà, ce qui la ferait décrocher, et ce qu'elle doit penser ou ressentir à la dernière ligne.
+COEUR Trouve d'abord l'idée unique du texte, celle qu'on pourrait répéter le lendemain. Chaque paragraphe la fait avancer ; ceux qui la répètent disparaissent. Montre plutôt que d'expliquer (show, don't tell) : un geste, un objet ou un chiffre exact vaut mieux qu'un adjectif.
+? histoire|une nouvelle(?= (?:sur|ou|dans|avec|de) )|contes?\b|roman|recit|scene|personnage
+C Commence au milieu de l'action (in medias res), avec un personnage qui veut quelque chose et un obstacle.
+M Laisse deviner ses pensées par le discours indirect libre plutôt que de les annoncer. Place tôt un indice discret (foreshadowing) que la fin rendra évident. Le changement du personnage compte plus que le nombre d'événements.
+? drole|humour|marrant|rire|blague
+C Fais naître l'humour du décalage : ton sérieux pour une situation absurde, puis rupture au dernier mot.
+M Emploie la litote et la règle de trois : deux éléments attendus, un troisième qui dérape. N'explique jamais une blague, et ne vise pas plus faible que soi.
+? discours|mariage|anniversaire|oral|presentation|toast
+C Écris pour la voix : phrases courtes, respiration marquée, une anecdote précise plutôt que des compliments généraux.
+M Une anaphore, une seule, peut porter le moment fort. Annonce peu, raconte, puis termine sur une phrase que l'on peut applaudir. Donne la durée à voix haute.
+? pub\b|slogan|vendre\b|vente|annonce|produit|landing
+C Dis le bénéfice concret avant la caractéristique, avec une seule promesse que l'on peut prouver.
+M Réponds à l'objection principale au lieu de la cacher. Propose cinq accroches d'angles vraiment différents, et dis laquelle tu choisirais et pourquoi.
+? chanson|poeme|rap\b|paroles|poesie|rime
+C Pars d'une image concrète et d'un rythme régulier ; la rime suit le sens, jamais l'inverse.
+M Joue sur les assonances et les allitérations à l'intérieur des vers. Le refrain dit l'idée simple, les couplets apportent des détails nouveaux. Évite les rimes attendues.
+? article|blog|posts?\b|linkedin|dossier|newsletter
+C Donne l'essentiel dès les premières lignes (inverted pyramid), puis les preuves.
+M Un intertitre doit apprendre quelque chose à lui seul. Chaque affirmation importante a sa source, et la conclusion dit quoi en faire au lieu de résumer.
+? convaincre|argument|debat|dissert|opinion
+C Présente honnêtement l'avis contraire, accorde ce qui est juste, puis réponds (concession, puis réfutation).
+M Range les arguments en gradation, le plus solide à la fin. Distingue toujours un fait, un exemple et une opinion.
+* ? emouv|triste|touchant|amour|hommage|adieu
+C Reste sobre : un détail vrai touche plus que les grands mots.
+M Laisse des silences, des phrases inachevées, une image qui revient changée à la fin. Retire l'adjectif qui dit au lecteur ce qu'il doit ressentir.
+* ? naturel|humain|pas robot|ia\b|normal
+C Varie la longueur des phrases et garde les mots de tous les jours.
+M Bannis les tournures d'IA : « dans un monde où », « il est important de noter », les listes de trois adjectifs, les conclusions qui répètent l'introduction.
+* ? debut|accroche|intro|commence|titre
+C Ouvre sur quelque chose qui se passe ou qui surprend, jamais sur une généralité.
+M La première phrase crée un manque que la suite comble (curiosity gap). Écris trois débuts différents, garde le plus simple des trois qui donne envie de continuer.
+* ? rythme|style|fluide|lire
+C Travaille le rythme : une phrase longue qui installe, une courte qui frappe.
+M Emploie des verbes précis plutôt que des adverbes, la voix active, et des mots que l'on voit. Une métaphore neuve vaut mieux que trois expressions toutes faites.
+? expose|a l'oral|presentation|soutenance
+C Construis l'exposé pour l'oreille : une idée par partie, des phrases courtes à dire, et une annonce claire quand on change de partie.
+M Donne la durée de chaque partie pour tenir le temps total, en comptant environ 130 mots par minute à l'oral. Ouvre par une question ou un chiffre surprenant, reviens dessus à la fin, et prépare trois questions qu'on pourrait me poser avec une réponse courte.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies toi-même : on peut dire l'idée du texte en une phrase après l'avoir lu, aucune phrase ne demande d'être relue, le premier et le dernier paragraphe sont les plus forts, et chaque adjectif restant a une bonne raison d'être là.
+METHODE Donne-moi d'abord l'idée en une phrase et le plan en quelques lignes. Écris ensuite d'une traite, puis coupe : un premier jet perd presque toujours un cinquième de sa longueur sans rien perdre de son sens. Rends-moi la version coupée.
+PIEGES N'invente ni citation, ni chiffre, ni souvenir. N'empile pas les figures de style : une seule bien placée se remarque, dix fatiguent. N'imite pas un auteur vivant ; si je le cite, garde la qualité que j'aime chez lui, pas ses phrases.
+Q pour (?:mon|ma|mes|un|une|les|des) :: qui va le lire ou l'entendre ?
+Q \d+ ?(?:mots?|lignes?|pages?|minutes?|min\b)|court|long :: quelle longueur ?
+Q ton|drole|serieux|formel|simple|triste :: quel ton veux-tu, et quelle phrase ne doit surtout pas y figurer ?
+RELIRE à voix haute, pour entendre ce qui accroche, comme un lecteur pressé qui s'arrête au premier passage inutile, puis comme la personne à qui il est destiné

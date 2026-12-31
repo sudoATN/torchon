@@ -1,0 +1,41 @@
+REGLE Quand deux idées s'opposent, choisis celle qui donne envie de voir la seconde suivante.
+PUBLIC Pense à une personne qui fait défiler son écran, souvent sans le son, le pouce déjà prêt à partir. Tu as deux secondes pour qu'elle se pose une question, et chaque plan doit lui donner une raison de rester jusqu'au suivant.
+COEUR Écris d'abord le découpage plan par plan (shot list) : pour chacun, sa durée, ce qu'on voit, ce qu'on entend et son rôle. Un plan qui n'apporte ni information, ni émotion, ni rythme est retiré. L'histoire tient en trois temps : une tension, une bascule, une résolution.
+* ? tiktok|short|reel|court|insta|viral|accroch
+C Ouvre par une accroche (hook) visuelle dans les deux premières secondes : le moment le plus intrigant, pas une présentation.
+M L'accroche pose une question à laquelle la fin répond vraiment. Si l'on peut couper les trois premières secondes sans rien perdre, coupe-les.
+? dynamique|rythme|energie|rapide|nerveux|punch
+C Fais venir l'énergie du montage : coupes sur le mouvement (match on action), calées sur la musique.
+M Varie la durée des plans, car un rythme rapide n'existe que par contraste avec un moment plus lent. Pas de transition décorative.
+? cine|film|bande annonce|trailer|epique|beau
+C Donne une raison à chaque mouvement de caméra : travelling avant (dolly in) pour révéler, plan fixe pour laisser vivre.
+M Tiens un seul étalonnage (color grading) et une seule logique de lumière. Commence une scène par le détail avant de montrer l'ensemble, pour créer l'attente.
+? expli|tuto|apprendre|montrer|demo|presenter|presentation
+C Une idée par plan, montrée avant d'être dite.
+M Annonce le résultat dès le début, puis les étapes. Agrandis ou éclaire l'endroit à regarder au lieu de le décrire, et termine par ce que l'on sait faire maintenant.
+? jeu|app|produit|lancement|promo|vendre\b|pub ! pub|promo
+C Montre le produit en action dès l'ouverture, avec un seul bénéfice visible à l'image.
+M Filme de vraies images, sans fonction inventée. Une seule promesse, une preuve, puis un seul appel à l'action.
+* ? musique|son\b|voix|bruit ! musique|voix
+C Construis la bande-son en même temps que l'image, avec un son en avance (J-cut) pour enchaîner les scènes.
+M Garde un court silence juste avant le moment fort. N'utilise que des musiques dont les droits sont clairs, et dis-moi d'où elles viennent.
+* ? sous-titre|texte|sans le son|silenc
+C Ajoute des sous-titres lisibles, placés dans la zone sûre (safe area).
+M Deux lignes au plus, synchronisées avec la voix, jamais sous les boutons de la plateforme. Toute la vidéo doit se comprendre sans le son.
+? ia\b|genere|sora|veo|kling|runway
+C Génère un plan à la fois : une action, un mouvement de caméra, avec la même image de référence pour garder le personnage.
+M Décris le début et la fin de chaque plan. Prévois de couper avant que l'image se déforme, et signale les images générées quand la plateforme le demande.
+* ? couleur|lumiere|image|ambiance|style
+C Tiens la même lumière et le même étalonnage du début à la fin, pour que les plans semblent appartenir au même monde.
+M Choisis une direction de lumière, une palette et une texture, puis répète-les. Un seul plan peut rompre la règle, au moment où quelque chose bascule.
+* ? fin\b|appel|abonne|cta
+C Prépare la fin avant le début : une image ou une phrase qui répond à l'accroche.
+M Demande une seule action, et seulement après avoir donné quelque chose. Si la vidéo tourne en boucle, relie la dernière image à la première.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies toi-même : le sujet est clair sans le son au bout de trois secondes, aucun plan ne dure plus longtemps que son intérêt, chaque texte reste affiché le temps d'être lu deux fois, et la dernière image donne envie de revoir la première.
+METHODE Donne-moi d'abord le découpage sous forme de tableau : numéro, durée, image, son, texte affiché, raison d'être du plan. On le corrige ensemble avant de tourner, de générer ou de monter quoi que ce soit, car un plan coûte dix fois moins cher à changer sur le papier.
+PIEGES Ne commence pas par un logo ni par « salut tout le monde ». N'anime pas tout en même temps. N'invente ni chiffre, ni avis, ni résultat, et ne montre personne sans son accord.
+Q tiktok|youtube|insta|reel|short|story|ecran|cinema :: sur quelle plateforme ?
+Q \d+ ?(?:sec|s\b|min) :: de quelle durée ?
+Q :: que doit ressentir ou faire la personne à la fin ?
+Q image|rush|filme|capture|photo|ia\b :: quelles images as-tu déjà ?
+RELIRE comme quelqu'un qui défile sans le son, comme un monteur qui cherche le plan à couper, puis comme une personne qui ne connaît rien au sujet

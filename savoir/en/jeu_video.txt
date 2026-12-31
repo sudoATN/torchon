@@ -1,0 +1,49 @@
+REGLE When two decisions conflict, choose the one that makes the main action more enjoyable to repeat.
+PUBLIC Think of the player during their first thirty seconds: they read nothing, they press everywhere, and they decide right away whether to stay. They must understand what to do by doing it (teaching through level design), with no explanation panel.
+COEUR Start with the core loop: act, see the effect, get rewarded, want to do it again. Make a first version where only this loop exists and where it's already fun, with simple shapes. Only then add content and scenery: no scenery rescues a boring main action.
+? feel (?!floaty|slow|heavy)|impact|hit\b|hits\b|punch|weight|power|satisf|juic|wow|explo|boom|grab|catch
+C Make the big moment physical: a brief hit stop, a slight screen shake and a crisp sound, all triggered at the same instant.
+M Keep these effects for the moments that matter: if they accompany everything, you stop feeling them. Scale them to the importance of the event, and precede them with a short wait, because it's the tension beforehand that gives the impact its force.
+? peaceful|calm|relax|chill|zen|cozy|cosy|laid.?back
+C Keep a calm pace: no harsh punishment, no imposed urgency, and soft sounds that leave room for silence.
+M The atmosphere comes from little things that live on their own: slowly changing light, water, wind, an animal in the distance. The player can stop without losing anything.
+? slid|slipp|too slow|too fast|catch up|sprint|speed|control|handling|heavy|stiff|floaty|sluggish|unresponsive|driving|car\b|cars\b|vehicle|ship|race|racing
+C Tune the handling first: grip, acceleration and braking in a single table of values, with an immediate response to input.
+M Change one value at a time and try it at low then high speed. The vehicle or character must stay predictable: players accept a mistake they understood, never a control that doesn't obey.
+? jump|platform|parkour|twitch|fast.paced|fast\b|reflex|combat|fight|dodg
+C Make the controls forgiving: coyote time and input buffering, so nothing feels wrongly "missed".
+M These aids must stay invisible: the player feels more skilled without knowing why. The animation adapts to the input, never the other way around.
+* ? hard\b|difficult|easy|balanc|too strong|too weak|overpowered|progress !! peaceful|calm|relax|chill|zen|cozy|cosy|fix|bug|repair
+C Build a real difficulty curve, with all the settings gathered in one easy-to-edit table.
+M Introduce only one new thing at a time: first with no danger, then with it, then mixed with what's already known. Alternate tension and rest, and check that every failure teaches something.
+? enemy|enemies|monster|boss|zombie|villain|bad guy|robot ! boss|enemy|enemies|monster
+C Telegraph every enemy attack with a readable sign, so that losing feels fair.
+M Give each enemy type a silhouette recognizable from afar and a different behavior, driven by a simple state machine: wait, chase, attack, retreat.
+? rare|rarity|chest|loot|reward|collect|skin
+C Make each rarity level recognizable from afar through a constant signal: same light, same sound, same silhouette.
+M Stage the moment of discovery: a wait, a hint, then the reveal. Display the drop rates, avoid frustrating duplicates, and attach no payment to it without asking me.
+* ? water|lake|sea\b|fishing|fish\b|wet|reflect|rain|realistic|beautiful|pretty|graphic|light|atmosphere|mood|scenery
+C Get the atmosphere through lighting: one clear main source, light volumetric fog and a single color grade.
+M If there is water, planar reflection suits it, but it forces the scene to be drawn almost twice: keep it for one surface, at reduced resolution, and provide a simple version for modest machines. One well-tuned time of day is worth more than five average ones.
+? multi|online|server|friends|co.?op|pvp|roblox ! multi|online
+C Make it server authoritative for everything that matters: position, damage, money, items.
+M The player's game sends intentions, never results, and the server checks each one. Show the action on screen immediately, then correct smoothly if the server answers differently.
+? lag|smooth|fps|frame.?rate|optimi|slow\b|stutter
+C First measure what's costly (profiling), then fix the heaviest point before touching the rest.
+M Set a per-frame budget, then use levels of detail (LOD) and object pooling where the measurements justify it. Give me the numbers before and after.
+* ? sound|music|noise|audio|sfx|engine ! sound|music
+C Treat sound with as much care as the visuals: clear audio feedback for every action, with slight pitch variations.
+M Leave room: duck the music when an important event happens, and check the game with your eyes closed, then with the sound off.
+* ? camera|view|angle|first.person|third.person
+C Treat the camera as a control in its own right: it shows where to go before the player wonders.
+M It follows with a slight delay, anticipates the direction of movement (look-ahead) and only shakes at strong moments. Nothing important should happen off screen.
+* ? interface|ui\b|menu|hud|score|health|lives\b
+C Reduce the display to what helps the next decision, and show the rest inside the game world (diegetic UI).
+M A bar or number only appears if it changes a choice. Rarely needed information fades away on its own, and everything stays readable on a small screen.
+SEUILS Here is what "success" means here, and what you check by playing: the main action is understood without reading in under thirty seconds, every input gets a visible or audible response within a tenth of a second, the game stays smooth at its busiest moment, and you want to play another round without anything pushing you to.
+METHODE Move forward in playable versions, never in unfinished pieces: the loop alone, then the feel, then the variety, then the dressing. With each version, tell me what to try and what I should feel. If a version isn't fun, we fix it before continuing.
+PIEGES Don't pile on features: no shop, no ads, no online mode, no open world unless I asked for them. Don't copy any existing game; if one inspires you, say what's appealing about it and find another way to produce it. Don't just tell me "it works": launch the game, play, and tell me what you observed.
+Q roblox|unity|unreal|godot|web|browser|pc\b|mobile|phone|console|switch :: what machine should the game run on, and what tool is it built with?
+Q like|genre|style|inspir :: which game or which precise moment gives you the feeling you're after?
+Q solo|alone|single|multi|friends|co.?op :: is it played alone or with others?
+RELIRE as a player who has read nothing and has thirty seconds, as a designer looking for what can be removed without losing anything, then as someone playing it for the fiftieth time

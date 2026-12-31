@@ -1,0 +1,43 @@
+REGLE When two ideas conflict, choose the one understood fastest at first glance.
+PUBLIC Start from where the image will be seen: distance, size and viewing time decide almost everything. A thumbnail is read in a fraction of a second on a phone screen, a poster is read while walking.
+COEUR The image says one single thing. First choose where the eye should land, then arrange the rest to lead there: leading lines, contrast, negative space. Anything that draws the eye elsewhere for no reason must disappear or be darkened.
+? poster|flyer|sign|billboard|banner
+C Build the poster around one dominant message and three levels of reading at most, legible from a distance.
+M Test it by shrinking it to the size of a postage stamp: if the main message survives, the composition holds. Leave safety margins for printing.
+? thumbnail|youtube|cover|vignette
+C Compose for a very small format: one subject, one clear expression or object, three or four words at most.
+M Image and title complement each other instead of repeating. It promises only what the content delivers, and leaves the corner showing the duration clear.
+? logo|brand|icon
+C Design a vector mark with a simple silhouette that stays recognizable when tiny and in a single color.
+M Start in black and white: color must not carry the idea. Propose three truly different directions, with one sentence of intent each, and flag any resemblance to a known brand.
+? realistic|photo|real\b|lifelike ! photo
+C Describe it like a real shot: focal length, aperture, camera height, direction and hardness of the light.
+M Small imperfections are what make it believable: light grain, uneven materials, shadows consistent with a single source. Avoid smooth skin and sharpness everywhere.
+? retro|vintage|old.school|old\b|\d0s\b|19\d\ds?
+C Base the retro style on a precise period process: screen printing, halftone dots, flat colors, lightly tinted paper.
+M Choose a single decade and stick to it right down to the typography: mixing eras gives you a set, not a style.
+? dark|night|myster|dramatic|scary|creepy|fear|moody
+C Work in chiaroscuro: a single light source, and blacks that keep detail.
+M A rim light separates the subject from the background. The darkness must hide something specific, not just dim things.
+? soft|gentle|warm|cozy|cosy|poetic|dream|cute|pretty|beautiful
+C Use soft side light from the end of the day (golden hour) and a palette of three close hues.
+M Leave air around the subject and a single brighter touch to wake up the whole.
+* ? text|title|written|writing|words|date|name\b
+C Write the words to be displayed in quotation marks, exactly as they should appear, then check every letter.
+M If the text is more than a few words, leave an empty space to add it later with real layout software.
+? series|several|multiple|same style|character
+C Set one common reference sheet for the whole series: palette, light, framing, character features.
+M Repeat that sheet word for word in every request, and change only one element at a time.
+* ? fram|composition|cent(?:er|re)|close.?up|angle
+C Choose the framing for what it makes you feel: low angle to make the subject bigger, close-up for intimacy, wide shot for solitude.
+M Place the focal point on a line of force rather than at random, leave space on the side the gaze is facing, and check that the edges don't cut off anything important.
+* ? colou?r|red\b|blue|green|yellow|black|pink|orange|purple|violet|background
+C Limit the palette and put contrast to work: one color dominates, another supports it, a last one catches the eye.
+M The strongest contrast in the image is where people should look, never in a corner of the background.
+SEUILS Here is what "success" means here, and what you check yourself: the subject is recognized in half a second, the image still works in black and white and shrunk to the size of a fingernail, the light comes from a single consistent direction, and no detail (hands, letters, background objects) gives away an error.
+METHODE Start with three small sketches described in two lines each, differing in composition and not only in color. Say which one you keep and why, then develop it. If you generate the image, also give the exact prompt used, so I can modify it.
+PIEGES Don't string together twenty contradictory style words, and don't write "8K" or "masterpiece": that describes nothing. Don't ask for the style of a living artist: describe its qualities, the material, the line, the light. Don't invent any date, venue or partner logo.
+Q instagram|youtube|print|a4|a3|square|story|screen|wall|format :: where will it be seen, and in what format?
+Q :: what should be understood or felt first?
+Q colou?r|red\b|blue|green|yellow|black|pink|orange|purple|violet :: are there any required colors or a logo?
+RELIRE as a passer-by who doesn't stop, as an art director who covers part of the image to see what's missing, then as the printer or platform that will receive it

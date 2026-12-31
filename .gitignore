@@ -1,0 +1,20 @@
+# Donnees de la personne : jamais dans le depot
+appli/donnees/
+cerveau/memoire/
+*.log
+
+# Telecharge par installer.py
+appli/lib/
+moteur/
+modeles/
+dictionnaire/*.db
+dictionnaire/*.xz
+dictionnaire/source/
+*.part
+
+__pycache__/
+*.pyc
+*.lnk
+cerveau/motifs.dat
+cerveau/*.tmp
+modeles/oreille/rapide/

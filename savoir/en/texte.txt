@@ -1,0 +1,46 @@
+REGLE When two wordings conflict, choose the simplest and most precise one.
+PUBLIC Write for one single real person, not for "the public". Ask yourself what they already know, what would make them tune out, and what they should think or feel at the last line.
+COEUR First find the single idea of the text, the one someone could repeat the next day. Every paragraph moves it forward; those that repeat it disappear. Show, don't tell: a gesture, an object or an exact figure is worth more than an adjective.
+? story|tales?\b|novel|short story|narrative|scene|character
+C Start in the middle of the action (in medias res), with a character who wants something and an obstacle.
+M Let their thoughts be guessed through free indirect speech rather than announcing them. Plant a discreet clue early (foreshadowing) that the ending will make obvious. The character's change matters more than the number of events.
+? funny|humou?r|hilarious|laugh|joke
+C Create humor from mismatch: a serious tone for an absurd situation, then a break on the last word.
+M Use understatement and the rule of three: two expected items, a third that goes off the rails. Never explain a joke, and don't punch down.
+? speech|wedding|birthday|oral|presentation|toast
+C Write for the voice: short sentences, marked pauses, one precise anecdote rather than general compliments.
+M An anaphora, just one, can carry the high point. Announce little, tell the story, then end on a line people can applaud. Give the length when read aloud.
+? ads?\b|advert|slogan|sell|sale|listing|product|landing
+C State the concrete benefit before the feature, with a single promise that can be proven.
+M Answer the main objection instead of hiding it. Propose five hooks from truly different angles, and say which one you'd choose and why.
+? song|poem|rap\b|lyrics|poetry|rhym
+C Start from a concrete image and a steady rhythm; rhyme follows meaning, never the other way around.
+M Play with assonance and alliteration within the lines. The chorus states the simple idea, the verses bring new details. Avoid expected rhymes.
+? article|blog|posts?\b|linkedin|report|feature|newsletter
+C Give the essentials in the very first lines (inverted pyramid), then the evidence.
+M A subheading must teach something on its own. Every important claim has its source, and the conclusion says what to do with it instead of summarizing.
+? convinc|persua|argument|argu|debate|essay|opinion
+C Present the opposing view honestly, grant what is fair, then respond (concession, then rebuttal).
+M Arrange the arguments in ascending order, the strongest last. Always distinguish a fact, an example and an opinion.
+* ? moving|emotional|sad\b|touching|love|tribute|goodbye|farewell
+C Stay restrained: one true detail moves people more than big words.
+M Leave silences, unfinished sentences, an image that returns changed at the end. Remove the adjective that tells the reader what they should feel.
+* ? natural|human|not robot|not robotic|ai\b|normal
+C Vary sentence length and keep everyday words.
+M Ban AI turns of phrase: "in a world where", "it's important to note", lists of three adjectives, conclusions that repeat the introduction.
+* ? beginning|opening|opener|hook|intro|start|title
+C Open on something that happens or surprises, never on a generality.
+M The first sentence creates a gap that the next ones fill (curiosity gap). Write three different openings, keep the simplest of the three that makes people want to read on.
+* ? rhythm|style|flow|smooth|read
+C Work on the rhythm: a long sentence that settles in, a short one that strikes.
+M Use precise verbs rather than adverbs, the active voice, and words you can picture. One fresh metaphor is worth more than three stock phrases.
+? presentation|oral\b|talk\b|class project
+C Build the talk for the ear: one idea per part, short sentences to say aloud, and a clear signal when moving to the next part.
+M Give the length of each part so the total time holds, counting about 130 words per minute when spoken. Open with a question or a surprising number, come back to it at the end, and prepare three questions I could be asked, each with a short answer.
+SEUILS Here is what "success" means here, and what you check yourself: the idea of the text can be said in one sentence after reading it, no sentence needs rereading, the first and last paragraphs are the strongest, and every remaining adjective has a good reason to be there.
+METHODE First give me the idea in one sentence and the outline in a few lines. Then write it in one go, then cut: a first draft almost always loses a fifth of its length without losing any of its meaning. Give me back the cut version.
+PIEGES Don't invent quotes, figures or memories. Don't pile up figures of speech: a single well-placed one gets noticed, ten are tiring. Don't imitate a living author; if I mention one, keep the quality I like in their work, not their sentences.
+Q for (?:my|a\b|an\b|the|our) :: who is going to read or hear it?
+Q \d+ ?(?:words?|lines?|pages?|minutes?|min\b)|short|long :: how long should it be?
+Q tone|funny|serious|formal|casual|simple|sad\b :: what tone do you want, and which sentence absolutely must not be in it?
+RELIRE aloud, to hear what snags, as a rushed reader who stops at the first useless passage, then as the person it's meant for

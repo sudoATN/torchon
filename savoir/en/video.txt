@@ -1,0 +1,41 @@
+REGLE When two ideas conflict, choose the one that makes people want to see the next second.
+PUBLIC Think of a person scrolling through their screen, often with the sound off, thumb already poised to leave. You have two seconds to get them asking a question, and every shot must give them a reason to stay until the next one.
+COEUR First write the shot list: for each shot, its duration, what we see, what we hear and its role. A shot that brings no information, emotion or rhythm is removed. The story comes in three beats: a tension, a turn, a resolution.
+* ? tiktok|short|reel|insta|viral|hook|catchy|grab
+C Open with a visual hook in the first two seconds: the most intriguing moment, not an introduction.
+M The hook asks a question that the ending truly answers. If you can cut the first three seconds without losing anything, cut them.
+? dynamic|rhythm|pace|energ|fast|punch|snappy
+C Get the energy from the editing: cuts on movement (match on action), timed to the music.
+M Vary shot length, because a fast rhythm only exists in contrast with a slower moment. No decorative transitions.
+? cine|film|movie|trailer|epic|beautiful
+C Give every camera movement a reason: a dolly in to reveal, a static shot to let things breathe.
+M Keep a single color grade and a single lighting logic. Start a scene with the detail before showing the whole, to create anticipation.
+? explain|tutorial|how.?to|learn|show|demo|present
+C One idea per shot, shown before it is said.
+M Announce the result right at the start, then the steps. Enlarge or light up the spot to look at instead of describing it, and end with what the viewer now knows how to do.
+? game|app\b|product|launch|promo|sell|ads?\b|advert ! ads?\b|advert|promo
+C Show the product in action right from the opening, with a single benefit visible on screen.
+M Film real footage, with no invented features. One promise, one proof, then a single call to action.
+* ? music|sound|voice|noise|audio ! music|voice
+C Build the soundtrack at the same time as the picture, with sound leading in (J-cut) to link the scenes.
+M Keep a short silence just before the big moment. Use only music with clear rights, and tell me where it comes from.
+* ? subtitle|caption|text|sound off|without sound|mute|silen
+C Add readable subtitles, placed within the safe area.
+M Two lines at most, synced with the voice, never under the platform's buttons. The whole video must be understandable without sound.
+? ai\b|generat|sora|veo|kling|runway
+C Generate one shot at a time: one action, one camera movement, with the same reference image to keep the character consistent.
+M Describe the start and end of each shot. Plan to cut before the image warps, and label generated images when the platform requires it.
+* ? colou?r|light|image|footage|atmosphere|mood|style|vibe
+C Keep the same lighting and color grade from start to finish, so the shots seem to belong to the same world.
+M Choose a light direction, a palette and a texture, then repeat them. A single shot may break the rule, at the moment something shifts.
+* ? end|outro|call to action|subscri|cta
+C Prepare the ending before the beginning: an image or a line that answers the hook.
+M Ask for a single action, and only after having given something. If the video loops, connect the last frame to the first.
+SEUILS Here is what "success" means here, and what you check yourself: the subject is clear without sound after three seconds, no shot lasts longer than its interest, every text stays on screen long enough to be read twice, and the last image makes you want to see the first again.
+METHODE First give me the shot list as a table: number, duration, picture, sound, on-screen text, reason for the shot. We correct it together before shooting, generating or editing anything, because a shot costs ten times less to change on paper.
+PIEGES Don't start with a logo or with "hey everyone". Don't animate everything at once. Don't invent figures, reviews or results, and don't show anyone without their consent.
+Q tiktok|youtube|insta|reel|short|story|screen|cinema|theater :: on which platform?
+Q \d+ ?(?:sec|s\b|min) :: how long should it be?
+Q :: what should the viewer feel or do at the end?
+Q image|picture|footage|clip|rush|filmed|shot|recorded|screen.?record|photo|ai\b :: what footage do you already have?
+RELIRE as someone scrolling with the sound off, as an editor looking for the shot to cut, then as a person who knows nothing about the subject

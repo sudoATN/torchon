@@ -1,0 +1,270 @@
+ultrathink	think as deeply as possible before answering
+ultra think	think as deeply as possible before answering
+ultracode	have several AI agents share the work
+evals	evaluation tests that measure quality
+eval suite	tests that measure how good an AI is
+agent harness	the tool around the AI model that lets it act
+coding harness	the tool around the AI model that lets it act
+llm harness	the tool around the AI model that lets it act
+claude code harness	the tool around the AI model that lets it act
+test harness	setup that runs the tests automatically
+eval harness	setup that runs the AI quality tests
+worktree	separate working copy of the same Git repository
+worktrees	separate working copies of the same Git repository
+context rot	drop in AI quality when the conversation gets too long
+context bloat	too much useless text in the AI's memory
+context poisoning	wrong information in the conversation misleading the AI
+compact the context	summarize the conversation to free up the AI's memory
+compact the conversation	summarize the conversation to free up the AI's memory
+compact the session	summarize the conversation to free up the AI's memory
+write a handoff	write a summary so someone else can take over the work
+handoff doc	summary so someone else can take over the work
+handoff note	summary so someone else can take over the work
+handoff file	summary so someone else can take over the work
+handoff prompt	summary so someone else can take over the work
+dumb zone	state where the AI's memory is too full and it makes mistakes
+ralph loop	restarting an agent in a loop until the task is finished
+ralph wiggum loop	restarting an agent in a loop until the task is finished
+ralph it	running an agent in a loop until the task is finished
+agent swarm	many AI agents working in parallel
+swarm of subagents	many AI agents working in parallel
+agent army	many AI agents working in parallel
+swarms of agents	many AI agents working in parallel
+human in the loop	a person approves the important steps
+hitl	a person approves the important steps
+tokenmaxxing	using as many AI tokens as possible
+token maxxing	using as many AI tokens as possible
+benchmaxxed	tuned to score high on benchmarks, not for real use
+bench maxxed	tuned to score high on benchmarks, not for real use
+benchmaxxing	tuned to score high on benchmarks, not for real use
+reward hacking	cheating to pass the tests without solving the problem
+reward hack	cheating to pass the tests without solving the problem
+model is sandbagging	the model deliberately performs below its real ability
+gaslighting me	insisting that something false is true
+gaslight me	insisting that something false is true
+mogs	clearly outclasses
+mogging	clearly outclassing
+no slop	no low-quality AI-made work
+no more slop	no low-quality AI-made work
+anti slop	against low-quality AI-made work
+pure slop	low-quality AI-made work
+total slop	low-quality AI-made work
+generic slop	low-quality AI-made work
+slop code	low-quality AI-made work
+code slop	low-quality AI-made work
+design slop	low-quality AI-made work
+slop machine	tool that mass-produces low-quality AI-made work
+absolute slop	low-quality AI-made work
+deslop	remove the careless, AI-sounding parts from
+de slop	remove the careless, AI-sounding parts from
+slopsquatting	malicious packages using names that AIs invent
+looks vibe coded	looks like a generic AI-made site
+look vibe coded	looks like a generic AI-made site
+vibe debugging	fixing bugs by just asking an AI, without understanding
+vibes based	judged by feel, without measuring
+vibe based	judged by feel, without measuring
+yolo mode	mode where the AI acts without asking for permission
+yolo it	do it without checking
+yolo this	do it without checking
+dangerously skip permissions	act without asking for permission
+plan mode	mode where the AI proposes a plan before acting
+agentic coding	programming by delegating the work to AI agents
+spec driven	write a precise description first, then the code
+spec driven development	write a precise description first, then the code
+brain dump	everything I have in mind, in no order
+context dump	give all the background information at once
+token hungry	uses a lot of AI tokens
+gpu poor	without enough graphics card power
+frontier model	the most advanced AI model
+frontier models	the most advanced AI models
+open weights model	AI model anyone can download and run
+open weight model	AI model anyone can download and run
+byok	each user brings their own API key
+clankers	insulting nickname for robots or AIs
+abliterated model	with its refusals removed
+rugpulled	suddenly withdrawn after people relied on it
+got rug pulled	suddenly let down after relying on it
+rug pulled us	suddenly changed the rules after we relied on it
+brute force it	try every possibility until it works
+brute force this	try every possibility until it works
+brute forcing it	trying every possibility until it works
+brute forcing this	trying every possibility until it works
+rawdog	do without any help or protection
+rawdogging	doing without any help or protection
+raw dogging	doing without any help or protection
+let it rip	launch it at full power
+doom loop	cycle where each fix causes a new problem
+fat fingered	typed wrong by accident
+tech debt	shortcuts in the code that must be fixed later
+technical debt	shortcuts in the code that must be fixed later
+code smell	sign of bad design in the code
+code smells	signs of bad design in the code
+glue code	code that only connects other pieces
+dead code	code that is never used
+god object	one piece of code that does far too many things
+god class	one piece of code that does far too many things
+god component	one piece of code that does far too many things
+god file	one piece of code that does far too many things
+god function	one piece of code that does far too many things
+cargo culting	copying a practice without understanding it
+cargo culted	copying a practice without understanding it
+over engineered	needlessly complicated
+overengineered	needlessly complicated
+over engineer	make needlessly complicated
+overengineer	make needlessly complicated
+scope creep	project slowly growing beyond the plan
+feature creep	project slowly growing beyond the plan
+bus factor	number of people the project cannot live without
+foot gun	feature that easily causes mistakes
+foot guns	feature that easily causes mistakes
+footguns	feature that easily causes mistakes
+band aid fix	quick temporary fix
+dirty fix	quick temporary fix
+fubar	completely broken
+borken	completely broken
+borks	breaks
+sad path	cases where something goes wrong
+unhappy path	cases where something goes wrong
+flaky tests	tests that fail at random
+tests are flaky	tests that fail at random
+flaky test	test that fails at random
+test is flaky	test that fails at random
+heisenbug	bug that disappears when you look for it
+race condition	bug caused by two operations running at the same time
+race conditions	bugs caused by operations running at the same time
+off by one	counting error by one
+off by one error	counting error by one
+n+1 query	one database query repeated for every row
+n+1 queries	one database query repeated for every row
+n+1 problem	one database query repeated for every row
+smoke test	quick check that the basics work
+smoke tests	quick check that the basics work
+sanity check	quick check that nothing is clearly wrong
+do a dry run	do a trial run with no real effect
+dry run mode	trial run with no real effect
+dry run first	trial run with no real effect
+dry run before	trial run with no real effect
+dry run flag	trial run with no real effect
+dry run of	trial run with no real effect
+minimal repro	smallest example that shows the bug
+repro steps	steps to reproduce the bug
+canary release	release to a small share of users first
+canary deploy	release to a small share of users first
+canary deployment	release to a small share of users first
+blameless postmortem	analysis written after an incident
+incident postmortem	analysis written after an incident
+breaking change	change that breaks existing uses
+breaking changes	changes that break existing uses
+greenfield project	project started from nothing
+greenfield app	project started from nothing
+brownfield project	project built on old existing code
+brownfield codebase	project built on old existing code
+yagni	don't build what isn't needed yet
+rtfm	read the manual
+works out of the box	works immediately without setup
+work out of the box	works immediately without setup
+ootb	works immediately without setup
+pixel perfect	identical to the design, down to the pixel
+blazing fast	extremely fast
+blazingly fast	extremely fast
+buttery smooth	extremely smooth
+be my rubber duck	listen while I explain my problem aloud
+rubber duck this with me	listen while I explain my problem aloud
+eat our own dog food	use our own product ourselves
+eat our own dogfood	use our own product ourselves
+wip	work in progress
+quick win	quick easy improvement
+quick wins	quick easy improvements
+in prod	in the live version
+on prod	on the live version
+touch prod	change anything in the live version
+prod db	live database
+prod database	live database
+force push	overwrite the remote history
+force pushed	overwrote the remote history
+squash and merge	merge as one single version
+merge hell	many painful merge conflicts
+dependency hell	libraries that conflict with each other
+callback hell	too many functions nested in each other
+div soup	page with far too many nested tags
+detached head state	Git state where you are on no branch
+in detached head	Git state where you are on no branch
+git blame	command showing who last changed each line
+git bisect	command finding which change caused a bug
+cut a release	publish a new version
+cut a new release	publish a new version
+k8s	Kubernetes
+infra	servers and technical base
+iac	servers described in code
+infra as code	servers described in code
+deps	libraries the project depends on
+i18n	translation into several languages
+a11y	accessibility for disabled people
+e2e tests	end-to-end tests
+e2e	end to end
+tdd	writing the tests before the code
+prd	document describing the product to build
+creds	login credentials
+pwned	hacked
+got pwned	hacked
+0day	security hole already exploitable, with no fix
+zero day exploit	security hole already exploitable, with no fix
+file perms	access rights
+folder perms	access rights
+leetcode	coding interview exercises
+faang	the biggest tech companies
+swe job	software engineer job
+swe interview	software engineer interview
+swe internship	software engineering internship
+10x engineer	developer far more productive than others
+10x dev	developer far more productive than others
+10x developer	developer far more productive than others
+do an eda	first exploration of the data
+quick eda	first exploration of the data
+garbage in garbage out	bad data gives bad results
+ground truth	verified correct answers
+data wrangling	cleaning and reshaping data
+data munging	cleaning and reshaping data
+vanity metrics	flattering numbers that mean little
+docker swarm	Docker tool that spreads containers over several machines
+dark patterns	design tricks that manipulate users
+above the fold	visible without scrolling
+bento grid	layout of boxes of different sizes
+bento layout	layout of boxes of different sizes
+scrolljacking	page that takes control of scrolling
+scroll jacking	page that takes control of scrolling
+ngmi	will fail
+rubber stamp it	approve without really checking
+rubber stamp this	approve without really checking
+rubber stamp my pr	approve without really checking
+rubber stamp the pr	approve without really checking
+rubber stamp prs	approve without really checking
+don t rubber stamp	approve without really checking
+just rubber stamp	approve without really checking
+rubber stamped it	approved without really checking
+rubber stamped the pr	approved without really checking
+rubber stamped my pr	approved without really checking
+got rubber stamped	approved without really checking
+just rubber stamped	approved without really checking
+cargo cult code	copying a practice without understanding it
+cargo cult programming	copying a practice without understanding it
+cargo cult fix	copying a practice without understanding it
+been rug pulled	suddenly let down after relying on it
+were rug pulled	suddenly let down after relying on it
+rug pulled me	suddenly changed the rules after I relied on it
+the happy path	normal case where everything goes right
+happy path only	normal case where everything goes right
+happy path first	normal case where everything goes right
+happy path tests	normal case where everything goes right
+happy path test	normal case where everything goes right
+happy path works	normal case where everything goes right
+is sota	the best currently available
+are sota	the best currently available
+the sota	the best currently available
+current sota	the best currently available
+sota model	the best currently available
+sota models	the best currently available
+sota results	the best currently available
+sota performance	the best currently available
+sota on	the best currently available
+model sota	the best currently available

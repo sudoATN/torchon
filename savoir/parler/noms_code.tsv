@@ -1,0 +1,815 @@
+Python	langage de programmation	paille thon|pailleton|pay thon|pythone|paithon|pyton
+JavaScript	langage de programmation	java script|java scripte|javascripte|djava script|java skript
+TypeScript	langage de programmation	type script|taille script|taipe script|type scripte|taipscript|typescripte
+Java	langage de programmation	djava
+C++	langage de programmation	c plus plus|ci plus plus|cplusplus|cpp
+C#	langage de programmation	c sharp|c charpe|ci sharp|si sharp|csharp|c sharpe
+Golang	langage de programmation	go lang|go langue|golangue
+langage Rust	langage de programmation	rust lang|rustlang|langage reust
+PHP	langage de programmation	p h p|pe hache pe|pehachepe
+SwiftUI	langage de programmation	swift ui|souift ui|swift u i|swift you aille
+Kotlin	langage de programmation	kotline|cotlin|kotlyn|cotline
+Dart SDK	langage de programmation	darte sdk
+Lua	langage de programmation	
+Luau	langage de programmation	lua u|lou aou
+Visual Basic	langage de programmation	visuel basic|visual basique|visuel basique
+VBA	langage de programmation	v b a|ve be a
+MATLAB	langage de programmation	mat lab|matte lab|matelabe
+PowerShell	langage de programmation	power shell|paoueur shell|power chelle|powershelle|power shelle
+shell script	langage de programmation	chelle script|shelle script|shell scripte
+AutoHotkey	langage de programmation	auto hotkey|auto hot key|oto hotkey|auto hotkeys
+GDScript	langage de programmation	g d script|gd script|gede script
+Solidity	langage de programmation	soliditi|solidity lang
+WebAssembly	langage de programmation	web assembly|web assembli|webassembli|wasm
+regex	langage de programmation	regexe|rejex|reg ex|regexp|reguex|re gex|redjex
+expression régulière	langage de programmation	expression reguliaire
+pseudo-code	langage de programmation	pseudo code|pseudocode|speudo code|speudocode
+HTML	langage de balisage ou de style web	h t m l|hache t m l|ache t m l|achetemelle|hache te emme elle
+CSS	langage de balisage ou de style web	c s s|ce esse esse|ceesse esse
+SCSS	langage de balisage ou de style web	s c s s|esse css
+Tailwind CSS	langage de balisage ou de style web	tailwind|tail wind|taille wind|tel wind|tailwinde|telwinde
+Bootstrap	langage de balisage ou de style web	boot strap|boute strap|bootstrape|boutstrap|bout strap
+Markdown	langage de balisage ou de style web	mark down|marque down|markdaune|mark daoune|marc down|marquedown
+LaTeX	langage de balisage ou de style web	la tech latex
+SVG	langage de balisage ou de style web	s v g|esse ve ge
+flexbox	langage de balisage ou de style web	flex box|flexe box|flexboxe|flex boxe
+CSS Grid	langage de balisage ou de style web	css gride|c s s grid
+media query	langage de balisage ou de style web	media query css|media couerie|media kwery|media queries
+CodePen	langage de balisage ou de style web	code pen|code penne|codepene
+React.js	framework ou bibliothèque front-end	react js|reactjs|riacte js|ri act js|react j s|reacte js
+React Native	framework ou bibliothèque front-end	reacte native|riacte native|ri act native|react natif|react netive
+Next.js	framework ou bibliothèque front-end	next js|nextjs|nexte js|next j s|nexte j s
+Vue.js	framework ou bibliothèque front-end	vue js|vuejs|vue j s|viou js|vu js
+Nuxt	framework ou bibliothèque front-end	nuxt js|nuxtjs|nuxte|nuxte js
+Angular	framework ou bibliothèque front-end	angulare|anguleur|engular|angulaire js
+Svelte.js	framework ou bibliothèque front-end	svelte js|sveltejs|zvelte js
+SvelteKit	framework ou bibliothèque front-end	svelte kit|zvelte kit|svelte kite
+Solid.js	framework ou bibliothèque front-end	solid js|solidjs|solide js
+Astro.js	framework ou bibliothèque front-end	astro js|astrojs
+jQuery	framework ou bibliothèque front-end	j query|j couerie|jay query|ji query|jcouerie|j querie
+Three.js	framework ou bibliothèque front-end	three js|threejs|tri js|fri js|sri js|three j s
+React Three Fiber	framework ou bibliothèque front-end	react three faille beur|react three fibre|react tri fiber
+Babylon.js	framework ou bibliothèque front-end	babylon js|babylone js|babylonjs
+Chart.js	framework ou bibliothèque front-end	chart js|chartjs|charte js|tcharte js
+HTMX	framework ou bibliothèque front-end	h t m x|hache t m x|html x
+Framer Motion	framework ou bibliothèque front-end	framer mocheune|frameur motion|freimeur motion|framer mochon|fraimer motion
+GSAP	framework ou bibliothèque front-end	g sap|gee sap|dji sap|js ap gsap|g s a p
+Lottie	framework ou bibliothèque front-end	loti animation
+shadcn/ui	framework ou bibliothèque front-end	shadcn|shad cn|chad cn|shad c n|chad ci enne|shadcn ui|shad see en|shad cnn
+Material UI	framework ou bibliothèque front-end	material u i|materiel ui|material you aille
+Storybook	framework ou bibliothèque front-end	story book|stori bouque|storybouk|stori book
+Redux	framework ou bibliothèque front-end	redeux js|reduxe|ridux|ri dux
+Zustand	framework ou bibliothèque front-end	zustande|zoustand|zou stand|zustend|zoostand|zushtand
+TanStack Query	framework ou bibliothèque front-end	tan stack query|tanstack couerie|tane stack query
+React Query	framework ou bibliothèque front-end	react couerie|reacte query|react querie
+Zod	framework ou bibliothèque front-end	
+Leaflet	framework ou bibliothèque front-end	lif lette|leaf let|liflet|leafletjs
+Mapbox	framework ou bibliothèque front-end	map box|mappe box|mapboxe|mape box
+PixiJS	framework ou bibliothèque front-end	pixi js|pixi j s|picsi js
+p5.js	framework ou bibliothèque front-end	p5 js|p5js|p cinq js
+Phaser.js	framework ou bibliothèque front-end	phaser js|phaserjs|phaseur js|fazer js
+Electron.js	framework ou bibliothèque front-end	electron js|electronjs|elektrone js
+Tauri	framework ou bibliothèque front-end	taoury|tori app tauri
+Node.js	framework back-end ou mobile	node js|nodejs|node j s|noude js|naude js
+Express.js	framework back-end ou mobile	express js|expressjs|expresse js|express j s
+NestJS	framework back-end ou mobile	nest js|neste js|nest j s|neste j s
+Deno	framework back-end ou mobile	
+Bun.js	framework back-end ou mobile	bun js|bunjs|beune js
+Django	framework back-end ou mobile	djengo|jango|d jango|djangot|dejango|diango
+Flask	framework back-end ou mobile	flasque python|flaske
+FastAPI	framework back-end ou mobile	fast api|faste api|fast a p i|faste a p i|fast apie
+Laravel	framework back-end ou mobile	lara vel|laravelle|lara velle|la ravel php|laravele
+Symfony	framework back-end ou mobile	symfoni|simfony|symphony php|sinfony
+Ruby on Rails	framework back-end ou mobile	ruby on rail|rubis on rails|roubi on rails|rubi on rails
+Spring Boot	framework back-end ou mobile	springboot|spring boute|sprinng boot|springue boot|spring boote
+ASP.NET	framework back-end ou mobile	asp net|a s p net|aspnet|asp dot net|aspe net
+.NET	framework back-end ou mobile	dot net|dotnet|dote net|dotte nette
+Flutter	framework back-end ou mobile	fluteur|fleuteur|flutteur|flotteur dart
+Expo Go	framework back-end ou mobile	expo gau
+Jetpack Compose	framework back-end ou mobile	jet pack compose|jetpaque compose|djet pack compose
+Strapi	framework back-end ou mobile	strapie|strapi cms|strapy
+tRPC	framework back-end ou mobile	t rpc|t r p c
+gRPC	framework back-end ou mobile	g rpc|g r p c|dji rpc
+GraphQL	framework back-end ou mobile	graph ql|graphe ql|graph q l|graf ql|graphe q l|graphe cu elle
+Prisma ORM	framework back-end ou mobile	prisma o r m
+Drizzle ORM	framework back-end ou mobile	drizeul orm|drizzle o r m|drizel orm
+Pydantic	framework back-end ou mobile	pidantic|paille dantic|pydantique|paidantic
+Unity	framework back-end ou mobile	uniti|iouniti|youniti
+Godot	framework back-end ou mobile	godotte|go dot engine|godo engine
+Unreal Engine	framework back-end ou mobile	un real engine|unreal engin|anriel engine|unreale engine|eunreal engine
+Roblox Studio	framework back-end ou mobile	roblox studiot|robloxe studio|roblocs studio|rob lox studio
+Pygame	framework back-end ou mobile	pai game|paille game|py game|pi game|pygaime
+RemoteEvent	framework back-end ou mobile	remote event|rimote event|remote evente
+DataStore	framework back-end ou mobile	datastaure|data staure
+LocalScript	framework back-end ou mobile	local scripte
+ModuleScript	framework back-end ou mobile	module script|module scripte
+ServerScriptService	framework back-end ou mobile	server script service|serveur script service
+ReplicatedStorage	framework back-end ou mobile	replicated storage|replicated stoneraje|replicate storage|replicated storaje
+NumPy	bibliothèque de données ou d'IA	num py|neum paille|numpaille|nume py|num pie|numpie|numb pie|numb pi
+pandas DataFrame	bibliothèque de données ou d'IA	panda data frame|pandas data frame|panda dataframe
+Matplotlib	bibliothèque de données ou d'IA	mat plot lib|matte plot lib|mate plotlib|mat plotlib|matplot lib
+Seaborn	bibliothèque de données ou d'IA	sea born|si borne|siborne
+Plotly	bibliothèque de données ou d'IA	plot ly|plotli|plote ly
+Streamlit	bibliothèque de données ou d'IA	stream lit|strim lit|streamlite|strimlite|stream lite
+Gradio	bibliothèque de données ou d'IA	gradiot|gradyo|graidio
+scikit-learn	bibliothèque de données ou d'IA	scikit learn|sikit learn|sky kit learn|saille kit learn|sai kit learn|scikit leurn
+PyTorch	bibliothèque de données ou d'IA	pie torch|paille torch|py torch|pi torch|paille torche|pitorch|pytorche
+TensorFlow	bibliothèque de données ou d'IA	tensor flow|tenseur flow|tenseur flo|tensorflo|tenseurflow|tensor flo
+Keras	bibliothèque de données ou d'IA	kerass|que rasse
+OpenCV	bibliothèque de données ou d'IA	open cv|open c v|openceve|openne cv
+Jupyter Notebook	bibliothèque de données ou d'IA	jupiter notebook|jupyter note book|jupiter note book|joupiter notebook|jupyter notbook
+Google Colab	bibliothèque de données ou d'IA	google collab|gougle colab|google colabe|google co lab
+Kaggle	bibliothèque de données ou d'IA	kagueul|kagle|kagguel|kaggel
+CUDA	bibliothèque de données ou d'IA	couda|ciouda|cuda nvidia
+Hugging Face	bibliothèque de données ou d'IA	huging face|hugging fesse|eugine face|hugin face|huggingface|heuguing face
+LangChain	bibliothèque de données ou d'IA	lang chain|langue chain|lang tchaine|langue chaine|langchaine|lang chaine
+LangGraph	bibliothèque de données ou d'IA	lang graph|lang graphe|langue graph
+LlamaIndex	bibliothèque de données ou d'IA	llama index|lama index|lamaindex
+CrewAI	bibliothèque de données ou d'IA	crew ai|crou ai|crew a i|kriou ai
+AutoGPT	bibliothèque de données ou d'IA	auto gpt|oto gpt|auto g p t
+Vercel AI SDK	bibliothèque de données ou d'IA	vercel ai s d k|versel ai sdk
+Whisper OpenAI	bibliothèque de données ou d'IA	ouisper|wisper|ouispeur|wispeur|whispeur|houisper
+faster-whisper	bibliothèque de données ou d'IA	faster whisper|fasteur whisper|faster wisper
+whisper.cpp	bibliothèque de données ou d'IA	whisper cpp|whisper c plus plus|wisper cpp
+llama.cpp	bibliothèque de données ou d'IA	llama cpp|lama cpp|llama c plus plus|lama c plus plus|llama c p p|lama c p p
+vLLM	bibliothèque de données ou d'IA	v llm|v l l m
+Beautiful Soup	bibliothèque de données ou d'IA	beautifoul soupe|beautiful soupe|bioutifoul soup|beautifulsoup
+FFmpeg	bibliothèque de données ou d'IA	ff mpeg|f f m peg|effe effe mpeg|ff m peg|ffm peg|ff em peg
+MySQL	base de données	my sql|maille sql|mai sql|my s q l|maille s q l|mysequel
+PostgreSQL	base de données	postgres|post gres|postgre sql|postgresse|post gre sql|poste gresse
+SQLite	base de données	sql lite|sql light|s q lite|sqlaite|esse q lite|sql laite
+MongoDB	base de données	mongo db|mongo d b|mongo dibi|mongodibi|mongo debe
+Redis	base de données	rediss|re disse|reddis|redice
+MariaDB	base de données	maria db|maria d b|maria dibi
+SQL	base de données	s q l|esse q l|esse cu elle
+NoSQL	base de données	no sql|nosequel|no s q l|nau sql
+SQL Server	base de données	sql serveur|s q l server
+Supabase	base de données	supa base|supabaise|soupabase|super base supabase|supabeis|soupa base
+Firebase	base de données	fire base|faille re base|fayer base|faieurbase|firebaise|fire beis
+Firestore	base de données	fire store|fayer store|faieur store|firestaure
+DynamoDB	base de données	dynamo db|dinamo db|dynamo d b
+Elasticsearch	base de données	elastic search|elastic seurche|elastic serch
+Pinecone	base de données	pine cone|paille ne cone|paine cone|pain cone db
+pgvector	base de données	pg vector|p g vector|pg vecteur
+Airtable	base de données	air table|airtabeul|air tabeul|er table
+phpMyAdmin	base de données	php my admin|p h p my admin|php maille admin|php mai admin
+PocketBase	base de données	pocket base|poquette base|pockette base
+Appwrite	base de données	appe raite|app raite|appraite
+Vercel	hébergement et cloud	versel|ver cel|vercelle|versell|ver celle|vairecel|vurcel|vursell
+Netlify	hébergement et cloud	netlifaille|net lify|nette lify|netlifai|netlifye|net li fail
+Heroku	hébergement et cloud	eroku|hero ku|heroku app|he roku
+Render.com	hébergement et cloud	render com|rendeur com
+Railway.app	hébergement et cloud	railway app|rail way app|reilway app|relway app
+Fly.io	hébergement et cloud	fly io|flaille io|fly i o
+Cloudflare	hébergement et cloud	cloud flare|claude flare|cloud fler|claoude flare|cloudfler|cloud flaire
+Cloudflare Workers	hébergement et cloud	cloud flare workers|cloudflare workeurs
+Cloudflare Pages	hébergement et cloud	cloud flare pages|claude flare pages
+AWS	hébergement et cloud	a w s|a double v s|a double ve esse
+Amazon S3	hébergement et cloud	amazon s 3|amazon s trois
+Google Cloud	hébergement et cloud	google claoude|gougle cloud|google clawd
+Microsoft Azure	hébergement et cloud	microsoft azur|microsoft azure cloud|microsoft ajure
+DigitalOcean	hébergement et cloud	digital ocean|digitale ocean|digital ochiane
+Hostinger	hébergement et cloud	hosting er|hostingeur|ostinger|hostinjer|ostingueur
+OVHcloud	hébergement et cloud	ovh|o v h|ovh cloud|o ve hache
+Hetzner	hébergement et cloud	etzner|hetzneur|hets ner|etsner
+Infomaniak	hébergement et cloud	info maniac|info maniaque|infomaniaque|infomaniac
+GoDaddy	hébergement et cloud	go daddy|go dadi|godadi|go dadie
+Namecheap	hébergement et cloud	name cheap|neim tchip|name chip|neme cheap
+GitHub Pages	hébergement et cloud	git hub pages|gite hub pages|guithub pages
+Firebase Hosting	hébergement et cloud	fire base hosting|firebase osting
+Coolify	hébergement et cloud	cooli fy|coulifaille|cool ify|coulify
+VPS	hébergement et cloud	v p s|ve pe esse
+serverless	hébergement et cloud	server less|serveur less|serveurless|serverlesse
+nom de domaine	hébergement et cloud	non de domaine
+CDN	hébergement et cloud	c d n|ce de enne
+DNS	hébergement et cloud	d n s|de enne esse
+WordPress	hébergement et cloud	word press|ouorde presse|wordpresse|weurdpress
+Elementor	hébergement et cloud	elementore|elementeur|element or wordpress
+WooCommerce	hébergement et cloud	woo commerce|wou commerce|ouh commerce|woocommerse|wo commerce
+Shopify	hébergement et cloud	shopi fy|chopifaille|shopifaille|chopify|shopifye|shop ify
+Webflow	hébergement et cloud	web flow|web flo|webeflow|ouebflow|webflo
+Framer	hébergement et cloud	freimeur|fraimer|framer site
+Wix	hébergement et cloud	wixe|ouix site
+Squarespace	hébergement et cloud	square space|skouere space|squar space|scouare space
+PrestaShop	hébergement et cloud	presta shop|presta chope|prestachop|presta chop
+Bubble.io	hébergement et cloud	bubble io|beubeul io|bubble i o
+Docker	DevOps et déploiement	dockeur|doqueur|doker|dokeur
+Docker Compose	DevOps et déploiement	dockeur compose|docker compause|doker compose
+Dockerfile	DevOps et déploiement	docker file|docker faille|dockeur file|docker fail|docker faile
+Kubernetes	DevOps et déploiement	kubernetesse|cubernetes|kuber netes|cubernetesse|koubernetes|kubernetis|cooper netties|kuber netties|cooper nettys|kubernettes
+Terraform	DevOps et déploiement	terra form|terra forme|terraforme|tera form
+Ansible	DevOps et déploiement	ansibeul|ansibel
+GitHub Actions	DevOps et déploiement	github action|git hub actions|guithub actions|gite hub actions
+CI/CD	DevOps et déploiement	ci cd|c i c d|ci slash cd|ce i ce de
+Nginx	DevOps et déploiement	n gin x|enginx|ngine x|engine ix|engin x
+Grafana	DevOps et déploiement	grafana dashboard|graphana|grafanna
+Sentry.io	DevOps et déploiement	sentri|sen try error|senn tri
+VirtualBox	DevOps et déploiement	virtual box|virtuel box|virtualboxe|virtuelle box
+VMware	DevOps et déploiement	vm ware|v m ware|vmwere|v m where
+conteneur Docker	DevOps et déploiement	container docker|conteneur dockeur|containeur docker
+pipeline	DevOps et déploiement	pipe line|paille plaine|paipe laine|paipe line|pipelaine
+rollback	DevOps et déploiement	roll back|rol bac|rolle back|rolbaque|roule back
+staging	DevOps et déploiement	steiging|stay jing|stejing|staijing
+mise en prod	DevOps et déploiement	mise en prode
+load balancer	DevOps et déploiement	load balanceur|lode balancer|laude balancer|load balenceur
+uptime	DevOps et déploiement	up time|eup taime|uptaime|up taime
+downtime	DevOps et déploiement	down time|daoune taime|downtaime
+cron job	DevOps et déploiement	crone job|cron djob|cronjob|krone job
+logs serveur	DevOps et déploiement	logues serveur
+Tailscale	DevOps et déploiement	tail scale|teil scale|taille scale
+ngrok	DevOps et déploiement	n grok|en grok|engrok|n groc
+Git	git et gestion de versions	guitte
+GitHub	git et gestion de versions	git hub|gite hub|guit hub|guitte hub|guithub|gith hub
+GitLab	git et gestion de versions	git lab|gite lab|guit lab|guitte lab|guitlab
+Bitbucket	git et gestion de versions	bit bucket|bite bucket|bit beukette|bitte bucket|bitbuquet
+GitHub Desktop	git et gestion de versions	git hub desktop|gite hub desktop|guithub desktop
+GitHub Copilot	git et gestion de versions	git hub copilot|github co pilot|guithub copilot|gite hub copilot|github copilote|github co pilote
+README	git et gestion de versions	ride mi|rid mi|readmi|ridmi
+.gitignore	git et gestion de versions	git ignore|gite ignore|gitignore|dot git ignore|guit ignore
+commit	git et gestion de versions	comite git|commite|comitte|comit
+pull request	git et gestion de versions	poule request|poul request|pull requeste|pool request|poule requeste|pull recouest
+merge request	git et gestion de versions	meurge request|merge requeste|meurdge request
+merge conflict	git et gestion de versions	meurge conflict|merge conflicte
+conflit de merge	git et gestion de versions	conflit de meurge|conflit de merdge
+git push	git et gestion de versions	gite push|git pouche|guit push|gite pouche|git poush
+git pull	git et gestion de versions	gite pull|git poule|guit pull|gite poule
+git clone	git et gestion de versions	gite clone|guit clone|git clonne
+git commit	git et gestion de versions	gite commit|git commite|guit commit|git comite|gite comite
+git rebase	git et gestion de versions	gite rebase|git ribaise|git ri base|guit rebase
+git stash	git et gestion de versions	gite stash|git stache|guit stash
+git checkout	git et gestion de versions	gite checkout|git check out|git tchecaoute|guit checkout
+git reset	git et gestion de versions	gite reset|git ricette|git ri set
+git worktree	git et gestion de versions	git work tree|gite work tree|git worktri
+cherry-pick	git et gestion de versions	cherry pick|cheri pick|tcheri pic|cherrypick|cherri pick
+hotfix	git et gestion de versions	hot fix|hot fixe|hotfixe|hotte fixe
+branche main	git et gestion de versions	branche mene|branche meine
+feature branch	git et gestion de versions	fitcheur branch|feature branche|fiture branch
+repo GitHub	git et gestion de versions	repot github|ripo github|repo git hub|repo gite hub
+repository	git et gestion de versions	repositori|ripozitori|repositorie|re pository
+fork GitHub	git et gestion de versions	forque github
+monorepo	git et gestion de versions	mono repo|monaurepo|mono ripo
+changelog	git et gestion de versions	change log|tchange log|changelogue|chengelog|change logue
+release note	git et gestion de versions	rilise note|rilisse note
+code review	git et gestion de versions	code reviou|code revue github|code riviou|code re view
+SSH	git et gestion de versions	s s h|esse esse hache
+clé SSH	git et gestion de versions	cle s s h|clef ssh|clef s s h
+open source	git et gestion de versions	opeune source|openne source|open sourse|opensource|oppen source
+Visual Studio Code	éditeur de code ou IDE	visuel studio code|vizual studio code|visual studiot code|visual studio cod
+VS Code	éditeur de code ou IDE	v s code|ve esse code|vscode
+Visual Studio	éditeur de code ou IDE	visuel studio|vizual studio
+IntelliJ IDEA	éditeur de code ou IDE	intelli j|inteli j|intellij|intelli jay|intelligi idea
+PyCharm	éditeur de code ou IDE	pie charm|paille charme|pay charm|py charme|paille tcharme|pai charm
+WebStorm	éditeur de code ou IDE	web storm|web storme|ouebe storm|webstorme
+PhpStorm	éditeur de code ou IDE	php storm|p h p storm|php storme
+JetBrains	éditeur de code ou IDE	jet brains|djet brains|jet brain|jette brainz|jet brene
+Android Studio	éditeur de code ou IDE	androide studio|android studiot
+Xcode	éditeur de code ou IDE	x code|ixe code|iks code|x cod
+Sublime Text	éditeur de code ou IDE	sublime texte|sublaime text|seublaime text
+Notepad++	éditeur de code ou IDE	note pad plus plus|notepad plus plus|notpad plus plus|note pad++
+Neovim	éditeur de code ou IDE	neo vim|neovime|neo vime
+Vim	éditeur de code ou IDE	vime editor
+extension VS Code	éditeur de code ou IDE	extension vscode|extension v s code
+IDE	éditeur de code ou IDE	i d e|i de e
+IntelliSense	éditeur de code ou IDE	intelli sense|inteli sense|intelisense
+DevTools	éditeur de code ou IDE	dev tools|dev toules|deve tools|dev tool|devtoules
+iTerm	éditeur de code ou IDE	i term|aille terme|i terme 2
+Git Bash	éditeur de code ou IDE	gite bash|guit bash|git bache|gite bache
+WSL	éditeur de code ou IDE	w s l|double ve esse elle
+Linux	éditeur de code ou IDE	linuxe|linus os|linuxse|linouxe
+Ubuntu	éditeur de code ou IDE	ubuntou|oubountou|ubunto|ou bountou
+Debian	éditeur de code ou IDE	debiane|debianne
+Raspberry Pi	éditeur de code ou IDE	raspberi pi|rasberry pi|raspe berry pie|rasberi paille|raspberry pie
+Arduino	éditeur de code ou IDE	arduinot|ardouino|ardhuino|arduineau
+npm	outil de développement	n p m|enne pe emme|en p m
+npx	outil de développement	n p x|enne p x
+pnpm	outil de développement	p n p m|p npm|pe npm
+yarn install	outil de développement	yarne|yarn js
+pip install	outil de développement	pipe install|pip installe|pipe installe
+Homebrew	outil de développement	home brew|homebrou|home brou|aume brew|houm brew
+winget	outil de développement	win get|wine get|ouine guette|win guet
+Vite.js	outil de développement	vite js|vitejs|vite j s
+webpack	outil de développement	web pack|web paque|ouebe pack|webpaque|web packe
+ESLint	outil de développement	es lint|e s lint|es linte|eslinte|esse lint
+Prettier	outil de développement	pretti er|pretier code|pretieur|pretty er
+package.json	outil de développement	package json|package jason|pakage json|packedge json|package djeson
+package-lock.json	outil de développement	package lock json|package lock jason
+requirements.txt	outil de développement	requirements txt|requirement txt|requirements point txt|requirements t x t
+node_modules	outil de développement	node modules|node module|noude modules|nodemodules
+tsconfig	outil de développement	ts config|t s config|ts confige
+Postman	outil de développement	post man api|postemane|poste mane api
+Swagger API	outil de développement	swageur|souaguer|swagueur|souagueur
+OpenAPI	outil de développement	open api|opene api|open a p i
+cURL	outil de développement	c url|curle|ci url|keurl
+Makefile	outil de développement	meike file
+Wireshark	outil de développement	wire shark|ouaieur shark|wire sharke|waillere shark
+Chrome DevTools	outil de développement	chrome dev tools|crome dev tools|chrome dev tool|crome devtools
+Google PageSpeed Insights	outil de développement	page speed insights|pagespeed insight|page speed insight|page spid insights
+venv	outil de développement	v env|ve env
+Stack Overflow	outil de développement	stack over flow|stack overflo|staque overflow|stackoverflow|stack oveur flow|stake overflow
+Selenium IDE	outil de développement	selenium i d e
+n8n	outil de développement	n 8 n|n huit n|enne huit enne|n eight n|nait n
+Make.com	outil de développement	make com|meike com|make point com
+Zapier	outil de développement	zapieur|zapi er|zappier|zapiere
+IFTTT	outil de développement	i f t t t|ift t t
+Power Automate	outil de développement	power automete|paoueur automate
+PowerToys	outil de développement	power toys|power toyse|paoueur toys
+Tampermonkey	outil de développement	tamper monkey|tampeur monkey|tamper monkeys|tempermonkey
+Figma	outil de développement	figmat|fig ma|figuema|phigma
+FigJam	outil de développement	fig jam|figue jam|fig djam
+Notion AI	outil de développement	notion a i|notionne ai|nocheune ai
+Jira	outil de développement	jirra|djira|gira ticket|jyra
+Trello	outil de développement	trelo|trellot|trelleau|tre lo
+ClickUp	outil de développement	click up|clic up|clique up|clickeup
+Obsidian	outil de développement	obsidiane|obsidienne app|obsidyan
+Discord Bot	outil de développement	discorde bot|discord bote|discord botte
+discord.js	outil de développement	discord js|discorde js|discordjs
+discord.py	outil de développement	discord py|discorde py|discord paille
+OAuth	outil de développement	o auth|oh auth|o auf|oaute|o os auth
+Stripe API	outil de développement	straipe|strailpe
+PayPal API	outil de développement	pay pal api|paypal a p i|pepal api
+Resend API	outil de développement	ri send api|resend a p i
+Mailchimp	outil de développement	mail chimp|meil tchimp|mail chimpe|mailchimpe|mail tchimp
+Jest.js	outil ou notion de test	jeste js|jest js|djeste
+Cypress	outil ou notion de test	saille presse|sai press|cipresse|cypresse|saipress
+Playwright	outil ou notion de test	play wright|plai raite|play right|playraite|pley write|play write
+Puppeteer	outil ou notion de test	pupetir|pupeteer|puppet teer|peupetir|pupeteur js
+Selenium	outil ou notion de test	selenium web driver|selenioum|sileniom
+test unitaire	outil ou notion de test	teste unitaire|tests unitaire
+test end-to-end	outil ou notion de test	test end tout end
+code coverage	outil ou notion de test	code coverage test|code covrage|code coveurage
+bêta-test	outil ou notion de test	beta test|beta teste
+A/B test	outil ou notion de test	ab test|a b test|a slash b test
+API	terme réseau ou web	a p i|a pe i|ape ai
+API REST	terme réseau ou web	api reste|api raiste|a p i rest|reste api
+endpoint	terme réseau ou web	end point|ende point|end pointe|endepointe|enne point|end poynte
+webhook	terme réseau ou web	web hook|web houk|ouebe hook|web ouk|webouk|webhouk
+WebSocket	terme réseau ou web	web socket|web sockette|ouebe socket|websockette|web soquette
+WebRTC	terme réseau ou web	web rtc|web r t c
+HTTP	terme réseau ou web	h t t p|hache t t p|ache t t p
+HTTPS	terme réseau ou web	h t t p s|hache t t p s|ache t t p s
+localhost	terme réseau ou web	local host|locale host|local ost|local hoste|localhoste|locale oste
+payload	terme réseau ou web	pay load|pei load|peilode|payloade|pe load
+CORS	terme réseau ou web	erreur corse|c o r s
+CORS policy	terme réseau ou web	corse policy|cors polici
+timeout	terme réseau ou web	time out|taime aoute|taille meout|taim out|tailmeout|timeoute
+rate limit	terme réseau ou web	rate limite|reit limit|raite limite|rete limite|reite limite
+polling	terme réseau ou web	pauling api
+streaming SSE	terme réseau ou web	
+URL	terme réseau ou web	u r l|u erre elle
+adresse IP	terme réseau ou web	adresse i p|adresse ipe
+port 3000	terme réseau ou web	port trois mille|port trois mile
+reverse proxy	terme réseau ou web	riverse proxy|reverse proxi|reverse proxie|riveurse proxy
+proxy	terme réseau ou web	proxie
+VPN	terme réseau ou web	v p n|ve pe enne
+pare-feu	terme réseau ou web	par feu windows|parre feu
+FileZilla	terme réseau ou web	file zilla|faille zilla|file zila|filezila|faile zilla
+sitemap	terme réseau ou web	site map|saite map|sitemappe|site mape
+robots.txt	terme réseau ou web	robots txt|robot txt|robots point txt
+favicon	terme réseau ou web	favi con|favicone|fave icone|fav icon
+meta tag	terme réseau ou web	meta tague|metatag
+Open Graph	terme réseau ou web	open graphe|opeun graph|openne graph
+responsive design	terme réseau ou web	responsive dizaine|responsif design|risponsive design
+responsive	terme réseau ou web	responsif|risponsive|responsives|responcive
+mobile first	terme réseau ou web	mobaile first|mobile feurst|mobile foeurst|mobile furste
+landing page	terme réseau ou web	lending page|landingue page|landing pedge|landigne page|landing paige|lan ding page
+one-page	terme réseau ou web	ouane page|wan page
+SEO	terme réseau ou web	s e o|esse e o
+backlink	terme réseau ou web	bac link|baque linque|baklinque
+PWA	terme réseau ou web	p w a
+SSR	terme réseau ou web	s s r
+SSG	terme réseau ou web	s s g
+SaaS	terme réseau ou web	s a a s|sasse logiciel
+API key	terme réseau ou web	api quai|a p i key|api qui
+clé API	terme réseau ou web	cle a p i|clef api|clef a p i
+SDK	terme réseau ou web	s d k|esse de ka
+crawler web	terme réseau ou web	crauleur web|croleur web
+Googlebot	terme réseau ou web	google bot|gougle bot|google botte
+Google Analytics	terme réseau ou web	google analytique|google analitics|gougle analytics|google analitix
+Google Search Console	terme réseau ou web	google search consol|google seurche console|gougle search console
+Google Tag Manager	terme réseau ou web	google tag manageur|google tague manager
+JWT	sécurité informatique	j w t|ji double ve te|jason web token
+token JWT	sécurité informatique	tokene jwt|token j w t|toquene jwt
+2FA	sécurité informatique	2 fa|deux f a
+injection SQL	sécurité informatique	injection s q l|injection sequel
+XSS	sécurité informatique	x s s|ixe esse esse
+CSRF	sécurité informatique	c s r f|ci s r f
+SSL/TLS	sécurité informatique	ssl tls|s s l|certificat s s l
+Let's Encrypt	sécurité informatique	lets encrypt|let's encrypte|lets encrypte|lettes encrypt
+phishing	sécurité informatique	fishing mail|fichingue|phishingue|fiching
+malware	sécurité informatique	mal ware|malwere|male ware|malouere
+ransomware	sécurité informatique	ransom ware|rancomware|ransomwere|ranson ware
+DDoS	sécurité informatique	d dos attaque|attaque d dos|didosse
+firewall	sécurité informatique	fire wall|fayer wall|faieur wall|firewalle|faille re wall
+pentest	sécurité informatique	pen test|penne test|penteste
+bug bounty	sécurité informatique	beug bounty|bug baounty|bug bounti|beugue bounty
+zero-day	sécurité informatique	zero day|zero days|ziro day|zero dey
+captcha	sécurité informatique	capcha|cap cha|captchat|capt cha|catcha
+reCAPTCHA	sécurité informatique	re captcha|recapcha|ri captcha
+honeypot	sécurité informatique	honey pot|oni pot|honi pote
+Bitwarden	sécurité informatique	bit warden|bite warden|bitwardenne|bit ouardenne
+1Password	sécurité informatique	one password|ouane password|one passeword
+OAuth Google	sécurité informatique	
+Auth0	sécurité informatique	auth zero|os zero auth|auth 0
+RLS	sécurité informatique	r l s
+Kali Linux	sécurité informatique	cali linux|kali linuxe
+JSON	format de fichier	j s o n|jaison|djison|djeson|jisonne
+YAML	format de fichier	yamel|yamle|ya mel|iamelle|yammel|y a m l
+TOML	format de fichier	tomle|to mel fichier
+XML	format de fichier	x m l|ixe emme elle|iks m l
+CSV	format de fichier	c s v|ce esse ve
+PDF	format de fichier	p d f|pe de effe|pedeheffe
+PNG	format de fichier	p n g|pe enne ge
+JPEG	format de fichier	j p e g|jipegue|jipeg|jpegue|ji peg
+WebP	format de fichier	ouebpe|webpe
+GIF animé	format de fichier	jif anime|guif anime
+MP4	format de fichier	m p 4|mp quatre|emme pe quatre
+MP3	format de fichier	m p 3|mp trois|emme pe trois
+WAV	format de fichier	fichier wave|fichier ouave
+fichier .env	format de fichier	fichier env|fichier point env|point env|dot env|dotenv|fichier dot env
+fichier .exe	format de fichier	fichier exe|point exe|fichier point exe|fichier e x e
+fichier .bat	format de fichier	fichier bat|fichier point bat|fichier batte
+fichier ZIP	format de fichier	fichier zipe|fichier zippe|dossier zip
+APK	format de fichier	a p k|a pe ka
+fichier .md	format de fichier	fichier md|fichier m d|fichier point md
+fichier .txt	format de fichier	fichier txt|fichier t x t|fichier point txt
+GLB	format de fichier	g l b|fichier glb
+FBX	format de fichier	f b x|effe be ixe
+OBJ 3D	format de fichier	fichier obj|fichier o b j
+STL	format de fichier	s t l|fichier stl
+SRT	format de fichier	s r t|fichier srt
+UTF-8	format de fichier	utf 8|u t f 8|utf8|utf huit|u t f huit
+async/await	terme de code	async await|a sync await|asynque aouete|async a wait|asinque await|async aweit
+async	terme de code	a sync|asinque|asynck|eysinque
+fonction async	terme de code	fonction asynque|fonction a sync|fonction asinque
+asynchrone	terme de code	asincrone|assynchrone|a synchrone
+middleware	terme de code	middle ware|midel ware|midle ware|mideulware|middle wear|midelwere
+backend	terme de code	back end|bac end|back ende|bakend|baquende|bac ende
+frontend	terme de code	front end|fronte end|front ende|frontende|fronte ende|fronten
+full stack	terme de code	foule stack|full staque|foul stack|fullstack|fulle stack|foul staque
+callback	terme de code	col back|callebaque|kolbaque
+fonction callback	terme de code	fonction call back|fonction colback
+framework	terme de code	frame work|freime work|fraime work|fremeworque|frame worke|fremework
+boilerplate	terme de code	boiler plate|boileur plate|boiler plete
+bug	terme de code	beugue|bugue|beug
+debug	terme de code	debeug|dibeug|debugue|debeugue
+debugger	terme de code	debeuguer|debeugueur|debugeur
+stack trace	terme de code	stack tresse|staque trace|stacktrace|stack traisse
+stack technique	terme de code	staque technique|stack tecnique
+breakpoint	terme de code	breque point|brec point|breik point
+console.log	terme de code	console log|console point log|console logue|consol log|console dot log
+hot reload	terme de code	hot rilode|hote reload|hot re load|hot reloade
+dark mode	terme de code	darque mode|dark maude|darke mode|darc mode
+light mode	terme de code	laite mode|light maude
+useState	terme de code	youze state|iouse state|youz steite|use steite
+useEffect	terme de code	youze effect|iouse effect|use effecte|youz ifect
+useRef	terme de code	use ref|youze ref|use reffe
+useContext	terme de code	youze context
+useMemo	terme de code	use memo|youze memo
+custom hook	terme de code	custom houk|custome hook
+hook React	terme de code	houk react
+props React	terme de code	propse react
+state management	terme de code	steite management|state managemente|state manager
+lazy loading	terme de code	lezi loading|lazi loading|laisy loading|lezy loding|lasy loading
+infinite scroll	terme de code	infinit scroll|infinite scrol|infinite scrolle
+boolean	terme de code	booleane|bouleanne|bou lian|bouliane|boulean
+booléen	terme de code	boole un|bouleen
+integer	terme de code	inte geur|integeur
+float number	terme de code	flote number
+array	terme de code	arrey|a ray js|arraille|are js
+objet JSON	terme de code	objet jason|objet j s o n|objet djeson
+dictionnaire Python	terme de code	
+boucle for	terme de code	boucle fore|boucle forre
+boucle while	terme de code	boucle ouaille|boucle waile|boucle ouaile|boucle wile
+if/else	terme de code	if else|ife else|if elsse|iffe elsse
+switch case	terme de code	souitch case|switch kese|swich case
+try/catch	terme de code	try catch|traille catch|trai catch|try catche|trail catch
+null pointer	terme de code	nul pointeur|null pointeur|neule pointer
+undefined	terme de code	undefine|un define|eundifained|indefined|undefind|un defined
+programmation orientée objet	terme de code	poo programmation|programmation oriente objet
+design pattern	terme de code	dizaine pattern|design paterne|design patern|design patterne
+clean code	terme de code	cline code|clin code|cleane code|kline code
+code legacy	terme de code	code legaci|code legassi|code leguessi
+refactoring	terme de code	re factoring|refactoringue|rifactoring
+refactorisation	terme de code	refactorization|re factorisation
+spaghetti code	terme de code	code spaghetti|code spagueti
+hardcodé	terme de code	harde code|ard code
+snippet	terme de code	snipet|snipette|snippette|snipete
+wrapper	terme de code	wrappeur|wrapeur
+parser	terme de code	parseur|parceur
+linter	terme de code	linteur|lineteur
+transpiler	terme de code	transpileur|transpaileur
+runtime	terme de code	run time|reune taime|run taime|runtaime|rune time
+npm run dev	terme de code	n p m run dev|npm reun dev|npm rune dev|npm run deve
+npm install	terme de code	n p m install|npm installe|npm i install|mpm install|m p m install|end pm install|npm in stall
+stdin	terme de code	s t d in
+stdout	terme de code	s t d out
+sudo	terme de code	soudo
+plugin	terme de code	pleug in|plugine|pleugine
+add-on	terme de code	addon
+template	terme de code	templete|tem plate|templaite|tan plate|templeite
+widget	terme de code	ouidjette|widjet|wijet|ouidget|vidjet
+toggle	terme de code	togueul|toggel|togeul|togle
+dropdown	terme de code	drop down|dropdaoune|drope down|dropdaune
+sidebar	terme de code	side bar|saide bar|saille de bar|saidebar
+navbar	terme de code	nav bar|nave bar|navebar|navbarre
+footer	terme de code	footeur
+header	terme de code	hedeur|headeur|hedere|headere
+pop-up	terme de code	pop up|pope up|popeup|pop eup|popup
+modale	terme de code	fenetre modal
+tooltip	terme de code	tool tip|toultipe|toule tip|tooltipe
+hover	terme de code	hoveur|effet hover|effet overre
+scroll	terme de code	scrol|scrolle|skrol|scroule
+parallax	terme de code	para lax|parallaxes
+skeleton loader	terme de code	squeleton loader|skeleton loadeur|skeletonne loader
+spinner de chargement	terme de code	spineur de chargement|spinneur de chargement
+drag and drop	terme de code	drague and drop|drag n drop|drag en drop|draguene drop|drague n drop|drag and drope
+feature	terme de code	fitcheur|fiture|fitchure|fiteure|ficheure
+feature flag	terme de code	fitcheur flag|feature flague|fiture flag
+MVP	terme de code	m v p|emme ve pe
+proof of concept	terme de code	prouf of concept|proof of concepte|p o c
+wireframe	terme de code	wire frame|ouaieur frame|waieur frame|wireframme|wailleure frame
+mockup	terme de code	moque up|mocke up|moqueup|mok up
+design system	terme de code	dizaine system|design systeme|design sisteme
+UI	terme de code	u i design|you aille design
+UX	terme de code	u x design|you ix design|u ixe
+UI/UX	terme de code	ui ux|u i u x|ui slash ux|you aille you ix
+no-code	terme de code	no code|nocode|nau code|nocaude
+low-code	terme de code	low code|lowcode|lo code|lau code
+vibe coding	terme de code	vaibe coding|vaille be coding|vibe codingue|vibe codding|vaib coding
+vibe coder	terme de code	vaibe codeur|vibe codeur|vaibe coder
+localStorage	terme de code	local storage|locale storage|local storaje|local stoneridge|local storedge
+sessionStorage	terme de code	session storage|session storaje|session storedge
+thread	terme de code	threade|srede|tredde
+multithreading	terme de code	multi threading|multi thread|multithreade|multi tredding
+memory leak	terme de code	memori lik|memory lik|memory leek|memori leak
+FPS	terme de code	f p s
+framerate	terme de code	frame rate|freime rate|frame reite|fremerate
+CRUD	terme de code	c r u d|creude
+cron	terme de code	crone linux
+UUID	terme de code	u u i d|you you i d|uu id
+timestamp	terme de code	time stamp|taime stamp|taim stampe|time stampe|taimstamp
+algorithme	terme de code	algoritme|algorythme|algo rythme
+big data	terme de code	bigue data|big datta|bigue datta
+open data	terme de code	opeune data|openne data
+data center	terme de code	data sinter|data centeur|datacenter
+data science	terme de code	data sayence|data saillance|data saillense|data sience
+machine learning	terme de code	machine leurning|machine lerning|machine learningue|machine leurningue|machine lorning
+deep learning	terme de code	deep leurning|dip learning|dipe leurning|deep learningue|dip leurning
+CLI	terme de code	c l i
+script Python	terme de code	script paille thon|scripte python|script pyton
+bot Discord	terme de code	bot discorde|bote discord|botte discord
+extension Chrome	terme de code	extension crome|extention chrome
+hello world	terme de code	helo world|hello ouorld|hello worlde|hello weurld
+syntax error	terme de code	syntaxe error|sintax error|syntax erreur
+segfault	terme de code	seg fault|segfolte
+edge case	terme de code	edje case|edge kese|edge caise
+workaround	terme de code	oueurk around|workaraounde
+use case	terme de code	youze case|use kese|iouze case|youze kese
+user story	terme de code	youzeur story|user stori|iouzeur story
+Scrum	terme de code	screum|scrume|skrum
+product owner	terme de code	prodeuct owner|product oneur|product ownere|product auneur
+backlog	terme de code	back log|bac log|backlogue|baque logue
+roadmap	terme de code	road map|rode map|raude map|roadmappe|rodemap
+milestone	terme de code	mile stone|maile stone|mailestone|mailstone
+deadline	terme de code	dead line|ded line|dede laine|dedlaine|deadlaine
+brainstorming	terme de code	brain storming|breine storming|brainstormingue|brenstorming
+workflow	terme de code	work flow|ouorkeflo|worke flow|oueurkflow|workflo|weurk flow
+onboarding	terme de code	on boarding|onbordingue|one boarding|onbording|onne boarding
+feedback	terme de code	feed back|fide back|fidebaque|feedbaque|fid back|fide bac
+dashboard	terme de code	dash board|dache borde|dachebord|dashbord|dache board
+CRM	terme de code	c r m|ce erre emme
+ERP	terme de code	e r p|e erre pe
+call to action	terme de code	col to action|call tout action|colle to action|call to actions|c t a
+newsletter	terme de code	news letter|niouze letter|niouse leteur|newsletteure|niouzeletteur
+ChatGPT	assistant ou entreprise d'IA	chat gpt|chat g p t|chat j'ai pete|chat jpt|chatte gpt|tchat gpt
+ChatGPT Plus	assistant ou entreprise d'IA	chat gpt plus|chat g p t plus|tchat gpt plus
+GPT	assistant ou entreprise d'IA	g p t|gepete|dji pi ti
+OpenAI	assistant ou entreprise d'IA	open ai|open a i|openne ai|opeune ai|open aille|open ia
+Claude	assistant ou entreprise d'IA	clode|claud|cloude|klaude|klode
+Claude.ai	assistant ou entreprise d'IA	claude ai|claude point ai|clode ai|claude a i
+Claude Code	assistant ou entreprise d'IA	clode code|claud code|cloud code|claude cod|claude caude|klaude code|clawed code|clod code|klod code
+Claude Desktop	assistant ou entreprise d'IA	clode desktop|claud desktop|claude desque top
+Claude Cowork	assistant ou entreprise d'IA	claude co work|clode cowork|claude coworke
+Anthropic	assistant ou entreprise d'IA	antropic|an tropic|anthropik|antropique|antropik|enthropic
+Gemini	assistant ou entreprise d'IA	geminai|gemeni|djemini|geminaille|djeminai|jemini
+Google Gemini	assistant ou entreprise d'IA	google geminai|gougle gemini|google djemini|google gemeni
+Google AI Studio	assistant ou entreprise d'IA	google ai studiot|google a i studio|gougle ai studio
+NotebookLM	assistant ou entreprise d'IA	notebook lm|note book lm|notebook l m|note book l m|notbook lm|noteboucque lm
+Vertex AI	assistant ou entreprise d'IA	vertexe ai|vertex a i
+Microsoft Copilot	assistant ou entreprise d'IA	microsoft co pilot|microsoft copilote|microsoft co pilote|maicrosoft copilot
+Copilot	assistant ou entreprise d'IA	co pilot|copilotte ai|co pilote ai|copailote|copaillelot
+Perplexity	assistant ou entreprise d'IA	perplexiti|per plexity|perplex city|perplexitie|perpleksity
+Mistral AI	assistant ou entreprise d'IA	mistral a i|mistrale ai|mistral ia
+Le Chat Mistral	assistant ou entreprise d'IA	le tchat mistral
+DeepSeek	assistant ou entreprise d'IA	deep seek|dip sik|deep sick|dipe sik|dipsic|deep sik
+Grok	assistant ou entreprise d'IA	groc ai|groque ai|grok ai|grock
+xAI	assistant ou entreprise d'IA	x a i|ixe ai
+Groq Cloud	assistant ou entreprise d'IA	groq cloude|groque cloud
+Meta AI	assistant ou entreprise d'IA	meta a i|metta ai|meta ia
+OpenRouter	assistant ou entreprise d'IA	open router|openne router|open routeur|opeune routeur|open raouteur
+Replicate API	assistant ou entreprise d'IA	replikete api
+Fal.ai	assistant ou entreprise d'IA	fal ai|fale ai
+Ollama	assistant ou entreprise d'IA	olama|o lama ai|ollamma|holama|olamma|o llama
+LM Studio	assistant ou entreprise d'IA	l m studio|elle emme studio|lm studiot|elm studio
+AnythingLLM	assistant ou entreprise d'IA	anything llm|any thing llm|enissing llm
+Open WebUI	assistant ou entreprise d'IA	open web ui|openne web ui|open web u i
+GPT4All	assistant ou entreprise d'IA	gpt 4 all|gpt for all|gpt four all
+Siri	assistant ou entreprise d'IA	
+Alexa	assistant ou entreprise d'IA	alexat
+Google Assistant	assistant ou entreprise d'IA	google assistante|gougle assistant
+Apple Intelligence	assistant ou entreprise d'IA	apeul intelligence|appel intelligence|apple intelligeance
+Manus AI	assistant ou entreprise d'IA	manusse ai|manus a i
+Genspark	assistant ou entreprise d'IA	gen spark|gene spark|djen spark|genne spark
+Kimi AI	assistant ou entreprise d'IA	kimi a i|quimi ai
+DeepL	assistant ou entreprise d'IA	deep l|dip l|diple traduction|dipelle|deepelle|deep elle
+Gamma App	assistant ou entreprise d'IA	gama app|gamma apps
+GPT-4o	modèle d'IA	gpt 4o|gpt 4 o|gpt quatre o|gpt for o|gpt four o
+GPT-4	modèle d'IA	gpt 4|gpt quatre|g p t 4|gpt four
+GPT-4.1	modèle d'IA	gpt 4.1|gpt 4 point 1|gpt quatre point un
+GPT-5	modèle d'IA	gpt 5|gpt cinq|g p t 5|gpt five
+GPT-3.5	modèle d'IA	gpt 3.5|gpt 3 5|gpt trois point cinq|gpt trois cinq
+OpenAI o1	modèle d'IA	open ai o1|openai o 1
+OpenAI o3	modèle d'IA	open ai o3|openai o 3
+Claude Opus	modèle d'IA	claude opusse|clode opus|claud opus|cloud opus|clawed opus|clod opus
+Claude Sonnet	modèle d'IA	claude sonnette|clode sonnet|claud sonnet|cloud sonnet|claude sonet|clawed sonnet|clod sonnet
+Claude Haiku	modèle d'IA	clode haiku|claude aiku|claud haiku|cloud haiku|claude haikou
+Claude Fable	modèle d'IA	clode fable|claud fable|claude fabeul|cloud fable
+Gemini Pro	modèle d'IA	geminai pro|djemini pro|gemeni pro
+Gemini Flash	modèle d'IA	geminai flash|djemini flash|gemini flache|gemeni flash
+Gemma	modèle d'IA	djema google|gemma google
+Meta Llama	modèle d'IA	lama meta|llama meta
+Mistral Large	modèle d'IA	mistrale large|mistral lardge
+Mixtral	modèle d'IA	mixtrale|mix tral
+Codestral	modèle d'IA	code stral|codestrale|codstral
+Qwen	modèle d'IA	q wen|qouen|quwen|cuwen|kouenne
+DeepSeek R1	modèle d'IA	deep seek r1|dip sik r1|deepseek r 1|deepseek air 1
+DeepSeek V3	modèle d'IA	deep seek v3|deepseek v 3|dip sik v3
+LLM	modèle d'IA	l l m|elle elle emme|ellelemme
+GGUF	modèle d'IA	g g u f|gee guf|guguf|g guff|gguff
+modèle open source	modèle d'IA	modele open sourse|modele opeune source
+modèle de langage	modèle d'IA	modele de language|model de langage
+modèle de raisonnement	modèle d'IA	model de raisonnement
+transformer IA	modèle d'IA	transformeur ia|transformeur d'ia
+Cursor	éditeur de code ou agent avec IA	curseur ai|cursor ai|curseur ide|keurseur|cursor ide|curseur ia
+Windsurf IDE	éditeur de code ou agent avec IA	wind surf ide|windsurf ai|windsurfe ide|wind surf ai|ouinde surf ide
+Codex	éditeur de code ou agent avec IA	codexe|co dex|caudex|kodex
+OpenAI Codex	éditeur de code ou agent avec IA	open ai codex|openai codexe|open ai co dex
+Codex CLI	éditeur de code ou agent avec IA	codexe cli|codex c l i|co dex cli
+Gemini CLI	éditeur de code ou agent avec IA	gemini c l i|geminai cli|djemini cli
+Google Antigravity	éditeur de code ou agent avec IA	google anti gravity|google antigraviti|anti gravity ide
+Google Jules	éditeur de code ou agent avec IA	google djoules
+Lovable.dev	éditeur de code ou agent avec IA	lovable dev|lovable ai|loveable dev|leuveubeul|lovabeul|loveubeul
+Bolt.new	éditeur de code ou agent avec IA	bolt new|bolte new|bolt niou|bolt point new|bolt niew
+v0.dev	éditeur de code ou agent avec IA	v0 dev|v zero dev|v 0 dev|ve zero dev
+Replit	éditeur de code ou agent avec IA	repl it|re plit|ripplite|replite|replitte|ripelit
+Replit Agent	éditeur de code ou agent avec IA	repl it agent|replite agent|replit agente
+Base44	éditeur de code ou agent avec IA	base 44|base quarante quatre|beis 44
+Devin AI	éditeur de code ou agent avec IA	devin a i|devin ia
+Cline	éditeur de code ou agent avec IA	claine vscode
+Roo Code	éditeur de code ou agent avec IA	rou code|roue code|roo cod|roo code vscode
+Kilo Code	éditeur de code ou agent avec IA	kilo cod|quilo code
+Continue.dev	éditeur de code ou agent avec IA	continue dev|continue point dev
+OpenCode	éditeur de code ou agent avec IA	openne code|opeune code
+Trae	éditeur de code ou agent avec IA	
+Kiro	éditeur de code ou agent avec IA	quiro ide
+Tabnine	éditeur de code ou agent avec IA	tab nine|tabe naine|tab naine|tabnaine
+Codeium	éditeur de code ou agent avec IA	codium ai|code ium|codeiome
+Firebase Studio	éditeur de code ou agent avec IA	fire base studio|firebase studiot
+Claude Artifacts	éditeur de code ou agent avec IA	claude artefacts|clode artifacts|claude artefact
+artifact Claude	éditeur de code ou agent avec IA	artefact claude|artifacte claude
+CLAUDE.md	éditeur de code ou agent avec IA	claude md|claude point md|claude m d|clode md
+AGENTS.md	éditeur de code ou agent avec IA	agents md|agent md|agents point md
+Cursor Rules	éditeur de code ou agent avec IA	curseur rules|cursor roules|cursor rule
+Claude Agent SDK	éditeur de code ou agent avec IA	claude agent s d k|clode agent sdk
+subagent	éditeur de code ou agent avec IA	sub agent|seube agent|sous agent ia
+sous-agent	éditeur de code ou agent avec IA	sous agent
+skill Claude	éditeur de code ou agent avec IA	clode skill|skil claude
+Midjourney	générateur d'images	mid journey|mide journey|mid journee|midjourne|midjournet|mid djeurney
+DALL-E	générateur d'images	dall e|dali ia|dalle e|dal e
+Stable Diffusion	générateur d'images	steibeul diffusion|stable difusion|steble diffusion|stabeul diffusion|stable diffusionne
+SDXL	générateur d'images	s d x l|sd xl|stable diffusion xl
+Flux.1	générateur d'images	
+Flux Kontext	générateur d'images	flux context
+Black Forest Labs	générateur d'images	black forest lab|blaque forest labs
+Nano Banana	générateur d'images	nano banane|nanobanana|nano bananna|nano bananas
+Google Imagen	générateur d'images	google imagene|gougle imagen|imagen google
+GPT Image	générateur d'images	g p t image|gpt imedge
+Ideogram	générateur d'images	ideogramme ai|ideo gram|ideograme|ideogram ai|aidiogram
+Leonardo AI	générateur d'images	leonardo a i|leonardeau ai|leonardo ia|leo nardo ai
+Adobe Firefly	générateur d'images	adobe fire fly|adobe fayer flaille|adobe faillere flaille|adobe firefli
+Canva	générateur d'images	canvat|kanva
+Recraft	générateur d'images	re craft ai|ricrafte|recrafte|ri craft
+Krea AI	générateur d'images	crea ai|krea a i
+Freepik	générateur d'images	free pik|fripik|fripique|free pique|fripic
+ComfyUI	générateur d'images	comfy ui|confy ui|comfi ui|comfy u i|confi ui|comfy you aille|comfy you eye
+Automatic1111	générateur d'images	automatic 1111|automatique 1111|automatic onze onze
+Civitai	générateur d'images	civit ai|civi tai|civitaille|si vitai
+ControlNet	générateur d'images	control net|control nette
+modèle LoRA	générateur d'images	lo ra ia
+inpainting	générateur d'images	in painting|inepainting|inpeintingue|in peinting
+outpainting	générateur d'images	out painting|aoute painting|out peinting
+negative prompt	générateur d'images	negatif prompt|negative promte|negative prompte|negative promt
+prompt négatif	générateur d'images	promte negatif|promt negatif|prompte negatif
+text-to-image	générateur d'images	text to image|texte to image|text tout image
+image-to-image	générateur d'images	image to image|image tout image
+upscaler	générateur d'images	up scaler|eupscaleur|upscaleur|up scaleur|upskeleur
+Magnific AI	générateur d'images	magnific a i|magnifike ai
+Topaz Labs	générateur d'images	topaze labs|topaz lab|topaze ai
+remove.bg	générateur d'images	remove bg|remove b g|rimouve bg|remouve bg
+Photoroom	générateur d'images	photo room|foto room|photo roum|photo roume
+Sora	générateur de vidéo ou d'avatar	sora ai|sora d'openai
+Runway ML	générateur de vidéo ou d'avatar	runway m l|run way ml|runway ai|reunway ml|runouais ml
+Runway Gen-4	générateur de vidéo ou d'avatar	runway gen 4|runway gen quatre|run way gen 4
+Kling AI	générateur de vidéo ou d'avatar	clingue ai|kling a i|cling ai|klingue ai
+Google Veo	générateur de vidéo ou d'avatar	google vio|gougle veo
+Google Flow	générateur de vidéo ou d'avatar	google flo ia|google flow ai
+Pika Labs	générateur de vidéo ou d'avatar	pica labs|pika lab
+Luma Dream Machine	générateur de vidéo ou d'avatar	louma dream machine|luma drim machine|luma dream machin
+Hailuo AI	générateur de vidéo ou d'avatar	hailouo ai|ailuo ai|hai luo ai
+Higgsfield	générateur de vidéo ou d'avatar	higgs field|higs field|igsfield|higgsfilde
+Seedance	générateur de vidéo ou d'avatar	seed dance|sid dance|sidance ai
+Wan 2.2	générateur de vidéo ou d'avatar	wan 2 2|wan video ai
+HeyGen	générateur de vidéo ou d'avatar	hey gen|he gene|heygene|hey djen|ey gen
+Synthesia	générateur de vidéo ou d'avatar	synthesia ai|sintesia|synthezia|synthe sia
+CapCut	générateur de vidéo ou d'avatar	cap cut|cape cut|cap cute|capcute|cap cutte|capecut
+Opus Clip	générateur de vidéo ou d'avatar	opusse clip|opus clips|opus clip ai
+Descript	générateur de vidéo ou d'avatar	descripte ai|dis cript ai
+InVideo AI	générateur de vidéo ou d'avatar	in video ai|invideo a i|in video a i
+Remotion	générateur de vidéo ou d'avatar	ri motion js|remocheune|rimotion|remotion js
+text-to-video	générateur de vidéo ou d'avatar	text to video|texte to video|text tout video
+image-to-video	générateur de vidéo ou d'avatar	image to video|image tout video
+deepfake	générateur de vidéo ou d'avatar	deep fake|dip fake|dipe feke|dipfake|deepfaike|deep feque
+lip sync	générateur de vidéo ou d'avatar	lipe sync|lip sink|lipsync|lip synchro|lip sinc
+face swap	générateur de vidéo ou d'avatar	fesse swap|face souap|faceswap|face swape|fece swap
+ElevenLabs	générateur de voix ou de musique	eleven labs|eleven lab|elevene labs|ileven labs|elle even labs|onze labs
+Suno	générateur de voix ou de musique	souno|suno ai|sunau ai|soulno
+Udio	générateur de voix ou de musique	udio ai|youdio ai|oudio ai
+text-to-speech	générateur de voix ou de musique	text to speech|texte to speech|text to spitch|texte tout spitch|text tout speech
+speech-to-text	générateur de voix ou de musique	speech to text|spitch to text|speech tout text|spitch tout texte
+TTS	générateur de voix ou de musique	t t s|te te esse
+synthèse vocale	générateur de voix ou de musique	sinthese vocale|synthaise vocale
+clonage de voix	générateur de voix ou de musique	clonage vocale|voice cloningue
+Wispr Flow	générateur de voix ou de musique	whisper flow|wisper flow|ouisper flow|wisper flo
+Superwhisper	générateur de voix ou de musique	super whisper|super wisper|super ouisper
+Deepgram	générateur de voix ou de musique	deep gram|dip gram|dipgram|deepgramme
+RVC	générateur de voix ou de musique	r v c|retrieval voice conversion
+prompt	terme d'IA ou de prompt	promte|promt|pronpt|prompe|prompth
+prompt engineering	terme d'IA ou de prompt	promte engineering|prompt ingeniering|promt engineering|prompt enginiring|prompt engeenering|prompt engine earring
+prompt engineer	terme d'IA ou de prompt	promte engineer|prompt enginir|promt engineer|prompt ingenieur
+ingénierie de prompt	terme d'IA ou de prompt	ingenierie de promte|ingenierie du prompt|ingenieurie de prompt
+prompt système	terme d'IA ou de prompt	promte systeme|promt systeme|prompte systeme|sisteme prompt
+méga-prompt	terme d'IA ou de prompt	mega prompt|mega promte|megaprompt|mega promt
+prompt injection	terme d'IA ou de prompt	promte injection|promt injection
+prompt chaining	terme d'IA ou de prompt	promte chaining|prompt tchaining|prompt cheining
+prompt caching	terme d'IA ou de prompt	promte caching|prompt cachingue|prompt cashing
+jailbreak	terme d'IA ou de prompt	jail break|djel brec|djail break|jailbreke|gele breque|djeilbreak
+token	terme d'IA ou de prompt	tokene|toquene|tokenne|tokin|taukene
+tokens	terme d'IA ou de prompt	tokenes|toquenes|tokennes
+tokenizer	terme d'IA ou de prompt	tokenizeur|tokenaizer|tokenaizeur|toke naizer
+fenêtre de contexte	terme d'IA ou de prompt	fenetre de context|fenetre contextuelle|contexte window
+few-shot	terme d'IA ou de prompt	few shot|fiou shot|fiou chotte|few shotte|fioushot
+zero-shot	terme d'IA ou de prompt	zero shot|ziro shot|zero shotte|zero chotte
+one-shot prompt	terme d'IA ou de prompt	one shot prompt|ouane shot prompt|one shot promte
+chain of thought	terme d'IA ou de prompt	tchaine of sote|chain of sought|chain of tought|chene of thought|chain of taught
+agent IA	terme d'IA ou de prompt	agent i a|agente ia
+agentique	terme d'IA ou de prompt	agentic|agentik|agen tique|ajentic
+multi-agent	terme d'IA ou de prompt	multi agent|multiagent|multi agente
+MCP	terme d'IA ou de prompt	m c p|emme ce pe
+serveur MCP	terme d'IA ou de prompt	serveur m c p|serveurs mcp|serveur emme ce pe
+tool calling	terme d'IA ou de prompt	toule calling|tool colling|toul coling
+function calling	terme d'IA ou de prompt	feunction calling|function colling|fonction calling
+RAG	terme d'IA ou de prompt	r a g
+embedding	terme d'IA ou de prompt	embeding|embeddingue|embedingue|imbedding
+fine-tuning	terme d'IA ou de prompt	fine tuning|faine tuning|fine tuningue|finetuning|faine tiouning
+fine-tuné	terme d'IA ou de prompt	faine tune
+RLHF	terme d'IA ou de prompt	r l h f
+hallucination IA	terme d'IA ou de prompt	halucination ia|hallucination de l'ia|halucination de l'ia
+quantization	terme d'IA ou de prompt	quantisation|quantizacheune|quantizassion
+dataset	terme d'IA ou de prompt	data set|data cette|datasset|data sette
+benchmark	terme d'IA ou de prompt	bench mark|benche marque|benchmarque|bench marque|bainchmark
+réseau de neurones	terme d'IA ou de prompt	reseau de neurone|reseaux de neurones
+IA générative	terme d'IA ou de prompt	ia generatif|i a generative
+intelligence artificielle	terme d'IA ou de prompt	intelligence artificiel|inteligence artificielle
+AGI	terme d'IA ou de prompt	a g i|a gi ai
+chatbot	terme d'IA ou de prompt	chat bot|tchat bot|chatte bot|tchatbot|chatbotte|chat botte
+GPT personnalisé	terme d'IA ou de prompt	gpt custom|custome gpt
+instructions personnalisées	terme d'IA ou de prompt	instruction personnalisees
+vision par ordinateur	terme d'IA ou de prompt	computeur vision
+OCR	terme d'IA ou de prompt	o c r|o ce erre
+computer use	terme d'IA ou de prompt	computeur use|computer youze|compiouteur use
+deep research	terme d'IA ou de prompt	deep recherche|dip research|deep riseurch|dipe riceurche|deep ricerche
+mode réflexion	terme d'IA ou de prompt	mode thinking
+modèle multimodal	terme d'IA ou de prompt	modele multi modal|model multimodal|modele multimodale
+multimodal	terme d'IA ou de prompt	multi modal|multi modale|multimodale
+guardrails	terme d'IA ou de prompt	guard rails|gard rails|gardes rails ia|gardreils
+garde-fou	terme d'IA ou de prompt	garde fou|gardes fou|garde foux
+context engineering	terme d'IA ou de prompt	contexte engineering|context enginiring|context ingeniering
+humanizer	terme d'IA ou de prompt	humanizeur|humanaizer|youmanaizer
+détecteur d'IA	terme d'IA ou de prompt	detecteur d'i a|detecteur ia
+GPTZero	terme d'IA ou de prompt	gpt zero|g p t zero|gpt ziro
+GPU	terme d'IA ou de prompt	g p u|ge pe u
+VRAM	terme d'IA ou de prompt	v ram|ve ram|vram gpu|vi ram
+NVIDIA	terme d'IA ou de prompt	n vidia|en vidia|envidia|nevidia|invidia
+agentic	terme d'IA ou de prompt	a gentic|agentik|ajentic|agen tic
+system prompt	terme d'IA ou de prompt	cistern prompt|system promp
+Postgres	outil de développement	postgress|post gress|post gres

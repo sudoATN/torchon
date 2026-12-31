@@ -1,0 +1,361 @@
+@modele3d
+realistic|photorealistic|lifelike|like real life = proportions taken from real objects, bevelled edges, roughness that varies from place to place and wear where hands touch
+stylish|styli[sz]ed|badass|slick = a silhouette that reads in pure black, shapes exaggerated but consistent, and few materials with strong contrast
+low.?poly|minimalist = visible flat faces, one plain colour per material, no noisy texture and a silhouette that reads from afar
+cartoony?|cute|kawaii = round and slightly stocky shapes, oversized details, bold colours and well softened edges
+cozy|cosy|warm = low warm light from visible lamps, wood, fabrics with a visible weave and objects placed slightly askew
+dark|creepy|scary|gloomy = a single visible light source, blacks that keep detail, dust in the air and damp or flaking surfaces
+modern|clean|sleek = simple volumes, thin regular joints, few materials and one large soft light coming from one side
+old(?! (?:neighbou?rs?|friends?|uncle|aunt|man|woman|lady|father|mother|teacher|dog|cat)\b)|worn|damaged|rusty|weathered = knocks on the edges, grime in the recesses, sun-faded tints and visible repairs
+(?:highly |super |very )?detailed = details grouped near what people look at, screws, joints and seams at the right size, and large calm areas around them
+futuristic|sci.?fi|cyberpunk = panels cut as if they could be taken apart, cables that start and end somewhere, small and useful lights
+plastic.?looking|looks like plastic|too (?:clean|smooth) = to avoid: perfectly smooth surfaces, identical reflections everywhere, razor-sharp edges and light with no direction
+k: real scale, bevel, roughness, texel density, clay render, UV unwrap, watertight volume, ambient occlusion, normals
+? Which software do you use, and which version? | My 3D software | support
+? What is the model for: a picture, a game, an animation or a print? | Use of the model | but
+? What are the real dimensions? | The real dimensions | matiere
+? Which style do you want: realistic, stylised or very simple? | The style I want | style
+? What have you already modelled, and what do you dislike about it? | What already exists | essai
+
+@agents
+perfect|flawless|spotless = every point of the request proved by a test that another agent ran again, with no serious defect still open
+fast|quick|quickly = independent tasks launched together, the others in order, and no agent waiting for another without a reason
+autonomous|on (?:their|its) own|without me = everyday choices made and written down without asking, choices that cannot be undone kept for the person
+serious|rigorous|thorough = files read in full, new tests at every round and no claim without the command that proves it
+regular|regularly|often = a short report after each finished step, with what is proved, what failed and what is left
+organi[sz]ed|tidy|neat = a single shared plan, one owner per file and a separate scratch folder for each agent
+smart|clever|intelligent = the work cut where the pieces touch the least, and the biggest risk tried first
+simple|not too complicated = as few agents as this work allows, with a brief that fits on one page for each of them
+safe|reliable|solid = a check done by someone other than the author, a copy before any change and a way back
+all over the place|a mess|chaotic = to avoid: two agents on the same file, briefs that contradict each other and summaries nobody checked
+k: self-contained brief, reserved file, verifiable stop condition, cross review, proof, progress report, rollback
+? How will we know the work is really finished? | What proves it is finished | but
+? What are they not allowed to touch? | Off limits | probleme
+? Which tool do you use to run the agents? | My agent tool | support
+? Is there a limit on time or spending? | My limit | budget
+? What has already been tried? | Already tried | essai
+
+@videoia
+cinematic|like (?:a|in a) (?:real )?(?:movie|film) = a lens and a distance chosen for each shot, light from a visible source and a slow camera move that has a reason
+realistic|lifelike|believable = small slow gestures, ordinary light, skin and fabric with marks, and the slight noise of a phone or a camera
+stylish|badass|slick = a two-colour palette, strong backlight, a low angle and one clear action
+dynamic|fast.?paced|punchy|energetic = one fast movement per shot, a camera that follows the subject closely and the cut placed mid-gesture
+epic|grand|insane|mind.?blowing = a tiny figure in a huge landscape, a camera that slowly pulls back and wind in the fabrics
+funny|hilarious|silly = an absurd situation played completely straight, a still shot and a reaction that comes one second too late
+sad|touching|moving = a face up close, a restrained gesture, late afternoon light and almost no camera movement
+scary|creepy|terrifying|spooky = a threat barely visible in the background, a camera moving forward too slowly and a low continuous sound
+beautiful|gorgeous|stunning = a precise time of day and weather, a single light source and depth between foreground and background
+dark|moody = a single lamp or window in the frame, blacks that stay readable and a subject separated from the background by a lit edge
+k: one action per shot, single camera move, starting image, repeated description, shot length, described sound
+? Which generator do you use, and how long is each shot? | My video generator | support
+? How long should the finished video be? | Total length | duree
+? Does the same character come back in several shots? | My character | personnes
+? Where will it be published, vertical or horizontal? | The final format | but
+? What mood are you after, with an example? | The mood I want | style
+
+@automate
+simple|basic|not too complicated = a single trigger, as few steps as possible and step names that say what they do
+reliable|solid|(?:that )?(?:never|doesn't) breaks? = a new attempt when the service is down, an alert if it still fails and no item handled twice
+on its own|automatic\w*|hands.?off = a trigger at a fixed time or when an item arrives, and a message only when something is wrong
+fast|quick|instant|right away = a trigger when the item arrives rather than a check every fifteen minutes
+clean|tidy|organi[sz]ed = file names always built the same way, one folder per state and a log of what was handled
+free|cheap|without paying = the number of actions per month counted from the start and compared with the limit of the free plan
+safe|secure = keys kept in the settings of the service, rights limited to what is needed and nothing deleted for good
+smart|clever|intelligent = written, readable rules for common cases, and a folder to check by hand for doubtful ones
+quiet|not spammy|without spamming = a single grouped summary at a fixed time instead of one message per item
+a mess|messy|chaos|chaotic = to avoid: duplicates, file names that keep changing and items lost without anyone knowing
+k: trigger, rerun without duplicates, failure alert, dry run, log, plan limit, keys out of the text
+? Which services or programs must be connected? | Services to connect | support
+? What should trigger it, and how many times a day? | The trigger | date
+? What should happen when an item is odd or incomplete? | Odd cases | probleme
+? Who should be told if it fails, and how? | Who to alert | personnes
+? Can you pay for a subscription, or must it stay free? | My budget | budget
+
+@tableur
+simple|basic|not too complicated = a single entry sheet, few columns, drop-down lists and no macros
+clear|readable|clean|tidy = frozen headers, numbers aligned right with their unit, one colour kept for the cells to fill in
+nice|pretty|beautiful|stylish = few lines, a single accent colour, airy rows and totals that stand apart
+automatic\w*|on its own|by itself = formulas that extend to new rows and a summary that updates without copying anything
+complete|full|detailed = data on one side, calculations on the other and a summary page that answers the questions people really ask
+pro|professional|serious = assumptions grouped in named cells, units written down and a check line that must come to zero
+fast|quick|in two clicks = entry from the keyboard, one row per entry and the date filled in without effort
+reliable|error.?free|accurate = a check on what is typed in each column and a total worked out in two ways
+a mess|messy|confusing = to avoid: merged cells, several pieces of information in one cell and figures typed inside formulas
+scalable|that lasts|long.?term = one more year without redoing a sheet, a date column and categories kept in a separate list
+k: one row per entry, data and calculations apart, named cell, drop-down list, pivot table, total check, number stored as text
+? Which program do you use: Excel, Google Sheets or another, and in which language? | My spreadsheet program | support
+? Which columns do you already have, with one sample row? | My columns | matiere
+? Which question should the sheet answer? | What I want to know | but
+? Who will fill it in, and how many times a week? | Who fills it in | personnes
+? Which period should it cover? | Period covered | date
+
+@diapos
+simple|clean|minimal\w* = one sentence and a single picture or figure per screen, with plenty of space around it
+pro|professional|serious|corporate = the same grid everywhere, titles written as full sentences and sources in small print
+stylish|slick|wow|stunning = a large full-page picture at the key moments, one huge figure on its own and calm screens in between
+modern|sleek = a plain background, a very readable typeface and one accent colour kept for what people must look at
+convincing|persuasive|compelling|impactful = the audience's problem first, one proof per claim and the precise request at the end
+funny|fun|playful = one offbeat picture in the right place, a single joke per part and no useless decoration
+short|quick|brief = one idea per minute of talk and an order that can be cut in the middle without losing the point
+clear|easy to (?:understand|follow) = the audience's own words, a diagram before the details and a single message per chart
+not (?:too )?(?:boring|dull)|engaging = a question asked early, a true example before the theory and a change of pace every three slides
+crowded|too much text|walls? of text = to avoid: paragraphs on screen, lists of six points and a speaker who reads the slides aloud
+k: title that concludes, one idea per screen, speaker notes, one-message chart, thread of titles, stand-alone version
+? Who will be in the room, and what do they already know? | My audience | personnes
+? What should they decide or remember at the end? | What they should remember | but
+? How long will you speak? | My speaking time | duree
+? Will it be presented aloud or read without you? | Presented or read alone | support
+? Which real figures or examples do you have? | My figures and examples | matiere
+
+@electronique
+simple|basic|for beginners? = ready-made modules, a breadboard with no soldering and a single power supply
+small|compact|tiny = a small board, short wires and room for the battery planned from the start
+battery.?powered|on batter(?:y|ies)|wireless|portable = sleep between two readings and power use worked out for each part
+reliable|solid|sturdy = soldered joints instead of a breadboard, a capacitor near the motors and an automatic restart if the program hangs
+precise|accurate = a sensor calibrated against a real reference, several readings averaged and wires kept away from motors
+cheap|low.?cost = common parts, a single board and the full list including resistors and connectors
+connected|on my phone|over wi.?fi = a board with built-in Wi-Fi, automatic reconnection and correct behaviour with no network
+outdoors?|outside|waterproof|weatherproof = a sealed case with cable glands, a vent against condensation and a protected power supply
+silent|quiet = high-frequency drive, a motor isolated from the case and no fan
+nice|pretty|neat|clean = wires of the same length, a closed case and status lights that can be switched off
+k: logic voltage, current per pin, common ground, pull-up resistor, decoupling capacitor, module tested alone, pin-by-pin wiring
+? Which board and parts do you already have? | My hardware | support
+? How will it be powered? | The power supply | matiere
+? Where will it be installed? | The place | lieu
+? Have you soldered or programmed before? | My level | essai
+? How much do you want to spend at most? | My budget | budget
+
+@jeuderole
+funny|fun|silly = characters who take a ridiculous problem seriously, unexpected consequences and room for the players' ideas
+(?:(?<=make it )|(?<=very )|(?<=really )|(?<=pretty )|(?<=something )|(?<=quite ))dark(?! (?!(?:and|but|with|for|please)\b)\w)|dark(?= (?:story|tone|campaign|adventure|quest|one.?shot|fantasy|session|scenario|setting)\b)|grim|gritty = a choice where every way out costs something, a place with a past and an enemy with reasons
+scary|creepy|terrifying|horror = a threat heard before it is seen, supplies that run low and an exit that closes
+epic|grand|insane = a stake bigger than the group, a place collapsing during the fight and a final choice with no right answer
+simple|easy|for beginners? = one new rule per scene, a clear goal in the first minute and three leads at most
+hard|difficult|hardcore|challenging = enemies who use the terrain, a clock that moves forward and an escape that is always possible
+mysterious|intriguing|mystery = three clues for every truth, a witness who lies for a simple reason and a false lead that closes quickly
+short|one.?shot|in one evening = a start in the middle of the action, three scenes, and an ending that still works if one is skipped
+immersive|atmospheric = two senses described per place, an object to touch on the table and names that are easy to say
+not (?:too )?(?:boring|slow)|fast.?paced = an event ready to drop as soon as the table hesitates and no scene where one player acts for long
+k: situation rather than story, three clue rule, goal of each character, clock, text to read aloud, planned hint
+? Which rules do you play with? | My game rules | support
+? How many players, and how experienced are they? | My players | personnes
+? How long should the game last? | Length of the game | duree
+? What mood do they like? | The mood | style
+? What must stay out of the story? | To leave out | probleme
+
+@stream
+stylish|badass|slick|sick = one shape reused everywhere, one accent colour and frame corners rather than a full frame
+simple|clean|minimal\w* = a thin frame around the camera, a single text on screen and nothing in the centre
+gaming|gamer|neon|rgb = an almost black background, a single neon line and cut corners, with no light that blinks all the time
+cute|kawaii|cozy|cosy = rounded shapes, soft tints, a small mascot in one corner and a slow animation
+pro|professional|like the big (?:ones|streamers) = the same margins on every scene, transitions under a second and a polished waiting screen
+animated|dynamic = a slow discreet loop, and real movement only when somebody subscribes
+smooth|lag.?free|stable = a steady frame rate rather than a sharper picture, and a bitrate set below the measured upload speed
+good quality|high quality|hd|sharp|crisp = a picture at the size really sent, a light in front of the face and encoding left to the graphics card
+good (?:sound|audio)|clear (?:sound|audio) = a microphone close to the mouth, a light noise filter and music well below the voice
+cluttered|too much stuff|crowded = to avoid: alerts in the centre, several counters at once and a frame that eats the picture
+k: free area, transparent background, readable on a phone, upload bitrate, hardware encoding, test recording, voice in front
+? Which game or type of stream is it for? | My type of stream | but
+? Which program do you use, and on which computer? | My program and my PC | support
+? What upload speed have you measured? | My upload speed | matiere
+? Which colours or mood does your channel have? | The mood of my channel | style
+? What is wrong with it today? | What is wrong | probleme
+
+@jardin
+easy|low.?maintenance = perennials suited to the place, soil covered with mulch and rare but deep watering
+beautiful|pretty|nice|gorgeous = three heights, the same plants repeated in groups and flowers that take over from one another through the seasons
+natural|wild = native plants, one part left to go to seed and no straight lines
+colou?rful|full of flowers = flowers that follow one another from spring to autumn and two or three colours that come back
+small|tiny = climbing plants, deep pots and only one thing per container
+shady|shaded|dark|no sun = light foliage, woodland plants and no fruiting plant that needs six hours of sun
+organic|no chemicals|chemical.?free = compost, companion plants, picking by hand and a net rather than a treatment
+productive|to eat|high.?yield = sowing spread every two weeks, vegetables picked over a long time and ground in use all year
+hard to kill|that survives?|indestructible = succulents or hardy perennials, a pot with a hole and water only when the soil is dry
+dying|sick|yellowing|sad = to check first: the soil two fingers deep, the colour of the roots and the light received
+k: climate zone, exposure, draining soil, planting distance, last frost, mulch, adult size, toxic plant
+? Which region are you in, and at what altitude? | My region | lieu
+? How many hours of sun does the spot get? | Sun received | matiere
+? In the ground, in a planter or in pots, and how big? | Space available | support
+? How much time a week can you give it? | My time per week | duree
+? Do children or animals go there? | Children and animals | personnes
+
+@animal
+calm|calmer|quiet = exercise suited to its age, a place of its own where nobody bothers it and calm rewarded before it gets excited
+obedient|well.?behaved|that listens = one word per order, three-minute sessions and a reward given within the second
+house.?trained|potty.?trained|clean = trips out at fixed times, cleaning that really removes the smell and never any punishment afterwards
+happy|happier = something to chew, search for and hide in every day, and contact that it chooses itself
+alone|when (?:we|i) (?:leave|go out|am out) = absences of a few seconds at first, lengthened only while it stays relaxed
+scared|afraid|fearful|anxious|stressed = a distance at which it stays calm, a very slow approach and no forcing
+aggressive|bit(?:es|ing)|scratch\w* = warning signs spotted early, distance and a vet's opinion before any exercise
+fast|quickly|in a week = progress counted in days without incident, with only one change at a time
+old|older|elderly = shorter efforts, a floor that is not slippery and a check for pain before talking about character
+natural|homemade = a diet checked by a vet, with no onion, grapes, chocolate or cooked bones
+k: hidden pain, immediate reward, same rule for everyone, stress signals, desensitisation, enrichment, food transition
+? Which animal, how old and how big? | My animal | matiere
+? Since when, and what changed at that time? | When it started | date
+? Does it eat, drink and sleep as usual? | Its general state | probleme
+? What have you already tried? | Already tried | essai
+? Who lives with it at home? | Who lives with it | personnes
+
+@budget
+simple|easy|not too complicated = three or four large categories, a single free amount per week and five minutes of tracking
+realistic|that lasts|sustainable = some money for pleasure, a margin for surprises and amounts taken from real spending
+fast|quickly|as soon as possible = the biggest fixed costs renegotiated first, before counting coffees
+tight|broke|struggling = rent, food and transport first, then one expense postponed and one form of help to ask for
+without (?:suffering|giving up everything) = forgotten expenses removed, the enjoyable ones kept and savings taken out on payday
+automatic\w*|on its own|by itself = transfers scheduled on payday to a separate account
+together|as a couple|shared|joint = one account for shared expenses, a share that follows income and free money for each person
+clear|visual|readable = a single page, what is left to live on written large and the gap with last month
+safe|careful|risk.?free = a reserve of a few months available at once before any investment
+a mess|messy|no idea = to avoid: guessed amounts, forgotten subscriptions and instalment payments piling up
+k: money left to live on, yearly costs per month, total cost of credit, emergency reserve, fixed cost, rate
+? How much is left after rent and bills? | What I have left | budget
+? What is the goal, and by when? | My goal and date | date
+? Do you have debts or instalment payments? | My debts | probleme
+? Who depends on this budget? | People concerned | personnes
+? What have you tried that did not last? | Already tried | essai
+
+@photo
+beautiful|pretty|nice|gorgeous = soft light from the side, a plain background and a single subject that stands out
+pro|professional|like a pro = the same light and distance for the whole series, a plain background and straight lines
+sharp|crisp|not blurry = a speed high enough for the movement, a steady camera and focus on the eye or the detail that matters
+blurred background|bokeh|blurry background = a subject far from its background, a camera close to the subject and the widest aperture available
+natural|candid|not posed = gestures in progress, window light and several shots taken without warning
+at night|dark|in the dark = a camera resting on something, a self-timer and light that already exists in the scene
+bright|well.?lit = a subject turned towards the window, a white card opposite to soften the shadows and the lamps switched off
+stylish|original|creative = a very low or very high point of view, a hard shadow and a lot of empty space on one side
+moving|in motion|action|sports? = a fast shutter speed, a short burst and some space left in front of the subject
+ugly|yellow|dull|flat = to avoid: the ceiling light, the flash from the front and two lights of different colours
+k: direction of light, a single light colour, shutter speed, aperture, sensitivity, focus, consistent series
+? Which camera or phone do you use? | My camera | support
+? What are the photos for? | Use of the photos | but
+? Where, and at what time, do you take them? | Place and time | lieu
+? What is wrong with the ones you already took? | What is wrong now | probleme
+? What mood do you want? | The mood I want | style
+
+@cadeau
+original|unusual|different = a precise link with a habit or a shared story, impossible to find in a list of gifts
+useful|practical|handy = something they already use every week, in a clearly better version
+funny|fun|silly = a joke only they will get, together with an object that is really useful
+touching|moving|sentimental|emotional = a shared memory made visible, with a few handwritten lines
+personali[sz]ed|personal|unique = a detail only you know, kept discreet, rather than a first name printed large
+small|little|symbolic = a very good version of a small thing rather than a poor version of a big one
+classy|chic|luxury|elegant = a material that ages well, no visible brand and careful wrapping
+homemade|handmade|diy = a project finished in one evening, with a beautiful material and a simple finish
+last.?minute|for tomorrow = an experience booked online, announced with a handwritten note
+clich\w+|cheesy|generic|boring = to avoid: the ready-made gift box, the object with a slogan and gear this person already owns
+k: real habit, consumable, moment to live, gear already owned, exchange possible, handwritten note
+? What does this person really do in their free time? | What they like doing | matiere
+? How much do you want to spend? | My budget | budget
+? When do you need it by? | The date | date
+? Which gift did they like, or dislike, before? | Past gifts | essai
+? Who is this person to you? | The person | personnes
+
+@enquete
+serious|solid|reliable = original sources opened and dated, two independent confirmations and the limits of each study
+complete|thorough|in.?depth|deep = opposing views, the latest figures and what nobody has measured yet
+quick|fast|in short = the answer in three sentences, the three safest sources and what is still uncertain
+neutral|objective|unbiased = the best argument of each side, in its own words, then what the facts show
+recent|up.?to.?date|current = a date written next to each figure and a search for what has changed since
+simple|easy to understand = one idea per paragraph, an order of magnitude people can picture and no term without its explanation
+scientific|stud(?:y|ies) = reviews of several studies before a single study, with the number of people followed
+figures|numbers|data.?driven = figures with their year, their country and the way they were counted
+local|in my country = official sources of the country, and a clear note when the figure comes from elsewhere
+fake|dodgy|bogus|sketchy = to avoid: a copied press release, a ranking paid for by a brand and a figure with no author
+k: original source, date, independent sources, opposing view, established or disputed, method, opened link
+? What will this research be used for? | Use of the research | but
+? Which country and period should it cover? | Country and period | lieu
+? What do you already know, and what makes you doubt? | What I already know | essai
+? How long should the result be? | The length | duree
+? Are there sources you refuse or require? | The sources | matiere
+# ---------- la question de secours (27/12), voir mots_fr_3.txt : question | etiquette | exemples | mots que la demande doit contenir
+@droits
+!! Which country or state is this happening in? | Where I live | UK, Texas, Ireland
+@jardin
+!! Which region are you in, and at what altitude? | My region | near London, the mountains at 900 m | when|time|date|month|season|plant(?:ing|ed)?|sow\w*|harvest\w*|prun\w*|frost\w*|winter\w*|vegetable garden
+@message
+! Where are you sending it: text, WhatsApp, Insta, email? | Where I send it | by text, by email
+@prevenir
+! How will you send it: text, email, a sign? | How I send it | by email, a sign on the door
+@bug
+! Can you paste the code in question, or the error message? | The code or the error | | code|scripts?|functions?|css|html|js|javascript|typescript|python|react|next\w*|php|sql|lua|api|webhook|tailwind|site|page
+@script
+! Can you paste one real line of your data? | A line of my data | | csv|excel|json|xml|files?|data|columns?|rows?|lines?|spreadsheet
+@jeuneuf
+! What are you building it with, and what do people play on? | My tool and platform | Roblox on phones, Unity on PC
+@jeuvivant
+! What is your game built with? | My game engine | Roblox, Unity, Godot
+@application
+! Which device must it work on first? | The device I target | iPhone, computer
+@cuisine
+! What do you already have at home? | What I already have | nothing yet, pasta and eggs
+@voyage
+! When do you leave, and for how many days? | My dates | 4 days in late May, two weeks in August
+@fete
+! Where is it, and can you make noise there? | My party place | my flat with neighbours, a rented hall
+@achat
+! What is the most you want to spend? | My maximum budget | 100, 500
+@cadeau
+! Which gift did they love, or hate, before? | Past gifts | a book, perfume never opened
+@panne
+! Which device is it, with the brand and model? | My device | a 2015 Bosch oven, I can't find the model
+@reviser
+! When is your test or exam? | My exam date | Monday, in three weeks | tests?|exams?|quiz|finals?|midterms?|oral|gcse|sat
+@sport
+! Any pain or old injury? | My injuries | none, a weak knee | sports?|workouts?|muscles?|train(?:ing)?|run(?:ning)?|marathon|dumbbells?|abs|push-?ups|yoga|swim\w*|gym|weight|sessions?
+@video
+! Where will it be posted, and how long should it be? | Where I post my video | TikTok at 20 seconds, YouTube at 8 minutes
+@affiche
+! Will it be printed or shared online? | How I use my poster | printed on A3, on Instagram
+@logo
+! Where will people mostly see it: sign, fabric, screen, skin? | Where my logo goes | on a shop sign, on Instagram
+@site
+! Which photos and logo do you already have? | What I already have | three photos and a logo, nothing yet
+@post
+! Which network will you post it on? | The network I use | Instagram, LinkedIn
+@annonce
+! How should people reach you? | How to reach me | by text, on Facebook
+@lettre
+! Which job are you after, and at which company? | The job I want | cashier at Tesco, apprentice in a garage
+@discours
+! How long do you want to speak? | My speaking time | 2 minutes, 5 minutes
+@diapos
+! How long will you speak? | My speaking time | 5 minutes, 20 minutes
+@tableur
+! Which columns do you already have, with one sample row? | My columns | date and amount, none
+@photo
+! Which camera or phone do you use? | My camera | an iPhone 13, an old Canon
+@animal
+! What have you already tried? | What I already tried | nothing, scolding
+@habitude
+! What time of day does it usually fall apart? | When I slip | when I wake up, after work
+@tarif
+! How long does it take, travel and prep included? | My real hours | 2 hours, a full day
+@affaires
+! Which city or country are you launching in? | Where I'm launching | London, Toronto
+@commerce
+! Which day or time is too quiet? | My slow times | Tuesday evenings, all of January
+@budget
+! How much is left after rent and bills? | What I have left | 300, nothing
+@modele3d
+! Which software, and which version? | My 3D software | Blender 4.2, Fusion 360
+@videoia
+! Which generator, and how long is each shot? | My video generator | Veo at 8 seconds, Kling at 5
+@automate
+! Which services or apps must be connected? | The apps to connect | Gmail and Google Sheets, Notion
+@electronique
+! Which board and parts do you already have? | My parts | an Arduino Uno, an ESP32 and two sensors
+@musique
+! Do you have an instrument, a beat or software already? | What I have to make it | a guitar, Ableton, nothing | compos\w*|beats?|instru\w*|melod\w*|chords?|tracks?|mix\w*|mastering|sound
+@bricolage
+! Which tools do you already have? | My tools | just a screwdriver, a drill and a saw
+@histoire
+! How long should it be? | The length I want | one page, ten minutes read aloud
+@jeuderole
+! How many players, and how experienced are they? | My players | 3 beginners, 5 regulars
+@quiz
+! Where will people take it: phone, big screen, paper? | Where my quiz is played | on phones, on paper
+@texte
+! Where will it be published or read? | Where my text will appear | on my blog, in a school project
+@image
+! Where will the image be used, and in what format? | Where my image goes | a wallpaper, a book cover

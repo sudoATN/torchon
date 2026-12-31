@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline' 'unsafe-eval'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Torchon</title>
+<style>
+:root{--encre:#e6e9f2;--doux:#7d8296;--sourd:#50556a;--trait:rgba(150,170,230,.07);
+  --police:"Segoe UI Variable Display","SF Pro Display","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:var(--police);color:var(--encre);background:transparent;overflow:hidden}
+button,textarea{font:inherit;color:inherit;background:none;border:0;outline:0}
+button{cursor:pointer}
+:focus-visible{outline:1.5px solid rgba(255,255,255,.55);outline-offset:3px}
+
+/* verre : un bouton eclaire par la souris. --mx et --my = la souris vue du bouton, --r = sa position de gauche a droite (0 a 1) */
+@property --mx{syntax:"<length>";inherits:true;initial-value:-300px}
+@property --my{syntax:"<length>";inherits:true;initial-value:-300px}
+@property --r{syntax:"<number>";inherits:true;initial-value:.5}
+.verre{position:relative;isolation:isolate;overflow:hidden;color:#dfe4f4;
+  background:linear-gradient(180deg,rgba(176,194,250,.13),rgba(110,132,208,.05) 52%,rgba(130,152,226,.10));
+  box-shadow:inset 0 0 0 1px rgba(160,180,240,.11),inset 0 1px 1px rgba(226,234,255,.20),inset 0 -9px 14px -10px rgba(150,176,255,.26),0 8px 20px -12px #000;
+  transition:--mx .14s ease-out,--my .14s ease-out,--r .22s ease-out,box-shadow .35s,transform .35s cubic-bezier(.16,1,.3,1),color .25s,opacity .25s}
+/* a l'interieur : la tache de lumiere, puis le reflet en biais qui glisse avec la souris */
+.verre::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;opacity:0;transition:opacity .4s;
+  background:radial-gradient(95px circle at var(--mx) var(--my),rgba(188,206,255,.40),rgba(130,156,240,.13) 46%,transparent 76%),
+    linear-gradient(112deg,transparent 41%,rgba(206,220,255,.20) 47%,rgba(190,208,255,.05) 52%,rgba(200,216,255,.11) 54%,transparent 58%) calc(100% - var(--r)*100%) 0/260% 100%}
+/* le bord s'allume du cote de la souris, deja quand elle s'approche */
+.verre::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.2px;pointer-events:none;
+  background:radial-gradient(105px circle at var(--mx) var(--my),rgba(236,241,255,.95),rgba(160,184,255,.36) 42%,transparent 74%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.verre:hover,.verre:focus-visible{color:#fff;transform:translateY(-1px);
+  box-shadow:inset 0 0 0 1px rgba(176,194,250,.16),inset 0 1px 1px rgba(240,244,255,.34),inset 0 -12px 18px -10px rgba(160,186,255,.46),0 12px 30px -12px rgba(84,112,216,.55)}
+.verre:hover::before,.verre:focus-visible::before{opacity:1}
+.verre:active{transform:scale(.965);transition-duration:.08s}
+.verre:disabled{opacity:.35;cursor:default;transform:none}.verre:disabled::before,.verre:disabled::after{display:none}
+
+.fen{position:fixed;left:0;top:0;width:440px;height:460px;border-radius:32px;will-change:transform;contain:layout style}
+.coque{position:absolute;inset:0;border-radius:inherit;overflow:hidden;display:flex;flex-direction:column;isolation:isolate;
+  background:linear-gradient(180deg,#04050a,#020308 40%,#010206);
+  box-shadow:0 10px 26px rgba(0,0,0,.42),0 2px 8px rgba(0,0,0,.35),0 0 0 1px rgba(150,170,230,.09);
+  transform-origin:50% 100%;transition:transform .5s cubic-bezier(.16,1,.3,1),opacity .3s}
+.fermee .coque{transform:translateY(26px) scale(.94);opacity:0}
+.fermee{pointer-events:none}
+
+/* la lumiere : un seul dessin, fait par la carte graphique */
+#nuit{position:absolute;left:0;top:0;z-index:-1;pointer-events:none}
+
+.tete{display:flex;align-items:center;justify-content:space-between;padding:17px 16px 4px 26px;cursor:grab;user-select:none;touch-action:none}
+.tete:active{cursor:grabbing}
+.tete b{display:flex;align-items:center;gap:10px;font-weight:550;font-size:14px;color:#a4aabf}
+.tete b svg{opacity:.8}
+.rond{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#8b91a8}
+.zone{position:relative;flex:1;min-height:0;display:flex}
+textarea,.res{flex:1;width:100%;padding:12px 26px 34px;font-size:16px;line-height:1.6;resize:none;overflow:auto;white-space:pre-wrap;
+  -webkit-mask:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 34px),transparent);mask:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 34px),transparent)}
+textarea::placeholder{color:var(--sourd)}
+textarea::-webkit-scrollbar,.res::-webkit-scrollbar{width:14px}
+textarea::-webkit-scrollbar-thumb,.res::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border:5px solid transparent;background-clip:content-box;border-radius:9px}
+.res{display:none;user-select:text}.res .t{font-weight:650;color:#fff}.res span{color:#b9bfd1;animation:net .55s both;animation-delay:calc(var(--i)*42ms)}
+@keyframes net{from{opacity:0;filter:blur(8px)}}
+.doute{margin:22px 0 0;padding-top:12px;border-top:1px solid #ffffff14;font-size:13.5px;line-height:1.5;color:#8d94a8;user-select:none;white-space:normal;animation:net .55s both;animation-delay:calc(var(--i)*42ms)}
+.montre .res{display:block}.montre textarea{display:none}
+
+.niveau{padding:8px 26px 2px}
+.noms{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px}
+.noms b{font-size:21px;font-weight:550;letter-spacing:-.012em}.noms span{font-size:13px;color:var(--doux)}
+/* une fois le texte pret : le refaire, ou le raccourcir */
+.ajuste{display:none!important}.montre:not(.demande):not(.passe):not(.travaille) .ajuste{display:grid!important}
+.noms .neuf{animation:arrive .45s cubic-bezier(.16,1,.3,1)}
+@keyframes arrive{from{opacity:0;filter:blur(6px);transform:translateY(4px)}}
+.piste{position:relative;height:36px;border-radius:18px;cursor:pointer;touch-action:none}
+.piste canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:18px}
+.pied{display:flex;gap:10px;padding:16px 18px 18px}
+.pied button{height:48px;border-radius:24px;padding:0 18px;font-weight:600;font-size:15px;white-space:nowrap}
+.va{flex:1;min-width:0;color:#f4f6fd}
+.retour{display:none;color:#a4aabf}
+/* micro : la meme goutte de verre, ronde. En ecoute, le dessin devient une voix */
+.pied .micro{flex:none;width:48px;padding:0;display:grid;place-items:center}
+.micro svg,.micro span{grid-area:1/1;transition:opacity .25s,transform .4s cubic-bezier(.16,1,.3,1)}
+.micro span{display:flex;align-items:center;gap:3px;height:20px;opacity:0;transform:scale(.5)}
+.micro i{width:2.6px;height:100%;border-radius:2px;background:#fff;transform:scaleY(.22)}
+.ecoute .micro svg{opacity:0;transform:scale(.5)}.ecoute .micro span{opacity:1;transform:none}
+/* les barres suivent la vraie force de la voix */
+.ecoute .micro i{transform:scaleY(calc(.18 + var(--v,0)*var(--k)));transition:transform .11s ease-out}
+.micro i:nth-child(1){--k:.42}.micro i:nth-child(2){--k:.72}.micro i:nth-child(3){--k:.82}.micro i:nth-child(4){--k:.6}.micro i:nth-child(5){--k:.36}
+.finit .micro{opacity:.6}
+.ecoute .micro{background:linear-gradient(180deg,rgba(150,176,255,.46),rgba(92,120,226,.26));box-shadow:inset 0 0 0 1px rgba(196,211,255,.42),inset 0 1px 1px rgba(240,244,255,.5),0 0 30px rgba(96,126,236,.50)}
+.montre .retour{display:block}.montre .pied .micro{display:none}
+
+.boutons{display:flex;gap:8px}
+/* les boutons du bas changent selon ce que montre la fenetre */
+.repondre{display:none}.montre.questions .repondre{display:block}
+.montre.questions .pied button{padding:0 14px}
+.demande .repondre,.passe .repondre,.passe .va,.passe .micro,.travaille .micro,.travaille:not(.tot) .retour,.travaille .repondre,.demande .micro{display:none!important}
+.demande .retour,.passe .retour{display:block}.passe .retour{flex:1}
+.demande .niveau,.passe .niveau{display:none}
+/* pendant le travail : le texte respire doucement, sans fatiguer le PC */
+.travaille textarea{animation:souffle 1.5s ease-in-out infinite alternate;pointer-events:none}@keyframes souffle{from{opacity:.75}to{opacity:.28}}
+.noms span.mot{color:#aab4d6}
+/* panneau : les questions, ou les derniers textes */
+.pan{display:none;flex:1;min-width:0;overflow:auto;padding:12px 26px 26px;-webkit-mask:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 26px),transparent);mask:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 26px),transparent)}
+.pan::-webkit-scrollbar{width:14px}.pan::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border:5px solid transparent;background-clip:content-box;border-radius:9px}
+.demande .pan,.passe .pan{display:block}.demande textarea,.demande .res,.passe textarea,.passe .res{display:none}
+.pan label{display:block;margin-bottom:20px;font-size:15px;line-height:1.45;color:#cdd3e4}
+.pan label textarea{display:block;height:44px;margin-top:9px;padding:10px 15px;font-size:15px;line-height:1.5;border-radius:16px;overflow:hidden;color:#fff;-webkit-mask:none;mask:none;background:rgba(120,142,214,.07);box-shadow:inset 0 0 0 1px rgba(160,180,240,.10);transition:box-shadow .25s,background .25s}
+.pan label textarea:focus{background:rgba(120,142,214,.11);box-shadow:inset 0 0 0 1px rgba(180,198,255,.42);outline:0}
+.pan h2{font-size:15px;font-weight:600;margin-bottom:12px;display:flex;justify-content:space-between;align-items:baseline}
+.pan h2 button{font-weight:400;font-size:13px;color:var(--doux);padding:4px 0}.pan h2 button:hover{color:#fff}
+.ligne{display:block;width:calc(100% + 24px);margin:0 -12px 2px;padding:10px 12px;border-radius:14px;text-align:left;transition:background .2s}
+.ligne:hover,.ligne:focus-visible{background:rgba(120,142,214,.10)}
+.ligne span{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ligne small{font-size:12.5px;color:var(--doux)}
+.rien{color:var(--doux);font-size:15px;line-height:1.5}
+
+/* prises de taille : les 4 bords et les 4 coins */
+.p{position:absolute;touch-action:none;z-index:4}
+.p.n,.p.s{left:30px;right:30px;height:10px;cursor:ns-resize}.p.n{top:-4px}.p.s{bottom:-4px}
+.p.e,.p.o{top:30px;bottom:30px;width:10px;cursor:ew-resize}.p.e{right:-4px}.p.o{left:-4px}
+.p.ne,.p.no,.p.se,.p.so{width:30px;height:30px}
+.p.ne{top:-5px;right:-5px;cursor:nesw-resize}.p.so{bottom:-5px;left:-5px;cursor:nesw-resize}
+.p.no{top:-5px;left:-5px;cursor:nwse-resize}.p.se{bottom:-5px;right:-5px;cursor:nwse-resize}
+/* version emeraude : la meme fenetre, taillee dans une pierre claire. La sombre n'est jamais modifiee, tout est ici */
+.gemme{--encre:#03170f;--doux:#083021;--sourd:#0d3f2d}
+.gemme .coque{color:var(--encre);background:#6be0a6;box-shadow:0 14px 30px -6px rgba(3,54,34,.55),0 2px 8px rgba(3,40,26,.35)}
+.gemme :focus-visible{outline-color:rgba(3,60,38,.8)}
+.gemme textarea,.gemme .pan{color:var(--encre)}
+.gemme .tete b{color:#062a1c}
+
+/* les boutons font partie de la pierre, c'est le dessin qui les taille et les eclaire */
+.gemme .verre{color:#04261a;background:none;box-shadow:none}.gemme .verre::before,.gemme .verre::after{display:none}
+.gemme .verre:hover,.gemme .verre:focus-visible{color:#02170e;transform:translate(calc((var(--r) - .5)*5px),-1px);box-shadow:none}
+.gemme .verre:active{transform:scale(.965)}
+.gemme .va:disabled{opacity:.62;transform:none}.gemme .micro i{background:#04402a}
+#style{display:none}.gemme #style{display:grid}
+.gemme .res span{color:#052116}.gemme .res .t{color:#010d08}
+.gemme .noms span.mot{color:#04291a}
+.gemme textarea::-webkit-scrollbar-thumb,.gemme .res::-webkit-scrollbar-thumb,.gemme .pan::-webkit-scrollbar-thumb{background-color:rgba(3,60,38,.42)}
+.gemme .pan label{color:#052116}.gemme .pan label textarea{color:var(--encre);background:rgba(255,255,255,.42);box-shadow:inset 0 0 0 1px rgba(255,255,255,.70),inset 0 2px 5px -2px rgba(3,60,38,.40)}
+.gemme .pan label textarea:focus{background:rgba(255,255,255,.62);box-shadow:inset 0 0 0 1.5px rgba(3,96,60,.85)}
+.gemme .pan h2 button:hover{color:#010d08}.gemme .ligne:hover,.gemme .ligne:focus-visible{background:rgba(255,255,255,.36)}
+#teinte svg{transition:transform .6s cubic-bezier(.16,1,.3,1)}.gemme #teinte svg{transform:rotate(180deg)}
+/* les changements visibles, eteints tant que VISIBLE vaut 'non' (debut du script) : cN = le changement numero N */
+.c1{--sourd:#7f859c}
+.c2 .gemme .doute{color:#083021;border-top-color:rgba(3,60,38,.34)}
+.c3 .res,.c3 .pan{overflow-wrap:anywhere}
+/* le temps deja passe, a cote de la phrase. Le /"" evite qu'un lecteur d'ecran le dise a chaque seconde */
+.c4 .travaille #desc[data-t]::after{content:" · " attr(data-t);content:" · " attr(data-t)/"";font-variant-numeric:tabular-nums}
+.c6 .noms span.mot.panne{color:#ffd2a6}.c6 .gemme .noms span.mot.panne{color:#6b1405}
+/* ecran trop bas pour la fenetre (Windows a 200 %) : les marges se serrent pour laisser la place au texte. Jamais atteint en etirant la fenetre, qui s'arrete a 392 */
+@media (max-height:391px){.c7 .tete{padding:9px 16px 0 26px}.c7 #txt,.c7 .res{padding:8px 26px 20px;-webkit-mask:linear-gradient(transparent 0,#000 8px,#000 calc(100% - 20px),transparent);mask:linear-gradient(transparent 0,#000 8px,#000 calc(100% - 20px),transparent)}
+  .c7 .niveau{padding:2px 26px 0}.c7 .noms{margin-bottom:6px}.c7 .noms b{font-size:18px}.c7 .pied{padding:10px 18px 12px}.c7 .pied button{height:42px}.c7 .pied .micro{width:42px}}
+.c8 .boutons .rond{flex:none}.c8 .noms span{margin-left:14px;text-align:right;text-wrap:balance;line-height:1.35}@media (max-width:410px){.c8 .boutons{gap:5px}}
+.c9 .travaille textarea{animation-timing-function:steps(15)}
+.c10 .res span,.c10 .doute{animation-delay:calc(min(var(--i),14)*42ms)}
+.c12 .res:focus-visible{outline:0;background:linear-gradient(currentColor,currentColor) 13px 50%/2px calc(100% - 64px) no-repeat}.c12 #txt{scroll-padding:14px 0 34px}
+.c13 .travaille #passe,.c13 .travaille #nouveau{opacity:.35;cursor:default}
+.c16 .ligne.reste small{color:#aab4d6}.c16 .gemme .ligne.reste small{color:#04291a}
+@media (prefers-reduced-motion:reduce){.c14 .travaille textarea{opacity:.5}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* version glace : la meme fenetre, taillee dans un lac gele. Comme l'emeraude, tout est ici */
+.glace{--encre:#f1f9fd;--doux:#d3e6f0;--sourd:#aecbd9}
+.glace .coque{background:#04101a;box-shadow:0 18px 40px -8px rgba(0,6,12,.75),0 2px 8px rgba(0,8,14,.5)}
+#gel{position:absolute;left:0;top:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .55s}.glace #gel{opacity:1}
+.glace :focus-visible{outline-color:rgba(190,232,255,.85)}
+.glace .tete b,.glace .noms span.mot{color:#f6fcff}.glace .tete b svg{opacity:1}
+.glace textarea,.glace .res,.glace .noms,.glace .tete b,.glace .pan,.glace .pied{text-shadow:0 1px 3px rgba(0,8,16,.75)}
+.glace textarea::placeholder{color:#cfe3ee;opacity:1}
+.glace .verre{color:#f1f9fd}.glace .va:disabled{opacity:.86}.glace .verre:hover,.glace .verre:focus-visible{color:#fff}
+.glace .res span{color:#eef7fc}.glace .res .t{color:#fff}.glace .micro i{background:#d8f1ff}
+.glace textarea::-webkit-scrollbar-thumb,.glace .res::-webkit-scrollbar-thumb,.glace .pan::-webkit-scrollbar-thumb{background-color:rgba(190,228,248,.36)}
+.glace .pan label{color:#e3f1f8}.glace .pan label textarea{color:var(--encre);background:rgba(150,205,235,.10);box-shadow:inset 0 0 0 1px rgba(205,238,255,.28),inset 0 2px 6px -2px rgba(0,8,16,.6)}
+.glace .pan label textarea:focus{background:rgba(150,205,235,.16);box-shadow:inset 0 0 0 1.5px rgba(175,226,255,.85)}
+.glace .pan h2 button:hover{color:#fff}.glace .ligne:hover,.glace .ligne:focus-visible{background:rgba(170,220,246,.13)}.c2 .glace .doute{color:#d3e6f0;border-top-color:rgba(190,228,248,.28)}
+.c6 .glace .noms span.mot.panne{color:#ffdfc0}.c16 .glace .ligne.reste small{color:#aecbd9}
+/* des angles nets et de l'air */
+.glace.fen{border-radius:20px}.glace .verre,.glace .pied button{border-radius:13px}.glace .rond{border-radius:9px}.glace .pan label textarea,.glace .ligne{border-radius:9px}
+.glace .tete{padding:20px 20px 4px 28px}.glace .boutons{gap:10px}.glace .rond{width:30px;height:30px}.glace textarea,.glace .res{padding-left:28px;padding-right:28px}.glace .pan label textarea{padding-left:15px;padding-right:15px}
+.glace .pied{gap:12px;padding:14px 22px 22px}.glace .pied button{height:44px}.glace .pied .micro{width:44px}
+/* le tour de selection au clavier : clair, sur un cerne sombre, visible sur une bulle blanche comme sur l'eau noire */
+.glace .verre:focus-visible,.glace .piste:focus-visible{outline:2px solid #e9f7ff;box-shadow:0 0 0 5px rgba(0,8,16,.62)}
+/* petite fenetre et ecran bas : les memes marges serrees que les autres versions */
+@media (max-width:410px){.c8 .glace .boutons{gap:5px}}
+/* fenetre etroite et sept boutons en haut : ils se serrent, puis le mot Torchon leur laisse la place, son dessin reste */
+@media (max-width:460px){.fen.montre:not(.demande):not(.passe):not(.travaille):is(.gemme,.glace) .boutons{gap:5px}}@media (max-width:432px){.fen.montre:not(.demande):not(.passe):not(.travaille):is(.gemme,.glace) .tete b{font-size:0}}
+@media (max-height:391px){.c7 .glace .tete{padding:9px 16px 0 28px}.c7 .glace .pied{padding:10px 18px 12px}.c7 .glace .pied button{height:42px}.c7 .glace .pied .micro{width:42px}}
+</style>
+</head>
+<body>
+<section class="fen fermee" id="fen" aria-label="Torchon">
+  <div class="coque">
+    <canvas id="nuit"></canvas>
+    <header class="tete" id="tete"><b><svg width="16" height="16" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M3 7c3-4 5 3 8 0s5-2 8 0"/><path d="M3 12h16M3 17h10"/></svg>Torchon</b><span class="boutons"><button class="rond verre ajuste" id="refaire" aria-label="Refaire" title="Refaire"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 8a5.4 5.4 0 1 1-1.6-3.8M13.6 1.9v3h-3"/></svg></button><button class="rond verre ajuste" id="court" aria-label="Plus court" title="Plus court"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.6 4h10.8M2.6 8h7M2.6 12h3.6"/></svg></button><button class="rond verre" id="style"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M5 2.2h6l2.8 2.8v6L11 13.8H5L2.2 11V5z"/><path id="coeur" d="M6.2 5.4h3.6l.8.8v3.6l-.8.8H6.2l-.8-.8V6.2z"/></svg></button><button class="rond verre" id="nouveau" aria-label="Nouveau message" title="Nouveau message"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4.6A2 2 0 0 0 2.6 5v6.4a2 2 0 0 0 2 2H11a2 2 0 0 0 2-2V8"/><path d="M12.1 2.1l1.8 1.8-5.3 5.3-2.4.6.6-2.4z"/></svg></button><button class="rond verre" id="passe" aria-label="Derniers textes" title="Derniers textes"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7.5" r="5.8"/><path d="M7.5 4.4v3.3l2.1 1.3"/></svg></button><button class="rond verre" id="teinte" aria-label="Version émeraude" title="Version émeraude"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7.5" cy="7.5" r="5.8"/><path d="M7.5 1.7a5.8 5.8 0 0 1 0 11.6z" fill="currentColor" stroke="none"/></svg></button><button class="rond verre" id="fermer" aria-label="Fermer" title="Fermer"><svg width="13" height="13" viewBox="0 0 13 13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m2 2 9 9M11 2l-9 9"/></svg></button></span></header>
+    <div class="zone"><textarea id="txt" spellcheck="false" aria-label="Ton texte" placeholder="Écris comme ça vient." maxlength="12000"></textarea><div class="res" id="res" tabindex="0" aria-live="polite"></div><div class="pan" id="pan"></div></div>
+    <div class="niveau"><div class="noms"><b id="nom"></b><span id="desc" role="status"></span></div>
+      <div class="piste" id="piste" role="slider" tabindex="0" aria-label="Niveau" aria-valuemin="1" aria-valuemax="3"><canvas id="cur"></canvas></div></div>
+    <footer class="pied"><button class="retour verre" id="retour">Mon texte</button><button class="va verre" id="va" disabled>Transformer</button><button class="repondre verre" id="rep">Répondre</button><button class="micro verre" id="micro" aria-label="Dicter" aria-pressed="false" title="Dicter"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7.6" y="2" width="6.8" height="11.4" rx="3.4"/><path d="M3.8 10.6a7.2 7.2 0 0 0 14.4 0M11 17.8V20"/></svg><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button></footer>
+  </div>
+  <div class="p n"></div><div class="p s"></div><div class="p e"></div><div class="p o"></div><div class="p ne"></div><div class="p no"></div><div class="p se"></div><div class="p so"></div>
+</section>
+<script>
+/* LES CHANGEMENTS VISIBLES. Tant que VISIBLE vaut 'non', la page est exactement celle d'avant ; 'oui' les allume tous.
+   SAUF : les numeros a laisser eteints, par exemple '7 16'. La liste, avec les images avant et apres : interface/apercu.html */
+const VISIBLE='oui',SAUF='';
+const neuf=n=>VISIBLE==='oui'&&!SAUF.split(/\D+/).includes(''+n);for(let i=1;i<19;i++)if(neuf(i))document.documentElement.classList.add('c'+i);
+/* la fenetre parle la langue de Windows ; les niveaux gardent leur nom */
+const EN={"Il manque Visual C++, de Microsoft":"Microsoft Visual C++ is missing","Un autre programme tient le micro":"Another app is using the mic","Le micro ne répond pas":"The mic is not responding","Ton message, bien écrit":"Your message, well written","L’essentiel en plus":"Plus the essentials","Quelques conseils en plus":"Plus a few lines of advice","Je cherche ce qui manque":"Looking for what is missing","Derniers textes":"Recent texts","Nouveau message":"New message","Version émeraude":"Emerald look","Version sombre":"Dark look","Version glace":"Ice look","Glace claire":"Clear ice","Glace givrée":"Frosted ice","La glace ne peut pas s’afficher ici":"The ice look cannot be drawn here","Émeraude brillante":"Bright emerald","Émeraude floue":"Soft emerald","Fermer":"Close","Ton texte":"Your text","Écris comme ça vient.":"Write it as it comes.","Niveau":"Level","Mon texte":"My text","Transformer":"Transform","Répondre":"Answer","Réponses":"Answers","Dicter":"Dictate","Arrêter":"Stop","Ajouter au prompt":"Add to prompt","Copier":"Copy","Retour":"Back","6 à 12 minutes":"6 to 12 minutes","3 à 5 minutes":"3 to 5 minutes","1 à 2 minutes":"1 to 2 minutes","Refaire":"Redo","Plus court":"Shorter","J’écris":"Writing","10 à 20 secondes":"10 to 20 seconds","Moins d’une minute":"Under a minute","1 à 3 minutes":"1 to 3 minutes","Plus de 12 minutes":"More than 12 minutes","Petite IA, faute de mémoire. Ferme un programme, puis refais.":"Small AI, memory was short. Close a program, then redo.","Mémoire pleine. Ferme un programme.":"Memory is full. Close a program.","Première fois avec cette IA : elle lit ses consignes, quelques minutes, une seule fois. Ne l’arrête pas.":"First time with this AI: it reads its instructions, a few minutes, once only. Don’t stop it.","Version précédente":"Previous version","Pas encore transformé":"Not transformed yet","Effacer pour de bon ?":"Erase for good?","Aucun son. Ton micro est coupé ?":"No sound. Is your microphone muted?","Quelque chose a coincé. Réessaie.":"Something went wrong. Try again.","Je m’arrête":"Stopping","Ce texte a été effacé":"This text was erased","Copié":"Copied","Pas copié":"Not copied","C’est le maximum : 12 000 signes":"That is the maximum: 12,000 characters","Laisse vide si tu ne sais pas":"Leave empty if you don’t know","Tout effacer":"Erase all","Tes dix derniers textes apparaîtront ici. Ils restent sur ton PC.":"Your last ten texts will appear here. They stay on your PC.","Je n’entends plus rien":"I can’t hear anything anymore","Cinq minutes, j’arrête là":"Five minutes, I’ll stop here","Aucun micro trouvé":"No microphone found","Windows bloque le micro":"Windows is blocking the microphone","La dictée a coincé. Réessaie.":"Dictation got stuck. Try again.","Un instant":"One moment","J’écris la fin":"Writing the end","Je t’écoute":"Listening","Je n’ai rien entendu":"I heard nothing","Arrêter la dictée":"Stop dictation"},ANGLAIS=document.documentElement.lang==='en',T=s=>ANGLAIS&&EN[s]||s;
+if(ANGLAIS)for(const e of document.querySelectorAll('.fen,.fen *')){for(const k of['aria-label','title','placeholder'])if(e.hasAttribute(k))e.setAttribute(k,T(e.getAttribute(k)));if(!e.children.length&&e.textContent)e.textContent=T(e.textContent)}
+const $=i=>document.getElementById(i),Q=s=>document.querySelector(s),fen=$('fen'),piste=$('piste'),txt=$('txt'),res=$('res');
+const N=[
+ {n:ANGLAIS?'Clean':'Propre',d:T('Ton message, bien écrit'),t:'',q:[]},
+ {n:ANGLAIS?'Sharp':'Carré',d:T('L’essentiel en plus'),t:'',q:[]},
+ {n:'Masterclass',d:T('Quelques conseils en plus'),t:'',q:[]}];
+/* le programme derriere la fenetre */
+const branche=new Promise(r=>{const f=()=>window.pywebview&&pywebview.api&&pywebview.api.transformer;if(f())r();else addEventListener('pywebviewready',()=>r())});
+const api=async(n,...a)=>{await branche;return pywebview.api[n](...a)};
+const calme=matchMedia('(prefers-reduced-motion:reduce)').matches,borne=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+/* ressort sans rebond, calcule selon le temps reel : meme mouvement a 60, 120 ou 144 images par seconde */
+class R{constructor(v,w){this.x=this.c=v;this.v=0;this.w=w}
+  pas(dt){if(calme){this.x=this.c;return}const d=this.x-this.c,k=this.v+this.w*d,e=Math.exp(-this.w*dt);this.x=this.c+(d+k*dt)*e;this.v=(this.v-this.w*k*dt)*e}
+  saute(v){this.x=this.c=v;this.v=0}get loin(){return Math.abs(this.x-this.c)+Math.abs(this.v)*.02}}
+
+/* fenetre : position et taille libres, entre deux limites */
+let F={x:0,y:0,w:440,h:460};
+const MARGE=26;
+function placer(){fen.style.transform=`translate3d(${F.x}px,${F.y}px,0)`}
+function tailler(){fen.style.width=F.w+'px';fen.style.height=F.h+'px';placer();mesurer()}
+function depart(){F={x:MARGE,y:MARGE,w:innerWidth-2*MARGE,h:innerHeight-2*MARGE};tailler()}
+addEventListener('resize',depart);
+$('tete').addEventListener('pointerdown',e=>{if(e.button===0&&!e.target.closest('button'))api('deplacer')});
+document.querySelectorAll('.p').forEach(el=>el.addEventListener('pointerdown',e=>{if(e.button===0)api('etirer',el.classList[1])}));
+
+/* lumiere */
+const V=[...document.querySelectorAll('.verre')],C=fen.classList;
+const S=[4.6,10,25,13].map(w=>({x:new R(220,w),y:new R(230,w)})),eclat=new R(0,4.5),jour=new R(0,7),flou=new R(1,6);
+const nc=$('nuit'),gl=nc.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'high-performance'}),cc=$('cur'),cg=cc.getContext('2d');
+let dpr=1,CW=1,U={},copie,petit,brume;const Vr=new Float32Array(44),Wr=new Float32Array(11);
+function graver(){const src=[`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,`precision highp float;
+uniform vec2 T,A,B,C,D;uniform float K,O,Z,L,M,P;uniform vec4 V[11];uniform float W[11];uniform sampler2D Y;
+uniform sampler2D N;
+float h(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+float g(vec2 p,float s){return exp(-dot(p,p)/(2.*s*s));}
+float astres(vec2 p,float c,float n){vec2 q=p/c,i=floor(q);float v=0.;vec2 o=vec2(h(i+n),h(i+n+7.3));float a=h(i+n+3.1);
+  float d=length((fract(q)-.15-.7*o)*c);v=smoothstep(.55+a*.55,.0,d-.25)*step(.52,a)*a;return v;}
+/* du vert bouteille a l'emeraude claire : une seule matiere, jamais de bleu */
+vec3 vert(float v){v=clamp(v,0.,1.);return v<.36?mix(vec3(.004,.200,.120),vec3(.010,.500,.310),v/.36):v<.64?mix(vec3(.010,.500,.310),vec3(.110,.800,.510),(v-.36)/.28):mix(vec3(.110,.800,.510),vec3(.800,1.,.885),pow((v-.64)/.36,1.25));}
+/* la taille emeraude : huit pans, des gradins, chaque gradin coupe en triangles. n : l'inclinaison de la facette ; x : son numero ; y : la distance a l'arete la plus proche */
+vec2 taille(vec2 x,vec4 G,vec4 I,out vec3 n){vec2 d=x-T*.5,c=T*.5-abs(d),sd=vec2(d.x<0.?-1.:1.,d.y<0.?-1.:1.);float k=(c.x+c.y)*.5-15.,m=min(min(c.x,c.y),k);
+  vec2 di,ta;float lo,al;float a2=k;if(m==k){di=normalize(sd);ta=vec2(-di.y,di.x);al=0.;lo=1e4;a2=min(c.x,c.y);}else if(c.x<c.y){di=vec2(sd.x,0.);ta=vec2(0.,1.);al=d.y;lo=T.y*.5-m-30.;}else{di=vec2(0.,sd.y);ta=vec2(1.,0.);al=d.x;lo=T.x*.5-m-30.;}
+  float e=a2-m,a=0.,b=G.x,s=I.x,id=0.;if(m>G.x){a=G.x;b=G.y;s=I.y;id=1.;}if(m>G.y){a=G.y;b=G.z;s=I.z;id=2.;}if(m>G.z){a=G.z;b=G.w;s=I.w;id=3.;}if(m>G.w){a=G.w;b=1e4;s=I.w*.45;id=4.;}
+  e=min(e,min(m-a,b-m));float u=(m-a)/(b-a),co=0.;if(lo<1e3&&id<4.){float La=max(lo+m-a,1.),Lb=max(lo+m-b,0.);bool g0=mod(id,2.)<.5;float w=g0?u*Lb:(1.-u)*La,pe=(g0?Lb:La)/(b-a);if(abs(al)>w)co=al<0.?-1.:1.;e=min(e,abs(abs(al)-w)/sqrt(1.+pe*pe));}
+  n=normalize(vec3((di+ta*co*.62)*s,1.));return vec2(h(di*7.3+ta*co*3.1+id*1.7+11.),e);}
+/* emeraude taillee. En dessous, le fond de la pierre, qui bouge avec la souris ; au-dessus, la couronne, fixe, sur le tour. M : 0 brillante, 1 floue */
+#define ECLAT(N,F,Q) pow(.5+.5*cos(6.2832*(F.x+dot(N.xy,mo)*Q+Z*.012)),5.)
+#define U(a,b) mix(a,b,M)
+vec3 pierre(vec2 p){
+  vec2 f=B-T*.5,mo=f/T,d=p-T*.5,cz=T*.5-abs(d);float da=length(p-A),db=length(p-B),la=pow(1.+da*da/(150.*150.),-1.5),lc=pow(1.+db*db/(70.*70.),-1.7),bo=min(min(cz.x,cz.y),(cz.x+cz.y)*.5-15.);
+  vec3 j=vec3(0.),n1,n2,n3;
+  if(bo>18.){vec2 F1=taille(p+f*.085,vec4(38.,84.,138.,196.),vec4(.95,.80,.62,.42),n1),F2=taille(T*.5+(d-f*.05)*1.42,vec4(52.,112.,170.,230.),vec4(.9,.7,.5,.3),n2);
+    float fl=ECLAT(n1,F1,2.3),f2=ECLAT(n2,F2,3.1);
+    float v=U(.705,.725)+U(.15,.085)*dot(n1.xy,vec2(-.55,-.83))+U(.075,.045)*(F1.x-.5)+U(.055,.032)*(F2.x-.5)+U(.095,.060)*fl+U(.060,.038)*f2;
+    v+=O*(la*(U(.27,.23)*fl+U(.18,.15)*f2-U(.10,.045))+.12*lc);j=vert(max(v,U(.585,.62)));
+    float a1=smoothstep(1.3,.0,F1.y),a3=smoothstep(1.1,.0,F2.y);j+=(vec3(.90,1.,.94)-j)*(a1*(U(.17,.12)+U(.62,.48)*O*la)+a3*(U(.05,.04)+U(.28,.22)*O*la));}
+  /* la couronne : deux gradins etroits, vert bouteille d'un cote et lumiere de l'autre */
+  if(bo<19.7){vec2 F3=taille(p,vec4(7.5,19.,60.,99.),vec4(1.5,1.0,.1,.1),n3);float f3=ECLAT(n3,F3,2.0),g3=pow(max(dot(n3,normalize(vec3(D-p,60.))),0.),4.)*g(p-D,130.);
+    float vc=U(.40,.545)+U(.42,.24)*dot(n3.xy,vec2(-.52,-.80))+U(.16,.08)*(F3.x-.5)+U(.30,.16)*f3+O*(.30*g(p-D,120.)*f3+.34*g3);vec3 k=vert(vc);k+=(vec3(.95,1.,.97)-k)*smoothstep(1.2,.1,F3.y)*(U(.42,.20)+U(.5,.55)*O*g(p-D,100.));j=mix(j,k,smoothstep(19.6,18.6,bo));}
+  j+=(vec3(.97,1.,.98)-j)*exp(-pow((bo-19.)/.9,2.))*(U(.70,.42)+U(.30,.50)*O*g(p-D,120.));j*=1.-U(.16,.07)*exp(-pow((bo-23.)/3.2,2.));
+  /* un reflet de vitrine, net, glisse sur la table a l'oppose de la souris */
+  float bi=d.x+d.y*.52+f.x*.50+f.y*.26,pan=smoothstep(-1.,1.,bi+118.)-smoothstep(-1.,1.,bi+34.)+.6*(smoothstep(-1.,1.,bi+22.)-smoothstep(-1.,1.,bi+4.));j+=(vec3(.95,1.,.97)-j)*pan*(U(.10,.07)+U(.09,.07)*O)*step(19.,bo);
+  /* des etincelles aux pointes de la taille, quand la lumiere passe */
+  vec2 e1=abs(cz-vec2(19.,49.)),e2=abs(cz-vec2(49.,19.));float et=exp(-e1.x/1.1-e1.y/11.)+exp(-e1.y/1.1-e1.x/11.)+exp(-e2.x/1.1-e2.y/11.)+exp(-e2.y/1.1-e2.x/11.);j+=(1.-j)*min(1.,et)*(U(.25,.12)+U(.75,.70)*O*g(p-D,95.));
+  return clamp(j,0.,1.);}
+/* le flou : la pierre, deja dessinee en petit, relue en seize points autour de l'endroit voulu */
+vec3 floute(vec2 p,float r){vec3 s=vec3(0.);vec2 k=vec2(1.,0.);for(int i=0;i<16;i++){k=mat2(-.7374,.6755,-.6755,-.7374)*k;vec2 x=(p+k*r*sqrt((float(i)+.5)/16.))/T;s+=texture2D(Y,vec2(x.x,1.-x.y)).rgb;}return s/16.;}
+/* un bouton : une pierre claire, a peine taillee. v : centre et demi-taille, w : presence (plus de 1 : il ecoute) */
+void bouton(vec2 p,vec4 v,float w,inout vec3 j){
+  vec2 c=p-v.xy;float r=v.w,m=r-length(vec2(max(abs(c.x)-(v.z-r),0.),c.y));
+  if(m<-12.)return;
+  float om=length(vec2(max(abs(c.x)-(v.z-r),0.),c.y-3.5))-r;j*=1.-.14*min(w,1.)*smoothstep(9.,-3.,om)*smoothstep(.5,-.5,m);
+  if(m<-.6)return;
+  /* la taille : une table au milieu, une rangee de losanges autour, des triangles entre eux. q : place dans un pan (vers le bord, le long du bord) */
+  float sx=v.z-r,t=r*.56,rm=r*.79,dT,dB,id,pv,ps;vec2 e=vec2(c.x-clamp(c.x,-sx,sx),c.y),q,ax,P1;
+  if(abs(c.x)<sx){float nb=max(1.,floor(2.*sx/(r*2.3)+.5)),l=2.*sx/nb,x=(c.x+sx)/l,i=floor(x+.5),y=c.y<0.?-1.:1.;q=vec2(abs(c.y),(x-i)*l);ax=vec2(0.,y);P1=vec2(rm,l*.5);dT=q.x-t;dB=l*.5-abs(q.y);id=i*2.+y;pv=(abs(q.y)/(l*.5)+q.x/t-1.);ps=1./length(vec2(2./l,1./t));}
+  else{float an=atan(e.y,e.x),i=floor(an/.7854+.5),q0=i*.7854;ax=vec2(cos(q0),sin(q0));q=vec2(dot(e,ax),dot(e,vec2(-ax.y,ax.x)));P1=rm*vec2(.9239,.3827);dT=dot(q,vec2(.9239,q.y<0.?-.3827:.3827))-t*.9239;dB=q.x*.3827-abs(q.y)*.9239;id=i+40.;pv=1.;ps=abs(q.y);}
+  vec2 tg=vec2(-ax.y,ax.x)*(q.y<0.?-1.:1.);if(abs(c.x)<sx)tg=vec2(q.y<0.?-1.:1.,0.);q.y=abs(q.y);
+  vec2 u2=normalize(P1-vec2(t,0.)),u3=normalize(vec2(r,0.)-P1);float s2=u2.x*q.y-u2.y*(q.x-t),s3=u3.x*(q.y-P1.y)-u3.y*(q.x-P1.x);
+  float bi=step(0.,dT),lg=abs(dT);vec2 di;float in1=h(vec2(id*3.7,v.z)),in2=h(vec2(id*5.3,tg.x+tg.y*2.+v.w));
+  if(dT<0.){/* la table aussi est taillee, tout doucement : grands losanges dans la longueur, huit pointes dans un rond */
+    if(pv<0.)di=vec2(.10*(h(vec2(id-c.y/abs(c.y+.0001),7.))-.5),-.035);else di=(abs(c.x)<sx?ax:normalize(ax+tg*.41))*.15+tg*.03;
+    lg=min(lg*2.2,pv==1.?ps:abs(pv)*ps);if(sx>1.)lg=min(lg,abs(abs(c.x)-sx));}
+  else{lg=min(lg,min(abs(s2),abs(s3)));
+    if(s2>0.)di=ax*.36+tg*.22;
+    else if(s3>0.){di=ax*.92+tg*(.26+.20*in2);lg=min(lg,abs(dB));}
+    else di=ax*.62+vec2(-ax.y,ax.x)*(in1-.5)*.34;}
+  vec3 n=normalize(vec3(di,1.));vec2 mo=(B-T*.5)/T;
+  /* ce qu'on voit au travers est devie, chaque facette a sa facon */
+  vec2 oe=mo*vec2(46.,46.)*(.4+.6*O),z1=p+c*mix(.10,.30,bi)-n.xy*mix(26.,78.,bi)-oe*bi*.5,z2=T*.5+(v.xy-T*.5)*.35-c*mix(.35,.75,bi)+n.xy*mix(60.,120.,bi)+oe;
+  vec3 k1=floute(z1,mix(2.3,1.2,bi)),k2=floute(z2,mix(3.,1.4,bi)),k=mix(k1,k2,mix(.30,.46,bi));
+  /* la pierre du bouton est plus dense : ses clairs et ses fonds s'ecartent */
+  float yk=dot(k,vec3(.25,.5,.25))-.685;k=mix(k,vert(clamp(.735+yk*mix(1.5,1.35,M),.40,1.)),bi);
+  vec2 lm=D-p;float at=O*pow(1.+dot(lm,lm)/(105.*105.),-1.4),dd=length(D-v.xy),su=O*smoothstep(3.,-3.,length(vec2(max(abs(D.x-v.x)-(v.z-r),0.),D.y-v.y))-r);
+  vec3 lu=normalize(vec3(lm,34.)),hv=normalize(lu+vec3(0.,0.,1.));
+  float ec=smoothstep(1.,1.6,w),voile=.21+.10*su+.32*ec;
+  k=mix(k,mix(vec3(.90,1.,.95),vec3(.66,1.,.84),bi),voile*(1.-.30*bi));
+  /* lumiere de la piece, en haut a gauche : les facettes tournees vers elle sont claires, celles d'en face plus profondes */
+  float fx=dot(n.xy,vec2(-.50,-.86));k=mix(k,vec3(.97,1.,.985),bi*max(fx,0.)*.80);k*=1.-bi*max(-fx,0.)*vec3(.44,.20,.32);
+  /* la lampe de la souris : une facette entiere s'allume quand son angle est le bon */
+  float s1=pow(max(dot(n,hv),0.),mix(30.,20.,bi)),sc=bi*pow(.5+.5*cos(6.2832*(id*.37+in2*.3*step(0.,s3)+dot(n.xy,mo)*3.4)),6.);
+  k+=(vec3(.97,1.,.985)-k)*clamp(s1*at*(mix(.60,1.35,bi)+.22*su)+sc*(.10+.55*at),0.,1.);
+  /* et la lumiere entree d'un cote ressort au fond, de l'autre */
+  vec2 fa=normalize(v.xy-D+.001);float ca=pow(max(dot(normalize(e+vec2(.001)),fa),0.),3.)*exp(-pow((dT+3.)/4.5,2.))*O*smoothstep(150.,20.,dd-v.z);k+=(vec3(.90,1.,.94)-k)*ca*.55;
+  /* un reflet de fenetre traverse la table, a l'oppose de la souris */
+  float ba=c.x*.86+c.y*.51+(D.x-v.x)*O*.42+v.z*.25,re=smoothstep(-9.,0.,ba)*smoothstep(11.,7.,ba)+.5*smoothstep(15.,17.,ba)*smoothstep(22.,19.,ba);k+=(vec3(.97,1.,.985)-k)*re*(.11+.22*su)*(1.-bi);
+  /* les aretes : un fil de lumiere */
+  float fi=exp(-pow(lg/.62,2.))*mix(.09+.34*at,.17+.55*at,bi)+exp(-pow((m-.6)/.8,2.))*(.30+.60*at+.20*max(fx,0.));
+  k+=(1.-k)*clamp(fi,0.,1.);
+  j=mix(j,clamp(k,0.,1.),smoothstep(-.6,.6,m)*min(w,1.));}
+void main(){vec2 p=vec2(gl_FragCoord.x,T.y*K-gl_FragCoord.y)/K;
+  if(P>.5){gl_FragColor=vec4(pierre(vec2(gl_FragCoord.x,512.-gl_FragCoord.y)/512.*T),1.);return;}
+  vec2 f=B-T*.5;float da=length(p-A),db=length(p-B);
+  vec2 q=abs(p-T*.5)-T*.5+32.;float b=length(max(q,0.))+min(max(q.x,q.y),0.)-32.;
+  vec3 c=vec3(0.);if(L<.999){
+  /* deux nappes de brume a des profondeurs differentes : la lumiere s'y perd */
+  vec2 w=texture2D(N,p*.00105+f*.00018+vec2(Z*.0042,-Z*.0026)).rg-.5;
+  float loin=smoothstep(.20,.90,.62*texture2D(N,p*.00125+f*.00030+w*.42+vec2(-Z*.0019,0.)).b+.38*texture2D(N,mat2(.77,.64,-.64,.77)*p*.0019+f*.0005-w*.30).g),pres=smoothstep(.22,.88,texture2D(N,mat2(.87,-.5,.5,.87)*p*.0024+f*.00095+w*.34+.37).a);
+  float vide=smoothstep(12.,205.,da),n1=pow(1.+da*da/(138.*138.),-1.9),n2=pow(1.+db*db/(62.*62.),-1.9);
+  c=vec3(.054,.094,.290)*.60*n1*mix(.62,.03+2.15*loin,vide)
+        +vec3(.175,.245,.500)*.165*n2*(.42+1.05*pres)
+        +vec3(.62,.72,1.)*.070*g(p-C,27.);
+  float n=g(p-B,128.)*(1.-.72*loin);
+  c+=vec3(.70,.79,1.)*n*(astres(p+f*.025,17.,1.)*.26+astres(p+f*.07,31.,40.)*.55+astres(p+f*.15,59.,90.)*1.05);
+  c+=vec3(.55,.67,1.)*smoothstep(1.25,.25,abs(b+.6))*g(p-D,88.)*.50+vec3(.20,.29,.70)*smoothstep(-16.,0.,b)*g(p-D,84.)*.075;
+  c+=(h(gl_FragCoord.xy)+h(gl_FragCoord.yx+19.)-1.)/255.*1.4*step(.0015,c.b);
+  }
+  c=max(c,0.)*O;float ombre=0.;
+  if(L>.001){vec2 cz=T*.5-abs(p-T*.5);float tb=M*smoothstep(18.9,20.4,min(min(cz.x,cz.y),(cz.x+cz.y)*.5-15.));
+    vec3 j=vec3(0.);if(tb<.999)j=pierre(p);if(tb>.001)j=mix(j,floute(p,3.6),tb);
+    for(int i=0;i<11;i++)if(W[i]>0.)bouton(p,V[i],W[i],j);
+    j+=(1.-j)*smoothstep(1.5,.2,abs(b+.8))*(.30+.60*O*g(p-D,100.));
+    j+=(h(gl_FragCoord.xy)+h(gl_FragCoord.yx+19.)-1.)/255.*1.2;
+    c=mix(c,clamp(j,0.,1.),L);ombre=L;}
+  gl_FragColor=vec4(c,ombre);}`];
+  const pr=gl.createProgram();src.forEach((t,i)=>{const o=gl.createShader(i?gl.FRAGMENT_SHADER:gl.VERTEX_SHADER);gl.shaderSource(o,t);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));gl.attachShader(pr,o)});
+  gl.linkProgram(pr);gl.useProgram(pr);
+  /* la brume est calculee une seule fois au depart, puis simplement relue */
+  const n=256,px=new Uint8Array(n*n*4);let g=12345;const al=()=>(g=(g*1664525+1013904223)>>>0)/4294967296,q=x=>x*x*x*(x*(x*6-15)+10);
+  for(let k=0;k<4;k++){const v=new Float32Array(n*n);let a=.5,tot=0;for(let o=0,m=4;o<4;o++,m*=2,a*=.44){tot+=a;const G=Float32Array.from({length:m*m},al);
+    for(let y=0;y<n;y++){const Y=y*m/n,j=Y|0,fy=q(Y-j),j1=(j+1)%m;for(let x=0;x<n;x++){const X=x*m/n,i=X|0,fx=q(X-i),i1=(i+1)%m,b=G[j*m+i],c=G[j1*m+i];v[y*n+x]+=a*((b+(G[j*m+i1]-b)*fx)*(1-fy)+(c+(G[j1*m+i1]-c)*fx)*fy)}}}
+    for(let i=0;i<n*n;i++)px[i*4+k]=borne((v[i]/tot-.5)*1.7+.5,0,1)*255}
+  gl.bindTexture(gl.TEXTURE_2D,brume=gl.createTexture());gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,n,n,0,gl.RGBA,gl.UNSIGNED_BYTE,px);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.uniform1i(gl.getUniformLocation(pr,'N'),0);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(pr,'a'),2,gl.FLOAT,false,0,0);
+  for(const u of'TABCDKOZLMPVW')U[u]=gl.getUniformLocation(pr,u);
+  /* la petite copie de la pierre, pour le flou */
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,copie=gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,512,512,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+  for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.MIRRORED_REPEAT],[gl.TEXTURE_WRAP_T,gl.MIRRORED_REPEAT]])gl.texParameteri(gl.TEXTURE_2D,k,v);
+  petit=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,petit);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,copie,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.uniform1i(gl.getUniformLocation(pr,'Y'),1)}
+/* apres une veille du PC ou un pilote relance, la carte graphique oublie tout : dans l'emeraude, les boutons dessines disparaissaient. On regrave */
+if(gl){graver();nc.addEventListener('webglcontextlost',e=>e.preventDefault());nc.addEventListener('webglcontextrestored',()=>{graver();gl.viewport(0,0,nc.width,nc.height);nuit();reveil()})}
+function nuit(){if(!gl)return;gl.uniform2f(U.T,F.w,F.h);S.forEach((l,i)=>gl.uniform2f(U['ABCD'[i]],l.x.x,l.y.x));gl.uniform1f(U.K,dpr);gl.uniform1f(U.Z,calme?0:performance.now()/1000%3600);gl.uniform1f(U.O,borne(eclat.x,0,1));const m=borne(flou.x,0,1);gl.uniform1f(U.L,borne(jour.x,0,1));gl.uniform1f(U.M,m);
+  if(jour.x>.001){/* places relevees par rapport au dessin lui-meme, donc justes aussi pendant l'ouverture */
+    const o=nc.getBoundingClientRect(),e=F.w/(o.width||F.w);V.forEach((b,i)=>{const q=b.getBoundingClientRect(),k=i*4;Wr[i]=q.width?(b.disabled?.62:b.id==='micro'&&C.contains('ecoute')?1.6:1):0;Vr[k]=(q.left-o.left+q.width/2)*e;Vr[k+1]=(q.top-o.top+q.height/2)*e;Vr[k+2]=q.width/2*e;Vr[k+3]=q.height/2*e});gl.uniform4fv(U.V,Vr);gl.uniform1fv(U.W,Wr);
+    /* d'abord la petite copie (l'image lue et l'image ecrite ne sont jamais la meme), puis la fenetre */
+    gl.bindTexture(gl.TEXTURE_2D,brume);gl.bindFramebuffer(gl.FRAMEBUFFER,petit);gl.viewport(0,0,512,512);gl.uniform1f(U.P,1);gl.drawArrays(gl.TRIANGLES,0,3);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,nc.width,nc.height);gl.bindTexture(gl.TEXTURE_2D,copie)}
+  gl.uniform1f(U.P,0);gl.drawArrays(gl.TRIANGLES,0,3)}
+function mesurer(){dpr=Math.min(2,devicePixelRatio||1);const W=Math.round(F.w*dpr),H=Math.round(F.h*dpr);if(nc.width!==W||nc.height!==H){nc.width=W;nc.height=H;nc.style.width=F.w+'px';nc.style.height=F.h+'px';gl&&gl.viewport(0,0,W,H);nuit()}
+  CW=F.w-52;const w=Math.round(CW*dpr);if(cc.width!==w){cc.width=w;cc.height=Math.round(36*dpr);curseur(performance.now(),0)}reveil()}
+/* la fenetre passe sur un ecran d'une autre finesse sans changer de taille : tout est redessine net */
+(function finesse(){matchMedia(`(resolution:${devicePixelRatio}dppx)`).addEventListener('change',()=>{mesurer();finesse()},{once:true})})();
+let dedans=false;
+fen.addEventListener('pointerenter',e=>{dedans=true;if(eclat.x<.02)for(const l of S){l.x.saute(e.clientX-F.x);l.y.saute(e.clientY-F.y)}eclat.c=1;reveil()});
+fen.addEventListener('pointerleave',()=>{dedans=false;eclat.c=0;reveil()});
+addEventListener('pointermove',e=>{if(!dedans)return;for(const l of S){l.x.c=e.clientX-F.x;l.y.c=e.clientY-F.y}reveil()},{passive:true});
+
+/* curseur, entierement dessine : une nuit qui s'eclaire quand on monte */
+let niv=1,ecrit=1,tire=false;const pos=new R(.5,20);
+const E=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),v:.004+Math.random()*.02,r:.35+Math.random()*.8,f:Math.random()*6}));
+function curseur(t,dt){const p=borne(pos.x,0,1),w=CW,h=36,X=18+(w-36)*p,g=cg;g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
+  const j=borne(jour.x,0,1),fz=borne(flou.x,0,1),me=(a,b)=>a+(b-a)*j;g.beginPath();g.roundRect(0,0,w,h,18);g.fillStyle=`rgba(${me(120,2)},${me(142,62)},${me(214,38)},${me(.055,.26-.11*fz)})`;g.fill();if(j>.01){const o=g.createLinearGradient(0,0,0,h);o.addColorStop(0,`rgba(2,50,30,${(.22-.09*fz)*j})`);o.addColorStop(.35,'rgba(2,50,30,0)');o.addColorStop(.8,'rgba(255,255,255,0)');o.addColorStop(1,`rgba(255,255,255,${.55*j})`);g.fillStyle=o;g.fill()}
+  for(let i=0;i<3;i++){g.beginPath();g.arc(18+(w-36)*i/2,18,2,0,7);g.fillStyle=`rgba(${me(170,2)},${me(186,56)},${me(236,34)},${me(.30,.6)})`;g.fill()}
+  g.save();g.beginPath();g.roundRect(0,0,X+18,h,18);g.clip();
+  const f=g.createLinearGradient(0,0,X+18,0);for(let i=0;i<=12;i++){const q=i/12,c=Math.pow(q,2.6);const u=Math.pow(q,1.5);const v=q*(.45+.55*p),G=[6+18*fz+v*(150-20*fz),92+84*fz+v*(158-88*fz),58+60*fz+v*(140-48*fz)];f.addColorStop(q,`rgb(${me(5+c*(34+p*88),G[0])},${me(7+c*(48+p*100),G[1])},${me(17+c*(104+p*112),G[2])})`)};g.fillStyle=f;g.fillRect(0,0,X+18,h);
+  const n=10+Math.round(p*50);g.fillStyle='#fff';for(let i=0;i<n;i++){const s=E[i];s.x=(s.x+s.v*dt)%1;g.globalAlpha=(.22+.6*Math.abs(Math.sin(t/1400+s.f)))*(.5+p*.5);g.beginPath();g.arc(s.x*w,3+s.y*30,s.r,0,7);g.fill()}
+  g.globalAlpha=1;const b=g.createRadialGradient(X,18,8,X,18,70+p*90);for(let i=0;i<=8;i++)b.addColorStop(i/8,`rgba(${me(196,226)},${me(211,255)},${me(255,238)},${(me(.14,.20)+p*me(.40,.34))*Math.pow(1-i/8,3)})`);g.fillStyle=b;g.fillRect(0,0,X+18,h);g.restore();
+  g.beginPath();g.arc(X,18,13.5,0,7);g.fillStyle=j>.5?'#f6fff9':'#f5f7ff';g.shadowColor=`rgba(${me(150,2)},${me(176,48)},${me(255,30)},${me(.35+p*.55,.5)})`;g.shadowBlur=(8+p*9)*dpr;g.fill();g.shadowBlur=0}
+
+/* une seule boucle, qui ralentit d'elle-meme quand rien ne bouge */
+let der=0,actif=false,min=0;
+function reveil(){if(!actif){actif=true;clearTimeout(min);der=performance.now();requestAnimationFrame(boucle)}}
+function boucle(t){const dt=borne((t-der)/1000,.001,.05);der=t;let m=pos.loin>.0004||tire;pos.pas(dt);
+  for(const l of S){l.x.pas(dt);l.y.pas(dt);if(l.x.loin+l.y.loin>.06)m=true}
+  for(const l of[eclat,jour,flou]){l.pas(dt);if(l.loin>.002)m=true;else l.saute(l.c)}if(a('glace')){if(glacer(dt))m=true}else{nuit();curseur(t,dt)}
+  if(m)requestAnimationFrame(boucle);else{actif=false;if(!calme&&!fen.classList.contains('fermee')){const f=()=>{if(!document.hidden&&(dedans||document.hasFocus())&&!travail&&!(neuf(9)&&ecoute))reveil();else min=setTimeout(f,400)};min=setTimeout(f,55)}}}
+
+function voir(i){if(i!==niv||!$('nom').textContent)for(const k of['nom','desc']){const e=$(k);e.classList.remove('neuf');void e.offsetWidth;e.classList.add('neuf')}niv=i;$('nom').textContent=N[i].n;if(!travail)neuf(6)?taireMot():$('desc').textContent=N[i].d;piste.setAttribute('aria-valuenow',i+1);piste.setAttribute('aria-valuetext',N[i].n)}
+function poser(i){pos.c=i/2;voir(i);if(!travail)taireMot();if(i!==ecrit&&a('montre')&&!travail){ecrire();proposer()}boutons();reveil()}
+/* la ligne sous le texte. Une note « ajouté : 12 » dit le contraire d'un oubli : elle a sa propre phrase */
+function aVerifier(D,col){const A=/^(?:ajouté|added) ?: /,cite=L=>L.map(x=>x.replace(A,'')).map(x=>ANGLAIS?'“'+x+'”':`«${col}${x}${col}»`).join(', '),P=D.filter(x=>!A.test(x)),J=D.filter(x=>A.test(x));
+  return(ANGLAIS?'To check, I may have ':'À vérifier, j’ai peut-être ')+(P.length?(ANGLAIS?'left out: ':`laissé de côté${col}: `)+cite(P):'')+(P.length&&J.length?(ANGLAIS?'; and wrongly added or kept: ':`${col}; et ajouté ou gardé à tort${col}: `):J.length?(ANGLAIS?'wrongly added or kept: ':`ajouté ou gardé à tort${col}: `):'')+cite(J)+'.'}
+/* les lignes grises sous le texte. fixe : elles y etaient deja, elles ne reapparaissent pas une seconde fois */
+const RAPPEL={sante:()=>ANGLAIS?'Health: check the doses, allergies and names again.':`Santé${neuf(2)?'\u00a0':' '}: relis les doses, les allergies et les noms.`,secret:()=>ANGLAIS?'You wanted to keep something quiet: read it again before sending.':`Tu voulais cacher quelque chose${neuf(2)?'\u00a0':' '}: relis avant d’envoyer.`};
+function annoter(D,mots,i,fixe,g){for(const t of[mots&&(ANGLAIS?'I could not rewrite everything safely: where I failed, these are your own words, barely cleaned.':'Je n’ai pas su tout réécrire sans risque\u00a0: ce sont tes mots, à peine nettoyés, là où j’ai échoué.'),D.length&&aVerifier(D,neuf(2)?'\u00a0':' '),RAPPEL[g]&&RAPPEL[g]()])if(t){const p=document.createElement('p');p.className='doute';if(fixe)p.style.animation='none';else p.style.setProperty('--i',i);p.textContent=t;res.append(p)}}
+/* les notes certaines sont connues des que le texte se copie : elles n'attendent pas la fin des questions */
+function prevenir(D,mots,g){if(!travail||!tot)return;res.querySelectorAll('.doute').forEach(p=>p.remove());annoter(D||[],mots,0,0,g)}
+function ecrire(deja=0){const la=deja>0&&res.querySelector('.doute');ecrit=niv;res.textContent='';let i=0;N[niv].t.split(/(?<=\n)/).forEach(l=>{const t=(niv===2&&/^[A-ZÀÉC][^.?\-]*$/.test(l.trim()))||(/ :\n$/.test(l)&&l[0]!=='-');
+  const s=document.createElement('span');if(t)s.className='t';if(deja-->0)s.style.animation='none';else s.style.setProperty('--i',l.trim()?i++:i);s.textContent=l;res.append(s)});
+  if(E0)annoter(E0.doutes||[],E0.mots,i,la,E0.rappel);res.scrollTop=0}
+const lire=e=>borne((e.clientX-piste.getBoundingClientRect().left-18)/(CW-36),0,1);
+const glisse=e=>{pos.c=lire(e);const i=Math.round(pos.c*2);if(i!==niv)voir(i);reveil()};
+piste.onpointerdown=e=>{tire=true;pos.w=34;piste.setPointerCapture(e.pointerId);glisse(e)};
+piste.onpointermove=e=>tire&&glisse(e);piste.onpointerup=piste.onpointercancel=()=>{if(tire){tire=false;pos.w=17;poser(niv)}};
+piste.onkeydown=e=>{const d={ArrowRight:1,ArrowUp:1,PageUp:1,End:2,ArrowLeft:-1,ArrowDown:-1,PageDown:-1,Home:-2}[e.key];if(d){e.preventDefault();poser(borne(niv+d,0,2))}};
+let E0=null,travail=0,mot=0;const a=c=>C.contains(c);
+/* une phrase a la place de la description du niveau, puis elle s'efface */
+function dire(t,ms=5000,panne=false){clearTimeout(mot);const d=$('desc');d.textContent=t;d.classList.add('mot');d.classList.toggle('panne',panne&&neuf(6));if(ms)mot=setTimeout(taireMot,ms)}
+function taireMot(){clearTimeout(mot);$('desc').classList.remove('mot');$('desc').textContent=N[niv].d}
+/* une fois par seconde, sans rien redessiner d'autre : six minutes de silence ressemblent a une panne */
+let horloge=0;function compter(t0){clearTimeout(horloge);const d=$('desc');delete d.dataset.t;if(!travail||!neuf(4))return;const s=Math.round((performance.now()-t0)/1000);if(s>2)d.dataset.t=(s/60|0)+':'+String(s%60).padStart(2,'0');horloge=setTimeout(compter,1000,t0)}
+/* le clavier ne reste jamais dans le vide quand ce qu'il tenait vient de disparaitre */
+function clavier(){if(neuf(12)&&document.activeElement===document.body)$('va').focus({preventScroll:true})}
+function boutons(){const v=$('va');C.toggle('questions',a('montre')&&N[niv].q.length>0);
+  v.textContent=travail&&!tot?T('Arrêter'):a('demande')?T('Ajouter au prompt'):a('montre')?T('Copier'):T('Transformer');v.disabled=!travail&&!a('montre')&&!a('demande')&&!txt.value.trim();
+  $('retour').textContent=a('demande')||a('passe')?T('Retour'):travail&&tot?T('Arrêter'):T('Mon texte');
+  $('rep').textContent=E0&&N[niv].q.some(q=>E0.reponses[q])?T('Réponses'):T('Répondre');if(neuf(9))reveil()}      /* dans l'emeraude les boutons sont dessines : sans une image de plus, l'ancien resterait a l'ecran */
+/* des reponses tapees mais pas encore ajoutees : gardees avec leur texte une seconde et demie apres la derniere touche, et tout de suite avant de fermer, de refaire ou d'ouvrir un autre texte */
+let retenue=0;function retenir(vite){clearTimeout(retenue);const i=E0;if(!i||!i.sale)return Promise.resolve();const f=()=>{i.sale=0;return api('brouillonner',i.id,i.notes).catch(()=>{})};if(vite)return Promise.race([f(),new Promise(r=>setTimeout(r,1500))]);retenue=setTimeout(f,1500)}
+/* le texte apparait pendant que l'IA l'ecrit */
+let direct='',bas=true,lecon=false;
+/* la premiere lecture des consignes dure des minutes, et l'arreter la perd : la phrase reste jusqu'a ce que l'IA ecrive */
+function lecture(){if(travail){lecon=true;dire(T('Première fois avec cette IA : elle lit ses consignes, quelques minutes, une seule fois. Ne l’arrête pas.'),0)}}
+function couler(t){if(!travail)return;if(lecon&&direct)dire(T('J’écris'),0);lecon=false;bas=!neuf(11)||!direct||res.scrollHeight-res.scrollTop-res.clientHeight<60;if(!direct){res.setAttribute('aria-busy',true);C.add('montre');taireMot();dire(T('J’écris'),0);res.textContent=''}direct=t;const s=document.createElement('span');s.style.animation='none';s.textContent=t;const y=res.scrollTop;res.replaceChildren(s);res.scrollTop=bas?res.scrollHeight:y}
+function montrer(e){E0=e;e.niveaux.forEach((x,i)=>{N[i].t=x.texte;N[i].q=x.questions;N[i].x=x.exemples||[]});C.remove('demande','passe');C.add('montre');const y=direct&&!bas?res.scrollTop:0;ecrire(direct?direct.split('\n').length:0);if(y)res.scrollTop=y;direct='';res.removeAttribute('aria-busy');boutons();proposer()}
+/* ce que la personne n'a pas dit vaut plus que tous les conseils : on le lui propose, une fois */
+function proposer(){const q=N[niv].q,n=q.length-1;if(n>0&&!q.some(x=>E0.reponses[x]))dire(ANGLAIS?n>1?`Answer ${n} questions to make it more precise`:'Answer one question to make it more precise':n>1?`Réponds à ${n} questions, ce sera plus précis`:'Réponds à une question, ce sera plus précis',9000)}
+/* le texte est fini : il se copie deja, pendant que l'IA prepare ses questions */
+let tot=false;function chercher(){if(travail&&direct){tot=true;C.add('tot');dire(T('Je cherche ce qui manque'),0);boutons()}}
+/* un double-clic ne doit pas lancer puis arreter, ni ajouter puis copier */
+let lance=-1e3;async function lancer(maniere=''){lance=performance.now();const n=++travail,t=txt.value,garde=maniere&&E0;retenir(1);C.remove('montre');C.add('travaille');txt.readOnly=true;garder();compter(lance);boutons();dire(T(neuf(5)?t.length>6500?'Plus de 12 minutes':t.length>2800?'6 à 12 minutes':t.length>1700?'3 à 5 minutes':t.length>600?'1 à 3 minutes':'Moins d’une minute':t.length>5000?'6 à 12 minutes':t.length>2500?'3 à 5 minutes':t.length>1200?'1 à 2 minutes':'10 à 20 secondes'),0);
+  let r;try{r=await api('transformer',t,maniere,dicte,maniere&&E0?E0.id:0)}catch{r={erreur:T('Quelque chose a coincé. Réessaie.')}}
+  travail=0;tot=false;C.remove('travaille','tot');txt.readOnly=false;taireMot();if(r.erreur!==undefined){const dit=()=>{if(r.erreur)dire(r.plein&&neuf(15)?T('Mémoire pleine. Ferme un programme.'):r.erreur,neuf(6)?30000:7000,true)};res.removeAttribute('aria-busy');if(direct){direct='';C.remove('montre')}if(garde){montrer(garde);dit();clavier();return}boutons();dit();txt.focus();return}
+  brouillon={id:0};montrer(r);if(r.legere&&neuf(15)){dire(T('Petite IA, faute de mémoire. Ferme un programme, puis refais.'),0);mot=setTimeout(()=>{taireMot();if(a('montre')&&!a('demande')&&!a('passe')&&!travail)proposer()},15000)}clavier()}      /* l'invitation a repondre aux questions vient ensuite : elle ne doit pas se perdre */
+$('va').onclick=async()=>{if(performance.now()-lance<500)return;if(travail&&!tot){dire(T('Je m’arrête'),0);api('annuler');return}
+  if(a('demande')){const R={...E0.reponses};for(const x of $('pan').querySelectorAll('textarea'))R[x.dataset.q]=x.value;lance=performance.now();clearTimeout(retenue);E0.sale=0;const i=E0,e=await api('repondre',E0.id,R);if(travail||E0!==i)return;if(e){e.notes={...i.notes};for(const x of $('pan').querySelectorAll('textarea'))delete e.notes[x.dataset.q];montrer(e)}else{C.remove('demande');boutons();dire(T('Ce texte a été effacé'))}return}
+  if(ecoute)return cesser(()=>{if(txt.value.trim())lancer()});
+  if(!a('montre'))return lancer();
+  let ok=false;try{ok=await api('copier',travail?direct:N[niv].t)}catch{}$('va').textContent=ok?T('Copié'):T('Pas copié');setTimeout(()=>{if(a('montre')&&!a('demande')&&!a('passe'))$('va').textContent=T('Copier')},1400)};
+/* sombre ou emeraude, et l'emeraude brillante ou floue : retenu pour la prochaine fois */
+let doux=true;const nommer=(b,t)=>{b.title=t;b.setAttribute('aria-label',t)};
+function teinter(c,vite,f=doux){doux=f;C.toggle('gemme',c);C.toggle('floue',c&&f);jour.c=c?1:0;flou.c=f?1:0;if(vite){jour.saute(jour.c);flou.saute(flou.c)}nommer($('teinte'),c?T('Version sombre'):T('Version émeraude'));nommer($('style'),f?T('Émeraude brillante'):T('Émeraude floue'));$('coeur').setAttribute('fill',f?'none':'currentColor');reveil()}
+for(const k of['refaire','court'])$(k).onclick=()=>{if(!travail&&a('montre')){if(E0)txt.value=E0.texte;lancer(k)}};
+$('retour').onclick=()=>{if(travail){if(tot){dire(T('Je m’arrête'),0);api('annuler')}return}if(a('demande')||a('passe')){C.remove('demande','passe');boutons();if(!a('montre'))txt.focus();else clavier();return}C.remove('montre');boutons();txt.focus()};
+/* un texte tape ou dicte, pas encore transforme, n'est jamais perdu : il attend parmi les derniers textes. brouillon : la fiche du texte a l'ecran, avec son numero (0 s'il n'en a pas encore). Chaque texte a la sienne : une reponse en retard du disque ne donne plus son numero a un autre texte, qui l'effacait */
+let brouillon={id:0},pause=0,oublie=null;function garder(){clearTimeout(pause);frappe=0;const t=txt.value,b=brouillon,d=dicte;if(!neuf(16)||t===oublie)return Promise.resolve();const f=()=>api('garder',t,b.id,d).then(i=>{b.id=i||0},()=>{}),p=b.p=b.p?b.p.then(f):f();p.then(()=>{if(b.p===p)b.p=0});return Promise.race([p,new Promise(r=>setTimeout(r,1500))])}
+/* quatre secondes apres la derniere touche, et jamais plus de dix apres la premiere : Alt+F4 ne previent pas */
+let frappe=0;function plusTard(){clearTimeout(pause);if(!neuf(16))return;frappe=frappe||performance.now();pause=setTimeout(()=>{if(!travail&&!ecoute)garder()},borne(1e4-(performance.now()-frappe),0,4000))}
+txt.oninput=()=>{plusTard();if(!txt.value.trim())dicte=false;if(txt.value.length>=12000)dire(T('C’est le maximum : 12 000 signes'));boutons()};
+txt.onkeydown=e=>{if(e.key==='Enter'&&e.ctrlKey&&txt.value.trim()&&!travail){e.preventDefault();$('va').click()}};
+/* un nouveau message : la case se vide, l'ancien texte reste parmi les derniers textes. Vide comme au clavier : Ctrl+Z le ramene aussi */
+$('nouveau').onclick=()=>{if(travail)return;if(ecoute)return cesser(()=>$('nouveau').click());if(a('montre'))retenir(1);else garder();brouillon={id:0};E0=null;taireMot();C.remove('montre','demande','passe');txt.focus();txt.select();document.execCommand('delete');txt.value&&(txt.value='');clearTimeout(pause);frappe=0;dicte=false;boutons()};
+/* repondre aux questions : les reponses entrent dans le prompt, a leur place */
+$('rep').onclick=()=>{const p=$('pan');p.textContent='';for(const q of N[niv].q){const l=document.createElement('label'),x=document.createElement('textarea');l.textContent=q;x.rows=1;x.maxLength=8000;x.placeholder=(z=>z?(ANGLAIS?'e.g. ':'ex. : ')+z:T('Laisse vide si tu ne sais pas'))((N[niv].x||[])[N[niv].q.indexOf(q)]);x.value=E0.notes&&q in E0.notes?E0.notes[q]:E0.reponses[q]||'';x.dataset.q=q;
+    const g=()=>{const N0=E0.notes=E0.notes||{};if((q in N0?N0[q]:E0.reponses[q]||'')!==x.value){E0.sale=1;N0[q]=x.value;retenir()}N0[q]=x.value;x.style.height='44px';x.style.height=Math.max(44,x.scrollHeight)+'px'};x.oninput=g;x.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();const L=[...p.querySelectorAll('textarea')],s=L[L.indexOf(x)+1];s?s.focus():$('va').click()}};l.append(x);p.append(l)}
+  C.add('demande');boutons();p.scrollTop=0;const L=[...p.querySelectorAll('textarea')];L.forEach(x=>x.oninput());L[0].focus()};
+/* les dix derniers textes */
+const quand=s=>{const d=new Date(s*1e3),h=d.toLocaleTimeString(ANGLAIS?'en':'fr',{hour:'2-digit',minute:'2-digit'}),j=Math.round((new Date().setHours(0,0,0,0)-new Date(d).setHours(0,0,0,0))/864e5);return j===0?(ANGLAIS?'Today, ':'Aujourd’hui, ')+h:j===1?(ANGLAIS?'Yesterday, ':'Hier, ')+h:d.toLocaleDateString(ANGLAIS?'en':'fr',{day:'numeric',month:'long'})+', '+h};
+$('passe').onclick=async()=>{if(travail)return;if(ecoute)return cesser(()=>$('passe').click());if(a('passe')){$('retour').click();return}await(a('montre')?retenir(1):garder());const L=await api('histoire'),reste=L.length||await api('reste').catch(()=>0),p=$('pan');if(travail||ecoute)return;p.textContent='';C.remove('demande');
+  if(reste){const h=document.createElement('h2'),b=document.createElement('button');h.textContent=T('Derniers textes');b.textContent=T('Tout effacer');b.onclick=async()=>{if(neuf(17)&&(!b.sur||performance.now()-b.quand<500)){if(!b.sur){b.quand=performance.now();b.sur=1;b.textContent=T('Effacer pour de bon ?');setTimeout(()=>{b.sur=0;b.textContent=T('Tout effacer')},4000)}return}oublie=txt.value;try{await brouillon.p;brouillon={id:0};await api('effacer')}catch{}C.remove('passe');$('passe').click()};h.append(b);p.append(h)}
+  if(!L.length){const r=document.createElement('p');r.className='rien';r.textContent=T('Tes dix derniers textes apparaîtront ici. Ils restent sur ton PC.');p.append(r)}
+  for(const e of L){const b=document.createElement('button'),t=document.createElement('span'),d=document.createElement('small');b.className='ligne';t.textContent=e.texte.replace(/\s+/g,' ');d.textContent=quand(e.quand);if(e.attente&&neuf(16)){b.classList.add('reste');d.textContent=T('Pas encore transformé')+' · '+d.textContent}else if(e.ancien)d.textContent=T('Version précédente')+' · '+d.textContent;b.append(t,d);b.onclick=()=>{const ici=e.attente&&e.id===brouillon.id;if(!a('montre'))garder();if(!ici){txt.value=e.texte;dicte=!!e.dicte}if(e.attente&&neuf(16)){if(!ici)brouillon={id:e.id};C.remove('passe','montre');boutons();txt.focus();return}brouillon={id:0};montrer(e)};p.append(b)}
+  C.add('passe');p.scrollTop=0;boutons()};
+$('fermer').onclick=()=>{const g=a('montre')&&!travail?retenir(1):garder();C.add('fermee');setTimeout(async()=>{await g;api('fermer')},calme?0:260)};
+/* la souris eclaire les boutons, meme juste a cote */
+let ou=null;
+addEventListener('pointermove',e=>{if(!ou)requestAnimationFrame(()=>{const m=ou;ou=null;const L=V.map(b=>b.getBoundingClientRect());
+  V.forEach((b,i)=>{const q=L[i];if(!q.width)return;const x=m.x-q.left,y=m.y-q.top,pres=x>-120&&y>-120&&x<q.width+120&&y<q.height+120;if(!pres&&!b.eclaire)return;b.eclaire=pres;
+    b.style.setProperty('--mx',x.toFixed(1)+'px');b.style.setProperty('--my',y.toFixed(1)+'px');b.style.setProperty('--r',borne(x/q.width,0,1).toFixed(3))})});ou={x:e.clientX,y:e.clientY}},{passive:true});
+for(const b of V)b.addEventListener('focus',()=>{if(b.matches(':focus-visible')){b.style.setProperty('--mx',b.offsetWidth/2+'px');b.style.setProperty('--my','0px');b.style.setProperty('--r','.5')}});
+
+/* dictee : l'ecoute se fait sur ce PC ; les mots arrivent la ou etait le curseur. ecoute : 0 non, 1 oui, 2 finit d'ecrire */
+let dicte=false,ecoute=0,avant='',choisi='',apres='',puis=null,entendu='';const PANNES={silence:T('Je n’entends plus rien'),long:T('Cinq minutes, j’arrête là'),'aucun micro':T('Aucun micro trouvé'),'micro refuse':T('Windows bloque le micro'),'micro muet':T('Windows bloque le micro'),'micro vide':neuf(18)?T('Aucun son. Ton micro est coupé ?'):T('Je n’entends plus rien'),moteur:T('La dictée a coincé. Réessaie.'),visual:T('Il manque Visual C++, de Microsoft'),pris:T('Un autre programme tient le micro'),panne:T('Le micro ne répond pas')};
+function etatMicro(){const m=$('micro');C.toggle('ecoute',ecoute>0);C.toggle('finit',ecoute===2);txt.readOnly=ecoute>0;m.setAttribute('aria-pressed',ecoute>0);m.title=ecoute?T('Arrêter'):T('Dicter');m.setAttribute('aria-label',ecoute?T('Arrêter la dictée'):T('Dicter'));if(!ecoute)m.style.removeProperty('--v');if(neuf(9))reveil()}
+let sauve=0;function ecouter(){if(ecoute||travail)return;const i=txt.selectionStart,j=txt.selectionEnd;avant=txt.value.slice(0,i);choisi=txt.value.slice(i,j);apres=txt.value.slice(j);entendu='';ecoute=1;etatMicro();dire(T('Un instant'),0);if(neuf(16)){garder();clearInterval(sauve);sauve=setInterval(()=>{if(ecoute)garder()},10000)}allumer()}
+let parti=Promise.resolve();function allumer(){parti=api('ecouter').catch(()=>oreille({fin:'moteur'}))}      /* l'arret attend toujours que le depart soit parti */
+function cesser(f){if(!ecoute)return f&&f();puis=f||puis;if(ecoute===1){ecoute=2;etatMicro();dire(T('J’écris la fin'),0);parti.then(()=>api('taire'))}}
+function oreille(d){if(!ecoute)return;if(d.fin==='rien'&&ecoute===1){allumer();return}
+  if(d.pret){if(ecoute===1)dire(T('Je t’écoute'),0);return}
+  if('n'in d){if(ecoute===1)$('micro').style.setProperty('--v',d.n);return}
+  if('fixe'in d){entendu=[d.fixe,d.essai].filter(Boolean).join(' ');
+    const place=Math.max(0,11998-avant.length-apres.length);
+    if(!entendu||!place){txt.value=avant+choisi+apres;txt.setSelectionRange(avant.length,(avant+choisi).length);boutons();if(entendu)cesser();return}      /* rien entendu, ou plus de place : le texte selectionne revient */
+    dicte=true;const plein=entendu.length>place;entendu=entendu.slice(0,place);      /* trop long : c'est la dictee qui s'arrete, jamais la fin du texte deja ecrit */
+    if(/^\s*[a-zà-ÿ,;:.]/.test(apres))entendu=entendu.replace(/\.$/,'');const g=avant&&entendu&&!/\s$/.test(avant)?' ':'',h=apres&&entendu&&!/^[\s,.)\]]/.test(apres)?' ':'';txt.value=(avant+g+entendu+h+apres).slice(0,12000);const k=Math.min(12000,(avant+g+entendu).length);txt.setSelectionRange(k,k);if(!apres)txt.scrollTop=txt.scrollHeight;boutons();if(plein)cesser();return}
+  ecoute=0;clearInterval(sauve);etatMicro();taireMot();boutons();plusTard();const f=puis;puis=null;
+  if(PANNES[d.fin]){const k=/micro|moteur/.test(d.fin);dire(PANNES[d.cause]||PANNES[d.fin],k&&neuf(6)?30000:5000,k)}else if(!entendu)dire(T('Je n’ai rien entendu'));
+  txt.focus();if(f)f()}
+$('micro').onclick=()=>ecoute?cesser():ecouter();
+$('micro').onpointerenter=()=>{if(!ecoute&&!travail)api('preparer')};
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(ecoute)cesser();else if(travail){lance=-1e3;$(tot?'retour':'va').click()}else if(a('demande')||a('passe'))$('retour').click()}});
+addEventListener('contextmenu',e=>{if(!e.target.closest('textarea,.res'))e.preventDefault()});
+/* ---------- version glace : une vraie photo, eclairee par la carte graphique. Son dessin est a part de la nuit et de l'emeraude, et n'existe que tant qu'elle est choisie ---------- */
+const GELER=`precision highp float;
+uniform vec2 T,D;uniform float K,O,J,F,Z,X;uniform vec4 V[11],Q[3];uniform float W[11];uniform vec4 L;uniform sampler2D g0,g1;
+/* g0 : une vraie photo de glace. g1 : la profondeur de chaque bulle (1 : contre la vitre, 0 : le neant) */
+vec3 fond(vec2 p,float b){
+  vec2 q=(p-T*.5)/(max(T.x/440.,T.y/460.)*vec2(440.,460.))*.84;
+  vec2 o=(D/T-.5)*O*X+vec2(sin(Z*.42),cos(Z*.31))*.16;
+  /* le regard descend dans la glace : trois pas suffisent, le relief est doux */
+  vec2 u=q+.5;float z=texture2D(g1,u).r;
+  for(int i=0;i<3;i++){u=q/(1.+.30*J+.05*z*J)+.5-o*(.012+(z-.25)*.052);z=mix(z,texture2D(g1,u).r,.75);}
+  vec3 c=texture2D(g0,u,b-.4).rgb;float l=dot(c,vec3(.3,.59,.11)),n=1.-smoothstep(.02,.26,l);
+  /* sous la photo, la meme glace continue, plus loin, plus petite, presque eteinte : il n'y a pas de fond */
+  vec3 a=texture2D(g0,q*(1.75+.25*J)+o*.050+vec2(.62,.41),b+.6).rgb,e=texture2D(g0,q*(3.1+.6*J)+o*.085+vec2(.27,.83),b+.9).rgb;
+  vec3 r=texture2D(g1,u).rgb;c*=mix(r.b,1.06,z);return c+n*r.g*(a*a*vec3(.10,.30,.42)+e*e*vec3(.03,.12,.20));}
+vec3 pave(vec2 c,vec2 t,float r){vec2 q=abs(c)-t+r,m=max(q,0.);float l=length(m);vec2 g=l>0.?m/l:q.x>q.y?vec2(1.,0.):vec2(0.,1.);return vec3(l+min(max(q.x,q.y),0.)-r,g*vec2(c.x<0.?-1.:1.,c.y<0.?-1.:1.));}
+const vec2 LU=vec2(-.45,-.89);const vec3 GI=vec3(.80,.94,1.);
+/* la lampe : elle allume les bulles qu'elle touche, et un peu la glace autour */
+vec3 lampe(vec3 c,vec2 p){vec2 d=D-p;float q=dot(d,d);c*=1.+O*(1.0*exp(-q/7500.)+.30*exp(-q/42000.));/* une epaule douce : la bulle s'allume sans bruler */c=mix(c,1.-exp(-c*1.9)*1.02,smoothstep(.45,1.1,c));return c+vec3(.010,.040,.062)*O*exp(-q/16000.);}
+float h(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+float br(float x){float i=floor(x),f=fract(x);return mix(h(vec2(i,3.7)),h(vec2(i+1.,3.7)),f*f*(3.-2.*f));}
+float br2(vec2 x){vec2 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}
+/* ce que la surface polie reflete : la glace d'en face, floue, prise dans la photo elle-meme */
+vec3 reflet(vec2 p,vec2 n){vec2 q=(p-T*.5)/vec2(440.,460.);vec2 u=vec2(.5-q.x*.55,.46+q.y*.55)+n*.16+(D/T-.5)*O*X*.10;vec3 c=.25*(texture2D(g0,u+vec2(.017,.006),3.).rgb+texture2D(g0,u+vec2(-.006,.017),3.).rgb+texture2D(g0,u+vec2(-.017,-.006),3.).rgb+texture2D(g0,u+vec2(.006,-.017),3.).rgb);return c*c*1.25;}
+/* le curseur : une vraie fissure, que la lumiere remplit. L : debut, fin, hauteur, position */
+vec3 fissure(vec2 p,vec3 c){
+  float e=smoothstep(L.x-6.,L.x+8.,p.x)*smoothstep(L.y+6.,L.y-8.,p.x);if(e<=0.||abs(p.y-L.z)>30.)return c;
+  float y=L.z+(br(p.x*.026)-.5)*6.+(br(p.x*.09+7.)-.5)*2.2+(br(p.x*.37+3.)-.5)*.5,d=p.y-y,a=abs(d);
+  float on=smoothstep(L.w+3.,L.w-3.,p.x),pr=.72+.28*smoothstep(L.x,L.w+1.,p.x);
+  c*=1.-e*.62*exp(-d*d/120.);
+  /* la nappe de la cassure, qui s'enfonce sous le trait */
+  float na=br2(vec2(p.x*.16+d*.22,d*.10))*.65+br2(vec2(p.x*.55+d*.6,d*.22))*.35,su=smoothstep(-1.,1.5,d)*exp(-max(d,0.)/10.)*smoothstep(.15,.90,na)+.35*smoothstep(1.,-1.5,d)*exp(min(d,0.)/3.)*na;
+  float co=exp(-a*a/(.22+.62*br(p.x*.17+1.)));
+  vec3 l=vec3(.58,.87,1.);
+  c+=e*on*pr*(l*(su*.58+.10*exp(-a/8.))+vec3(.95,.99,1.)*co*.92);
+  c+=e*(1.-on)*(l*su*.13+vec3(.62,.80,.90)*co*.34);
+  /* les trois niveaux : de petites bulles prises dans la cassure */
+  for(int i=0;i<3;i++){float x=mix(L.x+18.,L.y-18.,float(i)*.5),yy=L.z+(br(x*.026)-.5)*6.+(br(x*.09+7.)-.5)*2.2;if(abs(x-L.w)<17.)continue;vec2 q=p-vec2(x,yy);float r=length(q),f=mix(.55,1.,on);
+    c=mix(c,mix(vec3(.02,.07,.11),vec3(.30,.60,.76),on),.75*smoothstep(3.9,3.1,r));c+=f*vec3(.80,.95,1.)*(exp(-pow((r-3.4)/.62,2.))*.75+exp(-dot(q+vec2(1.,1.2),q+vec2(1.,1.2))*1.6)*.8);}
+  return c;}
+/* un galet de glace claire, lisse : il grossit, courbe son bord, et reflete la glace d'en face */
+void bouton(vec2 p,vec4 v,float w,inout vec3 j){
+  vec2 c=p-v.xy;float r=min(13.,v.w*.60);vec3 s=pave(c,v.zw,r);float m=-s.x;vec2 g=s.yz;
+  j*=1.-.42*w*smoothstep(15.,-6.,pave(c-vec2(0.,7.),v.zw,r).x)*smoothstep(-.5,.8,-m);
+  if(m<-.7)return;
+  vec2 lm=D-p;float q=dot(lm,lm),at=O/pow(1.+q/9500.,1.4),su=O*smoothstep(3.,-2.,pave(D-v.xy,v.zw,r).x),ec=smoothstep(1.,1.6,w),la=min(12.,v.w*.62);
+  float bo=clamp(1.-m/la,0.,1.),b2=bo*bo,li=dot(g,LU);
+  vec3 k=lampe(fond(v.xy+c*.86-g*b2*la*.46,.0),p);float l=dot(k,vec3(.3,.59,.11));l=mix(.86,.37,smoothstep(0.,.55,l));k*=l*mix(vec3(.72,.92,1.06),vec3(1.),l);
+  k*=1.-.34*b2*(1.-.6*max(-li,0.));k+=vec3(.008,.020,.028)+GI*(.045*su+.18*ec);
+  /* le dessus renvoie la glace d'en face, tres doucement, et ce reflet voyage avec la souris */
+  vec3 re=reflet(p,g*b2*1.5);k+=re*(.15+.12*su)*smoothstep(.9,-1.,c.y/v.w);
+  /* deux reflets francs, courts, qui s'effilent : la lumiere sur une arete polie. Nulle part un contour */
+  float ha=1.-smoothstep(.10,.98,abs(c.x/v.z+.30)),ba=1.-smoothstep(.05,.85,abs(c.x/v.z-.45));
+  k+=vec3(.93,.98,1.)*exp(-pow((m-1.7)/.95,2.))*(ha*max(-g.y,0.)*.66+ba*max(g.y,0.)*.34);
+  k+=vec3(.72,.92,1.)*bo*b2*(.06+.26*ha*max(-g.y,0.)+.20*ba*max(g.y,0.)+.12*abs(g.x)+.42*at);
+  k+=GI*exp(-pow((m-.5)/.5,2.))*(.10+.10*re.b+.34*at);
+  j=mix(j,k,smoothstep(-.6,.6,m)*min(w,1.));}
+/* la poignee : une bulle gelee, comme celles de la photo (sa matiere en vient), eclairee par la fissure */
+void goutte(vec2 p,inout vec3 j){
+  vec2 c=p-vec2(L.w,L.z);float a=atan(c.y,c.x),R=12.6*(1.+.035*sin(2.*a+.8)+.022*sin(3.*a+2.1)),d=length(c);
+  vec2 c2=c-vec2(1.6,4.6);float R2=11.4*(1.+.04*sin(2.*a+2.)),d2=length(c2);
+  j*=1.-.62*smoothstep(R+9.,R-3.,length(c-vec2(1.,5.)));j+=vec3(.20,.46,.58)*exp(-max(d-R,0.)/6.)*.34*step(R-1.,d);
+  /* dessous, une deuxieme bulle, plus profonde : c'est elle qui donne l'epaisseur */
+  float e2=smoothstep(R2+.8,R2-.8,d2);j=mix(j,vec3(.13,.36,.47)+vec3(.16,.26,.28)*smoothstep(R2-4.,R2,d2),e2*.92);
+  float e=smoothstep(R+.6,R-.6,d);if(e<=0.)return;
+  vec2 g=c/max(d,.01);float x=min(d/R,1.),li=dot(g,LU);
+  vec3 t=texture2D(g0,vec2(.378,.505)+c*.0021,-.5).rgb;float gr=dot(t,vec3(.3,.59,.11));
+  vec3 k=mix(vec3(.52,.77,.88),vec3(.93,.985,1.),clamp((gr-.66)*3.4+.5,0.,1.));
+  k*=1.-.20*smoothstep(-.4,1.,-li)*x*x;k*=1.-.30*smoothstep(.80,1.,x);k+=vec3(.30,.34,.34)*exp(-pow((d-R+1.7)/.8,2.))*max(li,0.);
+  k=mix(k,vec3(1.),.35*exp(-dot(c,c)/60.));j=mix(j,k,e*.97);}
+void main(){vec2 p=vec2(gl_FragCoord.x,T.y*K-gl_FragCoord.y)/K;vec3 s=pave(p-T*.5,T*.5,20.);float b=s.x;vec2 g=s.yz;
+  float v=0.;for(int i=0;i<3;i++){vec2 d=abs(p-Q[i].xy)-Q[i].zw;v=max(v,smoothstep(26.,-22.,length(max(d,0.))+min(max(d.x,d.y),0.)));}
+  float bi=smoothstep(-13.,0.,b),li=dot(g,LU);
+  vec3 j=lampe(fond(p-g*bi*bi*1.6,F*3.2),p);
+  /* la nuit gagne les bords, et la ou l'on lit les bulles s'eteignent : jamais de voile blanc */
+  vec2 e=(p/T-vec2(.5,.45))*vec2(1.,1.08);j*=1.-.62*smoothstep(.30,.78,length(e));
+  float l=dot(j,vec3(.3,.59,.11)),x=mix(1.,mix(.58,.30,smoothstep(0.,.55,l)),v)*(1.-.30*v*J);j*=x*(1.-.35*F)*mix(vec3(.62,.90,1.10),vec3(1.),smoothstep(.2,1.,x)*.7+.3);
+  vec2 ac=abs(p-Q[0].xy+vec2(0.,13.))-Q[0].zw;j*=mix(1.,min(1.,.35/max(dot(j,vec3(.3,.59,.11)),.001)),(1.-J)*smoothstep(16.,2.,length(max(ac,0.))));
+  vec2 lm=D-p;float dd=dot(lm,lm),at=O/pow(1.+dd/12000.,1.4);
+  if(L.y>L.x){j=fissure(p,j);goutte(p,j);}
+  for(int i=0;i<11;i++)if(W[i]>0.)bouton(p,V[i],W[i],j);
+  /* la tranche du bloc */
+  j+=GI*bi*bi*(.02+.11*max(li,0.)+.20*at);j+=GI*exp(-pow((b+.8)/.75,2.))*(.20+.48*max(li,0.)+.12*max(-li,0.)+.5*at);
+  j+=(h(gl_FragCoord.xy)-.5)/255.*1.6;gl_FragColor=vec4(clamp(j,0.,1.),1.);}`,givre=new R(0,6),ecritG=new R(0,3.2),Qr=new Float32Array(12);
+let gc=null,gg=null,G3={},attente=null,habit=null,voulu=0,tourG=0,givree=false,chutes=0,chute=-1e9,temps=0,vuG=0;
+function lacher(g){const x=g&&!g.isContextLost()&&g.getExtension('WEBGL_lose_context');if(x)x.loseContext()}
+/* demande les images au programme, puis grave le dessin. Au moindre ennui, une erreur : la fenetre reste alors dans sa version sombre */
+async function geler(){const c=document.createElement('canvas'),g=c.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'}),u={};if(!g)throw Error('pas de WebGL');
+  try{const L=await Promise.race([api('glace'),new Promise((_,r)=>setTimeout(r,8000,Error('images trop lentes')))]);if(!L||L.length!==2)throw Error('images absentes');
+    const I=await Promise.all(L.map(s=>createImageBitmap(new Blob([Uint8Array.from(atob(s),x=>x.charCodeAt(0))],{type:'image/webp'}),{colorSpaceConversion:'none'}))),pr=g.createProgram();
+    for(const[t,s]of[[g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'],[g.FRAGMENT_SHADER,GELER]]){const o=g.createShader(t);g.shaderSource(o,s);g.compileShader(o);g.attachShader(pr,o)}
+    g.linkProgram(pr);
+    /* la gravure prend une a deux secondes : elle se fait a cote, et l'on peut deja ecrire */
+    const pk=g.getExtension('KHR_parallel_shader_compile'),fin=performance.now()+2e4;while(pk&&performance.now()<fin&&!g.isContextLost()&&!g.getProgramParameter(pr,pk.COMPLETION_STATUS_KHR))await new Promise(r=>setTimeout(r,25));
+    if(!g.getProgramParameter(pr,g.LINK_STATUS))throw Error('dessin refuse '+g.getProgramInfoLog(pr));g.useProgram(pr);
+    g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const l=g.getAttribLocation(pr,'a');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);
+    for(const k of'TDKOJFVQWZLX')u[k]=g.getUniformLocation(pr,k);
+    I.forEach((m,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.uniform1i(g.getUniformLocation(pr,'g'+i),i);g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,m);m.close();g.generateMipmap(g.TEXTURE_2D);
+      g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);for(const w of[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T])g.texParameteri(g.TEXTURE_2D,w,g.MIRRORED_REPEAT)});
+    if(g.isContextLost()||g.getError())throw Error('carte graphique');return{c,g,u}}catch(e){lacher(g);throw e}}
+/* la glace rend toute sa memoire quand on la quitte */
+function fondre(){const c=gc,g=gg;gc=gg=null;if(c){c.remove();lacher(g)}}
+function installer({c,g,u}){gc=c;gg=g;G3=u;c.id='gel';$('nuit').after(c);
+  /* veille du PC, pilote relance : on repasse en sombre tout de suite, puis on regrave, trois fois au plus en une minute */
+  c.addEventListener('webglcontextlost',()=>{if(gc!==c)return;fondre();if(voulu!==2)return;vetir(0,1);const n=performance.now();chutes=n-chute>6e4?1:chutes+1;chute=n;if(chutes<4)setTimeout(()=>{if(voulu===2&&!gg)habiller(2)},900*chutes)})}
+/* ce qui se voit : 0 sombre, 1 emeraude, 2 glace. voulu : ce qui est choisi, qui peut attendre ses images */
+function vetir(k,vite){const g=k===2;teinter(k>0,vite);if(g)jour.saute(0);C.toggle('glace',g);givre.c=g&&givree?1:0;if(vite)givre.saute(givre.c);
+  nommer($('teinte'),T(['Version émeraude','Version glace','Version sombre'][voulu]));if(g){nommer($('style'),T(givree?'Glace claire':'Glace givrée'));$('coeur').setAttribute('fill',givree?'none':'currentColor');glacer(0)}}
+/* rend vrai si c'est fait, faux si la glace ne peut pas se dessiner (la fenetre est alors sombre), rien si un autre choix est passe devant */
+async function habiller(k,vite){voulu=k;const n=++tourG;if(k!==2){vetir(k,vite);if(gg)setTimeout(()=>{if(voulu!==2)fondre()},700);return true}
+  if(!gg){if(vite)vetir(0,1);let x=null;try{x=await(attente=attente||geler().finally(()=>{attente=null}))}catch(e){console.warn('glace : '+(e&&e.message||e))}
+    if(x&&!gg){if(voulu===2)installer(x);else lacher(x.g)}if(n!==tourG)return;if(gg&&!vite)void gc.offsetWidth}
+  vetir(gg?2:0,vite);return!!gg}
+function rhabiller(k,f,g){doux=f;givree=g;habit=habiller(k,1)}      /* a l'ouverture : la couleur de la derniere fois */
+$('teinte').onclick=()=>{const k=(voulu+1)%3;chutes=0;habiller(k).then(ok=>{if(ok===false&&!travail&&!ecoute)dire(T('La glace ne peut pas s’afficher ici'))});api('teinte',k,doux,givree)};
+$('style').onclick=()=>{const g=a('glace');if(g)givree=!givree;else doux=!doux;vetir(g?2:1);api('teinte',g?2:1,doux,givree)};
+function glacer(dt){let m=false;ecritG.c=a('montre')||a('passe')||a('demande')||txt.value?1:0;for(const l of[givre,ecritG]){l.pas(dt);if(l.loin>.002)m=true;else l.saute(l.c)}
+  const g=gg,t=performance.now();if(!g)return false;
+  /* pendant que l'IA travaille, la glace ne derive plus et se redessine quinze fois par seconde au plus */
+  if(travail&&dt&&t-vuG<66)return true;if(!calme&&!travail)temps=(temps+Math.min(t-vuG,120)/1000)%628.3185;vuG=t;
+  const W0=Math.round(F.w*dpr),H0=Math.round(F.h*dpr);if(gc.width!==W0||gc.height!==H0||!gc.style.width){gc.width=W0;gc.height=H0;gc.style.width=F.w+'px';gc.style.height=F.h+'px';g.viewport(0,0,W0,H0)}
+  const o=gc.getBoundingClientRect(),e=F.w/(o.width||F.w),boite=(q,k,A,x=0,y=0)=>{A[k]=(q.left-o.left+q.width/2)*e;A[k+1]=(q.top-o.top+q.height/2)*e;A[k+2]=q.width/2*e-x;A[k+3]=q.height/2*e-y};
+  V.forEach((b,i)=>{const q=b.getBoundingClientRect();Wr[i]=q.width?(b.disabled?.80:b.id==='micro'&&C.contains('ecoute')?1.6:1):0;boite(q,i*4,Vr)});
+  boite(Q('.zone').getBoundingClientRect(),0,Qr,26,8);{/* fenetre vide : seule la premiere ligne est voilee ; le voile s'etend quand on ecrit */
+    const k=borne(ecritG.x,0,1),hy=Qr[3],hx=Qr[2],y1=Math.min(hy,14),x1=Math.min(hx,92);Qr[1]-=(hy-y1-16)*(1-k);Qr[3]=y1+(hy-y1)*k;Qr[0]-=(hx-x1+24)*(1-k);Qr[2]=x1+(hx-x1)*k}
+  boite(Q('.noms').getBoundingClientRect(),4,Qr,-8,-6);if(!Q('.noms').offsetWidth)Qr[6]=Qr[7]=-99;boite(Q('.tete b').getBoundingClientRect(),8,Qr,-8,-8);
+  const l=S[1];g.uniform2f(G3.T,F.w,F.h);g.uniform2f(G3.D,l.x.x,l.y.x);g.uniform1f(G3.K,dpr);g.uniform1f(G3.Z,temps);g.uniform1f(G3.X,calme?0:1);g.uniform1f(G3.O,borne(eclat.x,0,1));g.uniform1f(G3.J,borne(ecritG.x,0,1));g.uniform1f(G3.F,borne(givre.x,0,1));g.uniform4fv(G3.V,Vr);g.uniform4fv(G3.Q,Qr);g.uniform1fv(G3.W,Wr);
+  const q=cc.getBoundingClientRect(),x=(q.left-o.left)*e,y=(q.top-o.top+q.height/2)*e;q.width?g.uniform4f(G3.L,x,x+CW,y,x+18+(CW-36)*borne(pos.x,0,1)):g.uniform4f(G3.L,0,-1,0,0);g.drawArrays(g.TRIANGLES,0,3);
+  cg.setTransform(1,0,0,1,0,0);cg.clearRect(0,0,cc.width,cc.height);return m}      /* le curseur est une fissure, dessinee dans la glace : l'ancien s'efface */
+teinter(false,1);voir(niv);depart();boutons();function ouvrir(){const f=()=>{C.remove('fermee');reveil()};if(attente)Promise.race([habit,new Promise(r=>setTimeout(r,600))]).then(f);else f();txt.focus()}
+</script>
+</body>
+</html>

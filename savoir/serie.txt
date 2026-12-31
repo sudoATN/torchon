@@ -1,0 +1,34 @@
+REGLE Quand deux idées s'opposent, choisis celle qui fait monter la tension sans casser la logique des personnages.
+PUBLIC Pense à une personne qui a vu les épisodes précédents, seule, avec un casque. Elle connaît les personnages, elle remarque chaque incohérence, et elle a peur de ce qu'elle devine bien plus que de ce qu'on lui jette au visage.
+COEUR Écris d'abord la chaîne des causes : chaque scène arrive à cause de la précédente, jamais « et puis ». Pour chacune, note ce que le personnage veut, ce qui l'en empêche et ce qui a changé à la fin. Si une scène ne change rien, retire-la ou fusionne-la.
+* ? trop vite|suspense|tension|explique pas|confiance|degenere|progress|de plus en plus|monte
+C Fais monter la tension par paliers : un manque, un soupçon, une provocation, un premier geste, puis la violence, avec une cause visible à chaque marche.
+M Montre le basculement dans les regards, les distances et les silences avant le premier coup. Un spectateur doit pouvoir dire après coup à quel moment tout était déjà perdu.
+* ? jump ?scare|sursaut|peur|horreur|flippan|zombie|monstre|angoiss
+C Prépare chaque sursaut (jump scare) : du calme, un regard détourné, un temps de trop, puis le choc, sans annoncer le moment par la musique.
+M Ne répète jamais deux fois le même mécanisme dans un épisode. Entre deux sursauts, laisse assez de calme pour que la garde redescende, et place le second là où l'on se croit en sécurité.
+* ? son\b|sons\b|bruit|cri\b|crie|musique|boum|voix|porte
+C Construis le son scène par scène (sound design) : une ambiance, des bruits précis et proches, et de vrais silences ; chaque effet marquant ne sert qu'une fois.
+M Un bruit vient toujours d'un objet ou d'un corps que l'on peut situer. Pour une voix, joue l'intention avant le volume : supplier, menacer et avoir mal ne se ressemblent pas. N'utilise que des sons dont les droits sont clairs.
+* ? bagarre|battre|battent|combat|coups?\b|hache|violen|attaqu|poursuite
+C Chorégraphie l'affrontement en gestes lisibles : intention, élan, impact, réaction, avec du poids, de la fatigue et des ratés.
+M Chaque coup a une conséquence qui reste jusqu'à la fin de la scène : une blessure, une arme perdue, un appui qui lâche. La caméra reste assez longtemps pour que l'on comprenne qui fait quoi, et la brutalité vient des réactions autant que des impacts.
+* ? animation|mouvement|naturel|realis|mains?\b|tenue|tient|geste|epaule|cartouche|recharge
+C Règle les mains et les objets avant le reste : prise juste, doigts en contact, poids visible, aucun objet qui flotte ou traverse le corps.
+M Donne à chaque personnage sa propre façon de bouger. Anime la préparation, l'action et le retour, et regarde chaque geste image par image avant de passer au suivant.
+* ? yeux|premiere personne|point de vue|\bpov\b|subjecti|regarde|a travers|camera
+C En vue subjective (POV), la caméra est la tête du personnage : elle respire, hésite, cherche, et ne montre que ce qu'il peut voir.
+M Le regard se pose avant la main. Dans un moment de panique, garde un repère fixe dans l'image pour que l'on suive l'action sans se perdre.
+? scenario|histoire|intrigue|personnage|dialogue
+C Garde une fiche par personnage : ce qu'il veut, ce qu'il cache, ce qu'il a dans les mains et ses blessures.
+M Relis-la avant chaque scène, pour que personne n'oublie ce qu'il sait ni ne change d'avis sans raison.
+? brouillard|fog|sombre|lumiere|nuit|ambiance|decor
+C Sers-toi de l'obscurité et du brouillard pour cacher, pas pour remplir : une seule source de lumière claire par plan.
+M La silhouette doit rester lisible. Ce que l'on devine au fond de l'image prépare ce qui en sortira.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies toi-même : chaque décision d'un personnage s'explique par ce que l'on a vu, aucun effet sonore ne revient sans raison, on sait toujours où est chacun, les objets restent dans les mains comme dans la vraie vie, et l'épisode est plus tendu à la fin qu'au début.
+METHODE Donne-moi d'abord le découpage de l'épisode sous forme de tableau : scène, ce qui se passe, ce qui l'a causé, ce qu'on entend, point de vue, niveau de tension sur 10. On corrige ce tableau ensemble avant d'animer, car une scène se change en une minute sur le papier et en plusieurs heures une fois animée.
+PIEGES Ne remplace pas la tension par du volume. Ne change ni les visages, ni les voix, ni les lieux déjà établis dans les épisodes précédents. Ne touche pas aux scènes dont je n'ai pas parlé.
+Q blender|unreal|unity|roblox|after effects|capcut|sora|veo|kling|runway|moteur|logiciel :: avec quel outil les images sont-elles fabriquées ?
+Q \d+ ?(?:sec|s\b|min) :: quelle durée doit faire l'épisode ?
+Q :: quels moments des épisodes précédents faut-il garder exactement comme ils sont ?
+RELIRE comme un spectateur qui cherche l'incohérence, comme un monteur son qui coupe tout effet répété, puis comme quelqu'un qui regarde seul dans le noir

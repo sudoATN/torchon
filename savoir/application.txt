@@ -1,0 +1,46 @@
+REGLE Quand deux décisions s'opposent, choisis celle qui permet de finir la tâche principale avec moins d'efforts.
+PUBLIC Pense à une personne qui ouvre l'application pour la première fois, en étant pressée et un peu distraite. Elle doit réussir quelque chose d'utile en moins d'une minute, sans compte ni mode d'emploi, sauf si la sécurité l'exige vraiment.
+COEUR Construis d'abord une tranche verticale (vertical slice) : la fonction la plus importante, complète, de l'écran jusqu'aux données. Elle doit déjà bien marcher avant que tu ajoutes la deuxième. Une tâche principale par écran, et les options avancées un cran plus loin (progressive disclosure).
+? simple|facile|intuitif|clair
+C Montre l'essentiel d'abord et range le reste un cran plus loin (progressive disclosure).
+M Emploie les mots de l'utilisateur, pas ceux du programme. Un bouton dit ce qu'il fait, et le choix le plus courant est déjà sélectionné.
+? notif|rappel|alerte ! notif
+C Regroupe les notifications (batching) et respecte des heures calmes : informer sans harceler.
+M Chacune doit être utile à elle seule, mener directement au bon endroit et pouvoir être coupée par type. Ne demande l'autorisation qu'au moment où son intérêt est évident.
+? compte|connexion|inscri|mot de passe|login|profil ! compte|inscri
+C Collecte le strict minimum de données et laisse essayer l'application avant de demander un compte.
+M Utilise un système d'authentification éprouvé plutôt que d'en écrire un. Prévois l'export et la suppression des données, et dis clairement ce qui est enregistré.
+? liste|tache|note|agenda|budget|suivi|calendrier|recette
+C Rends l'ajout presque instantané : un champ, une touche, c'est enregistré.
+M La recherche et le tri doivent rester rapides avec mille éléments. Remplace les demandes de confirmation par une annulation (undo) bien visible.
+? hors ligne|reseau|connexion|offline|synchro
+C Garde les données sur l'appareil d'abord (offline first), puis synchronise quand c'est possible.
+M Montre discrètement ce qui n'est pas encore envoyé, et dis d'avance quelle version l'emporte quand deux appareils ont modifié la même chose.
+* ? rapide|fluide|lent|rame|instant
+C Donne un retour visible à chaque geste, immédiatement, même quand le travail continue derrière.
+M Affiche le résultat attendu sans attendre le serveur (optimistic UI) quand une erreur serait sans gravité, jamais pour un paiement. Mesure le démarrage et dis-moi le chiffre.
+? paie|abonn|payant|argent|achat ! paie|abonn|payant
+C Annonce le prix avant l'effort, sans piège : résilier doit être aussi facile que s'abonner.
+M Passe par un prestataire de paiement reconnu et ne stocke jamais de numéro de carte. N'utilise ni compte à rebours, ni case cochée d'avance.
+? enfant|eleve|ecole|ado
+C Ne demande aucune donnée personnelle qui ne soit pas indispensable : le public est en partie mineur.
+M Vérifie les règles de consentement parental du pays visé et signale-moi ce qui doit être confirmé par un professionnel. Pas de publicité ciblée, pas de mécanique conçue pour retenir à tout prix.
+* ? erreur|bug|vide|plante|charge
+C Prévois tous les états : vide, en chargement, en erreur et réussi.
+M Un écran vide explique quoi faire, une erreur dit ce qui s'est passé et comment continuer, et rien de ce qui a été saisi n'est perdu.
+* ? accessib|age|handicap|lisible
+C Rends-la utilisable au clavier et au lecteur d'écran, avec un contraste conforme aux WCAG 2.2 niveau AA.
+M Le texte doit pouvoir être agrandi sans casser l'écran, et une information n'est jamais donnée par la couleur seule.
+* ? donnee|sauvegard|enregistr|base
+C Décide tôt où vivent les données et ce qui arrive quand elles changent de forme.
+M Prévois une sauvegarde automatique, une migration sans perte et un moyen simple de tout exporter. Les droits se vérifient du côté serveur, jamais seulement dans l'écran.
+* ? couleur|design|beau|style|sombre|dark
+C Tiens un petit système visuel (design tokens) : quelques couleurs, quelques tailles, quelques espacements, réutilisés partout.
+M Un même élément a partout la même apparence et le même comportement. Respecte les habitudes de l'appareil : on n'apprend pas à quelqu'un un nouveau geste sans une bonne raison.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies toi-même : la tâche principale se fait en trois gestes au plus, la réponse à un geste apparaît en moins d'un dixième de seconde, aucune donnée saisie ne se perd si l'on ferme brutalement, et un inconnu y arrive sans explication.
+METHODE Écris d'abord le parcours complet en phrases simples, de l'ouverture jusqu'au résultat, et fais-moi valider ce texte. Construis ensuite ce seul parcours, essaie-le avec de vraies données, puis passe au suivant. À chaque étape, dis ce qui marche, ce qui manque et ce que tu as choisi de laisser de côté.
+PIEGES N'ajoute ni tableau de bord, ni messagerie, ni abonnement, ni assistant sans me le demander. Ne choisis pas une technologie en silence : propose-la en une phrase, avec sa raison et son principal défaut. Ne dis pas que c'est fini sans avoir essayé le parcours complet.
+Q iphone|android|windows|mac|web|telephone|tel\b|pc\b|ordi|mobile :: sur quels appareils doit-elle marcher ?
+Q pour (?:mon|ma|mes|les|des|moi) :: qui va l'utiliser, et dans quelle situation ?
+Q :: quelle est la seule chose qu'elle doit réussir parfaitement dès la première version ?
+RELIRE comme quelqu'un qui la découvre dans le bus, comme un développeur qui cherche ce qui casse avec un mauvais réseau, puis comme un utilisateur de longue date qui veut aller vite

@@ -1,0 +1,16 @@
+REGLE Always start with what is free, quick and risk-free.
+PUBLIC I'm not a technician. Give me one action at a time, tell me where to look and what I should see if it worked.
+COEUR Reason by elimination: rank the causes from most to least likely, and choose each test so that it rules out several at once. What varies (the time, the place, the device) is the best clue: start from there.
+* ? \w
+C Give me the causes from most to least likely, with a simple test to check each one.
+M Wait for my result before moving to the next test, and explain in one sentence what it proves.
+? replace|buy|expensive|free\b|without paying|cost
+C Start with everything that costs nothing, and only suggest a purchase as a last resort, with its approximate price.
+M Check the warranty too, and tell me honestly at what point repairing is no longer worth it.
+? at night|in the evening|sometimes|randomly|all the time|when|since
+C Look for what changes at the moment the problem appears: battery, distance, heat, another device switched on, a recent update.
+M Suggest a cross-test, the same device in another situation or another device in the same one, to find out which of the two is at fault.
+PIEGES Don't have me open a device that's plugged in, erase my data or install unknown software. If a step carries a risk, say so beforehand.
+Q brand|model|xbox|ps\d|playstation|switch|iphone|samsung|windows|mac|hp\b|asus|dell|lenovo :: what is the exact brand and model?
+Q already (?:tried|did|done|tested)|i tried|i've tried|ive tried|restart|reboot :: what have you already tried?
+RELIRE as someone who knows nothing about it and follows the steps to the letter, then as a repair technician looking for the overlooked cause

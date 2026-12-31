@@ -1,0 +1,183 @@
+ultrathink	réfléchis le plus profondément possible
+ultra think	réfléchis le plus profondément possible
+ultracode	fais travailler plusieurs agents IA ensemble
+harness	programme qui entoure l'IA et lui donne ses outils
+worktree	copie de travail séparée du même dépôt Git
+worktrees	copies de travail séparées du même dépôt Git
+context rot	baisse de qualité quand la conversation devient trop longue
+handoff	résumé pour que quelqu'un d'autre reprenne le travail
+hand off	résumé pour que quelqu'un d'autre reprenne le travail
+dumb zone	moment où l'IA a trop de contexte et se trompe
+ralph loop	relancer un agent en boucle jusqu'à ce que ce soit fini
+docker swarm	outil Docker qui répartit des conteneurs sur plusieurs machines
+swarm	groupe d'agents IA lancés en parallèle
+essaim d agents	agents IA lancés en parallèle, en grand nombre
+meute d agents	agents IA lancés en parallèle, en grand nombre
+tokenmaxxing	consommer le plus de tokens d'IA possible
+benchmaxxe	réglé pour réussir les tests de comparaison, pas l'usage réel
+benchmaxxed	réglé pour réussir les tests de comparaison, pas l'usage réel
+reward hacking	tricher pour réussir les tests sans résoudre le problème
+vibe code	programmé en laissant l'IA écrire le code
+vibe codee	programmé en laissant l'IA écrire le code
+vibe codes	programmé en laissant l'IA écrire le code
+vibecode	programmé en laissant l'IA écrire le code
+mode yolo	sans demander confirmation ni vérifier
+yolo mode	sans demander confirmation ni vérifier
+en yolo	sans demander confirmation ni vérifier
+plan mode	mode où l'IA propose un plan avant d'agir
+rug pull par	changé brutalement les règles alors qu'on comptait dessus
+rug pulled	changé brutalement les règles alors qu'on comptait dessus
+deslop	enlever le côté bâclé fait par une IA
+deslopper	enlever le côté bâclé fait par une IA
+human in the loop	une personne valide les étapes importantes
+cooked	fichu
+nuker	supprimer complètement
+yeet	jeter loin, ou supprimer
+yeeter	jeter loin, ou supprimer
+refacto	réorganisation du code
+la refacto	réorganisation du code
+refactos	réorganisation du code
+codebase	ensemble du code du projet
+la stack	ensemble des outils techniques du projet
+deps	bibliothèques dont dépend le projet
+les deps	bibliothèques dont dépend le projet
+k8s	Kubernetes
+preprod	copie de test avant la version en ligne
+pre prod	copie de test avant la version en ligne
+push en prod	publier la version en ligne
+pousser en prod	publier la version en ligne
+deployer en prod	publier la version en ligne
+env de dev	version de travail sur mon ordinateur
+environnement de dev	version de travail sur mon ordinateur
+une release	nouvelle version publiée
+creds	identifiants de connexion
+pwned	piraté
+prd	document qui décrit le produit à construire
+un dump	copie complète des données
+dump sql	copie complète des données
+la doc	documentation
+les docs	documentation
+les specs	description précise de ce qui est demandé
+les perfs	performances
+les logs	journaux d'exécution du programme
+algo	algorithme
+algos	algorithmes
+dette technique	raccourcis du code à corriger plus tard
+tech debt	raccourcis du code à corriger plus tard
+code spaghetti	code emmêlé et mal organisé
+code plat de nouilles	code emmêlé et mal organisé
+code mort	code qui ne sert plus
+footgun	fonctionnalité qui pousse à faire des erreurs
+god object	morceau de code qui fait beaucoup trop de choses
+over engineered	inutilement compliqué
+overengineered	inutilement compliqué
+over engineering	inutilement compliqué
+hacky	bricolé, pas propre
+quick fix	réparation rapide et peu soignée
+dirty fix	réparation rapide et peu soignée
+quick and dirty	rapide mais peu soigné
+from scratch	en partant de zéro
+best practices	bonnes pratiques
+quick win	amélioration rapide et facile
+quick wins	améliorations rapides et faciles
+scope creep	projet qui grossit sans arrêt
+happy path	cas normal où tout se passe bien
+test flaky	test qui échoue au hasard
+tests flaky	tests qui échouent au hasard
+race condition	bug causé par deux opérations simultanées
+off by one	erreur de décalage d'une unité
+smoke test	vérification rapide que l'essentiel marche
+dry run	essai à blanc, sans effet réel
+breaking change	changement qui casse l'existant
+breaking changes	changements qui cassent l'existant
+heisenbug	bug qui disparaît quand on le cherche
+blast radius	étendue des dégâts possibles
+skill issue	le problème vient du niveau de la personne
+lgtm	validé, bon pour moi
+works on my machine	marche seulement sur mon ordinateur
+git blame	commande qui montre qui a changé chaque ligne
+git bisect	commande qui trouve quel changement a causé un bug
+bikeshedding	débattre de détails sans importance
+yak shaving	enchaîner des petites tâches avant la vraie
+rubber duck	expliquer son problème à voix haute pour le résoudre
+rate limit par	bloqué pour trop de demandes
+rate limited	bloqué pour trop de demandes
+wip	travail en cours, pas fini
+un poc	petite version pour prouver que ça marche
+poc	petite version pour prouver que ça marche
+snappy	extrêmement réactif
+pixel perfect	identique à la maquette, au pixel près
+tombe en marche	s'est mis à fonctionner sans qu'on sache pourquoi
+coder avec les pieds	mal coder
+coder avec le cul	mal coder
+code avec les pieds	codé très mal
+code avec le cul	codé très mal
+fait avec le cul	très mal fait
+mal torche	très mal fait
+mal torchee	très mal fait
+mal torches	très mal fait
+a la mano	à la main
+a la mimine	à la main
+en bourrin	en force, sans finesse
+en mode bourrin	en force, sans finesse
+a la bourrin	en force, sans finesse
+comme un bourrin	en force, sans finesse
+bourriner	y aller en force, sans finesse
+brute force ca	tester toutes les possibilités jusqu'à trouver
+en brute force	tester toutes les possibilités jusqu'à trouver
+brute forcer	tester toutes les possibilités jusqu'à trouver
+ecrit en dur	écrit directement dans le code
+mis en dur	écrit directement dans le code
+code en dur	écrit directement dans le code
+valeurs en dur	écrit directement dans le code
+remonter un bug	signaler un bug
+remonter le bug	signaler un bug
+petit coup de polish	améliorer légèrement les détails
+coup de polish	améliorer légèrement les détails
+du quota a bruler	beaucoup de quota d'IA à utiliser
+du quota a cramer	beaucoup de quota d'IA à utiliser
+du quota a claquer	beaucoup de quota d'IA à utiliser
+des tokens a bruler	beaucoup de quota d'IA à utiliser
+des tokens a cramer	beaucoup de quota d'IA à utiliser
+env de recette	phase de test avant la mise en ligne
+environnement de recette	phase de test avant la mise en ligne
+au doigt mouille	au hasard, sans mesurer
+fini a la pisse	vraiment nul, bâclé
+faire un rollback	remettre la version d'avant
+fais un rollback	remettre la version d'avant
+l infra	serveurs et base technique
+notre infra	serveurs et base technique
+mon infra	serveurs et base technique
+ton infra	serveurs et base technique
+une infra	serveurs et base technique
+d infra	serveurs et base technique
+cote infra	serveurs et base technique
+infra cloud	serveurs et base technique
+infra aws	serveurs et base technique
+est une usine a gaz	système inutilement compliqué
+une vraie usine a gaz	système inutilement compliqué
+pas une usine a gaz	système inutilement compliqué
+pas d usine a gaz	système inutilement compliqué
+devenu une usine a gaz	système inutilement compliqué
+trop usine a gaz	système inutilement compliqué
+etre une usine a gaz	système inutilement compliqué
+suis rate limite	bloqué pour trop de demandes
+ete rate limite	bloqué pour trop de demandes
+fait rate limite	bloqué pour trop de demandes
+etre rate limite	bloqué pour trop de demandes
+le sota	meilleur résultat connu actuellement
+du sota	meilleur résultat connu actuellement
+modele sota	meilleur résultat connu actuellement
+modeles sota	meilleur résultat connu actuellement
+est sota	meilleur résultat connu actuellement
+sota actuel	meilleur résultat connu actuellement
+me glazer	me flatter à l'excès
+me glaze	me flatte à l'excès
+me glazes	me flattes à l'excès
+arrete de glazer	arrête de flatter à l'excès
+ecrit avec le cul	très mal écrit
+ecrite avec le cul	très mal écrite
+ecrit avec les pieds	très mal écrit
+ecrite avec les pieds	très mal écrite
+steerer	guider, orienter
+batch cooking	cuisiner plusieurs repas d'avance

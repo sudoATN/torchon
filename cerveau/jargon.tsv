@@ -1,0 +1,136 @@
+N	fr	code	push		m	f:poussée(s)
+N	fr		registry/registries		m	m:registre(s) de conteneurs|m:registre(s) d'images|m:registre(s)
+N	fr	code	commit		m	f:validation(s)|m:engagement(s)|f:soumission(s)
+N	fr		pull request	pr prs	f	f:demande(s) de tirage|f:demande(s) d'extraction|f:demande(s) de fusion|f:requête(s) de tirage
+N	fr		merge request	mr	f	f:demande(s) de fusion
+N	fr	code	merge		m	f:fusion(s)
+N	fr	code	build		m	f:construction(s)|f:compilation(s)
+N	fr	code	deploy		m	m:déploiement(s)
+N	fr		repo	repository	m	m:dépôt(s) de code|m:dépôt(s)
+N	fr	code	lint		m	f:analyse(s) statique(s)|f:peluche(s)
+N	fr		linter		m	m:analyseur(s) de code|m:analyseur(s) statique(s)
+N	fr	code	fork		m	f:fourche(s)|f:bifurcation(s)
+N	fr	code	release		f	f:parution(s)|f:libération(s)
+N	fr	code	patch		m	m:correctif(s)
+N	fr		hotfix/hotfix		m	m:correctif(s) urgent(s)|m:correctif(s) à chaud|m:correctif(s)
+N	fr	code	staging		m	f:préproduction|f:mise en scène|m:environnement de préproduction
+N	fr	code	token		m	m:jeton(s)
+N	fr	code	thread		m	m:fil(s) d'exécution|m:fil(s)
+N	fr	code	worker		m	m:travailleur(s)|m:ouvrier(s)
+N	fr		endpoint		m	m:point(s) de terminaison|m:point(s) d'accès|m:point(s) de sortie|m:point(s) final
+N	fr		webhook		m	m:crochet(s) web|m:point(s) d'ancrage web
+N	fr	code	hook		m	m:crochet(s)
+N	fr		middleware		m	m:intergiciel(s)|m:logiciel(s) intermédiaire(s)
+N	fr		framework		m	m:cadre(s) de travail|m:cadre(s) de développement|m:cadriciel(s)
+N	fr		backend	back-end	m	m:arrière-plan|m:côté serveur|f:partie serveur|m:serveur principal
+N	fr		frontend	front-end	m	m:avant-plan|m:côté client|f:partie visible|f:partie client
+N	fr	code	query/queries		f	f:requête(s)
+N	fr	code	sleep		m	m:délai(s) d'attente|m:délai(s)|m:temps d'attente|m:sommeil|f:pause(s)
+N	fr	code	timeout		m	m:délai(s) d'attente|m:délai(s) d'expiration|f:expiration
+N	fr	code	callback		m	f:fonction(s) de rappel|m:rappel(s)
+N	fr	code	log		m	m:journal|m:journaux|f:journalisation
+N	fr		changelog		m	m:journal des modifications|m:journal des changements
+N	fr		readme		m	m:lisez-moi
+N	fr		localhost		m	m:hôte local
+N	fr	code	mock		m	m:simulacre(s)|f:imitation(s)
+N	fr	code	wrapper		m	f:enveloppe(s)|m:emballage(s)
+N	fr		named volume		m	m:volume(s) nommé(s)
+N	fr		race condition		f	f:condition(s) de course|f:condition(s) de concurrence|f:situation(s) de compétition
+N	fr		boilerplate		m	m:code passe-partout|m:code standard
+N	fr	code	body		m	m:corps de la page|m:corps de la requête|m:corps du document|m:corps
+N	fr	code	scroll		m	m:défilement(s)
+N	fr	code	padding		m	m:rembourrage(s)|f:marge(s) intérieure(s)|m:remplissage(s)
+N	fr	code	footer		m	m:pied(s) de page
+N	fr	code	header		m	m:en-tête(s)
+N	fr	code	toast		m	m:pain grillé|f:notification(s) éphémère(s)
+N	fr		popup	pop-up pop-ups popups	f	f:fenêtre(s) contextuelle(s)|f:fenêtre(s) surgissante(s)
+N	fr		prompt		m	f:invite(s)|f:incitation(s)|f:invitation(s) à saisir
+N	fr	code	embedding		m	m:plongement(s)|f:incorporation(s)|f:intégration(s) vectorielle(s)
+N	fr		fine-tuning	finetuning	m	m:ajustement fin|m:réglage fin|m:affinage
+N	fr		scraping		m	m:grattage|m:raclage
+N	fr		landing page	landing	f	f:page(s) d'atterrissage|f:page(s) de destination|f:page(s) d'accueil
+N	fr		call to action	cta	m	m:appel(s) à l'action
+N	fr		newsletter		f	f:lettre(s) d'information|f:infolettre(s)
+N	fr	reseaux	feed		m	m:fil(s) d'actualité|m:fil(s)|m:flux|f:alimentation
+N	fr	reseaux	reel		m	f:bobine(s)|f:vidéo(s) courte(s)|f:courte(s) vidéo(s)
+N	fr	reseaux	short		m	f:vidéo(s) courte(s)|m:court(s) métrage(s)|m:short(s) vidéo
+N	fr	reseaux	story/stories	storie	f	f:histoire(s)(?! de)(?! du)(?! sur)(?! d['’])
+N	fr		thumbnail		f	f:vignette(s)|f:miniature(s)|f:image(s) miniature(s)
+N	fr	reseaux	hook		m	f:accroche(s)|m:crochet(s)
+N	fr	reseaux	reach		m	f:portée
+N	fr	reseaux	follower	followers	m	m:suiveur(s)
+N	fr		b-roll	broll	m	m:plan(s) de coupe|f:image(s) d'illustration
+N	fr		watermark		m	m:filigrane(s)
+N	fr		gameplay		m	f:jouabilité|f:façon de jouer|f:expérience de jeu|f:mécanique(s) de jeu
+N	fr		respawn		m	f:réapparition(s)|m:retour à la vie
+N	fr		spawn		m	m:point(s) d'apparition|m:lieu d'apparition|f:zone(s) d'apparition|f:apparition(s)
+N	fr	jeu	buff		m	m:renforcement(s)|f:amélioration(s)|m:bonus
+N	fr	jeu	nerf		m	m:affaiblissement(s)|f:diminution(s) de puissance
+N	fr	jeu	map		f	f:carte(s)
+N	fr	jeu	boss/boss		m	m:patron(s)|m:chef(s)
+N	fr	jeu	loot		m	m:butin(s)
+N	fr	jeu	craft		m	m:artisanat|f:fabrication(s)
+N	fr	jeu	farm		m	f:récolte(s)
+N	fr	jeu	skin		m	f:peau|f:peaux|f:apparence(s)
+N	fr		cooldown		m	m:temps de recharge|m:temps de récupération|m:délai(s) de récupération|m:délai(s) de recharge
+N	fr		hitbox/hitbox	hitboxes	f	f:boîte(s) de collision|f:zone(s) de collision|f:zone(s) d'impact|f:zone(s) de frappe
+N	fr	jeu	reload		m	m:rechargement(s)
+N	fr	jeu	glint		m	m:scintillement(s)|m:reflet(s)|m:éclat(s)
+N	fr	jeu	foliage		m	m:feuillage(s)|f:végétation
+N	fr		leaderboard		m	m:tableau des leaders|m:tableau des classements|m:tableau des scores|m:tableau de classement|m:classement(s)
+N	fr	jeu	mob		m	f:foule(s)
+N	fr	jeu	healer		m	m:guérisseur(s)|m:soigneur(s)
+N	fr	jeu	rush		m	f:ruée(s)
+N	fr	jeu	tileset		m	m:jeu(x) de tuiles
+N	fr	jeu	sprite		m	m:lutin(s)
+N	fr	jeu	shader		m	m:nuanceur(s)|m:ombrage(s)|m:ombreur(s)
+N	fr	jeu	mesh/meshes		m	m:maillage(s)
+N	fr	jeu	rig		m	f:armature(s)|m:gréement(s)
+N	fr	jeu	asset		m	f:ressource(s)|m:actif(s)
+N	fr	jeu	ragdoll		m	f:poupée(s) de chiffon
+N	fr		framerate	frame rate	m	f:fréquence d'images|f:cadence d'images|m:taux de rafraîchissement|m:nombre d'images par seconde
+N	fr		level design		m	f:conception de niveaux|f:conception des niveaux
+N	fr	jeu	loadout		m	m:équipement(s)|m:chargement(s)
+N	fr	jeu	lobby		m	m:hall(s)|m:vestibule(s)|f:salle(s) d'attente|m:salon(s) d'attente
+N	fr	jeu	matchmaking		m	f:mise en relation|m:appariement(s)
+N	fr	jeu	dupe		f	f:duplication(s)
+N	fr		playtester		m	m:testeur(s) de jeu|m:testeur(s)
+N	fr	son	snare		f	f:caisse(s) claire(s)
+N	fr	son	kick		m	f:grosse(s) caisse(s)|m:coup(s) de pied
+N	fr	son	hi-hat	hihat hat	m	m:charleston|f:cymbale(s) charleston|m:charley
+N	fr	son	sidechain		m	f:chaîne(s) latérale(s)
+N	fr	son	drop		m	f:chute(s)|f:goutte(s)
+N	fr	son	sample		m	m:échantillon(s)
+N	fr	son	beat		m	m:battement(s)
+N	fr		churn		m	m:taux d'attrition|f:attrition|m:taux de désabonnement
+N	fr		onboarding		m	f:intégration des nouveaux|m:parcours d'intégration|m:parcours d'accueil|m:processus d'intégration
+N	fr		wireframe		m	f:maquette(s) fil de fer|f:maquette(s) filaire(s)|f:structure(s) filaire(s)
+N	fr		dropshipping	drop shipping	m	f:livraison directe|f:expédition directe
+N	fr		add to cart/add to cart		m	m:ajout(s) au panier
+N	fr	corps	squat		m	m:accroupissement(s)
+N	fr		foam		f	f:mousse(s)
+V	fr	code	push	push pushe pusher pushed jpush	pouss	push
+V	fr	code	commit	commit commiter commite committer	valid	commit
+V	fr	code	commit	commit commiter commite committer	engag	commit
+V	fr	code	merge	merge merger merged mergé	fusionn	merg
+V	fr	jeu	buff	buff buffer buffe	renforc	buff
+V	fr	jeu	farm	farm farmer farme	cultiv	farm
+V	fr	jeu	rush	rush rusher rushe	précipit	rush
+V	fr	son	clip	clip clipper clippe clipe	cliqu	clipp
+V	fr	son	clip	clip clipper clippe clipe	satur	clipp
+T	fr		fps		images? par seconde	fps
+T	fr		flaky		\b(?:instable|capricieux|aléatoire)\b(?!s)	flaky
+T	fr		flaky		\b(?:instables|capricieuses?|aléatoires)\b	flaky
+T	fr	jeu	spawn		\bappara[iî]t(?!r)\b	spawne
+T	fr	jeu	spawn		\bapparaissent\b	spawnent
+T	fr	jeu	spawn		\bappara[iî]tre\b	spawner
+T	fr	jeu	nerf		\baffaiblir\b	nerfer
+T	fr	jeu	nerf		\baffaiblis\b	nerfe
+T	fr	jeu	dps		\bdégâts par seconde\b	DPS
+T	en	jeu	dupe	dupes duping	\bduplication (?:bug|glitch|exploit)\b	dupe
+T	en	jeu	buff		\bstrengthen(?=\b|ed\b|ing\b|s\b)	buff
+T	en	jeu	nerf		\bweaken(?=\b|ed\b|ing\b|s\b)	nerf
+T	en		repo	repos	\brepositor(?:y|(?P<s>ies))\b	repo
+T	en	jeu	spawn	spawns spawning spawned	(?<!\bit )(?<!\bthere )\bappear(?=\b|s\b|ing\b)(?!s? (?:that|to|as|in the (?:list|table|report))\b)	spawn
+T	en		fps		\bframes per second\b	fps
+T	en	code	prod		\bproduction environment\b	prod

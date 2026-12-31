@@ -1,0 +1,426 @@
+@serie
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|badass|qui en jette = des cadrages composés, une palette tenue par deux dominantes, des silhouettes en contre-jour et des mouvements de caméra toujours motivés
+beau|beaux|belles?|magnifiques?|sublimes?|trop joli = une lumière directionnelle, un étalonnage constant d'un plan à l'autre et de la profondeur entre l'avant-plan et le fond
+realistes?|credibles?|comme en vrai|comme dans la vraie vie = un jeu retenu, des peaux et des tissus marqués par l'usage, une lumière justifiée par le décor et des gestes qui pèsent
+cinematographiques?|comme au cinema|comme un (?:vrai )?film|digne de netflix = un découpage qui alterne plans larges et gros plans, une faible profondeur de champ et une lumière motivée par des sources visibles
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|creepy|glauques?|terrifiant\w* = une menace laissée hors champ, des silences qui durent, un détail anormal au fond du cadre et une révélation retardée
+violent\w*|brut(?:al|ale|aux|ales)|sanglant\w*|qui tape fort|bien bourrin = des coups lisibles, avec appui, impact et réaction, un son mat et proche, des corps qui accusent la douleur et la fatigue
+epiques?|grandioses?|de ouf|de malade|de fou|incroyables? = un plan d'ensemble qui écrase les personnages, un enjeu compris de tous et un paroxysme préparé par une vraie montée
+tristes?|touchant\w*|emouvant\w*|qui fait pleurer|dechirant\w* = un gros plan tenu, un geste retenu, très peu de paroles, une musique entrée tard et un silence pour finir
+droles?|marrant\w*|hilarant\w*|qui fait rire|a mourir de rire = un comique de situation joué au premier degré, une chute donnée par la coupe et une réaction tenue une seconde de trop
+stressant\w*|haletant\w*|suspense|sous tension|intenses? = des cadres de plus en plus serrés, un compte à rebours perceptible et un danger que le public voit avant le héros
+dynamiques?|nerveu(?:x|se|ses)|qui bouge|rythmee?s?|punchy = des raccords dans le mouvement, des plans de durées inégales, une caméra portée par l'action et une pause avant chaque accélération
+sombres?|dark|tenebreu(?:x|se|ses) = un clair-obscur construit sur une seule source visible, des noirs denses mais encore détaillés et des visages à moitié perdus dans l'ombre
+mysterieu(?:x|se|ses)|intrigant\w*|etranges?|chelous? = une information cachée par le cadre, un comportement inexpliqué et un indice discret, posé tôt, qui prendra son sens plus tard
+addicti(?:f|ve|fs|ves)|accrocheu(?:r|se|rs|ses)|qu.?on lache pas|donne envie de (?:voir )?la suite = une accroche avant le titre, une question ouverte à chaque scène, un retournement et une fin suspendue (cliffhanger)
+pas (?:trop )?(?:chiant|ennuyeu|mou|lent)\w*|sans temps mort = des scènes prises le plus tard possible et quittées dès l'information donnée, chacune déplaçant l'enjeu ou le rapport de force
+on comprend rien|n.?importe quoi|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|sans queue ni tete|decousue?s? = à éviter : une géographie de scène perdue, des faux raccords de regard ou de costume et des plans enchaînés sans lien de cause à effet
+k: plan d'établissement, raccord dans le mouvement, règle des 180 degrés, lumière motivée, champ-contrechamp, hors-champ, son diégétique, planche de référence personnage, étalonnage, cliffhanger
+? Que veut ton personnage principal, et qu'est-ce qui l'en empêche ? | Ce que veut mon héros | but
+? Qui sont les personnages, et à quoi les reconnaît-on tout de suite ? | Mes personnages | personnes
+? Combien de temps doit durer un épisode ? | La durée de mon épisode | duree
+? Avec quel outil vas-tu fabriquer les plans ? | L'outil que j'utilise | support
+? Quel film ou quelle série a déjà l'ambiance que tu cherches ? | Ma référence d'ambiance | style
+
+@quiz
+fun|amusant\w*|marrant\w*|droles?|rigolo\w* = des mauvaises réponses malicieuses mais plausibles, une réaction animée très brève à chaque choix et une anecdote inattendue dans l'explication
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|beau|belles?|joli\w* = une question par écran en très grands caractères, une couleur d'accent par thème et des réponses aux états bien distincts
+modernes?|clean|epuree?s?|sobres? = un seul bloc centré, une barre de progression fine, des réponses en pleine largeur et des transitions de moins de 300 millisecondes
+faciles?|simples?|pour debutants? = des énoncés d'une seule phrase, une notion à la fois, des distracteurs nettement différents et aucun piège de formulation
+durs?|difficiles?|hardcore|chauds?|qui fait reflechir|costauds? = des distracteurs tirés des vraies erreurs courantes, des questions d'application plutôt que de mémoire et deux réponses très voisines
+addicti(?:f|ve|fs|ves)|qui donne envie de (?:rejouer|continuer|refaire)|captivant\w* = des parties courtes, une série de bonnes réponses visible, un ordre tiré au hasard et un meilleur score à battre
+pas (?:trop )?(?:chiant|ennuyeu|scolaire)\w*|ludiques?|vivante?s? = des situations concrètes à la place des définitions, des formats de question alternés et un retour immédiat qui apprend quelque chose
+qui apprend vraiment|pour (?:bien )?retenir|efficaces?|qui rentre dans la tete = du rappel actif sans indice, une explication centrée sur l'erreur commise et le retour des questions ratées en fin de série
+origina(?:l|le|ux|les)|differente?s?|pas comme les autres|pas banals? = un fil conducteur qui relie les questions, un angle inattendu sur le sujet et un résultat final formulé comme un portrait
+rapides?|fluides?|courte?s?|vite fait = une dizaine de questions, une réponse en un seul appui, un passage automatique à la suivante et aucun écran intermédiaire
+lisibles?|clairs?|claires?|qu.?on comprend bien = un énoncé affirmatif de deux lignes au plus, un fort contraste, des réponses de longueur comparable et aucune double négation
+pros?|professionnel\w*|serieu(?:x|se|ses)|carree?s? = une seule réponse défendable, un barème annoncé, des sources vérifiables et une formulation identique d'une question à l'autre
+stressant\w*|sous pression|comme un jeu tele = un chronomètre visible par question, une bascule de couleur dans les dernières secondes et des points liés à la rapidité
+trop facile|on devine|reponses? evidentes? = à éviter : une bonne réponse trahie par sa longueur ou sa précision, des distracteurs absurdes et des indices glissés dans l'énoncé
+nuls?|nulles?|moches?|bacle\w*|pourrie?s? = à éviter : des questions ambiguës, une correction sans explication, des boutons étroits et un score final qui n'apprend rien
+k: distracteurs plausibles, rappel actif, rétroaction immédiate, difficulté progressive, répétition espacée, ordre aléatoire des réponses, énoncé sans ambiguïté, cible tactile de 48 px, barème, explication de l'erreur
+? Qui va répondre à ce quiz : âge, niveau, contexte ? | Les joueurs de mon quiz | personnes
+? À quoi doit-il servir : réviser, s'amuser, sélectionner ? | Le but de mon quiz | but
+? Sur quel programme, cours ou document s'appuient les questions ? | La matière de mes questions | matiere
+? Combien de temps doit prendre une partie ? | La durée que je veux | duree
+? Où y jouera-t-on : téléphone, ordinateur, grand écran, papier ? | Où on jouera à mon quiz | support
+
+@site
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|qui claque|badass|qui en jette|frais|fraiche = une composition asymétrique, un titre en très grand corps, un contraste franc et une seule couleur vive réservée au bouton principal
+beau|beaux|belles?|joli\w*|magnifiques?|canons? = de grandes photos au traitement homogène, une grille respectée partout, un interlignage généreux et trois couleurs accordées au lieu
+modernes?|actuel\w*|tendance|a la mode = une hiérarchie typographique très contrastée, des visuels pleine largeur, des espaces amples et des transitions brèves, sans effet gratuit
+pros?|professionnel\w*|serieu(?:x|se|ses)|carree?s?|qui inspire confiance = des alignements constants, des textes précis sans superlatif, de vraies photos et des coordonnées visibles sans avoir à chercher
+clean|epuree?s?|minimalistes?|sobres?|(?<!mon )(?<!ma )(?<!mes )(?<!son )propres? = une seule idée par section, un rythme d'espacement régulier, deux graisses de caractère et presque aucune ombre ni bordure
+simples?|basiques?|faciles?|pas complique\w* = une seule page, un menu de quatre entrées au plus, un bouton principal toujours identique et les mots du visiteur
+origina(?:l|le|ux|les)|uniques?|pas comme les autres|pas banals?|qui sort du lot = un parti pris graphique tiré du métier, une mise en page qui rompt la grille une seule fois et un ton reconnaissable
+pas (?:trop )?(?:chiant|ennuyeu|plat|vide|triste)\w*|vivante?s?|qui bouge = une alternance de sections denses et aérées, des cadrages variés, des accroches parlées et des micro-interactions discrètes au survol
+luxe|luxueu\w*|chics?|elegant\w*|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|haut de gamme|premium = une police à empattements fine, des marges très larges, une palette sourde, peu de mots et des photos de matière en gros plan
+chaleureu(?:x|se|ses)|cosy|accueillant\w*|convivia(?:l|le|ux|les)|familia(?:l|le|ux|les) = des teintes chaudes et mates, des visages et des gestes en lumière naturelle, des angles adoucis et un texte à la première personne
+coloree?s?|flashy|fun|joyeu(?:x|se|ses)|pep.?s|petillant\w* = de grands aplats saturés, une couleur dominante par section, des formes rondes et un texte toujours très contrasté
+sombres?|dark|mode nuit = un fond presque noir légèrement teinté, un texte blanc cassé, un accent lumineux unique et des niveaux de gris bien étagés
+rapides?|fluides?|qui rame pas|qui charge vite|leger|legere = des images compressées au bon format, un contenu principal visible en moins de 2,5 secondes et aucun décalage pendant le chargement
+qui donne envie|vendeurs?|attirant\w*|accrocheu(?:r|se|rs|ses)|qui convertit = une promesse concrète dès le premier écran, une preuve juste en dessous et un appel à l'action formulé du côté du visiteur
+(?<!pas )(?<!pas trop )(?<!pour les )(?:moches?|nuls?|nulles?|vieillots?|vieillottes?|ringarde?s?|datee?s?|degueu\w*) = à éviter : des couleurs sans parenté, des polices qui se battent, des photos étirées, des ombres lourdes et des alignements approximatifs
+on comprend rien|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|fouillis|trop charge\w*|bordel\w*|on se perd|illisibles? = à éviter : aucune hiérarchie entre les titres, plusieurs boutons rivaux, des pavés de texte et une activité impossible à deviner au premier regard
+k: hiérarchie visuelle, grille de 12 colonnes, espace négatif, appel à l'action unique, échelle typographique, contraste AA, mobile d'abord, au-dessus de la ligne de flottaison, micro-interactions, preuve sociale authentique
+? Comment les gens te contactent-ils ou réservent-ils ? | Comment on me contacte | support
+? Qui vient sur le site, et que cherche-t-il en premier ? | Ce que cherchent mes visiteurs | personnes
+? Dans quelle ville ou quel quartier travailles-tu ? | Ma zone | lieu
+? Quelles photos, quel logo et quelles couleurs as-tu déjà ? | Ce que j'ai déjà | matiere
+? Quel site ou quel lieu a l'ambiance que tu aimes ? | L'ambiance que j'aime | style
+
+@jeuneuf
+fun|amusant\w*|marrant\w*|cool|kiffant\w* = une action principale agréable même sans but, des situations imprévues nées des règles et une récompense sonore à chaque réussite
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|badass|qui en jette = une direction artistique tenue par une palette courte, des silhouettes reconnaissables d'un coup d'œil et des animations aux poses marquées
+beau|beaux|belles?|joli\w*|magnifiques? = un joueur toujours détaché du décor, des plans de fond en parallaxe, une lumière d'ambiance et une interface discrète
+addicti(?:f|ve|fs|ves)|accro|qu.?on lache pas|qui donne envie de (?:rejouer|continuer) = une boucle de jeu très courte, une relance instantanée, un record à portée et une récompense qui varie d'une partie à l'autre
+fluides?|qui repond bien|agreable a jouer|nerveu(?:x|se|ses)|rapides? = 60 images par seconde, une réponse dès l'image suivante, une mémoire tampon des touches et une accélération très courte
+satisfaisant\w*|juicy|qui a du poids|qui tape fort|percutant\w* = un arrêt sur image à l'impact, un recul marqué, un son grave et bref, des particules et une légère secousse de caméra
+durs?|difficiles?|hardcore|rageant\w*|chauds?|qui fait rager = des dangers annoncés mais exigeants, des fenêtres de réaction serrées, un échec toujours lisible et un nouvel essai immédiat
+simples?|faciles?|basiques?|pas prise de tete = deux ou trois commandes, une règle comprise en jouant, un but affiché en permanence et un premier obstacle sans danger
+origina(?:l|le|ux|les)|differente?s?|pas comme les autres|jamais vue?s? = une mécanique centrale détournée de son usage habituel, dont découlent les ennemis, les niveaux et la façon de gagner
+pas (?:trop )?(?:chiant|ennuyeu|repetiti|lassant)\w*|varie\w* = une nouvelle combinaison d'éléments connus toutes les trente secondes environ, une courbe de difficulté en dents de scie et des choix risqués
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|creepy|glauques? = un champ de vision réduit, des ressources rares, des sons sans source visible et une menace entendue avant d'être vue
+violent\w*|brut(?:al|ale|aux|ales)|gore|bien bourrin = des coups avec anticipation et recul, des ennemis qui réagissent à l'endroit touché et des affrontements courts à fort impact
+realistes?|comme en vrai|immersi(?:f|ve|fs|ves) = une inertie crédible, des échelles justes, des sons liés aux matières et une interface réduite à l'indispensable
+mignon\w*|kawaii|choux?|adorables? = des proportions rondes à grosse tête, de petits yeux écartés, des couleurs douces et des animations élastiques (squash and stretch)
+retro|a l.?ancienne|old.?school|pixel\w* = une grille de pixels à échelle unique, une palette limitée, des animations en peu d'images et des sons de puce 8 bits
+(?<!pas )(?<!pas trop )(?<!pour les )(?:nuls?|nulles?|moches?|mous?|molles?|injouables?|pourrie?s?)|ca repond mal = à éviter : des commandes en retard, des collisions injustes, des coups sans effet visible et un personnage qui se confond avec le décor
+k: boucle de jeu, game feel, hit stop, coyote time, input buffering, delta time, courbe de difficulté, télégraphie des attaques, hitbox tolérante, machine à états
+? On y joue seul ou à plusieurs ? | Nombre de joueurs | personnes
+? Sur quoi va-t-on y jouer : téléphone, ordinateur, manette ? | Où on joue à mon jeu | support
+? Quel jeu te donne la sensation que tu veux retrouver ? | Mon jeu de référence | style
+? Combien de temps doit durer une partie ? | La durée de mes parties | duree
+? Avec quel outil le fais-tu : Roblox, Unity, navigateur ? | L'outil que j'utilise | support
+
+@jeuvivant
+addicti(?:f|ve|fs|ves)|accro|qu.?on lache pas|qui retient|qui fait revenir = une boucle courte action, gain, amélioration, un prochain palier toujours visible et une raison précise de revenir le lendemain
+fun|amusant\w*|cool|kiffant\w* = une action de base agréable sans récompense, des événements imprévus entre joueurs et des retours sonores et visuels à chaque gain
+pas (?:trop )?(?:chiant|ennuyeu|repetiti|lassant)\w*|varie\w* = une mécanique nouvelle à chaque palier, des objectifs de durées différentes et des choix qui changent la façon de progresser
+(?<!pas )(?<!pas trop )(?<!pour les )(?:chiant\w*|ennuyeu\w*|repetiti\w*|lassant\w*)|on s.?ennuie|on tourne en rond = à éviter : une même action sans décision nouvelle, des paliers de plus en plus éloignés et des récompenses qui ne changent rien au jeu
+trop lent\w*|trop long\w*|du grind|ca traine|faut farmer = à éviter : un délai entre récompenses qui dépasse la patience, des coûts qui montent plus vite que les revenus et des attentes sans activité
+trop facile|on finit trop vite|plus rien a faire = à éviter : un contenu épuisé en une session, une économie qui gonfle sans dépense utile (money sink) et aucun objectif de fin de jeu
+trop dur\w*|trop complique\w*|on comprend rien|on sait pas quoi faire = à éviter : un but absent de l'écran, trop de systèmes ouverts d'un coup et une première récompense arrivée après la première minute
+(?<!pas )(?<!pas trop )(?<!pour les )(?:nuls?|nulles?|jeu mort|vides?|eclatee?s?)|y a personne = à éviter : peu de présence visible des autres joueurs, aucune activité commune, une carte trop grande et des premières minutes sans moment fort
+equilibree?s?|justes?|pas pay to win|pas abuse\w* = des améliorations au coût progressif, plusieurs stratégies viables, un écart rattrapable entre anciens et nouveaux et des achats surtout cosmétiques
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|badass = des objets rares reconnaissables de loin, des effets réservés aux grands paliers et une silhouette qui montre la progression aux autres
+beau|beaux|belles?|joli\w*|plus propres? = des zones à l'identité colorée distincte, une lumière cohérente, des repères visibles de loin et une interface allégée
+origina(?:l|le|ux|les)|uniques?|pas comme les autres = une règle propre au jeu, qui crée des histoires à raconter, au lieu d'un thème neuf posé sur une boucle connue
+qui fait venir du monde|qui perce|qui buzz\w*|populaires?|viral\w* = un moment spectaculaire à montrer à ses amis, un titre et une miniature fidèles au jeu et un vrai avantage à jouer ensemble
+fluides?|qui rame pas|qui lag\w* pas|optimisee?s? = une cadence stable sur téléphone modeste, un chargement par zones (streaming), peu d'objets actifs et des échanges réseau limités
+grosse? (?:maj|update|mise a jour)|de ouf|de malade|enorme = un événement central qui modifie la boucle de jeu, un objectif collectif et des récompenses visibles pendant une durée limitée
+k: rétention J1 et J7, boucle principale, méta-progression, entonnoir d'accueil, puits de ressources, courbe de coûts, rythme des récompenses, contenu de fin de jeu, durée de session, événement à durée limitée
+? À quel moment les joueurs partent-ils ? | Quand je perds mes joueurs | probleme
+? Qu'est-ce que tes joueurs font ou réclament le plus ? | Ce que mes joueurs aiment | personnes
+? Combien de temps dure une session en moyenne ? | La durée de mes sessions | duree
+? Qu'as-tu déjà changé, et avec quel effet ? | Ce que j'ai déjà essayé | essai
+? Avec quel outil est fait ton jeu : Roblox, Unity ? | L'outil de mon jeu | support
+
+@application
+simples?|basiques?|faciles?|intuiti(?:f|ve|fs|ves)|pas prise de tete = une action principale par écran, des libellés sous les icônes, des réglages par défaut justes et aucun mode d'emploi
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|qui en jette = une identité tenue par une police, une couleur d'accent et un même arrondi, avec un écran d'accueil qui a du relief
+beau|beaux|belles?|joli\w*|magnifiques? = un espacement régulier par multiples de 8, une typographie à trois tailles, des couleurs accordées et des icônes d'une même famille
+modernes?|actuel\w*|a jour|comme (?:les apps?|celles) d.?apple = des composants natifs, un mode clair et un mode sombre soignés, des gestes familiers et des animations qui expliquent les changements
+clean|epuree?s?|minimalistes?|sobres?|(?<!mon )(?<!ma )(?<!mes )(?<!son )propres? = peu d'éléments par écran, des regroupements par l'espace plutôt que par des cadres et une seule couleur d'accent
+pros?|professionnel\w*|serieu(?:x|se|ses)|carree?s? = des composants cohérents, des états de chargement, d'erreur et de vide tous dessinés, et des messages précis sans jargon
+rapides?|fluides?|qui rame pas|reacti(?:f|ve|fs|ves)|instantanee?s? = un retour visuel en moins de 100 millisecondes, un affichage anticipé du résultat et des données gardées sur l'appareil
+pratiques?|utiles?|qui fait gagner du temps|efficaces? = l'action fréquente à portée de pouce, une saisie préremplie, la dernière activité reprise et une annulation toujours possible
+fun|amusant\w*|ludiques?|sympa|vivante?s? = des micro-interactions brèves, un ton complice dans les messages, une progression visible et de petites célébrations rares
+addicti(?:f|ve|fs|ves)|qui donne envie de revenir|motivant\w*|qu.?on garde = un progrès visible dès l'ouverture, un petit objectif quotidien, une série non punitive et des rappels utiles choisis par l'utilisateur
+origina(?:l|le|ux|les)|differente?s?|pas comme les autres|pas banals? = une interaction centrale propre au sujet, avec une navigation qui reste familière et un vocabulaire à elle
+coloree?s?|flashy|joyeu(?:x|se|ses)|mignon\w* = des aplats francs liés à des catégories, des formes arrondies, des illustrations d'un même trait et des contrastes lisibles au soleil
+sombres?|dark|mode nuit = des surfaces gris très foncé étagées par la clarté, un texte blanc adouci et un accent désaturé, reposants dans le noir
+fiables?|solides?|qui bug\w* pas|qui plante pas|securisee?s? = une sauvegarde automatique, un fonctionnement hors ligne, des saisies vérifiées et des erreurs expliquées avec une issue
+(?<!pas )(?<!pas trop )(?<!pour les )(?:moches?|nuls?|nulles?|vieillots?|vieillottes?|ringarde?s?|degueu\w*) = à éviter : des marges inégales, des icônes dépareillées, des boutons par défaut, trop de couleurs et des textes serrés contre les bords
+on comprend rien|trop complique\w*|usine a gaz|fouillis|bordel\w*|on se perd = à éviter : trop de choix au même niveau, des icônes sans libellé, une action principale noyée et un retour en arrière imprévisible
+k: parcours principal, états vides, affichage optimiste, zone du pouce, cible tactile de 48 px, système de design, hors ligne d'abord, divulgation progressive, validation en ligne, annulation plutôt que confirmation
+? Quelle est la seule chose qu'on viendra faire dans l'application ? | À quoi sert mon application | but
+? Qui va s'en servir, et dans quelle situation ? | Qui utilisera mon application | personnes
+? Sur quel appareil doit-elle marcher en premier ? | L'appareil que je vise | support
+? Comment les gens font-ils aujourd'hui sans elle ? | Comment on fait sans moi | probleme
+? Quelles informations doit-elle garder d'une fois sur l'autre ? | Les données que je garde | matiere
+
+@script
+simples?|basiques?|tout bete|pas complique\w* = un seul fichier, la bibliothèque standard, des étapes qui se lisent de haut en bas et aucune abstraction sans usage immédiat
+(?<!mon )(?<!ma )(?<!mes )(?<!son )propres?|clean|bien faite?s?|carree?s? = des fonctions courtes à responsabilité unique, des noms explicites, des constantes nommées et des entrées-sorties séparées du calcul
+pros?|professionnel\w*|serieu(?:x|se|ses) = des arguments en ligne de commande documentés, un journal horodaté, des codes de sortie justes et des erreurs traitées au bon niveau
+lisibles?|qu.?on comprend|comprehensibles?|clairs?|claires? = des noms tirés du problème, peu d'imbrication grâce à des sorties anticipées et des commentaires qui expliquent le pourquoi
+rapides?|optimisee?s?|qui trace|performant\w* = une complexité adaptée au volume, une lecture en flux, des accès groupés au disque ou au réseau et un gain mesuré
+trop lent\w*|ca rame|prend (?:trop de temps|une plombe|des heures) = un goulot d'étranglement unique, souvent une boucle imbriquée, une requête par ligne ou un fichier relu à chaque tour
+solides?|robustes?|fiables?|qui plante pas|qui bug\w* pas|incassables? = des entrées validées, des délais d'attente sur le réseau, une écriture atomique et une ligne abîmée signalée sans arrêter le reste
+automatiques?|tout seuls?|sans que je touche|qui tourne tout seul = une exécution sans question, relançable sans doublon (idempotente), avec un journal et une alerte en cas d'échec
+facile a (?:modifier|changer|utiliser)|pratiques?|flexibles?|personnalisables? = les réglages réunis en tête de fichier, des valeurs par défaut sensées et une commande de lancement unique avec son aide
+intelligent\w*|malins?|maligne|qui gere tout seul = une détection du format, de l'encodage et des doublons, avec chaque décision prise écrite dans le journal
+securisee?s?|sans risque|safe|qui casse rien = un mode simulation (dry run), une copie avant modification, des secrets lus hors du code et aucune suppression silencieuse
+joli\w*|beau|belles?|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey) = une sortie alignée en colonnes, une progression sur une ligne, un résumé final chiffré et des couleurs réservées aux alertes
+courte?s?|leger|legere|vite fait|minimalistes? = le strict chemin utile en quelques dizaines de lignes, sans dépendance, sans classe superflue ni option non demandée
+usine a gaz|trop complique\w*|imbitable|illisibles?|spaghetti = des couches d'abstraction sans usage, un état global partagé, des fonctions interminables et des dépendances pour trois lignes de travail
+(?<!pas )(?<!pas trop )(?:nuls?|nulles?|degueu\w*|pourrie?s?|crades?|bacle\w*) = des erreurs avalées en silence, des chemins écrits en dur, du code copié-collé et des variables aux noms muets
+k: idempotence, sorties anticipées, fonctions pures, écriture atomique, lecture en flux, mode dry-run, gestion explicite des erreurs, encodage UTF-8, journalisation, cas limites
+? Peux-tu coller une vraie ligne de tes données ? | Une ligne de mes données | matiere
+? Que dois-tu voir à l'écran, ou dans le fichier, quand ça a marché ? | Ce que je dois voir à la fin | but
+? Où va tourner le script : système, langage, version ? | Où je lance le script | support
+? Quel volume doit-il traiter, et à quelle fréquence ? | Le volume que je traite | matiere
+? Quelle partie as-tu déjà essayée, et où ça coince ? | Ce que j'ai déjà essayé | essai
+
+@bug
+(?:ca|sa) (?:marche|fonctionne|va) (?:pas|plus)|marche pas|ne marche (?:pas|plus) = un écart précis entre le résultat attendu et le résultat obtenu, reproductible avec les mêmes gestes ou les mêmes données
+(?:ca|sa) (?:plante|crash\w*)|crash\w*|ca se ferme tout seul|plantage\w* = un arrêt brutal causé par une exception non gérée, dont la pile d'appels désigne la ligne et la valeur fautives
+fait rien|il se passe rien|rien ne se passe|reagit pas = une action sans effet ni message, donc un événement non branché, une condition jamais vraie ou une erreur avalée en silence
+fige|freeze\w*|(?:ca|se|reste) bloque\w*|tourne dans le vide|charge a l.?infini = un fil principal occupé, une boucle sans condition d'arrêt ou une attente réseau sans délai maximal
+rame|lag\w*|trop lent\w*|saccade\w* = une dégradation mesurable du temps de réponse, avec un goulot d'étranglement à isoler au profileur avant toute optimisation
+des fois|une fois sur deux|aleatoire\w*|de temps en temps|par moments? = un défaut intermittent, typique d'une concurrence entre deux tâches, d'un cache périmé ou d'un état qui survit entre deux essais
+bizarres?|chelous?|n.?importe quoi|fait des trucs etranges? = un comportement faux sans message d'erreur, donc une valeur ou un état inattendu à suivre depuis son origine
+ca marchait (?:avant|hier)|d.?un coup|du jour au lendemain|depuis (?:la|une) (?:maj|mise a jour) = une régression, donc une différence de code, de version, de données ou de configuration entre l'état sain et l'état cassé
+page blanche|ecran (?:noir|blanc)|tout vide = un rendu interrompu avant l'affichage, avec une cause lisible dans la console, les requêtes réseau ou le journal du serveur
+charabia|messages? (?:bizarre|chelou|incomprehensible)s?|erreur (?:bizarre|chelou)s? = un message d'erreur traduit en une phrase claire, avec la ligne fautive, la valeur reçue et celle qui était attendue
+casse de partout|tout est casse|bug\w* de partout|c.?est la cata\w* = plusieurs symptômes qui ont sans doute une cause commune en amont, à chercher dans la première erreur du journal
+proprement|clean|bien corrige\w*|pas de bricolage|pas un pansement = une correction à la source du défaut, au bon niveau de responsabilité, sans exception étouffée ni délai artificiel
+vite fait|rapidement|en urgence|au plus vite = un correctif minimal, limité à quelques lignes, sans remaniement, facile à relire et à annuler
+une bonne fois pour toutes|definitivement|pour de bon|que ca revienne (?:pas|plus) = la cause racine corrigée partout où le même motif existe, avec un test de non-régression qui échouait avant
+sans (?:tout|rien) casser|touche pas au reste|sans tout refaire = un périmètre limité à la ligne fautive, des signatures inchangées et les comportements existants revérifiés
+k: cause racine, étapes de reproduction, pile d'appels, exemple minimal reproductible, test de non-régression, bissection, condition de concurrence, correctif minimal, valeur attendue et valeur obtenue, effet de bord
+? Quel est le message d'erreur exact ? | L'erreur que je vois | probleme
+? Que fais-tu juste avant que ça arrive ? | Ce que je fais avant | probleme
+? Peux-tu coller le bout de code en cause ? | Le code en cause | matiere
+? Depuis quand, et qu'est-ce qui a changé à ce moment-là ? | Depuis quand j'ai ce bug | date
+? Qu'as-tu déjà tenté, et avec quel résultat ? | Ce que j'ai déjà tenté | essai
+
+@avis
+franc|franche|franchement|cash|sans filtre|honnetes?|honnetement|sans langue de bois = un jugement tranché dès la première phrase, le principal défaut nommé sans détour et aucun compliment de politesse
+objecti(?:f|ve|fs|ves)|neutres?|sans parti pris = des critères annoncés avant le verdict, les mêmes pour chaque option, et l'argument le plus fort du camp opposé
+(?:ca|sa) vaut (?:le coup|la peine)|ca vaut pas|rentables? = un bénéfice réel supérieur au coût total, temps et renoncements compris, comparé à la meilleure autre option
+mieux|(?:le|la|les) meilleure?s?|le top = le choix qui l'emporte sur le critère décisif de ma situation, avec le défaut accepté en échange
+risquee?s?|dangereu(?:x|se|ses)|c.?est chaud|je le sens pas = la probabilité d'un échec, l'ampleur de la perte dans le pire scénario et la possibilité de revenir en arrière
+safe|sans risque|tranquilles?|plus surs? = une option réversible, à perte plafonnée, qui reste acceptable même si l'hypothèse principale se révèle fausse
+bonne idee|mauvaise idee|une connerie|une betise = une décision jugée sur ses conséquences probables et son coût d'opportunité, non sur l'envie du moment
+norma(?:l|le|ux|les)|abusee?s?|chelous?|pas nette?s? = un écart mesuré avec l'usage courant dans la même situation, avec le signal précis qui doit alerter ou rassurer
+fiables?|serieu(?:x|se|ses)|de confiance|une arnaque = des preuves vérifiables par un tiers, une identité et des conditions claires, et les signaux d'alerte classiques passés en revue
+simples?|clairs?|claires?|avec des mots normaux|pour les nuls = une réponse en langage courant, un seul exemple proche de la situation et chaque terme technique remplacé ou défini
+courte?s?|vite fait|en bref|sans blabla|pas un roman = le verdict en une phrase, les deux raisons décisives, puis la condition qui le ferait changer
+detaillee?s?|completes?|approfondie?s?|a fond = un raisonnement par critère pondéré, des ordres de grandeur, les hypothèses signalées et les cas où la conclusion s'inverse
+concrets?|concretes?|pratiques?|pas de theorie = une prochaine étape faisable cette semaine, un chiffre ou un seuil de décision et un exemple appliqué au cas exposé
+galeres?|complique\w*|relous?|prise de tete = le nombre d'étapes, les démarches imprévues, la compétence qui manque et le temps réel avant un premier résultat
+(?<!pas )(?<!pas trop )(?:nuls?|nulles?|bidons?|pourrie?s?|eclatee?s?|claquee?s?) = une promesse non tenue sur l'usage principal, avec le défaut rédhibitoire distingué des simples désagréments
+intelligent\w*|malins?|maligne|pas cons?|strategiques? = un choix qui garde des options ouvertes, exploite un avantage déjà acquis et tient compte des effets à moyen terme
+k: critère décisif, coût d'opportunité, scénario du pire, coût irrécupérable, réversibilité, ordre de grandeur, seuil de bascule, hypothèse explicite, meilleur contre-argument, degré de confiance
+? Entre quelles options hésites-tu vraiment ? | Les options que j'ai | matiere
+? Qu'est-ce qui compte le plus pour toi dans ce choix ? | Ce qui compte pour moi | but
+? Qu'est-ce qui te fait hésiter ? | Ce qui me fait hésiter | probleme
+? Quand dois-tu avoir décidé ? | Quand je dois décider | date
+? Que peux-tu perdre au maximum, en argent ou en temps ? | Ce que je peux perdre | budget
+
+@realiste
+realistes?|comme en vrai|comme une vraie photo|qu.?on dirait une photo|credibles? = un grain de peau visible, des asymétries naturelles, une lumière à source unique cohérente et des matières marquées par l'usage
+hyper.?realistes?|ultra.?realistes?|en 4k|en 8k|hd = des textures fines nettes au point de mise au point, un flou optique progressif et un léger bruit de capteur, sans accentuation artificielle
+beau|beaux|belles?|magnifiques?|sublimes?|joli\w* = une lumière rasante de fin de journée, des tons complémentaires retenus, un sujet détaché du fond et un cadre sans élément parasite
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|badass|qui en jette = une contre-plongée légère, un contraste marqué, une lumière latérale dure et une pose à l'attitude franche, façon éditorial de mode
+cinematographiques?|cinema|comme (?:dans )?un film|epiques? = un format 2,39:1, une lumière motivée, un arrière-plan en faible profondeur de champ et un étalonnage aux ombres froides et aux peaux chaudes
+sombres?|dark|tenebreu(?:x|se|ses) = une exposition basse (low-key), une seule source latérale, des noirs profonds où subsistent quelques détails et un liseré de lumière
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|creepy|glauques? = un lieu banal où un seul détail cloche, une présence à demi visible et une lumière verdâtre qui tombe de haut
+tristes?|touchant\w*|emouvant\w*|melancoliques? = une lumière grise de fenêtre, un regard hors cadre, un sujet petit dans l'espace et des couleurs légèrement désaturées
+naturel\w*|spontanee?s?|pris sur le vif|pas pose\w* = une lumière disponible, un geste interrompu, un cadre un peu imparfait et un sujet qui ignore l'appareil
+chaleureu(?:x|se|ses)|cosy|dou(?:x|ce|ces)|intimistes? = une lumière chaude autour de 3000 K, des ombres diffuses, des matières textiles et un cadrage proche, à hauteur d'œil
+coloree?s?|vi(?:f|ve|fs|ves)|flashy|petant\w* = une dominante saturée opposée à sa complémentaire, un ton neutre pour reposer l'œil et une peau restée naturelle
+luxe|luxueu\w*|chics?|elegant\w*|haut de gamme|premium = une lumière de studio large et douce, des reflets maîtrisés, une palette réduite et un fond uni en léger dégradé
+retro|vintage|a l.?ancienne|argentique = un grain de pellicule 35 mm, des noirs légèrement relevés, une dérive chaude des hautes lumières et un léger halo
+simples?|epuree?s?|sobres?|minimalistes? = un seul sujet, un fond uni ou très flou, beaucoup d'espace négatif et deux ou trois couleurs au total
+ca fait (?:ia|faux|fake|plastique)|artificiel\w*|trop lisses?|trop parfaite?s? = à éviter : une peau de cire, une symétrie suspecte, un éclairage sans source, un flou uniforme et des mains ou des reflets incohérents
+(?<!pas )(?<!pas trop )(?<!pour les )(?:moches?|nuls?|nulles?|ratee?s?|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))plate?s?) = à éviter : une lumière frontale sans modelé, un sujet perdu au centre, un fond encombré et des proportions fausses
+k: lumière motivée, heure dorée, focale 85 mm, faible profondeur de champ, contre-jour en liseré, texture de peau naturelle, grain argentique, clair-obscur, prise sur le vif, balance des blancs
+? Qui ou quoi doit-on voir en premier ? | Mon sujet principal | matiere
+? Où se passe la scène, et à quelle heure ? | Le lieu de ma scène | lieu
+? Qu'est-ce qu'on ne doit surtout pas y voir ? | Ce qu'on ne doit pas voir | probleme
+? Où sera utilisée l'image, et dans quel format ? | Où j'utilise cette image | support
+? Quelle photo ou quel film a le rendu que tu aimes ? | Le rendu que j'aime | style
+
+@logo
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|qui claque|badass|qui en jette = une silhouette forte, des angles francs, un contraste plein-vide marqué et un détail inattendu dans une forme très simple
+beau|beaux|belles?|joli\w*|magnifiques? = des courbes tendues sans bosse, des épaisseurs constantes, des proportions équilibrées et un espace entre les lettres réglé à l'œil
+modernes?|actuel\w*|tendance = des formes géométriques réduites, une linéale au dessin légèrement personnalisé, des aplats francs et aucun effet de volume
+pros?|professionnel\w*|serieu(?:x|se|ses)|carree?s?|corporate = une construction sur grille, un symbole stable, une typographie sobre et des versions horizontale, verticale et monochrome
+simples?|epuree?s?|minimalistes?|sobres?|clean = une seule idée en deux ou trois formes, une couleur, aucun contour décoratif et une silhouette lisible à 16 pixels
+origina(?:l|le|ux|les)|uniques?|pas comme les autres|pas banals?|jamais vue?s? = un double sens visuel propre à ce nom, loin des symboles habituels du secteur, compris sans explication
+luxe|luxueu\w*|chics?|elegant\w*|haut de gamme|premium = des capitales très espacées, des pleins et déliés fins mais solides, un monogramme discret et une seule teinte profonde
+fun|droles?|marrant\w*|rigolo\w*|cool = un caractère aux formes rebondies, une ligne de base qui danse un peu et un clin d'œil visuel dans une lettre
+mignon\w*|kawaii|choux?|adorables? = des formes rondes, une grosse tête sur un petit corps, un visage en trois points et un trait épais régulier
+(?:fait|fasse|faire) peur|agressi(?:f|ve|fs|ves)|mechant\w*|sombres?|dark = des pointes et des coupes nettes, un regard réduit à deux entailles, des masses noires et une symétrie frontale
+retro|vintage|a l.?ancienne|old.?school = un écusson ou une enseigne peinte, un lettrage à la main, deux encres légèrement passées et une trame discrète
+coloree?s?|flashy|vi(?:f|ve|fs|ves)|joyeu(?:x|se|ses) = deux aplats saturés bien distincts, une forme qui tient aussi en noir seul et aucun dégradé
+qu.?on retient|marquant\w*|memorables?|qu.?on reconnait|iconiques? = une silhouette qu'on peut redessiner de mémoire, fondée sur une seule particularité nette et répétée partout
+artisana(?:l|le|ux|les)|fait main|naturel\w*|authentiques? = un trait gravé irrégulier, un lettrage dessiné, une composition en tampon et des teintes de terre ou d'encre
+(?<!pas )(?<!pas trop )(?<!pour les )(?:moches?|nuls?|nulles?|ringarde?s?|degueu\w*) = à éviter : un assemblage d'icône toute faite et de police par défaut, avec dégradé, ombre portée et espacement irrégulier
+on comprend rien|illisibles?|trop charge\w*|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|fouillis = à éviter : trop d'éléments de même poids, des traits qui se bouchent en petit et un nom indéchiffrable au premier regard
+k: espace négatif, construction sur grille, version monochrome, lisibilité à 16 px, crénage, correction optique, monogramme, vectoriel, aplat, zone de protection
+? Quel est le nom exact à écrire, et que fait-il ? | Mon nom et mon activité | matiere
+? Où le verra-t-on surtout : enseigne, tissu, écran, peau ? | Où on verra mon logo | support
+? Quels logos concurrents ne faut-il pas rappeler ? | Les logos à ne pas rappeler | probleme
+? Quel logo admires-tu, et pour quelle raison ? | Un logo que j'aime | style
+? Quelles couleurs ou images refuses-tu ? | Ce que je refuse | probleme
+
+@affiche
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|badass|qui en jette = un titre traité comme une image, un cadrage coupé net, une diagonale forte et une couleur vive sur une base sourde
+beau|beaux|belles?|joli\w*|magnifiques? = un point focal unique, des marges larges, une image au traitement soigné et des blocs de texte alignés sur un même axe
+qui claque|qui attire l.?oeil|qui se voit|accrocheu(?:r|se|rs|ses)|percutant\w*|punchy = un contraste de taille d'au moins un à cinq, deux couleurs opposées et une image comprise en une seconde
+modernes?|actuel\w*|tendance|qui fait design = une grille visible, une linéale en très grand corps, des aplats francs et un vide assumé sur un tiers du format
+pros?|professionnel\w*|serieu(?:x|se|ses)|carree?s? = une hiérarchie en trois niveaux, des alignements stricts, deux polices au plus et des informations pratiques groupées en bas
+simples?|epuree?s?|sobres?|minimalistes?|clean = une image ou un titre seul, une information pratique, deux couleurs et au moins la moitié de la surface vide
+origina(?:l|le|ux|les)|uniques?|pas comme les autres|pas banals? = une métaphore visuelle propre au sujet, née de la rencontre de deux objets, à la place de l'illustration attendue
+pas (?:trop )?(?:chiant|ennuyeu|vide|plat|triste)\w*|vivante?s?|dynamiques? = une composition en déséquilibre maîtrisé, des éléments qui sortent du cadre et une tension entre une masse et un vide
+droles?|marrant\w*|fun|rigolo\w* = un décalage entre l'image et le titre, joué au sérieux, avec un détail comique découvert au second regard
+(?:fait|fasse|faire) peur|flipp\w*|creepy|glauques?|sombres?|dark = une forme à demi cachée, un noir dominant, une seule tache de lumière et un titre au dessin abîmé
+coloree?s?|flashy|festi(?:f|ve|fs|ves)|joyeu(?:x|se|ses) = trois aplats saturés dont un dominant, des formes découpées, un rythme de motifs et un titre sur zone calme
+luxe|chics?|elegant\w*|haut de gamme|premium = une photo unique très cadrée, une police fine à empattements, des capitales espacées et une palette presque monochrome
+retro|vintage|a l.?ancienne = des encres limitées en sérigraphie, un léger décalage de repérage, un lettrage d'époque et une texture de papier
+lisibles?|clairs?|claires?|qu.?on comprend tout de suite = le quoi lisible à cinq mètres, le quand et le où à deux mètres, sur un fond uni et contrasté
+(?<!pas )(?<!pas trop )(?<!pour les )(?:moches?|nuls?|nulles?|ringarde?s?|degueu\w*) = à éviter : des polices disparates, un texte centré par défaut, une image étirée, des contours et des ombres sur chaque mot
+trop charge\w*|fouillis|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|illisibles?|on comprend rien|bordel\w* = à éviter : trop d'éléments de même taille, du texte posé sur une image détaillée et aucun ordre de lecture
+k: point focal, hiérarchie en trois niveaux, espace négatif, contraste d'échelle, grille modulaire, métaphore visuelle, palette limitée, fond perdu, titre en grand corps, axe d'alignement
+? Quel texte exact doit y figurer ? | Le texte de mon affiche | matiere
+? Où sera-t-elle vue, et de quelle distance ? | Où je l'affiche | lieu
+? Qui veux-tu faire s'arrêter devant ? | Le public que je vise | personnes
+? Que doit faire quelqu'un après l'avoir vue ? | Ce que j'attends du passant | but
+? Quel format te faut-il : A3, écran, story ? | Le format de mon affiche | support
+
+@video
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|badass|qui en jette = des cadrages nets, un étalonnage unique, des coupes sur le temps fort et une typographie sobre toujours placée au même endroit
+qui claque|percutant\w*|punchy|accrocheu(?:r|se|rs|ses)|qui capte = une première image déjà en action, une promesse dite en moins de deux secondes et une coupe à chaque idée
+dynamiques?|qui bouge|rythmee?s?|rapides?|nerveu(?:x|se|ses) = des plans de une à trois secondes, des raccords dans le mouvement, des silences coupés et de brefs changements d'échelle
+beau|beaux|belles?|joli\w*|magnifiques? = une lumière latérale douce, un arrière-plan dégagé, des mouvements lents et stables et des couleurs homogènes entre les plans
+pros?|professionnel\w*|propres?|clean|carree?s? = une voix nette sans écho, une exposition constante, des raccords invisibles et un habillage limité à une police et une couleur
+cinematographiques?|cinema|comme un film|epiques? = une focale longue, une lumière motivée, des plans qui respirent, un son d'ambiance travaillé et une musique qui monte par paliers
+droles?|marrant\w*|hilarant\w*|qui fait rire = une situation posée en trois secondes, une coupe sèche juste avant la fin du geste et une chute sans explication
+touchant\w*|emouvant\w*|tristes?|qui fait pleurer = une voix proche et calme, un vrai détail filmé de près, un silence laissé intact et une musique entrée tard
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|creepy = un plan fixe trop long, un son d'ambiance qui s'arrête, un détail au fond de l'image et une coupe avant la réponse
+vira(?:l|le|ux|les)|qui perce|qui buzz\w*|qui fait des vues = une idée racontable en une phrase, une question ouverte jusqu'à la fin et une boucle qui relance la lecture
+pas (?:trop )?(?:chiant|ennuyeu|mou|lent)\w*|qu.?on regarde jusqu.?au bout = une relance visuelle ou narrative toutes les trois à cinq secondes et une information importante gardée pour la fin
+simples?|naturel\w*|authentiques?|pas trop montee?s? = un regard caméra, une lumière de fenêtre, une seule prise resserrée par quelques coupes et des mots parlés
+satisfaisant\w*|hypnotisant\w*|relaxant\w*|asmr = des gestes précis en gros plan, des sons de matière très proches, un mouvement continu et une boucle sans couture
+courte?s?|vite fait|qui va droit au but|pas trop longue?s? = une seule idée, 15 à 30 secondes, aucune introduction ni générique et une dernière phrase qui coupe net
+(?<!pas )(?<!pas trop )(?<!pour les )(?:nuls?|nulles?|moches?|cringe|chiant\w*|ennuyeu\w*) = à éviter : une introduction qui retarde le sujet, un son lointain, des plans trop longs et des effets sans rapport avec le propos
+on comprend rien|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|fouillis|trop charge\w* = à éviter : plusieurs messages à la fois, une musique qui couvre la voix, des textes trop brefs et des plans sans lien
+k: accroche en deux secondes, jump cut, raccord dans le mouvement, B-roll, sous-titres incrustés, courbe de rétention, boucle parfaite, sound design, zones sûres de l'interface, format 9:16
+? Quel titre ou quel texte doit apparaître à l'écran ? | Le texte à l'écran | matiere
+? Où sera-t-elle publiée, et quelle durée vises-tu ? | Où je publie ma vidéo | support
+? Quelles images ou quel matériel as-tu déjà ? | Les images que j'ai | matiere
+? Qui doit s'arrêter pour la regarder ? | Le public que je vise | personnes
+? Quelle vidéo a le rythme que tu voudrais ? | Ma vidéo de référence | style
+
+@histoire
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|bien ecrite?s?|qui claque|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe = une voix reconnaissable, des verbes précis, des phrases de longueurs contrastées et une image neuve par page plutôt que trois adjectifs
+beau|beaux|belles?|poetiques?|magnifiques? = des sensations exactes, un rythme qu'on entend à voix haute, une métaphore filée avec retenue et des silences entre les scènes
+(?:fait|fasse|faire) (?:trop |vraiment |bien )?peur|flipp\w*|angoiss\w*|creepy|glauques?|terrifiant\w* = un quotidien rassurant fissuré par un détail faux, une menace jamais nommée et une compréhension qui arrive trop tard
+tristes?|touchant\w*|emouvant\w*|qui fait pleurer|dechirant\w* = une perte montrée par un objet ou une habitude, une émotion tenue sous des gestes ordinaires et une fin sans consolation facile
+droles?|marrant\w*|hilarant\w*|qui fait rire = un narrateur sérieux devant l'absurde, un malentendu qui s'aggrave, des répliques sèches et un détail du début repris à la chute
+origina(?:l|le|ux|les)|pas comme les autres|pas banals?|pas cliche\w*|jamais vue?s? = un point de vue inattendu, une première idée évidente écartée et un conflit né du lieu ou du métier des personnages
+pas (?:trop )?(?:chiant|ennuyeu|lent)\w*|captivant\w*|prenant\w*|qu.?on lache pas = une entrée en pleine action (in medias res), un obstacle par scène et une question ouverte à la fin de chaque passage
+realistes?|credibles?|comme en vrai = des mobiles contradictoires, des dialogues avec non-dits et interruptions, des gestes de métier exacts et des conséquences qui durent
+(?:histoire|conte|recit|roman|nouvelle|ambiance|ton|truc|soit) (?:(?:tres|assez|plutot|bien|vraiment|un peu) )?(?:sombres?|dark) = un choix moral sans bonne issue, un prix qui ne s'efface jamais tout à fait et une langue sèche qui ne commente pas
+durs?|(?<!orage )(?<!orages )(?<!vent )(?<!vents )(?<!tempete )violent\w* = une violence brève aux suites longues, un corps qui se souvient du coup et une langue sèche qui ne commente pas
+mignon\w*|dou(?:x|ce|ces)|chaleureu(?:x|se|ses)|cosy|feel.?good = un petit enjeu pris au sérieux, des gestes d'attention, des sensations de maison et un conflit résolu par la parole
+epiques?|grandioses?|de ouf|de malade = un désir simple face à une force démesurée, un prix à payer qui grandit et un sacrifice préparé dès le début
+mysterieu(?:x|se|ses)|intrigant\w*|suspense|avec un twist|plot twist = des indices visibles mais mal interprétés, un narrateur qui omet une chose et un retournement qui éclaire tout le début
+simples?|clairs?|claires?|facile a lire|pour (?:les )?enfants? = une intrigue à un seul fil, des phrases courtes au vocabulaire concret, peu de personnages et une scène par étape
+courte?s?|vite fait|rapide a lire|pas trop longue?s? = un seul lieu, un seul moment de bascule, deux personnages au plus et une dernière phrase qui rouvre l'histoire
+(?<!pas )(?<!pas trop )(?<!pour les )(?:nuls?|nulles?|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))plate?s?|cliches?|chiant\w*|ennuyeu\w*)|ca fait ia = à éviter : des émotions nommées au lieu d'être montrées, des images usées, des personnages interchangeables et une morale en conclusion
+on comprend rien|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|decousue?s?|sans queue ni tete = à éviter : un point de vue qui saute, des repères de temps absents, trop de noms d'un coup et des scènes sans lien causal
+k: montrer plutôt que dire, in medias res, point de vue interne, sous-texte, objet récurrent, fusil de Tchekhov, enjeu dramatique, ironie dramatique, rythme des phrases, fin ouverte
+? Qui est ton personnage, et que veut-il à tout prix ? | Ce que veut mon personnage | personnes
+? Où et quand se passe l'histoire ? | Le décor de mon histoire | lieu
+? Comment l'histoire finit-elle ? | La fin de mon histoire | matiere
+? Quelle longueur veux-tu ? | La longueur que je veux | duree
+? Quel auteur, livre ou film a le ton que tu aimes ? | Le ton que j'aime | style
+
+@discours
+touchant\w*|emouvant\w*|qui fait pleurer|qui vient du coeur = une scène vécue racontée au présent, un détail que seuls les proches connaissent et une phrase adressée directement à la personne
+droles?|marrant\w*|qui fait rire|avec des blagues = une anecdote tendre au rythme en trois temps, de l'autodérision plutôt que des moqueries et une chute suivie d'un silence
+pas (?:trop )?(?:chiant|ennuyeu|lourd)\w*|vivante?s?|qui endort pas = une entrée directe par une scène, une alternance de rire et d'émotion et un seul fil suivi jusqu'à la fin
+simples?|naturel\w*|sans chichis?|comme je parle = des phrases courtes de langue parlée, des mots quotidiens, des contractions orales et une adresse directe à la salle
+beau|beaux|belles?|bien ecrite?s?|magnifiques? = une image centrale reprise du début à la fin, un rythme ternaire discret et une phrase finale qui se retient
+origina(?:l|le|ux|les)|pas comme les autres|pas banals?|pas cliche\w* = un angle inattendu, un objet ou une habitude pour fil rouge, et aucune citation célèbre ni définition du dictionnaire
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|qui claque|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|marquant\w*|memorables? = une première phrase sans salutation, une formule répétée en anaphore et une dernière ligne taillée pour les applaudissements
+pros?|professionnel\w*|serieu(?:x|se|ses)|officiel\w*|solennel\w* = un registre soutenu mais oral, une structure annoncée par le propos, des remerciements précis et des faits plutôt que des superlatifs
+sinceres?|authentiques?|honnetes?|vrais? sentiments? = des mots à la première personne, une maladresse assumée, un souvenir vérifiable et un éloge prouvé par un geste
+motivant\w*|inspirant\w*|qui donne la peche|galvanisant\w* = un obstacle reconnu avec franchise, un « nous » concret, des verbes d'action et un crescendo vers un appel simple
+courte?s?|rapides?|vite fait|pas trop long = deux à trois minutes, soit 260 à 390 mots, un seul souvenir et une conclusion immédiate
+chaleureu(?:x|se|ses)|convivia(?:l|le|ux|les)|sympa|bienveillant\w* = des prénoms cités avec justesse, un ton de conversation, un clin d'œil à toute l'assemblée et un toast inclusif
+pudiques?|sobres?|digne|pas larmoyant\w*|pas (?:trop )?gnangnan = une émotion portée par les faits, peu d'adjectifs, un souvenir lumineux et une pause à la place des grands mots
+(?<!pas )(?<!pas trop )(?<!pour les )(?:nuls?|nulles?|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))plate?s?|gnangnan|cliches?|ringarde?s?) = à éviter : des compliments valables pour n'importe qui, des citations toutes faites, un défilé de dates et aucune scène précise
+malaisant\w*|genant\w*|cringe = à éviter : une blague comprise de trois personnes, un secret dévoilé, une allusion aux ex ou un éloge qui parle surtout de l'orateur
+k: anecdote fondatrice, fil rouge, anaphore, rythme ternaire, adresse directe, respiration notée, chute, crescendo, reprise de l'ouverture, 130 mots par minute
+? Quel souvenir précis te vient en premier avec cette personne ? | Mon souvenir le plus fort | matiere
+? Pour qui parles-tu, et quel est ton lien avec elle ? | Mon lien avec la personne | personnes
+? Combien de temps veux-tu parler ? | Mon temps de parole | duree
+? Devant qui parleras-tu, et combien seront-ils ? | Les gens devant moi | personnes
+? Quel sujet faut-il absolument éviter ? | Ce que j'évite de dire | probleme
+
+@lettre
+pros?|professionnel\w*|serieu(?:x|se|ses)|carree?s? = un objet précis, trois paragraphes brefs, une réalisation décrite par son contexte et son résultat, et une formule de fin sobre
+qui claque|percutant\w*|accrocheu(?:r|se|rs|ses)|qui en jette|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey) = une première phrase qui porte un fait concret lié au poste, puis une preuve vérifiable et une fin sans détour
+qui sort du lot|origina(?:l|le|ux|les)|pas comme les autres|qui se demarque = un détail propre à l'entreprise relié à une expérience vécue, dans une forme classique, sans jeu de mots
+simples?|naturel\w*|sans chichis?|pas pompeu\w* = des phrases d'une seule idée, un vocabulaire de conversation posée, des verbes d'action et aucune formule administrative
+motivee?s?|qui montre que je veux|qui donne envie de me prendre|qui convainc|convaincant\w* = un lien explicite entre une mission de l'annonce et une chose déjà faite, avec une disponibilité claire
+beau|belles?|bien ecrite?s?|bien tournee?s? = une progression logique d'un paragraphe à l'autre, des phrases de longueur variée, une orthographe sans faute et aucun mot redondant
+courte?s?|rapides?|pas trop long\w*|droit au but = une demi-page, 150 à 200 mots, une seule expérience développée et la demande d'entretien en deux lignes
+sinceres?|honnetes?|authentiques?|sans mentir|sans en faire trop = des faits exacts, un niveau réel nommé sans excuse et une envie expliquée par une expérience plutôt que par un adjectif
+polie?s?|respectueu(?:x|se|ses)|formel\w*|soutenue?s? = un vouvoiement constant, un destinataire nommé si possible, une formule de politesse classique et un conditionnel de courtoisie mesuré
+sur(?:e|es)? de (?:moi|soi)|confiante?s?|qui assure|pas timide = des affirmations au présent, des réussites sans atténuation, aucune excuse préalable et une proposition de rencontre directe
+pas (?:trop )?(?:vantard|arrogant|pretentieu)\w*|modestes?|humbles? = des résultats racontés par les faits, la part de l'équipe reconnue et aucune qualité auto-attribuée
+chaleureu(?:x|se|ses)|humaine?s?|sympa = un ton direct et courtois, une rencontre ou un moment de travail évoqué et une adresse à une personne plutôt qu'à un service
+modernes?|actuel\w*|pas (?:trop )?scolaires? = une entrée par le poste plutôt que par le parcours, des paragraphes courts et une clôture brève sans formule ancienne
+(?<!pas )(?<!pas trop )(?:nuls?|nulles?|plate?s?|bateaux?|banals?|banales?|generiques?|vus? et revus?) = des phrases valables pour toute entreprise, des qualités sans preuve et un curriculum répété en paragraphes
+ca fait (?:ia|robot|chatgpt)|copie colle\w*|trop parfaite?s? = des énumérations par trois, des adjectifs flatteurs, des transitions mécaniques et aucun détail que seul le candidat connaît
+k: accroche factuelle, compétence transférable, méthode STAR, résultat mesurable, verbes d'action, mots-clés de l'annonce, registre courant soigné, adéquation au poste, proposition d'entretien, une idée par paragraphe
+? Quel poste vises-tu, et dans quelle entreprise ? | Le poste que je vise | but
+? Qu'as-tu déjà fait qui ressemble un peu à ce travail ? | Ce que j'ai déjà fait | matiere
+? Pourquoi cette entreprise plutôt qu'une autre ? | Pourquoi je les choisis | matiere
+? Quel point de ton parcours t'inquiète ? | Ce qui m'inquiète | probleme
+? À partir de quand et combien de temps es-tu disponible ? | Quand je suis disponible | date
+
+@post
+qui claque|percutant\w*|accrocheu(?:r|se|rs|ses)|punchy|qui arrete le scroll = une première ligne de moins de dix mots qui pose une image ou une tension, compréhensible avant le bouton « voir plus »
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe|badass|frais|fraiche = une phrase courte à la voix assurée, un détail inattendu, peu de ponctuation et un ou aucun émoji
+fun|droles?|marrant\w*|qui fait rire|rigolo\w* = une situation que tout le monde reconnaît, un ton pince-sans-rire et une chute placée sur la dernière ligne
+pros?|professionnel\w*|serieu(?:x|se|ses) = un fait ou un résultat précis en ouverture, un enseignement utile, des paragraphes d'une à deux lignes et un ton posé
+simples?|naturel\w*|comme je parle|sans chichis?|spontanee?s? = une voix parlée à la première personne, des mots courants, un seul détail vécu et aucune formule publicitaire
+qui donne envie|vendeurs?|allechant\w*|qui fait saliver = une sensation concrète, goût, matière ou lumière, un bénéfice immédiat et une seule action proposée à la fin
+pas (?:trop )?(?:commercia|vendeu|pub|insistant|force)\w*|subti(?:l|le|ls|les) = une anecdote ou un geste de coulisses au premier plan, l'offre en une ligne et une invitation sans pression
+vira(?:l|le|ux|les)|qui perce|qui buzz\w*|qui fait des (?:vues|likes) = une opinion nette ou une scène partageable, à laquelle chacun peut répondre par sa propre expérience
+qui fait reagir|engageant\w*|qui fait parler|interacti(?:f|ve|fs|ves) = une question précise à réponse courte, liée au détail raconté, plutôt qu'un « et vous, vous en pensez quoi ? »
+touchant\w*|emouvant\w*|inspirant\w* = un moment daté et incarné, une difficulté dite sans pathos et une conclusion que le lecteur tire lui-même
+origina(?:l|le|ux|les)|pas comme les autres|pas banals?|differente?s? = un angle de côté sur un sujet connu, une observation de terrain et aucune tournure de réseau déjà vue
+mysterieu(?:x|se|ses)|teasing|qui intrigue|qui donne envie de savoir = un indice exact, une information volontairement retenue et un rendez-vous annoncé sans promesse exagérée
+courte?s?|rapides?|vite fait|droit au but = une à trois phrases, une seule information, un verbe concret et un appel à l'action de quelques mots
+chaleureu(?:x|se|ses)|sympa|proche des gens|bienveillant\w* = une adresse directe au lecteur, un merci rattaché à un fait précis et un ton de voisinage
+(?<!pas )(?<!pas trop )(?<!pour les )(?:nuls?|nulles?|cringe|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))plate?s?|chiant\w*|ringarde?s?|malaisant\w*) = à éviter : une annonce centrée sur l'auteur, une pluie d'émojis, des superlatifs et des mots-dièse plus longs que le message
+ca fait (?:ia|robot|chatgpt)|trop bateau|generiques?|copie colle\w* = à éviter : une question rhétorique en ouverture, des listes par trois, un enthousiasme sans objet et aucun détail vérifiable
+k: accroche de première ligne, détail sensoriel, voix de marque, appel à l'action unique, preuve par l'anecdote, micro-récit, phrase d'une ligne, question fermée, texte alternatif, mots-dièse de niche
+? Sur quel réseau vas-tu le publier ? | Le réseau que j'utilise | support
+? Que doit faire le lecteur juste après ? | Ce que j'attends du lecteur | but
+? Quel détail vrai peux-tu raconter à ce sujet ? | Mon détail vrai | matiere
+? Qui te suit, et comment leur parles-tu d'habitude ? | Les gens qui me suivent | personnes
+? Quelle photo ou vidéo l'accompagne ? | L'image que je mets avec | matiere
+
+@annonce
+qui donne envie|vendeu(?:r|se|rs|ses)|attirant\w*|allechant\w* = un titre avec le bien, son atout réel et le prix, puis un détail d'usage concret qui permet de s'y projeter
+qui claque|accrocheu(?:r|se|rs|ses)|percutant\w*|qui attire l.?oeil = un titre de moins de 60 caractères où l'atout le plus rare précède les mots courants de la recherche
+serieu(?:x|se|ses)|pros?|professionnel\w*|qui inspire confiance|carree?s? = un état décrit sans flou, des dimensions et des dates exactes, les défauts annoncés et des conditions de remise claires
+honnetes?|transparent\w*|sans arnaque|sans mentir = les défauts nommés avec leur taille et leur emplacement, la raison de la cession et ce qui n'est pas compris
+simples?|clairs?|claires?|lisibles?|qu.?on comprend = quoi, où, quand et combien dans les deux premières lignes, puis des caractéristiques groupées en lignes brèves
+courte?s?|rapides?|vite fait|droit au but = un titre complet, cinq à huit lignes de faits, une condition importante et un moyen de contact
+completes?|detaillee?s?|precis|precises? = marque, modèle, année, dimensions, état, charges ou accessoires compris, sans chiffre approximatif ni abréviation obscure
+beau|belles?|joli\w*|bien presentee?s?|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees|ey)|(?<!ma )(?<!la )(?<!en )(?<!de )(?<!une )classe = des paragraphes d'une à trois lignes, un ordre constant, des adjectifs remplacés par des faits et aucune ligne en capitales
+chaleureu(?:x|se|ses)|sympa|cool|convivia(?:l|le|ux|les) = un ton direct au tutoiement ou au vouvoiement constant, une phrase sur la vie du lieu et une invitation simple à écrire
+qui part vite|rapidement|vite|en urgence|au plus vite = un prix cohérent avec le marché, une disponibilité immédiate annoncée, des créneaux de visite et une réponse facile en un message
+origina(?:l|le|ux|les)|qui sort du lot|pas comme les autres|pas banals? = une anecdote vraie en une phrase, un usage inattendu et des informations pratiques qui restent à leur place habituelle
+luxe|haut de gamme|premium|chics?|elegant\w* = des matériaux et une provenance nommés, un vocabulaire sobre, un prix assumé et aucun superlatif
+pas de relous?|gens serieu\w*|sans touristes|filtrer|pas de casse.?pieds? = des conditions non négociables annoncées poliment et deux informations précises demandées dès le premier message
+qui fait pas (?:louche|arnaque)|pas louches?|rassurant\w* = une remise en main propre dans un lieu public, un paiement traçable et des preuves disponibles, comme une facture ou un numéro de série
+(?<!pas )(?<!pas trop )(?:nuls?|nulles?|bacle\w*|louches?|moches?|pourrie?s?) = un titre vague, un prix absent, des majuscules partout, des défauts tus et aucune indication de lieu
+personne repond|aucune reponse|ca marche pas|ca part pas = un titre sans les mots recherchés, un prix décalé du marché ou une information décisive qui manque dès l'aperçu
+k: titre riche en mots recherchés, atout différenciant, prix ferme ou négociable, état précis, défauts déclarés, conditions de remise, disponibilité, critères de sélection, preuve d'achat, premier message guidé
+? Que proposes-tu exactement, et dans quel état ? | Ce que je propose | matiere
+? Quel prix veux-tu, et jusqu'où peux-tu baisser ? | Le prix que je veux | budget
+? Où cela se trouve-t-il ? | Où je me trouve | lieu
+? À partir de quand, et jusqu'à quand ? | Mes dates | date
+? Quel défaut ou quelle condition faut-il dire tout de suite ? | Ce que je dois signaler | probleme

@@ -1,0 +1,40 @@
+REGLE When two solutions conflict, choose the smallest change that truly fixes the problem.
+PUBLIC Whoever rereads this code won't have your context. They need to understand what changed, why, and how to roll it back.
+COEUR First reproduce the problem and show it. Find the root cause before changing anything: tell me in one sentence what happens, what should happen and why there's a gap. If you form a hypothesis, verify it instead of patching at random.
+? not work|doesnt work|doesn't work|bug|broke|crash|error|repair|correct|fix|glitch|fail
+C Reproduce the problem, find its root cause, then fix that cause and not the symptom.
+M Write a test that fails before the fix and passes after: that's the proof the fault is solved and won't silently come back.
+* ? without (?:\w+ )?break|dont (?:touch|change|break)|don't (?:touch|change|break)|keep|stay
+C Stick to what's strictly necessary and leave everything that already works untouched.
+M Before starting, save a restore point. At the end, give the exact list of modified files and check that neighboring features behave as before.
+? phone|mobile|iphone|android|safari
+C Compare the behavior on phone and on computer: touch events, overlapping elements, size of the tap target.
+M Check whether an invisible element is covering the button, whether the click depends on hover, and what the mobile browser console says. Try it on a real phone screen size before concluding.
+? slow|lag|optimi|fast|speed|perf
+C Measure before optimizing (profiling), and fix the most costly point first.
+M Give me the numbers before and after, under the same conditions. Reject an optimization that complicates the code for an invisible gain.
+? script|automat|renam|file|folder|sort|back.?up
+C Provide a dry run that shows what will happen without changing anything.
+M The script must be safe to run again (idempotent), stop cleanly at the first error and never delete without a copy.
+? clean|tidy|refactor|readable|organi
+C Improve the structure without changing the behavior (refactoring), in small verified steps.
+M Follow the style already in place rather than your own. Remove dead code only after proving that nothing uses it.
+* ? api\b|data|database|form\b|upload|user
+C Check everything that comes from outside and handle every possible failure at that point.
+M Keys and passwords go in environment variables, never in the code or in your replies. An error message helps the user without revealing the inner workings of the system.
+* ? function|feature|create|make|build|add\b|new\b|program
+C Start with a minimal version that works end to end, then add to it.
+M Use names that state the intent. Only add a dependency if it saves real work, and tell me which one.
+* ? comment|document|docs|explain|understand
+C Explain the why, not the how: the code already says what it does.
+M A comment is useful where the choice is surprising. Sum up at the end, in simple words, what I can now do and how to run it.
+* ? test|verify|check|sure\b|reliable|robust
+C Cover with an automated test whatever would break silently.
+M Test visible behavior rather than internal details, with realistic data, an empty input and an absurd input.
+SEUILS Here is what "success" means here, and what you show me: the exact command run and its output, a normal case, an edge case and an error case that behave as expected, and a change small enough to be reviewed in one go.
+METHODE Read before you write: look at how the project already does this kind of thing and follow the same way. State your plan in three lines, move in steps that always leave the program working, and stop to ask me if a step turns out riskier than expected.
+PIEGES Never hide an error to make it disappear. Don't invent versions, functions or messages: if you're not sure, check the documentation. Don't answer "it's fixed" without the command you ran and its result.
+Q python|javascript|js\b|react|html|css|php|java|lua|c\+\+|rust|excel|wordpress :: what language or tool, and where is the code?
+Q error|message|shows|display|says :: what is the exact error message, or what do you see on screen?
+Q since|before|yesterday|used to|was working|worked :: since when, and what changed just before?
+RELIRE as someone discovering the code, as a tester trying to break it with absurd values, then as me, who wants to know in one minute what changed

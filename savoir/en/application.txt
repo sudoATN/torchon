@@ -1,0 +1,46 @@
+REGLE When two decisions conflict, choose the one that lets the main task be finished with less effort.
+PUBLIC Think of a person opening the app for the first time, in a hurry and a bit distracted. They must get something useful done in under a minute, with no account and no manual, unless security truly requires it.
+COEUR First build a vertical slice: the most important feature, complete, from the screen down to the data. It must already work well before you add the second one. One main task per screen, and advanced options one step further away (progressive disclosure).
+? simple|easy|intuitive|clear
+C Show the essentials first and put the rest one step further away (progressive disclosure).
+M Use the user's words, not the program's. A button says what it does, and the most common choice is already selected.
+? notif|remind|alert ! notif
+C Batch notifications and respect quiet hours: inform without harassing.
+M Each one must be useful on its own, lead straight to the right place, and be switchable off by type. Only ask for permission when its value is obvious.
+? account|connection|sign.?up|sign.?in|register|password|log.?in|profile ! account|sign.?up|register
+C Collect the bare minimum of data and let people try the app before asking for an account.
+M Use a proven authentication system rather than writing one. Plan for data export and deletion, and say clearly what gets stored.
+? list|task|to.?do|note|agenda|planner|budget|track|calendar|recipe
+C Make adding something almost instant: one field, one keystroke, and it's saved.
+M Search and sorting must stay fast with a thousand items. Replace confirmation prompts with a clearly visible undo.
+? offline|off.line|network|connection|sync|no internet|no signal
+C Keep data on the device first (offline first), then sync when possible.
+M Discreetly show what hasn't been sent yet, and state in advance which version wins when two devices have changed the same thing.
+* ? fast|quick|smooth|slow|lag|instant|snappy
+C Give visible feedback for every action, immediately, even when the work carries on behind the scenes.
+M Show the expected result without waiting for the server (optimistic UI) when an error would be harmless, never for a payment. Measure startup time and give me the number.
+? pay|paid|subscri|premium|money|purchas|in.app ! pay|paid|subscri
+C Announce the price before the effort, with no traps: cancelling must be as easy as subscribing.
+M Go through a recognized payment provider and never store card numbers. Use no countdown timers and no pre-ticked boxes.
+? child|kid|student|pupil|school|teen
+C Don't ask for any personal data that isn't essential: part of the audience is underage.
+M Check the parental consent rules of the target country and point out what needs to be confirmed by a professional. No targeted advertising, no mechanics designed to hook people at all costs.
+* ? error|bug|empty|blank|crash|load
+C Plan for every state: empty, loading, error and success.
+M An empty screen explains what to do, an error says what happened and how to carry on, and nothing that was typed gets lost.
+* ? accessib|age\b|aged\b|elderly|disab|handicap|readable|legib
+C Make it usable with a keyboard and a screen reader, with contrast that meets WCAG 2.2 level AA.
+M Text must be able to be enlarged without breaking the screen, and information is never conveyed by color alone.
+* ? data|save|saving|record|store|storage
+C Decide early where the data lives and what happens when its shape changes.
+M Plan for automatic backup, lossless migration and a simple way to export everything. Permissions are checked on the server side, never only in the interface.
+* ? color|colour|design|beautiful|pretty|nice|look|style|theme|dark
+C Keep a small visual system (design tokens): a few colors, a few sizes, a few spacings, reused everywhere.
+M The same element looks and behaves the same way everywhere. Respect the device's conventions: don't teach someone a new gesture without a good reason.
+SEUILS Here is what "success" means here, and what you check yourself: the main task takes three actions at most, the response to an action appears in under a tenth of a second, no typed data is lost if the app is killed abruptly, and a stranger manages it without any explanation.
+METHODE First write out the complete journey in plain sentences, from opening to result, and have me approve that text. Then build only that journey, try it with real data, then move on to the next one. At each step, say what works, what's missing and what you chose to leave out.
+PIEGES Don't add a dashboard, messaging, subscription or assistant without asking me. Don't pick a technology silently: propose it in one sentence, with its reason and its main drawback. Don't say it's finished without having tried the complete journey.
+Q iphone|ios\b|android|windows|mac|web|phone|pc\b|computer|laptop|desktop|mobile :: which devices does it need to work on?
+Q for (?:my|me\b|our|us\b|the|a\b|an\b|people) :: who is going to use it, and in what situation?
+Q :: what is the one thing it has to get perfectly right from the first version?
+RELIRE as someone discovering it on the bus, as a developer looking for what breaks on a bad network, then as a long-time user who wants to go fast

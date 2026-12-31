@@ -1,0 +1,268 @@
+me adore	m'adore
+te adore	t'adore
+je adore	j'adore
+l[ea] adore	l'adore
+me enerve	m'énerve
+te enerve	t'énerve
+lete(?= (?:je|on|pour|prochain|avec|a|et|dernier)\b|\s*(?:[.,;:!?…)]|$))	l'été
+(?:(?<=dm de )|(?<=dm en )|(?<=ds de )|(?<=ds en )|(?<=cours de )|(?<=prof de )|(?<=profs de )|(?<=controle de )|(?<=exo de )|(?<=exos de )|(?<=exercice de )|(?<=exercices de )|(?<=devoir de )|(?<=devoirs de )|(?<=expose de )|(?<=tp de )|(?<=interro de )|(?<=fiche de )|(?<=examen de )|(?<=spe )|(?<=eval de )|(?<=chapitre de )|(?<=bac de )|(?<=revisions de )|(?<=moyenne en )|(?<=note en )|(?<=notes en )|(?<=surveille de ))souvent	SVT
+dans(?= (?:de|en) (?:maths?|francais|philo|philosophie|histoire(?: geo)?|hg|geo|physique(?: chimie)?|pc|chimie|svt|souvent|anglais|espagnol|allemand|ses|nsi|snt|eco|techno|latin|bio|hggsp|hlp|gestion|compta|droit)\b)	contrôle
+(?:(?<=gros )|(?<=un )|(?<=mon )|(?<=j'ai )|(?<=le )|(?<=ton )|(?<=prochain )|(?<=petit )|(?<=nos ))dans(?= (?:lundi|mardi|mercredi|jeudi|vendredi|samedi|demain)\b)	contrôle
+(?:(?<=mon )|(?<=nouveau )|(?<=ton )|(?<=battre mon ))pour(?= (?:au|aux|en|de|sur) (?:bench|squat|dc|donc|sdt|deadlift|developpe|souleve|dips|tractions?|muscu|10|5) ?)	record
+(?:(?<=\d\d au )|(?<=kg au )|(?<=kilos au )|(?<=max au )|(?<=record au )|(?<=rm au )|(?<=stagne au )|(?<=kilos en )|(?<=kg en ))donc	développé couché
+un hook enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un hook très impressionnant
+un debat enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un débat très impressionnant
+un script enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un script très impressionnant
+un design enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un design très impressionnant
+un montage enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un montage très impressionnant
+un texte enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un texte très impressionnant
+un programme enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un programme très impressionnant
+un site enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un site très impressionnant
+un logo enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un logo très impressionnant
+un titre enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un titre très impressionnant
+un plan enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un plan très impressionnant
+un edit enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	un edit très impressionnant
+une intro enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une intro très impressionnante
+une video enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une vidéo très impressionnante
+une accroche enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une accroche très impressionnante
+une affiche enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une affiche très impressionnante
+une photo enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une photo très impressionnante
+une legende enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une légende très impressionnante
+une histoire enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une histoire très impressionnante
+une miniature enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une miniature très impressionnante
+une bio enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une bio très impressionnante
+une punchline enormement(?=\s*(?:[.,;:!?…)]|$)| (?:pour|avec|sur|et|qui|en)\b)	une punchline très impressionnante
+(?<![./\\@_=])(?:jamai|jame|(?:(?<=ai )|(?<=as )|(?<=est )|(?<=suis )|(?<=sais )|(?<=marche )|(?<=veut )|(?<=fait )|(?<=peux )|(?<=ont )|(?<=veux )|(?<=comprends )|(?<=repond )|(?<=dit )|(?<=avait )|(?<=va )|(?<=n'a )|(?<=m'a )|(?<=quasi )|(?<=presque ))jms|(?<![a-z0-9] )jms(?= (?:compris|le tps|le temps|vu|fait|eu|je|tu|on|il|elle|reussi|su)\b))(?![./\\@_]\w)	jamais
+(?<![./\\@_=])(?:tlmt|tlment|tellmt|telmt|tellmen|tellemen)(?![./\\@_]\w)	tellement
+(?<![./\\@_=])(?:grv)(?![./\\@_]\w)	grave
+(?<![./\\@_=])(?:vrm|vrmm+|vrmtt+)(?![./\\@_]\w)	vraiment
+(?<![./\\@_=])(?:tqt|tqtt+|tkt{2,}|tkttt*)(?![./\\@_]\w)	ne t'inquiète pas
+(?<![./\\@_=])(?:st+p{2,}|stp{2,}|stpp+)(?![./\\@_]\w)	s'il te plaît
+(?<![./\\@_=])(?:jvx|jveu|je veu|jv(?= (?:que|un|une|des|le|la|les|pas|savoir|faire)\b))(?![./\\@_]\w)	je veux
+(?<![./\\@_=])(?:je peu(?!x)|jpeu)(?![./\\@_]\w)	je peux
+(?<![./\\@_=])(?:tu px|tu peu|tpx)(?![./\\@_]\w)	tu peux
+(?<![./\\@_=])(?:tu veu|tvx)(?![./\\@_]\w)	tu veux
+(?<![./\\@_=])(?:avnt)(?![./\\@_]\w)	avant
+(?<![./\\@_=])(?:dja)(?![./\\@_]\w)	déjà
+(?<![./\\@_=])(?:attd|attds|atend|atten)(?![./\\@_]\w)	attends
+(?<![./\\@_=])(?:prcq|pcqu|parcq|psq|prsq|pcke|prck|parceke)(?![./\\@_]\w)	parce que
+(?<![./\\@_=])(?:prkoi|prkw|pkw|prquoi|pquoi|pourqwa)(?![./\\@_]\w)	pourquoi
+(?<![./\\@_=])(?:bcpp+)(?![./\\@_]\w)	beaucoup
+(?<![./\\@_=])(?:tlmnt)(?![./\\@_]\w)	tellement
+(?<![./\\@_=])(?:tjr|tjrss*)(?![./\\@_]\w)	toujours
+(?<![./\\@_=])(?:tmps)(?![./\\@_]\w)	temps
+(?<![./\\@_=])(?:lgtmps|lontemps|lgtmp)(?![./\\@_]\w)	longtemps
+(?<![./\\@_=])(?:oqp)(?![./\\@_]\w)	occupé
+(?<![./\\@_=])snn(?= (?:je|j'ai|tu|ca|sa|c'est|on|il|elle|jsuis|t'as|faut)\b)(?![./\\@_]\w)	sinon
+(?<![./\\@_=])(?:kk1|kkun|qq1|qqun|qlq1|qqn1|kelk1)(?![./\\@_]\w)	quelqu'un
+(?<![./\\@_=])(?:kkch|kkchose|qqchos|qlqchose|qlquechose|kekchose)(?![./\\@_]\w)	quelque chose
+(?<![./\\@_=])(?:flm)(?![./\\@_]\w)	flemme
+(?<![./\\@_=])(?:jai la flem)(?![./\\@_]\w)	j'ai la flemme
+(?<![./\\@_=])(?:a2m1|a 2m1|ademain|a2main)(?![./\\@_]\w)	à demain
+(?<![./\\@_=])(?:a12c4(?! est)|a12 ?c4(?! est)|a 1 2 c 4|a 1 de c 4|a1 2 c4)(?![./\\@_]\w)	à un de ces quatre
+(?<![./\\@_=])(?:(?:koi|quoi|koa) ?(?:2|de) ?(?:9|neuf|nef))(?![./\\@_]\w)	quoi de neuf
+(?<![./\\@_=])(?:2 ri1|de ri1|2ri1|2 rien(?! que)|deri1)(?![./\\@_]\w)	de rien
+(?<![./\\@_=])(?:ri1)(?![./\\@_]\w)	rien
+(?<![./\\@_=])(?:mntn|mnten|m1tenant|mtnn+|maintnt|mtnt)(?![./\\@_]\w)	maintenant
+(?<![./\\@_=])(?:bnuit|bonne nui|bn nuit|bne nuit|bone nuit)(?![./\\@_]\w)	bonne nuit
+(?<![./\\@_=])(?:bvn)(?![./\\@_]\w)	bienvenue
+(?<![./\\@_=])(?:nptk|nptki)(?![./\\@_]\w)	n'importe quoi
+(?<![./\\@_=])(?:jta?i di)(?![./\\@_]\w)	je t'ai dit
+(?<![./\\@_=])(?:chais pas|chai pas|che pas|chepas|j'sais pas|jsai pa|jsaipa|jsaispas)(?![./\\@_]\w)	je ne sais pas
+(?<![./\\@_=])(?:jpeupa|jpeupas|jpx pas)(?![./\\@_]\w)	je ne peux pas
+(?<![./\\@_=])(?:yapa|yapas|ya pa)(?![./\\@_]\w)	il n'y a pas
+(?<![./\\@_=])(?:yarien|yari1|ya ri1)(?![./\\@_]\w)	il n'y a rien
+(?<![./\\@_=])(?:yaplu|yaplus)(?![./\\@_]\w)	il n'y a plus
+(?<![./\\@_=])(?:yavait|yavai|yavais)(?![./\\@_]\w)	il y avait
+(?<![./\\@_=])(?:yena(?= (?:des|un|une|qui|pas|plus|deux|trois|trop|marre|\d+|beaucoup)\b)|yen a)(?![./\\@_]\w)	il y en a
+(?<![./\\@_=])(?:fodrait|fodrai)(?![./\\@_]\w)	il faudrait
+(?<![./\\@_=])(?:fopa|fopas|fo pa)(?![./\\@_]\w)	il ne faut pas
+(?<![./\\@_=])(?:ckoi|cquoi|ckwa|c'est qwa)(?![./\\@_]\w)	c'est quoi
+(?<![./\\@_=])(?:cki|c ki)(?![./\\@_]\w)	c'est qui
+(?<![./\\@_=])(?:(?<![a-z0-9] )cpg|cpas grave|c pa grave)(?![./\\@_]\w)	ce n'est pas grave
+(?<![./\\@_=])(?:cbon)(?![./\\@_]\w)	c'est bon
+(?<![./\\@_=])(?:cnul)(?![./\\@_]\w)	c'est nul
+(?<![./\\@_=])(?:cmieux)(?![./\\@_]\w)	c'est mieux
+(?<![./\\@_=])(?:cmort)(?![./\\@_]\w)	c'est mort
+(?<![./\\@_=])(?:(?<!les )(?<!des )(?<!aux )(?<!nos )(?<!deux )chus|jsui)(?![./\\@_]\w)	je suis
+(?<![./\\@_=])(?:jattends|jattend|jatend)(?![./\\@_]\w)	j'attends
+(?<![./\\@_=])(?:jadore|jador)(?![./\\@_]\w)	j'adore
+(?<![./\\@_=])(?:jessaie|jessaye|jessaies)(?![./\\@_]\w)	j'essaie
+(?<![./\\@_=])(?:jhesite)(?![./\\@_]\w)	j'hésite
+(?<![./\\@_=])(?:jecris|jecri)(?![./\\@_]\w)	j'écris
+(?<![./\\@_=])(?:jutilise)(?![./\\@_]\w)	j'utilise
+(?<![./\\@_=])(?:jespere|jesper)(?![./\\@_]\w)	j'espère
+(?<![./\\@_=])(?:jenvoie|jenvoi)(?![./\\@_]\w)	j'envoie
+(?<![./\\@_=])(?:jecoute)(?![./\\@_]\w)	j'écoute
+(?<![./\\@_=])(?:jaide)(?![./\\@_]\w)	j'aide
+(?<![./\\@_=])joublie(?= (?:mon|ma|mes)\b)	j'ai oublié
+(?<![./\\@_=])joublie(?= (?:de|le|la|les|que|tout|toujours)\b)	j'oublie
+(?<![./\\@_=])(?:jlai)(?![./\\@_]\w)	je l'ai
+(?<![./\\@_=])(?:jlui ai)(?![./\\@_]\w)	je lui ai
+(?<![./\\@_=])jtai(?![./\\@_]\w)	je t'ai
+(?<![./\\@_=])(?:jtm|jtaime|jtem)(?![./\\@_]\w)	je t'aime
+(?<![./\\@_=])(?:jtd|jtadore)(?![./\\@_]\w)	je t'adore
+(?<![./\\@_=])(?:jten)(?![./\\@_]\w)	je t'en
+(?<![./\\@_=])(?:jcomprenpa|jcompren pa|jcompren pas)(?![./\\@_]\w)	je ne comprends pas
+(?<![./\\@_=])(?:jarrivepas|jarrive pa|jarrive ap|jariv pa)(?![./\\@_]\w)	je n'arrive pas
+(?<![./\\@_=])(?:jm'en blc|jmen blc|jmenbalek|jmen balek|jm'en balek|je m'en blc|blc|je m'en balek|on s'en blc)(?![./\\@_]\w)	ça m'est égal
+(?<![./\\@_=])(?:balek(?= (?:de|du|des)\b))(?![./\\@_]\w)	peu importe le cas
+(?<![./\\@_=])tklm(?![./\\@_]\w)	tranquillement
+(?<![./\\@_=])(?:bonjourrr+|bjrr+)(?![./\\@_]\w)	bonjour
+(?<![./\\@_=])(?:mercii+)(?![./\\@_]\w)	merci
+(?<![./\\@_=])(?:nonn+|no{3,}n+|nann+)(?![./\\@_]\w)	non
+(?<![./\\@_=])(?:ouii+|ouiii+)(?![./\\@_]\w)	oui
+(?<![./\\@_=])(?:svpp+)(?![./\\@_]\w)	s'il vous plaît
+(?<![./\\@_=])(?:xptdr+|x?ptdr{2,}|mdr{2,}|mddr+|mdrrr+|ptdrrr+)(?![./\\@_]\w)	mdr
+(?:(?<=merci )|(?<=allez )|(?<=bon )|(?<=bisous )|(?<=salut )|(?<=ciao ))a\+(?=\s*(?:[.,;:!?…)]|$))	à plus tard
+(?:(?<=sais )|(?<=veux )|(?<=peux )|(?<=ai )|(?<=as )|(?<=est )|(?<=va )|(?<=fait )|(?<=suis )|(?<=comprends )|(?<=faut )|(?<=marche )|(?<=fonctionne )|(?<=veut )|(?<=peut )|(?<=aime )|(?<=arrive )|(?<=trouve )|(?<=a )|(?<=vas )|(?<=reponds )|(?<=repond )|(?<=ont )|(?<=sont )|(?<=etait ))aps?	pas
+je (?:comprends?|capte|pige) r(?=\s*(?:[.,;:!?…)]|$)| (?:a|au|aux|du tout|de ce|en)\b)	je ne comprends rien
+on (?:comprend|capte|pige) r(?=\s*(?:[.,;:!?…)]|$)| (?:a|au|aux|du tout|de ce|en)\b)	on ne comprend rien
+(?:je|j') ?sais r(?=\s*(?:[.,;:!?…)]|$)| (?:a|au|aux|du tout|de ce|en)\b)	je ne sais rien
+il (?:sait|comprend) r(?=\s*(?:[.,;:!?…)]|$)| (?:a|au|aux|du tout|de ce|en)\b)	il ne comprend rien
+(?:il )?y'?a r(?=\s*(?:[.,;:!?…)]|$))	il n'y a rien
+j'ai r (?:compris|capte|pige)	je n'ai rien compris
+j'ai r (?:fait|fichu|foutu)	je n'ai rien fait
+(?:ca|sa) (?:sert|change) a? ?r(?=\s*(?:[.,;:!?…)]|$))	ça ne sert à rien
+(?:(?:salut|slt|coucou|cc|bonjour|bjr|yo|hey|wesh|wsh) )cv(?: (?:toi|bien|ou quoi))?(?=\s*(?:[.,;:!?…)]|$)| (?:tu|jai|j'ai|je|jsuis|moi|peux|dis|aide|frr|frere|bro|mec)\b)	bonjour, ça va
+cv et toi	ça va, et toi
+(?<![a-z0-9] )(?<![a-z0-9], )cc(?= (?:tu|t'|je|j'|ca|c'est|on|toi|les (?:gens|potes|gars|filles|amis)|peux|est-ce|le bot|chat)\b|,)	coucou
+(?<![a-z0-9] )tg(?= (?:et|toi|un peu)\b|\s*(?:[.,;:!?…)]|$))	tais-toi
+(?<![a-z0-9] )ta gueule(?= et\b)	tais-toi
+att(?= (?:je|jme|j'ai|non|c'est|cetait|c'etait|tu|mais|en fait|deux|2)\b)	attends
+cetait|cetai	c'était
+avt(?= (?:de|le|la|les|l'|demain|ce|que|mon|ma)\b)	avant
+(?:la )?s'?maine pro|(?:la )?sem pro|la semaine pro	la semaine prochaine
+(?:(?<=par )|(?<=cette )|(?<=une )|(?<=chaque )|(?<=fin de )|(?<=debut de ))sem	semaine
+(?:(?<=\d )|(?<=deux )|(?<=trois )|(?<=quatre )|(?<=plusieurs )|(?<=quelques ))sems?	semaines
+(?:le )?mois pro	le mois prochain
+cet aprem|cet apr[- ]?m	cet après-midi
+we pro	week-end prochain
+me rep(?:ond)? (?:ap|pas|plus|pu|jamais)(?: depuis)?(?= \d)	ne me répond plus depuis
+me rep(?:ond)? (?:ap|pas)	ne me répond pas
+me rep plus	ne me répond plus
+rep (?:pas|ap)(?= a mes)	ne répond pas
+(?:(?<=moi a )|(?<=arrive a )|(?<=arrive pas a )|(?<=aide a )|(?<=quoi )|(?<=pour )|(?<=envie de )|(?<=besoin de )|(?<=oublie de )|(?<=dois )|(?<=peux )|(?<=vais )|(?<=veux )|(?<=sais pas quoi )|(?<=doit ))rep(?= (?:a|au|aux|ca|que|sans|a sa|un)\b|\s*(?:[.,;:!?…)]|$))	répondre
+(?:m'a|ma) (?:tjs |toujours |jamais )?(?:pas )rep	ne m'a pas répondu
+(?:m'a|ma) rep(?= )	m'a répondu
+j'ai (?:pas|ap) rep	je n'ai pas répondu
+j'ai rep	j'ai répondu
+rep moi|repond moi	réponds-moi
+(?:m'a|ma) (?:mis (?:un|en|des|sur) vus?|mis vu|laisse (?:sur|un|en) (?:vu|lu)|foutu un vu|lache un vu)	a lu mon message sans me répondre
+(?:m'ont) (?:mis (?:un|en) vu|laisse en vu)	ont lu mon message sans me répondre
+me (?:met|laisse|lache) (?:en|des|un|sur) vus?	lit mes messages sans me répondre
+(?:l'ai|lai) (?:mis|laissee?) en vu	ai lu son message sans lui répondre
+(?:mettre|laisser|lacher) (?:un|des) vus?	lire un message sans répondre
+(?:m'a|ma) (?:carrement |completement )?(?:ghost(?:e|ee|ed)?|goste|ghosting)	ne me répond plus du tout
+(?:l'ai|lai) (?:ghost|ghoste|ghostee)	ai arrêté de lui répondre
+(?:m'a|ma) mis un stop	m'a repoussé
+(?:m'a|ma) (?:friendzone|mis dans la friend ?zone)	ne veut que mon amitié
+(?:sans|pas) (?:faire|passer pour) (?:le|un) canard(?=\s*(?:[.,;:!?…)]|$))	sans paraître trop soumis
+(?:faire|passer pour) (?:le|un) canard(?= (?:avec|devant) (?:elle|lui|ma|mon|sa|son)\b)	paraître trop soumis
+(?:m'a|ma) (?:mis|foutu) (?:une|la) disquette|(?:m'a|ma) sorti une disquette	m'a fait un compliment de drague
+(?:une|des) (?:bonnes? |belles? )?disquettes?(?= (?:pour (?:draguer|seduire|pecho|choper|mon crush|ma crush|un crush|une fille|un mec|mon mec|ma fille|ma meuf)|a (?:mon|ma) (?:crush|fille|mec|copine|copain)|de drague))	des phrases de drague
+(?:lacher|sortir|balancer) (?:une|des) disquettes?(?! (?:du|de la|de l'|dans|avant)\b)	faire un compliment de drague
+(?:il|elle) est (?:trop |vraiment )?un (?:vrai |gros |sacre )?pain(?=\s*(?:[.,;:!?…)]|$))	cette personne est très attirante
+(?:c'est|quel) un (?:vrai |gros |sacre )pain(?= (?:ce|cette) (?:mec|fille|gars|garcon))	est très attirant
+mon pain(?= (?:m'a (?:envoye|ecrit|repondu|ghost|ghoste|parle|dit|like|mis un vu)|est trop (?:mignon|mignonne))\b)	la personne qui me plaît
+(?:c'est|cest) ciao(?= (?:pour|si|sans|la|le|direct)\b|\s*(?:[.,;:!?…)]|$))	c'est fini
+(?:c'est|cest) (?:trop |grave )?guez(?=\s*(?:[.,;:!?…)]|$))	c'est nul
+(?:c'est|cest) (?:trop |vraiment |grave )?la d(?= (?:frr|frere|bro|mec|en ce moment|totale|au taf|chez moi)\b)	c'est une situation catastrophique
+(?:c'est|cest) (?:trop |grave |hyper |assez )?niche(?=\s*(?:[.,;:!?…)]|$))	c'est peu connu
+(?:c'est|cest) (?:trop |un vrai |vraiment un )?(?:un )?mood(?=\s*(?:[.,;:!?…)]|$))	je me reconnais dans ça
+(?:c'est|cest) (?:(?:trop |grave |clairement )(?:un )?|un (?:gros |enorme |sacre ))w(?=\s*(?:[.,;:!?…)]|$))	c'est une réussite
+(?:c'est|cest) (?:(?:trop |grave |clairement )un |un (?:gros |enorme |sacre ))l(?=\s*(?:[.,;:!?…)]|$))	c'est un échec
+(?:ca|sa) give(?= )	ça donne une impression de
+que (?:ca|sa) slay	que ce soit superbe
+(?:ca|sa) slay(?=\s*(?:[.,;:!?…)]|$))	c'est superbe
+(?:ca|sa) (?:passe|glisse) creme(?=\s*(?:[.,;:!?…)]|$))	ça convient très bien
+(?:t'as|tu as) (?:trop |grave )?dead ca	tu as fait ça parfaitement
+j'ai (?:trop |grave )?dead ca	j'ai fait ça parfaitement
+(?:il|elle) a (?:trop |grave )?dead ca	il ou elle a fait ça parfaitement
+je suis (?:trop |grave )?(?:sauce|saucee)(?=\s*(?:[.,;:!?…)]|$))	je suis ravi
+je suis (?:trop |grave |completement )?(?:chokbar(?: de bz)?|choque de ouf|choquer)(?=\s*(?:[.,;:!?…)]|$))	je suis très surpris
+je suis (?:trop |completement |vraiment |grave )?cooked(?=\s*(?:[.,;:!?…)]|$)| (?:j'ai|je|pour|en|la|frr|aide|mais|car|ds|mon)\b)	je suis fichu
+on est (?:trop |completement |grave )?cooked(?=\s*(?:[.,;:!?…)]|$))	on est fichus
+je suis (?:trop |grave )?delulu(?= |\s*(?:[.,;:!?…)]|$))	je me fais des illusions
+je vais (?:vriller|crash out)(?=\s*(?:[.,;:!?…)]|$))	je vais craquer
+j'ai (?:vrille|crash out)(?=\s*(?:[.,;:!?…)]|$))	j'ai craqué nerveusement
+je suis (?:trop |grave )?en (?:goumin|chagrin)(?=\s*(?:[.,;:!?…)]|$))	j'ai un chagrin d'amour
+(?:dans|en) son (?:plein )?prime(?! (?:video|time|de)\b)	au sommet de sa forme
+(?:dans|en) mon (?:plein )?prime(?! (?:video|time|de)\b)	au sommet de ma forme
+(?:dans|en) ton (?:plein )?prime(?! (?:video|time|de)\b)	au sommet de ta forme
+en plein prime(?=\s*(?:[.,;:!?…)]|$))	au sommet de sa forme
+tah les (?:ouf|oufs|fous)	vraiment exceptionnel
+une? take(?= (?:sur|claquee?|eclatee?))|(?:ta|mon|ma|ton|sa) take(?= sur)	un avis
+(?:c'est|cest) quoi (?:ta|ton) take(?= sur|\s*(?:[.,;:!?…)]|$))	quel est ton avis
+t'es un(?:e)? pick ?me	tu cherches l'approbation des autres
+no yap(?=\s*(?:[.,;:!?…)]|$))	sans bavardage
+(?:arrete|arretes) de (?:yap|yapper|glaze|glazer)(?: un peu)?(?=\s*(?:[.,;:!?…)]|$))	va à l'essentiel, sans flatterie ni bavardage
+(?:arrete|arretes) de me (?:glaze|glazer|sucer)	ne me flatte pas
+sans (?:glaze|glazer|me glaze|me glazer|me sucer)	sans me flatter
+en (?:pour ?toi|pourtoi|fyp)(?! (?:meme|tout|ce|et|que|je))|dans (?:les|la) pour ?tois?|en top ?pourtoi	dans la page Pour toi de TikTok
+(?:mettre|passer|finir|finisse|apparaitre|tomber) (?:dans )?les pour ?tois?	être recommandé dans la page Pour toi de TikTok
+dm(?:-| )moi|mp(?:-| )moi	écris-moi en message privé
+go (?:dm|mp|en dm|en mp|pv|en pv)	parlons en message privé
+add(?:-| )moi(?= sur|\s*(?:[.,;:!?…)]|$))	ajoute-moi
+(?:mes|nos|des|les|perdu mes) flammes(?= (?:snap|sur snap))	ma série de jours consécutifs d'échanges
+(?:se faire|s'est fait|me suis fait|t'es fait) ratio	recevoir une réponse plus appréciée que le message d'origine
+un (?:first |premier |1er |2eme |deuxieme |vrai )date	un rendez-vous amoureux
+(?:(?<=mon )|(?<=ton )|(?<=son )|(?<=premier )|(?<=1er )|(?<=deuxieme )|(?<=2eme ))date(?= (?:avec|ce soir|demain|samedi|dimanche|vendredi|tinder|m'a|s'est|et je|je sais|je mets)\b|\s*(?:[,;:!?…)]|$))	rendez-vous amoureux
+en date(?= avec| ce| demain)	en rendez-vous amoureux
+(?<=apres \d )dates(?= (?:elle|il|avec|et (?:il|elle)|puis))	rendez-vous amoureux
+(?:(?<=quoi )|(?<=disent )|(?<=de dire )|(?<=crient )|(?<=crier )|(?<=repetent )|(?<=la blague )|(?<=le meme ))(?:6[ /-]7|67)(?=\s*(?:[.,;:!?…)]|$))	« six seven » (mème absurde sans vrai sens)
+(?<!en )prod(?= (?:type (?:beat|drill|trap)|trap|drill|rap|boom ?bap|jersey|afro|plugg|a \d+ ?bpm|\d+ ?bpm))	instrumentale
+(?:(?<=une )|(?<=les )|(?<=des )|(?<=comme )|(?<=grosse )|(?<=mes ))808s?(?= (?:qui|trop|bien|plus|moins|et|sature\w*|distord\w*|lourde?s?|grosses?|propres?|glide|de ouf|sur le drop)\b|\s*(?:[.,;:!?…)]|$))	basse grave de rap (808)
+(?:en )?sped ?up|(?:version )?speed ?up(?= (?:de|du|d'))	version accélérée
+slowed(?: (?:and|\+|n|et) ?reverb| reverb)?	version ralentie
+(?:(?<=stats )|(?<=ses )|(?<=plus de )|(?<=meilleur )|(?<=total )|(?<=\d ))g ?[/+] ?a(?= |\s*(?:[.,;:!?…)]|$))	buts et passes décisives
+(?<!mot de )(?<!mots de )passes? (?:d|de)(?=\s*(?:[.,;:!?…)]|$)| (?:en ligue|cette saison|par match|et))	passes décisives
+l'om(?= |\s*(?:[.,;:!?…)]|$))	l'Olympique de Marseille
+l'ol(?= (?:a|est|et|contre|joue|gagne|perd)\b|\s*(?:[.,;:!?…)]|$))	l'Olympique lyonnais
+(?:(?<=suis )|(?<=etre )|(?<=partir )|(?<=passer )|(?<=repasser )|(?<=pars )|(?<=passe )|(?<=mode )|(?<=repas )|(?<=diete )|(?<=regime )|(?<=programme )|(?<=alimentation )|(?<=calories )|(?<=manger )|(?<=plait )|(?<=debutant )|(?<=jour ))en pdm	en prise de masse musculaire
+(?:ma|une) pdm(?= (?:propre|seche|sans (?:gras|prendre|trop))\b)	une prise de masse musculaire
+en seche(?=\s*(?:[.,;:!?…)]|$)| (?:et|depuis|la|avec|je|mais|pour|jusqu))	en phase de perte de gras
+(?:faire|commencer|debuter|reussir) (?:une|ma) seche	perdre du gras en gardant le muscle
+(?:j'ai|jai) (?:zero|0|aucune|pas d'|pas de) ?xp pro(?:fessionnelle)?	je n'ai aucune expérience professionnelle
+(?:sans|aucune|zero|0|pas d') ?xp pro(?:fessionnelle)?|(?<=ans )(?:sans|aucune|zero|0) xp	sans expérience professionnelle
+(?:(?<=fiche de )|(?<=fiches de )|(?<=planning de )|(?<=programme de )|(?<=semaine de )|(?<=cahier de )|(?<=seance de ))revs?	révision
+en (?:term|tle)(?= (?:stmg|sti2d|st2s|std2a|stl|g|gen|generale|techno|pro|s|es|l|spe|b)\b|\s*(?:[.,;:!?…)]|$))	en terminale
+en terminal(?= (?:stmg|sti2d|st2s|std2a|stl|generale|techno|spe)\b)	en terminale
+mon grand o(?=\s*(?:[.,;:!?…)]|$))|le grand o(?= (?:du|de|au) (?:bac|juin|maths|nsi|ses|svt|hggsp)\b)	le grand oral du bac
+bac (?:fr|fran)(?= |\s*(?:[.,;:!?…)]|$))	bac de français
+chap par chap	chapitre par chapitre
+en l1(?= (?:de droit|d'(?:anglais|histoire|eco)|droit|eco|psycho|info|staps|lea|llce|maths|bio))	en première année de licence
+en l2(?= (?:de droit|d'(?:anglais|histoire|eco)|droit|eco|psycho|info|staps|lea|llce|maths|bio))	en deuxième année de licence
+en l3(?= (?:de droit|d'(?:anglais|histoire|eco)|droit|eco|psycho|info|staps|lea|llce|maths|bio))	en troisième année de licence
+en but (?=(?:info|gea|tc|mmi|gmp)\b)	en bachelor universitaire de technologie 
+en pls(?= dans| en)	au plus mal
+j'ai (?:tout )?all[ -]?in(?= sur| dans)	j'ai tout misé
+(?:faire|fais|fait|mettre) (?:un )?all[ -]?in	tout miser
+je hodl|je hold(?= (?:ou|mes (?:cryptos?|actions|coins|tokens)|mon (?:btc|eth|sol)|le btc|btc|eth)\b|\s*(?:[.,;:!?…)]|$))	je garde sans vendre
+je sell(?=\s*(?:[.,;:!?…)]|$))	je vends
+(?:me faire|me suis fait|se faire|s'est fait) (?:rug(?: ?pull(?:ed)?)?|rugged)	perdre mon argent dans une arnaque des créateurs
+(?:cramer|crame|griller|grille|blow) (?:mon|un|son) (?:compte|capital)(?= (?:de trading|en trading|ftmo|prop))	perdre tout l'argent du compte
+(?:mon|un|le) sl(?= (?:et|a|au|est|trop|sous|pour|de)\b)	le stop loss (vente automatique en cas de perte)
+(?:mon|un|le) tp(?= (?:et (?:mon|un|le) (?:sl|stop)|a \d+ ?(?:%|pips|r\b)))	le take profit (vente automatique en cas de gain)
+sl ?(?:/|et|ou) ?tp|tp ?(?:/|et|ou) ?sl	stop loss et take profit
+vs(?= (?:pouvez|etes|avez|voulez|devez|allez|faites|aimez|savez)\b(?!-))	vous
+(?<!par )(?<!ma )(?<!la )(?<!en )(?<!une )(?<!sa )(?<!ta )(?<!votre )cb(?= (?:de (?:temps|prots?|proteines?|eau|series|reps|gens|sucre|jours?|buts|penos|penaltys|fois|km|kilos|calories|litres|grammes|points|heures|places|personnes|mots|pages|euros|thunes)|ca coute|ca fait|je dois|il faut)\b)	combien
+(?:(?<=c'est )|(?<=ca fait )|(?<=ca coute ))cb(?=\s*(?:[?…]|$))	combien
+qui give	qui donne une impression de
+me rep(?=\s*(?:[.,;:!?…)]|$))|me rep(?= (?:s'il|svp|stp|vite))	me répondre
+(?:(?<=elle )|(?<=il )|(?<=mere )|(?<=pere )|(?<=soeur )|(?<=frere )|(?<=copine )|(?<=pote ))(?:capte|comprend|pige) r(?= |\s*(?:[.,;:!?…)]|$))	ne comprend rien
+est (?:trop |grave )canard(?= mais| et| avec sa|\s*(?:[.,;:!?…)]|$))	est trop soumis en amour
+ma best(?= (?:a|est|m'a|me|veut|et|qui|avec|depuis|pour)\b|\s*(?:[.,;:!?…)]|$))	ma meilleure amie
+mon best(?= (?:a|est|m'a|me|veut|et|qui|avec|depuis|pour)\b|\s*(?:[.,;:!?…)]|$))	mon meilleur ami
+ma meuf	ma copine
+ta meuf	ta copine
+sa meuf	sa copine
+meufs	filles
+meuf	fille
+mon mec(?= (?:a|est|me|m'a|veut|fait|qui|et|pour|dit|va|ne|n'a|pas|en|sur|avec|depuis|quand|part|vient)\b)	mon copain
+(?:(?<=il )|(?<=elle )|(?<=on )|(?<=crush )|(?<=prof )|(?<=mec )|(?<=pote ))a (?:enfin |deja )?rep(?= (?:a|au|aux|que|ca|hier|vite)\b|\s*(?:[.,;:!?…)]|$))	a répondu
+mes revs?(?= (?:de|du|pour|en)\b|\s*(?:[.,;:!?…)]|$))	mes révisions
+(?<=\d )caracs?	caractères
+(?<=nombre de )caracs?	caractères
+(?:jrep|je rep)(?= (?:quoi|comment|a|au|pas|plus)\b|\s*(?:[.,;:!?…)]|$))	je réponds
+(?<=un )(?:ctrl|ctrle)(?= (?:surprise|(?:de|en) (?:maths?|francais|histoire|svt|physique|anglais|espagnol|allemand|ses|geo|philo|chimie|techno))\b)	contrôle

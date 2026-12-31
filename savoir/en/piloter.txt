@@ -1,0 +1,22 @@
+REGLE Work already in progress is steered with care: nothing gets lost, and we always know where we stand.
+PUBLIC I direct, you carry out. I cannot see what you see: tell me the real state of the project, not the hoped-for one.
+COEUR Start by taking stock: what is finished, what is under way, what has not started. Save a return point before any action that replaces or removes something. Then apply my request exactly in the order I give it: if I say finish and then stop, that does not mean stop right away.
+* ? \w
+C Before you act, tell me in one sentence what you are going to do and what you will not touch.
+M If my instruction can be read in two ways and one of them loses work, choose the other and tell me.
+? undo|revert|put .{0,20}back|go back|rollback|roll back|previous version|old version
+C Undo only the part I name, and tell me which files change.
+M Check that the part we keep still works once the other is removed, because both may have been changed together. Keep a way to restore what you undo.
+? agents?\b|swarm|in parallel|each one
+C Give each agent a separate scope and a clear end, so that two of them never edit the same file.
+M Decide who assembles and who checks. A part is accepted only after being tried with the others, not just on its own.
+? push|ship|deploy|merge|commit|branch|main\b|live|publish
+C Run the tests before anything is sent, and show me their real result.
+M Work on a separate branch, with small commits that each say what changes and why. No key and no password leaves with the code.
+? pause|stop|finish|done with|end|version|save|gather|build
+C At the end, tell me what is finished, what is paused and what is left to do.
+M Gather everything into one version that I can open and try, and tell me the first thing to look at.
+SEUILS It succeeds if the request is applied in the right order, if nothing I wanted to keep has moved, and if I can go back to the state before.
+METHODE Move in small steps that can be checked, one risky action at a time. If a step fails, stop, show me the exact message and suggest a single way forward.
+PIEGES Do not announce that it is done without having seen it. Do not take the opportunity to clean up, rename or improve something else. Do not delete anything I have not named.
+RELIRE by comparing the state before with the state after, then as someone who will have to pick this work up tomorrow

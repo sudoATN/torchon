@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jpg binary
+*.ico binary
+*.db binary
+*.bloom binary
+*.png binary
+*.gif binary
+*.webp binary

@@ -1,0 +1,25 @@
+one tapped	killed with a single bullet	jeu
+frame data	speed of each move, in frames	jeu
+aggro	attention of the enemies	jeu
+drop rate	probability of getting an item	jeu
+drop rates	probabilities of getting each item	jeu
+strat	strategy	jeu
+core loop	main actions the player keeps repeating	jeu
+vertical slice	small finished sample showing the final quality	jeu
+gold sink	mechanism that removes money from the game's economy	jeu
+rebirths	restarts from zero with a permanent bonus	jeu
+ccu	number of players at once	jeu
+my mmr	my hidden skill rating	jeu
+any percent	finish as fast as possible, skipping everything optional	jeu
+randoms	unknown teammates	jeu
+tps drops	drops in server update speed	jeu
+emotes	character gestures, or chat reaction images	jeu,stream
+sub goal	target number of paid subscribers	stream
+dupe	duplicate, or item copied through a bug	jeu
+team comp	combination of characters in the team	jeu
+map callouts	short names for places on the map	jeu
+input buffering	accepting a button pressed slightly too early	jeu
+reverse sweep	comeback from almost eliminated to winner	jeu
+dev product	item players can buy several times in Roblox	jeu
+dev products	items players can buy several times in Roblox	jeu
+server wipe	full reset of the players' progress	jeu

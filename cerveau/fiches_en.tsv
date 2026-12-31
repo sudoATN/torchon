@@ -1,0 +1,17 @@
+site_vitrine	website websites site landing webpage homepage portfolio
+jeu_video	game games score (?:the|a|my).map inventory loot respawn spawn(?!.(?:\w+.)?(?:sub-?)?agents) npcs? textures (?:the|my).jump jumps?.(?:feels?|is) hitbox level.\d fps enemy.types daily.reward (?:the|my).camera.(?:is|flips|does|keeps) crates roblox boss zombies gameplay multiplayer player enemy enemies
+application	app apps software (?:chrome|browser|firefox).extension tool notification dashboard
+image	image images picture photos? draw portrait wallpaper photorealistic midjourney dall.?e stable.diffusion tattoo poster logo drawing illustration flyer thumbnail banner
+video	video videos youtube.(?:intro|short|video)s? clip montage tiktok shorts reel trailer
+texte	story article speech toast (?:history|research|term|school|science).paper write.(?:a|an|the|this|my).(?:text|scene|paragraph|review) poem song essay presentation slogan ad blog caption
+code	bug bugs (?<!video.)(?<!tiktok.)(?<!movie.)script(?!.for.(?:a|my|the|an).(?:video|tiktok|reel|youtube|short|podcast)) regex database function python javascript code sql
+message	email mail message text.(?:my|to) dm letter reply tell.my ask.my write.to (?:decline|turn.down).(?:my|his|her|their|the|this|an?).(?:\w+(?:'s)?.)?(?:invitation|invite|offer|request)
+apprendre	explain practi[cs]e.(?:my|french|english|spanish|german|italian|chinese|japanese|speaking) learn study exam test homework lesson revise understand
+recherche	compare comparison research summarize summary spreadsheet excel data best(?!.(?:friend|man|buddy|mate|wishes|regards)) buy should.i.(?:get|buy|take|pick) which.one source sources
+voyage	trip travel train.or plane.or vacation holiday hotel flight itinerary (?:\d+|one|two|three|four|five).(?:days?|weeks?|nights?).in
+retouche	rien.que.ce.mot
+depannage	rien.que.ce.mot
+general	recipe party surprise name.for names.for tidy declutter cleaning gift birthday decor decorate garden workout gym running bedroom
+repondre	rien.que.ce.mot
+piloter	rien.que.ce.mot
+serie	episodes? suspense jump.?scares? short.film

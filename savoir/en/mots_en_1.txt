@@ -1,0 +1,426 @@
+@serie
+cool|(?:so|looks?|really) sick|badass|dope|(?:(?<=so )|(?<=pure )|(?<=straight )|(?<=is ))fire|goes (?:so )?hard = composed frames, a palette held to two dominant colours, backlit silhouettes and camera moves that always have a motive
+beautiful|gorgeous|pretty|stunning|looks? (?:good|amazing) = directional light, a grade that stays constant from shot to shot, and real depth between foreground and background
+realistic|believable|lifelike|like real life|grounded = restrained acting, skin and fabric that show wear, light justified by the set and movements with real weight
+cinematic|like a (?:real )?movie|movie.?like|netflix\w* = coverage that alternates wides and close-ups, shallow depth of field and light motivated by sources we can see
+scary|creepy|terrifying|spooky|unsettling|nightmare fuel = a threat kept off screen, silences that run long, one wrong detail deep in the frame and a delayed reveal
+violent|brutal|gory|hits hard|savage = readable blows with footing, impact and reaction, close dull sound, and bodies that carry the pain into the next shot
+epic|insane|crazy|next level|massive = a wide shot that dwarfs the characters, stakes anyone can grasp and a climax earned by a real build-up
+sad|emotional|touching|heartbreaking|tear.?jerker|in (?:my|the) feels = a held close-up, a gesture cut short, very few words, music that enters late and a silent last beat
+funny|hilarious|goofy|lol moment = situational comedy played dead straight, a punchline delivered by the cut and a reaction held one second too long
+intense|suspense\w*|tense|gripping|edge of (?:your|my|the) seat = tighter and tighter framing, a clock we can feel and a danger the audience sees before the hero does
+fast.?paced|dynamic|punchy|snappy|action.?packed = cuts on movement, uneven shot lengths, a camera carried by the action and a pause before each acceleration
+dark|gritty|moody|grim = chiaroscuro built on one visible source, dense blacks that still hold detail and faces half lost in shadow
+mysterious|intriguing|weird|trippy|cryptic = information hidden by the framing, unexplained behaviour and a quiet clue planted early that pays off later
+addictive|binge\w*|hooks? (?:you|people|me)|makes? you want more = a hook before the title, one open question per scene, a reversal and a cliffhanger ending
+not (?:too )?(?:boring|slow|dull)|no filler = scenes entered as late as possible and left as soon as they land, each one shifting the stakes or the power
+makes no sense|all over the place|confusing|hard to follow = to avoid: lost screen geography, broken eyelines or costume continuity, and shots strung together without cause and effect
+k: establishing shot, match on action, 180-degree rule, motivated lighting, shot-reverse shot, off-screen space, diegetic sound, character reference sheet, colour grade, cliffhanger
+? What does your main character want, and what stands in the way? | What my hero wants | but
+? Who are the characters, and how do we recognise them instantly? | My characters | personnes
+? How long should one episode run? | My episode length | duree
+? Which tool will you make the shots with? | The tool I use | support
+? Which film or show already has the mood you are after? | My mood reference | style
+
+@quiz
+fun|entertaining|playful|silly = mischievous but plausible wrong answers, a very brief animated reaction to each choice and a surprising fact in the explanation
+cool|sleek|slick|nice.?looking|pretty|beautiful = one question per screen in very large type, one accent colour per topic and clearly distinct answer states
+modern|clean|minimal\w* = a single centred block, a thin progress bar, full-width answers and transitions under 300 milliseconds
+easy|simple|beginner.?friendly|for dummies = one-sentence questions, one idea at a time, clearly different distractors and no trick wording
+hard|tough|challenging|tricky|brutal = distractors taken from real common mistakes, questions that apply knowledge instead of recalling it and two very close answers
+addictive|one more (?:round|game|try)|keeps? (?:you|them|people) (?:playing|hooked)|engaging = short rounds, a visible streak, a shuffled order and a personal best to beat
+not (?:too )?(?:boring|school.?y|dry)|interactive|lively = concrete situations instead of definitions, alternating question formats and instant feedback that teaches something
+actually (?:teach|learn|work|help)\w*|makes? it stick|effective|sticks? in (?:my|your|their) (?:head|brain) = active recall with no hints, explanations aimed at the exact mistake and missed questions that return at the end
+unique|original|different|not (?:the )?(?:same|generic) = a thread linking every question, an unexpected angle on the topic and a final result written like a short portrait
+quick|fast|short|snappy = about ten questions, a single tap to answer, automatic advance to the next one and no in-between screens
+readable|clear|easy to (?:read|follow) = positively worded questions of two lines at most, strong contrast, answers of similar length and no double negatives
+professional|serious|legit|polished = one defensible answer each, a stated scoring rule, checkable sources and wording that stays consistent throughout
+stressful|high.?pressure|like a (?:tv )?game ?show = a visible timer on each question, a colour shift in the final seconds and points tied to speed
+too easy|obvious answers?|you can guess = to avoid: a right answer given away by its length or precision, absurd distractors and clues left in the question
+(?<!not )(?<!not too )(?:sucks?|trash|lame|ugly|(?:(?<=so )|(?<=pretty )|(?<=kinda )|(?<=is ))mid|lazy) = to avoid: ambiguous questions, corrections with no explanation, cramped buttons and a final score that teaches nothing
+k: plausible distractors, active recall, immediate feedback, difficulty curve, spaced repetition, shuffled answer order, unambiguous stem, 48 px tap target, scoring rubric, error-specific explanation
+? Who will take this quiz: age, level, setting? | Who my players are | personnes
+? What is it for: studying, fun, screening people? | What my quiz is for | but
+? Which course, syllabus or document do the questions come from? | My source material | matiere
+? How long should one round take? | The length I want | duree
+? Where will people take it: phone, laptop, big screen, paper? | Where my quiz is played | support
+
+@site
+cool|sick|dope|fire|fresh|edgy|pops = an asymmetric composition, a headline in very large type, bold contrast and one vivid colour kept for the main button
+beautiful|gorgeous|pretty|stunning|looks? (?:good|great|amazing) = large photos with one consistent treatment, a grid respected everywhere, generous line spacing and three colours drawn from the place
+modern|sleek|up to date|trendy|not (?:dated|outdated) = high-contrast type hierarchy, full-width visuals, ample space and brief transitions with no gratuitous effects
+professional|legit|serious|trustworthy|polished = consistent alignment, precise copy without superlatives, real photos and contact details nobody has to hunt for
+clean|minimal\w*|uncluttered = one idea per section, a steady spacing scale, two font weights and almost no shadows or borders
+simple|basic|easy|straightforward|nothing fancy = a single page, a menu of four items at most, one identical main button and the visitor's own words
+unique|original|different|stands? out|one of a kind = a visual stance drawn from the trade, a layout that breaks its grid exactly once and a recognisable voice
+not (?:too )?(?:boring|bland|generic|plain|empty)|lively|with (?:some )?personality = dense and airy sections in alternation, varied crops, headlines that sound spoken and discreet hover interactions
+luxur\w*|classy|elegant|high.?end|premium|expensive.?looking|bougie = a fine serif, very wide margins, a muted palette, few words and close-up photos of materials
+warm|cozy|cosy|welcoming|friendly|homey|inviting = warm matte tones, faces and hands in natural light, softened corners and copy in the first person
+colou?rful|bright|fun|vibrant|playful = large saturated blocks, one dominant colour per section, rounded shapes and text that always keeps strong contrast
+dark|moody|dark mode = a near-black background with a slight tint, off-white text, a single luminous accent and well-spaced greys
+fast|smooth|snappy|not laggy|loads? (?:fast|quick\w*) = images compressed in the right format, main content visible within 2.5 seconds and no layout shift while loading
+convert\w*|sells?|catchy|eye.?catching|makes? people (?:want|buy|call|book) = a concrete promise on the first screen, proof right below it and a call to action phrased from the visitor's side
+(?<!not )(?<!not too )(?:ugly|sucks?|trash|dated|outdated|tacky|cheap.?looking|cheesy) = to avoid: unrelated colours, typefaces that fight, stretched photos, heavy shadows and alignment that is almost right
+cluttered|messy|confusing|too busy|all over the place|hard to read = to avoid: headings with no hierarchy, several rival buttons, walls of text and a business nobody can identify at first glance
+k: visual hierarchy, 12-column grid, negative space, single call to action, type scale, AA contrast, mobile-first, above the fold, micro-interactions, authentic social proof
+? How do people contact you or book: form, phone, text? | How people reach me | support
+? Who comes to the site, and what do they look for first? | What my visitors look for | personnes
+? Which town or area do you cover? | My area | lieu
+? Which photos, logo and colours do you already have? | What I already have | matiere
+? Which site or place has the feel you like? | The feel I like | style
+
+@jeuneuf
+fun|entertaining|enjoyable|a blast|a good time = a core action that feels good even without a goal, surprises born from the rules and a sound reward for every success
+cool|sick|badass|dope|fire|goes hard = art direction held by a short palette, silhouettes recognisable at a glance and animations with strong key poses
+beautiful|pretty|gorgeous|looks? (?:good|great|amazing)|stunning = a player that always reads against the scenery, parallax background layers, ambient light and a discreet interface
+addictive|one more (?:run|try|game)|can.?t (?:stop|put it down)|hooks? (?:you|people|me) = a very short game loop, instant restart, a record within reach and a reward that varies between runs
+smooth|responsive|tight|snappy|feels? good|fast = 60 frames per second, a response on the very next frame, input buffering and a very short acceleration ramp
+satisfying|juicy|punchy|crunchy|impactful|hits hard = hit stop on impact, marked knockback, a short low sound, particles and a slight camera shake
+hard|difficult|challenging|brutal|rage.?inducing|tough = demanding but telegraphed threats, tight reaction windows, failures that always read clearly and an immediate retry
+simple|easy|basic|casual|pick up and play = two or three inputs, a rule learned by playing, a goal always on screen and a harmless first obstacle
+unique|original|different|never (?:been )?(?:seen|done)|fresh = one central mechanic turned away from its usual purpose, which shapes the enemies, the levels and the way to win
+not (?:too )?(?:boring|repetitive|dull|generic)|varied = a new combination of familiar elements about every thirty seconds, a sawtooth difficulty curve and choices that carry risk
+scary|creepy|terrifying|spooky|unsettling = a narrow field of view, scarce resources, sounds with no visible source and a threat heard before it is seen
+violent|brutal combat|gory|bloody|savage = attacks with anticipation and recoil, enemies that react where they are hit and short high-impact fights
+realistic|immersive|lifelike|feels? real = believable inertia, correct scale, sounds tied to materials and an interface cut to the essentials
+cute|adorable|kawaii|wholesome = round big-headed proportions, small wide-set eyes, soft colours and squash-and-stretch animation
+retro|old.?school|pixel\w*|nostalgic = one consistent pixel grid, a limited palette, low-frame-count animation and 8-bit chip sounds
+(?<!not )(?<!not too )(?:janky|clunky|sucks?|trash|floaty|unplayable|laggy)|feels? (?:off|bad|cheap) = to avoid: late inputs, unfair collisions, hits with no visible effect and a character that blends into the scenery
+k: core loop, game feel, hit stop, coyote time, input buffering, delta time, difficulty curve, telegraphed attacks, forgiving hitbox, state machine
+? Do people play alone or together? | Number of players | personnes
+? What will people play on: phone, computer, controller? | What my game runs on | support
+? Which game gives the feeling you want to recapture? | My reference game | style
+? How long should one run last? | My run length | duree
+? What are you building it with: Roblox, Unity, browser? | The tool I use | support
+
+@jeuvivant
+addictive|sticky|hooks? (?:you|people|them)|keeps? (?:people|players|them) (?:playing|coming back|hooked) = a short action, reward, upgrade loop, a next milestone always in view and a specific reason to return tomorrow
+fun|entertaining|cool|a blast = a core action that feels good without a reward, unplanned moments between players and sound and visual feedback on every gain
+not (?:too )?(?:boring|repetitive|grindy|dull)|varied = a new mechanic at each tier, goals of different lengths and choices that change how people progress
+(?<!not )(?<!not too )(?:boring|repetitive|dull|stale)|gets? old|same thing over and over = to avoid: one repeated action with no new decision, milestones that drift further apart and rewards that change nothing in play
+too (?:slow|grindy|long)|grindy|takes? forever|drags = to avoid: reward gaps longer than players' patience, costs that outgrow income and waiting with nothing to do
+too easy|nothing (?:left )?to do|finish\w* (?:it )?too fast|runs? out of content = to avoid: content used up in one session, an inflating economy with no useful money sink and no endgame goal
+too (?:hard|complicated|confusing)|confusing|nobody knows what to do|overwhelming = to avoid: a goal missing from the screen, too many systems opened at once and a first reward that comes after the first minute
+(?<!not )(?<!not too )(?:dead game|feels? dead|empty|trash|sucks?|(?:(?<=so )|(?<=pretty )|(?<=kinda )|(?<=is ))mid|flop\w*)|nobody plays = to avoid: little visible sign of other players, no shared activity, an oversized map and opening minutes with no high point
+balanced|fair|not pay.?to.?win|not (?:op|broken) = upgrades on a progressive cost curve, several viable strategies, a gap newcomers can close and mostly cosmetic purchases
+badass|sick|dope|fire|flex\w* = rare items recognisable from afar, effects reserved for big milestones and a silhouette that shows progress to others
+beautiful|pretty|looks? (?:good|better|great)|polished|cleaner = zones with distinct colour identities, coherent lighting, landmarks visible from a distance and a lighter interface
+unique|original|different|not (?:another|a) (?:clone|copy) = one rule that belongs to this game and creates stories worth telling, instead of a new skin on a known loop
+blow\w* up|go(?:es)? viral|popular|gets? (?:more )?players|trending = a spectacular moment worth showing friends, a title and thumbnail true to the game and a real benefit to playing together
+smooth|not laggy|no lag|runs? (?:well|better)|optimi[sz]ed = a stable frame rate on modest phones, map streaming by zone, few active objects and limited network traffic
+big update|huge|insane|crazy|massive = a central event that alters the game loop, a server-wide goal and visible rewards available for a limited time
+k: D1 and D7 retention, core loop, meta progression, onboarding funnel, resource sink, cost curve, reward cadence, endgame content, session length, limited-time event
+? At what point do players leave? | When I lose players | probleme
+? What do your players do or ask for most? | What my players love | personnes
+? How long does an average session last? | My session length | duree
+? What have you already changed, and what did it do? | What I already tried | essai
+? What is your game built with: Roblox, Unity? | My game engine | support
+
+@application
+simple|easy|basic|intuitive|user.?friendly|no.?brainer|dead simple = one main action per screen, labels under icons, sensible defaults and no manual needed
+cool|sick|dope|fire|badass|slick = an identity held by one typeface, one accent colour and one corner radius, with a home screen that has real presence
+beautiful|pretty|gorgeous|nice.?looking|looks? (?:good|great|amazing) = spacing in multiples of 8, three type sizes, matched colours and icons from a single family
+modern|sleek|like an apple app|up to date|not (?:dated|outdated) = native components, carefully tuned light and dark modes, familiar gestures and animations that explain each change
+clean|minimal\w*|uncluttered = few elements per screen, grouping through space instead of boxes and a single accent colour
+professional|polished|serious|legit = consistent components, designed loading, error and empty states, and precise messages without jargon
+fast|smooth|snappy|not laggy|responsive|instant = visual feedback within 100 milliseconds, optimistic updates and data kept on the device
+useful|handy|practical|saves? (?:me |people )?time|convenient = the frequent action within thumb reach, prefilled input, the last activity resumed and an undo always available
+fun|playful|lively|not (?:too )?(?:boring|dry|bland) = brief micro-interactions, a friendly voice in messages, visible progress and small, rare celebrations
+addictive|sticky|motivating|keeps? (?:me|people|them|you) (?:coming back|using it|going) = progress visible on opening, a small daily goal, a forgiving streak and useful reminders the user chooses
+unique|original|different|stands? out = a central interaction that belongs to the subject, with navigation that stays familiar and a vocabulary of its own
+colou?rful|bright|cute|cheerful|vibrant = bold flat colours tied to categories, rounded shapes, illustrations in one line style and contrast that survives sunlight
+dark|dark mode|moody = very dark grey surfaces layered by lightness, softened white text and a desaturated accent, easy on the eyes at night
+reliable|solid|stable|not buggy|bulletproof|secure = autosave, offline use, validated input and errors explained with a way out
+(?<!not )(?<!not too )(?:ugly|sucks?|trash|outdated|clunky|janky|cheap.?looking) = to avoid: uneven margins, mismatched icons, default buttons, too many colours and text jammed against the edges
+confusing|cluttered|bloated|overcomplicated|messy|overwhelming = to avoid: too many choices at the same level, unlabelled icons, a buried main action and unpredictable back navigation
+k: core user flow, empty states, optimistic UI, thumb zone, 48 px tap target, design system, offline-first, progressive disclosure, inline validation, undo over confirmation
+? What is the one thing people will open the app to do? | What my app is for | but
+? Who will use it, and in what situation? | Who uses my app | personnes
+? Which device must it work on first? | The device I target | support
+? How do people manage today without it? | How people cope without my app | probleme
+? What information must it remember between visits? | The data I keep | matiere
+
+@script
+simple|basic|easy|straightforward|nothing fancy|dead simple = a single file, the standard library, steps that read top to bottom and no abstraction without an immediate use
+clean|neat|well.?written|elegant|tidy = short single-purpose functions, explicit names, named constants and input/output kept apart from the logic
+professional|production.?ready|serious|proper|legit = documented command-line arguments, timestamped logs, correct exit codes and errors handled at the right level
+readable|easy to (?:read|understand|follow)|clear = names taken from the problem, little nesting thanks to early returns and comments that explain why
+fast|quick|optimi[sz]ed|blazing\w*|performant|efficient = complexity suited to the volume, streamed reads, batched disk or network access and a measured gain
+too slow|takes? forever|slow as hell|crawls = one bottleneck, often a nested loop, a query per row or a file reread on every pass
+robust|solid|reliable|bulletproof|won.?t (?:break|crash)|doesn.?t (?:break|crash) = validated input, network timeouts, atomic writes and a damaged line reported without stopping the rest
+automatic\w*|automated|hands.?off|by itself|on its own|set and forget = an unattended run, safe to repeat without duplicates (idempotent), with a log and an alert on failure
+easy to (?:change|edit|use|tweak)|handy|flexible|customi[sz]able = settings gathered at the top of the file, sensible defaults and a single launch command with its own help
+smart|clever|figures? it out|handles? everything = detection of format, encoding and duplicates, with every decision it makes written to the log
+safe|secure|doesn.?t mess (?:up|with) anything|risk.?free = a dry-run mode, a backup before any change, secrets read from outside the code and no silent deletion
+nice.?looking|pretty|cool|beautiful|nice output = output aligned in columns, one-line progress, a final summary with counts and colour kept for warnings
+short|lightweight|minimal\w*|tiny|quick and dirty = the strict useful path in a few dozen lines, with no dependency, needless class or unrequested option
+overengineered|bloated|overcomplicated|spaghetti|unreadable|a mess = unused abstraction layers, shared global state, endless functions and dependencies pulled in for three lines of work
+(?<!not )(?<!not too )(?:sucks?|trash|garbage|hacky|sloppy|crappy|janky) = errors swallowed in silence, hard-coded paths, copy-pasted code and variable names that say nothing
+k: idempotence, early returns, pure functions, atomic writes, streaming reads, dry-run mode, explicit error handling, UTF-8 encoding, structured logging, edge cases
+? Can you paste one real line of your data? | A line of my data | matiere
+? What should you see on screen, or in the file, once it works? | What I should see at the end | but
+? Where will it run: system, language, version? | Where I run it | support
+? How much data does it handle, and how often? | The volume I process | matiere
+? What have you already tried, and where does it get stuck? | What I already tried | essai
+
+@bug
+(?:does|do|is|did)n.?t work\w*|not working|won.?t work|stopped working|broken = a precise gap between the expected and the actual result, reproducible with the same steps or the same data
+crash\w*|closes? (?:by|on) its(?:elf| own)|dies|blows? up = an abrupt stop caused by an unhandled exception, whose stack trace points to the faulty line and value
+does nothing|nothing happens|doesn.?t (?:do anything|respond)|dead button = an action with no effect and no message, so an unbound event, a condition never met or a swallowed error
+freez\w*|froze\w*|stuck|hangs?|loads? forever|keeps? spinning = a blocked main thread, a loop with no exit condition or a network wait with no timeout
+lag\w*|slow|sluggish|choppy|stutter\w* = a measurable drop in response time, with one bottleneck to isolate in a profiler before any optimisation
+sometimes|randomly|half the time|on and off|every now and then = an intermittent fault, typical of a race condition, a stale cache or state that survives between attempts
+weird|strange|acting up|funky|wonky|glitch\w* = wrong behaviour with no error message, so an unexpected value or state to trace back to its origin
+(?:used to|was) work\w*|worked (?:before|yesterday|fine)|all of a sudden|suddenly|since the update = a regression, so a difference in code, version, data or configuration between the healthy state and the broken one
+blank (?:page|screen)|white screen|black screen|totally empty = rendering cut off before display, with a cause readable in the console, the network requests or the server log
+gibberish|(?:weird|cryptic) (?:error|message)s?|no idea what (?:it|this) means = an error message put into one plain sentence, with the faulty line, the value received and the value expected
+everything.?s (?:broken|messed up)|bugs? everywhere|buggy as hell|total mess = several symptoms that probably share one upstream cause, to be found in the first error of the log
+properly|clean fix|the right way|no hacks?|not a band.?aid = a correction at the source of the defect, at the right level of responsibility, with no muted exception or artificial delay
+quick fix|asap|real quick|fast fix = a minimal patch of a few lines, with no refactoring, easy to review and easy to revert
+once and for all|for good|permanently|never (?:happens|comes back) again = the root cause fixed wherever the same pattern exists, with a regression test that failed beforehand
+without breaking (?:anything|everything|stuff)|don.?t touch the rest|leave the rest alone = a scope limited to the faulty line, unchanged signatures and existing behaviour checked again
+k: root cause, steps to reproduce, stack trace, minimal reproducible example, regression test, git bisect, race condition, minimal patch, expected versus actual, side effect
+? What is the exact error message? | The error I see | probleme
+? What do you do right before it happens? | What I do just before | probleme
+? Can you paste the piece of code in question? | The code in question | matiere
+? Since when, and what changed around that time? | When my bug started | date
+? What have you already tried, and what happened? | What I already tried | essai
+
+@avis
+honest\w*|brutally honest|blunt|no sugar.?coating|straight up|no bs|be real = a firm verdict in the first sentence, the main flaw named outright and no courtesy praise
+objective|unbiased|neutral|impartial = criteria stated before the verdict, the same for every option, plus the strongest argument from the other side
+worth it|worth (?:the|my) (?:money|time|hassle)|pays? off = a real benefit greater than the full cost, time and trade-offs included, compared with the best alternative
+better|the best|goated|top pick = the option that wins on the deciding criterion in my situation, with the flaw accepted in exchange
+risky|dangerous|sketchy|bad feeling|gamble = the likelihood of failure, the size of the loss in the worst case and whether the decision can be undone
+safe|low.?risk|safe bet|play it safe = a reversible option with a capped loss, still acceptable even if the main assumption turns out wrong
+good idea|bad idea|dumb|stupid|a mistake = a decision judged on its likely consequences and its opportunity cost, not on the mood of the moment
+normal|sus|fishy|weird|a red flag|out of line = a measured gap from common practice in the same situation, with the exact signal that should alarm or reassure
+legit|reliable|trustworthy|a scam = proof a third party can check, a clear identity and clear terms, and the classic warning signs reviewed
+simple|plain english|like i.?m (?:five|5)|eli5|for dummies = an answer in everyday language, a single example close to the situation and every technical term replaced or defined
+short|quick|tl.?dr|in a nutshell|keep it brief = the verdict in one sentence, the two deciding reasons, then the condition that would change it
+detailed|in.?depth|thorough|deep dive = reasoning by weighted criterion, orders of magnitude, flagged assumptions and the cases where the conclusion flips
+practical|concrete|actionable|no theory = a next step doable this week, a figure or threshold for deciding and an example applied to this case
+a pain|a hassle|complicated|a headache|a nightmare = the number of steps, the unexpected formalities, the missing skill and the real time before a first result
+(?<!not )(?<!not too )(?:trash|garbage|sucks?|mid|overrated|a ripoff|a rip.?off) = a broken promise on the main use, with the deal-breaker kept apart from mere annoyances
+smart|clever|strategic|wise|the smart move = a choice that keeps options open, builds on an advantage already held and accounts for medium-term effects
+k: deciding criterion, opportunity cost, worst-case scenario, sunk cost, reversibility, order of magnitude, tipping point, explicit assumption, strongest counter-argument, confidence level
+? Which options are you really torn between? | The options I have | matiere
+? What matters most to you in this choice? | What matters most to me | but
+? What is holding you back? | What makes me hesitate | probleme
+? When do you have to decide? | When I must decide | date
+? What is the most you could lose, in money or time? | What I can afford to lose | budget
+
+@realiste
+realistic|photo.?real\w*|lifelike|like a real photo|looks? real|believable = visible skin texture, natural asymmetry, light from one consistent source and materials marked by use
+hyper.?real\w*|ultra.?real\w*|4k|8k|hd|high quality|super detailed = fine texture sharp at the focal point, gradual optical blur and slight sensor noise, with no artificial sharpening
+beautiful|gorgeous|stunning|pretty|breathtaking = low raking light late in the day, restrained complementary tones, a subject separated from the background and an uncluttered frame
+cool|badass|sick|dope|fire|goes hard = a slight low angle, strong contrast, hard side light and a pose with attitude, in the manner of a fashion editorial
+cinematic|like a (?:movie|film)|movie still|epic = a 2.39:1 frame, motivated light, shallow depth of field and a grade with cool shadows and warm skin
+dark|moody|gritty|dramatic = low-key exposure, a single side source, deep blacks that still hold some detail and a thin rim of light
+scary|creepy|terrifying|spooky|unsettling|cursed = an ordinary place with a single wrong detail, a half-visible presence and sickly green light falling from above
+sad|emotional|melanchol\w*|lonely|touching = grey window light, a gaze out of frame, a subject small within the space and slightly desaturated colour
+natural|candid|raw|unposed|not (?:too )?posed|off guard = available light, an interrupted gesture, slightly imperfect framing and a subject unaware of the camera
+warm|cozy|cosy|soft|intimate|dreamy = warm light around 3000 K, diffuse shadows, textile surfaces and close framing at eye level
+colou?rful|vibrant|bright|poppy|pops = a saturated dominant against its complement, a neutral tone to rest the eye and skin that stays natural
+luxur\w*|classy|elegant|high.?end|premium|expensive.?looking = large soft studio light, controlled reflections, a reduced palette and a plain background with a gentle falloff
+retro|vintage|old.?school|film look|nostalgic|analog\w* = 35 mm film grain, slightly lifted blacks, warm-shifted highlights and soft halation
+simple|minimal\w*|clean|uncluttered = a single subject, a plain or heavily blurred background, plenty of negative space and two or three colours overall
+looks? (?:fake|ai|plastic|cgi)|too (?:perfect|smooth|polished)|ai.?slop|uncanny = to avoid: waxy skin, suspicious symmetry, light with no source, uniform blur and hands or reflections that do not add up
+(?<!not )(?<!not too )(?:ugly|(?:(?<=so )|(?<=really )|(?<=too )|(?<=pretty )|(?<=is ))bad|(?:(?<=too )|(?<=so )|(?<=is )|(?<=feels )|(?<=looks ))flat|sucks?|trash|bland) = to avoid: frontal light with no modelling, a subject lost in the centre, a cluttered background and wrong proportions
+k: motivated lighting, golden hour, 85 mm lens, shallow depth of field, rim light, natural skin texture, film grain, chiaroscuro, candid moment, white balance
+? Who or what should we see first? | My main subject | matiere
+? Where does the scene take place, and at what time? | Where my scene is set | lieu
+? What must not appear in it at all? | What must not appear | probleme
+? Where will the image be used, and in what format? | Where I use the image | support
+? Which photo or film has the look you like? | The look I like | style
+
+@logo
+cool|sick|badass|dope|fire|goes hard = a strong silhouette, crisp angles, marked contrast between filled and empty space and one unexpected detail in a very simple shape
+beautiful|pretty|gorgeous|nice.?looking = taut curves with no bumps, constant stroke weights, balanced proportions and letter spacing adjusted by eye
+modern|sleek|fresh|trendy|up to date = reduced geometric shapes, a sans serif with one customised letter, solid flat colour and no volume effects
+professional|serious|legit|corporate|polished = grid-based construction, a stable symbol, restrained type and horizontal, stacked and one-colour versions
+simple|minimal\w*|clean|basic|nothing fancy = one idea in two or three shapes, one colour, no decorative outline and a silhouette that reads at 16 pixels
+unique|original|different|stands? out|one of a kind|not (?:too )?(?:generic|basic) = a visual double meaning specific to this name, far from the sector's usual symbols, understood without explanation
+luxur\w*|classy|elegant|high.?end|premium|expensive.?looking|bougie = widely spaced capitals, fine but sturdy thick-thin contrast, a discreet monogram and a single deep shade
+fun|funny|playful|goofy|quirky = bouncy letterforms, a baseline that dances a little and a visual wink hidden in one letter
+cute|adorable|kawaii|sweet = round shapes, a big head on a small body, a three-dot face and an even, thick line
+scary|aggressive|mean.?looking|intimidating|dark|edgy|menacing = sharp points and clean cuts, eyes reduced to two slits, black masses and frontal symmetry
+retro|vintage|old.?school|throwback = a badge or painted-sign layout, hand lettering, two slightly faded inks and a discreet halftone
+colou?rful|bright|vibrant|loud = two clearly distinct saturated flats, a shape that also holds in plain black and no gradient
+memorable|iconic|recogni[sz]able|catchy|sticks? (?:in your head|with you) = a silhouette anyone could redraw from memory, built on a single clear quirk repeated throughout
+handmade|hand.?drawn|natural|authentic|rustic|organic = an irregular engraved line, drawn lettering, a stamp-like layout and earth or ink tones
+(?<!not )(?<!not too )(?:ugly|sucks?|trash|tacky|cheesy|cheap.?looking|clip.?art\w*) = to avoid: a stock icon beside a default font, with a gradient, a drop shadow and uneven spacing
+too (?:busy|much|complicated)|cluttered|can.?t read it|unreadable|messy = to avoid: too many elements of equal weight, lines that clog at small sizes and a name nobody can decipher at first glance
+k: negative space, grid construction, one-colour version, legibility at 16 px, kerning, optical correction, monogram, vector paths, flat colour, clear space
+? What exact name goes on it, and what does it do? | My name and trade | matiere
+? Where will people mostly see it: sign, fabric, screen, skin? | Where my logo goes | support
+? Which competitor logos must it not remind people of? | Logos to stay away from | probleme
+? Which logo do you admire, and why? | A logo I love | style
+? Which colours or images do you refuse? | What I don't want | probleme
+
+@affiche
+cool|sick|badass|dope|fire|edgy|goes hard = a title treated as an image, a sharply cropped picture, one strong diagonal and a vivid colour on a muted base
+beautiful|gorgeous|pretty|stunning|aesthetic = a single focal point, wide margins, a carefully graded image and text blocks aligned on one axis
+eye.?catching|pops|grabs? attention|stands? out|bold|striking|catchy = a size contrast of at least one to five, two opposing colours and an image understood in one second
+modern|sleek|trendy|fresh = a visible grid, a sans serif at very large size, solid flats and deliberate emptiness over a third of the format
+professional|polished|legit|serious = a three-level hierarchy, strict alignment, two typefaces at most and practical details grouped at the bottom
+simple|minimal\w*|clean|nothing fancy|uncluttered = one image or title alone, one line of practical information, two colours and at least half the surface empty
+unique|original|different|creative|one of a kind = a visual metaphor specific to the subject, born from two objects meeting, instead of the expected illustration
+not (?:too )?(?:boring|bland|plain|empty|generic)|lively|dynamic|energetic = a controlled imbalance, elements that break the frame and tension between one mass and one void
+funny|fun|playful|goofy|silly = a mismatch between picture and headline, played straight, with a comic detail discovered at second glance
+scary|creepy|spooky|dark|moody|ominous = a half-hidden shape, dominant black, a single patch of light and distressed title lettering
+colou?rful|bright|vibrant|festive|party vibes? = three saturated flats with one in charge, cut-out shapes, a rhythm of patterns and a title on a calm area
+luxur\w*|classy|elegant|high.?end|premium|bougie = one tightly cropped photo, a fine serif, spaced capitals and an almost monochrome palette
+retro|vintage|old.?school|throwback|nostalgic = limited screen-print inks, slight misregistration, period lettering and paper texture
+readable|clear|easy to read|get it (?:right away|instantly|at a glance) = the what legible from five metres, the when and where from two, on a plain contrasting background
+(?<!not )(?<!not too )(?:ugly|sucks?|trash|tacky|cheesy|cheap.?looking|clip.?art\w*) = to avoid: mismatched fonts, text centred by default, a stretched image, outlines and shadows on every word
+too (?:busy|much|crowded)|cluttered|messy|all over the place|can.?t read (?:it|anything) = to avoid: too many elements of the same size, text laid over a detailed image and no reading order
+k: focal point, three-level hierarchy, negative space, scale contrast, modular grid, visual metaphor, limited palette, full bleed, display type, alignment axis
+? What exact text must appear on it? | The text on my poster | matiere
+? Where will it be seen, and from how far? | Where I put it up | lieu
+? Who do you want to stop in front of it? | The people I want to reach | personnes
+? What should someone do after seeing it? | What I want them to do | but
+? Which format do you need: letter, A3, screen, story? | My poster format | support
+
+@video
+cool|sick|badass|dope|fire|goes hard = sharp framing, a single colour grade, cuts on the downbeat and restrained type always placed in the same spot
+catchy|punchy|attention.?grabbing|hooks? (?:you|people|them)|scroll.?stopping = a first frame already in action, a promise made in under two seconds and a cut on every new idea
+fast.?paced|dynamic|snappy|energetic|high energy|quick cuts = shots of one to three seconds, cuts on movement, trimmed silences and brief changes of scale
+beautiful|gorgeous|pretty|aesthetic|stunning = soft side light, an uncluttered background, slow stable moves and colours that match from shot to shot
+professional|polished|clean|high quality|legit = a crisp voice with no echo, constant exposure, invisible cuts and graphics limited to one font and one colour
+cinematic|like a (?:movie|film)|epic = a long lens, motivated light, shots that breathe, layered ambient sound and music that builds in steps
+funny|hilarious|goofy|makes? people laugh = a situation set up in three seconds, a hard cut just before the gesture ends and an unexplained punchline
+emotional|touching|sad|heartfelt|tear.?jerker|wholesome = a close, calm voice, one true detail filmed up close, a silence left intact and music that enters late
+scary|creepy|spooky|unsettling|terrifying = a static shot held too long, ambient sound that stops, a detail deep in the frame and a cut before the answer
+viral|blow\w* up|gets? views|does numbers|bangers? = an idea you can retell in one sentence, a question left open to the end and a loop that restarts playback
+not (?:too )?(?:boring|slow|dull)|watch (?:it )?(?:till|to|until) the end|engaging = a visual or narrative reset every three to five seconds and one important piece of information saved for the end
+simple|natural|authentic|raw|not (?:too )?(?:over)?(?:edited|produced) = eye contact with the lens, window light, a single take tightened by a few cuts and spoken words
+satisfying|hypnotic|relaxing|asmr|soothing|oddly satisfying = precise gestures in close-up, very near material sounds, continuous movement and a seamless loop
+short|quick|straight to the point|to the point|not too long = a single idea, 15 to 30 seconds, no intro or title card and a last line that cuts clean
+(?<!not )(?<!not too )(?:cringe\w*|sucks?|trash|(?:(?<=so )|(?<=pretty )|(?<=kinda )|(?<=is ))mid|lame|boring) = to avoid: an intro that delays the subject, distant sound, shots that overstay and effects unrelated to the point
+confusing|messy|too much going on|all over the place|chaotic = to avoid: several messages at once, music that covers the voice, captions gone too soon and unconnected shots
+k: two-second hook, jump cut, match on action, B-roll, burned-in captions, retention curve, perfect loop, sound design, interface safe zones, 9:16 format
+? What title or text must appear on screen? | The text on screen | matiere
+? Where will it be posted, and how long should it be? | Where I post my video | support
+? What footage or gear do you already have? | The footage I have | matiere
+? Who should stop scrolling to watch it? | The audience I want | personnes
+? Which video has the pace you would like? | My reference video | style
+
+@histoire
+cool|badass|sick|dope|well.?written|goes hard = a recognisable voice, precise verbs, sentences of contrasting length and one fresh image per page instead of three adjectives
+beautiful|poetic|gorgeous|lyrical|pretty = exact sensations, a rhythm you can hear aloud, one metaphor carried with restraint and silences between scenes
+scary|creepy|terrifying|spooky|unsettling|chilling = a comforting routine cracked by one wrong detail, a threat never named and understanding that arrives too late
+sad|emotional|touching|heartbreaking|tear.?jerker|makes? (?:me|you|people) cry = a loss shown through an object or a habit, feeling held beneath ordinary gestures and an ending without easy comfort
+funny|hilarious|witty|goofy|makes? (?:me|you|people) laugh = a serious narrator facing the absurd, a misunderstanding that worsens, dry dialogue and an early detail that returns in the punchline
+unique|original|different|not (?:too )?(?:cliche\w*|generic|cheesy)|never been done = an unexpected point of view, the first obvious idea discarded and a conflict born from the characters' place or trade
+not (?:too )?(?:boring|slow|dull)|gripping|page.?turner|can.?t put (?:it )?down|engaging = an opening in medias res, one obstacle per scene and an open question at the end of each section
+realistic|believable|grounded|like real life = contradictory motives, dialogue with things unsaid and interruptions, exact working gestures and consequences that last
+(?:(?<=make it )|(?<=very )|(?<=really )|(?<=pretty )|(?<=something )|(?<=quite ))dark(?! (?!(?:and|but|with|for|please)\b)\w)|dark(?= (?:story|tale|tone|thriller|fantasy|fairy ?tale|ending|romance)\b)|grim|messed up|twisted = a moral choice with no good way out, a cost that never quite fades and dry prose that never comments
+gritty|brutal|violent(?! (?:storm|wind|sea|sneeze|cough|quake)\w*) = brief violence with a long aftermath, a body that remembers the blow and dry prose that never comments
+cute|wholesome|cozy|cosy|heartwarming|sweet|feel.?good = small stakes taken seriously, acts of care, sensations of home and a conflict settled by talking
+epic|insane|crazy|larger than life = a simple desire against an outsized force, a price that keeps rising and a sacrifice prepared from the start
+mysterious|suspense\w*|intriguing|plot twist|twist|mind.?blowing|mind.?bending = clues in plain sight but misread, a narrator who omits one thing and a reversal that relights the whole beginning
+simple|easy to read|clear|for (?:my )?kids|kid.?friendly = a single plot thread, short sentences with concrete words, few characters and one scene per step
+short|quick|quick read|bite.?sized|not too long = one place, one turning point, two characters at most and a last sentence that reopens the story
+(?<!not )(?<!not too )(?:sucks?|trash|cheesy|cringe\w*|(?:(?<=too )|(?<=so )|(?<=is )|(?<=feels )|(?<=looks ))flat|bland|boring|corny)|sounds? like ai = to avoid: emotions named instead of shown, worn-out images, interchangeable characters and a moral at the end
+makes no sense|confusing|all over the place|hard to follow|messy = to avoid: a point of view that jumps, missing time markers, too many names at once and scenes with no causal link
+k: show don't tell, in medias res, close third person, subtext, recurring object, Chekhov's gun, dramatic stakes, dramatic irony, sentence rhythm, open ending
+? Who is your character, and what do they want at any cost? | What my character wants | personnes
+? Where and when does the story take place? | Where my story is set | lieu
+? How does the story end? | How my story ends | matiere
+? How long should it be? | The length I want | duree
+? Which author, book or film has the tone you like? | The tone I like | style
+
+@discours
+touching|emotional|heartfelt|from the heart|makes? (?:them|people|everyone|her|him) cry = one lived scene told in the present tense, a detail only close ones know and a line spoken directly to the person
+funny|hilarious|gets? (?:a )?laughs?|with jokes|roast\w* = an affectionate anecdote in three beats, self-mockery rather than digs and a punchline followed by silence
+not (?:too )?(?:boring|dry|stiff)|lively|keeps? (?:them|people) awake|engaging = a direct opening on a scene, laughter alternating with emotion and a single thread followed to the end
+simple|natural|sounds? like me|casual|nothing fancy|down to earth = short spoken sentences, everyday words, contractions and direct address to the room
+beautiful|well.?written|gorgeous|eloquent|poetic = one central image carried from start to finish, a discreet rule-of-three rhythm and a closing line people remember
+unique|original|different|not (?:too )?(?:cliche\w*|generic|cheesy|corny) = an unexpected angle, an object or habit as the running thread, and no famous quote or dictionary definition
+cool|badass|memorable|killer|goes hard|fire|epic|banger = a first line with no greeting, a phrase repeated as anaphora and a last line built for applause
+professional|formal|serious|polished|official = an elevated but spoken register, a structure carried by the argument, precise thanks and facts in place of superlatives
+sincere|genuine|honest|authentic|keep it real = first-person words, an awkwardness owned, a memory others can vouch for and praise proven by a deed
+inspiring|motivat\w*|uplifting|pumps? (?:them|people|everyone) up|hype\w* = an obstacle admitted frankly, a concrete "we", action verbs and a crescendo towards one simple call
+short|quick|brief|not (?:too )?long|short and sweet = two to three minutes, meaning 260 to 390 words, a single memory and an immediate close
+warm|friendly|welcoming|chill|sweet = first names used rightly, a conversational tone, a wink to the whole room and a toast that includes everyone
+dignified|respectful|tasteful|not (?:too )?(?:sappy|mushy|over the top)|classy = emotion carried by facts, few adjectives, one bright memory and a pause where big words would go
+(?<!not )(?<!not too )(?:sucks?|trash|cheesy|corny|generic|bland|boring|(?:(?<=too )|(?<=so )|(?<=is )|(?<=feels )|(?<=looks ))flat) = to avoid: compliments that fit anybody, ready-made quotes, a parade of dates and not one precise scene
+cringe\w*|awkward|embarrassing|inappropriate = to avoid: a joke three people understand, a secret revealed, a nod to exes or praise that is mostly about the speaker
+k: founding anecdote, running thread, anaphora, rule of three, direct address, marked pauses, punchline, crescendo, bookend ending, 130 words per minute
+? Which specific memory of this person comes to mind first? | My strongest memory | matiere
+? Who are you speaking for, and how do you know them? | How I know them | personnes
+? How long do you want to speak? | My speaking time | duree
+? Who will be listening, and how many of them? | The people I speak to | personnes
+? Which subject must be avoided at all costs? | What I must avoid | probleme
+
+@lettre
+professional|polished|serious|legit|proper = a precise subject line, three brief paragraphs, one achievement told through context and result, and a restrained sign-off
+strong|killer|catchy|impressive|badass|grabs? attention|fire = a first sentence that carries a concrete fact tied to the job, then checkable proof and a direct ending
+stands? out|unique|original|different|not (?:like|the same as) everyone else = a detail specific to the company linked to a lived experience, in a classic format, without puns
+simple|natural|plain|nothing fancy|not (?:too )?(?:stiff|fancy|wordy) = one idea per sentence, the vocabulary of a calm conversation, active verbs and no office formulas
+convincing|persuasive|gets? me (?:hired|the job|an interview)|lands? (?:me )?(?:the|an|a) \w+|motivated|shows? i want it = an explicit link between one duty in the listing and something already done, with clear availability
+well.?written|beautiful|flows?|eloquent = a logical step from each paragraph to the next, varied sentence length, flawless spelling and no redundant word
+short|quick|brief|concise|to the point|not (?:too )?long = half a page, 150 to 200 words, one experience developed and the interview request in two lines
+honest|genuine|sincere|authentic|not (?:lying|exaggerat\w*)|without lying = accurate facts, a real skill level stated without apology and interest explained by an experience instead of an adjective
+polite|respectful|formal|courteous = a named recipient where possible, complete sentences, a classic greeting and sign-off, and requests softened just once
+confident|sure of myself|not (?:too )?(?:shy|timid|desperate|needy)|bold = statements in the present tense, achievements without hedging, no advance apology and a direct offer to meet
+not (?:too )?(?:arrogant|cocky|braggy|full of myself)|humble|modest = results told through facts, the team's share acknowledged and no self-awarded qualities
+warm|friendly|human|personable = a direct, courteous tone, one meeting or moment of work recalled and words addressed to a person, not a department
+modern|fresh|not (?:too )?(?:old.?fashioned|outdated|cheesy) = an opening on the job rather than on the background, short paragraphs and a brief close without dated phrases
+(?<!not )(?<!not too )(?:sucks?|trash|generic|bland|boring|basic|flat|mid) = sentences that fit any company, qualities without proof and a résumé repeated in paragraph form
+sounds? (?:like )?(?:ai|chatgpt|a robot|robotic|fake)|copy.?pasted?|too perfect = lists of three, flattering adjectives, mechanical transitions and no detail that only the candidate would know
+k: factual opening, transferable skill, STAR method, measurable result, action verbs, keywords from the listing, plain polished register, job fit, interview request, one idea per paragraph
+? Which job are you after, and at which company? | The job I want | but
+? What have you already done that is a bit like this work? | What I have already done | matiere
+? Why this company and not another? | Why I chose them | matiere
+? Which part of your background worries you? | What worries me | probleme
+? When can you start, and for how long? | When I am available | date
+
+@post
+catchy|punchy|scroll.?stopping|grabs? attention|hooks? (?:people|them|you)|eye.?catching = a first line under ten words that sets an image or a tension, understood before the "see more" cut
+cool|sick|dope|fire|badass|fresh|edgy = one short sentence in a confident voice, an unexpected detail, light punctuation and one emoji or none
+funny|fun|hilarious|witty|goofy|silly = a situation everyone recognises, a deadpan tone and a punchline kept for the last line
+professional|serious|polished|legit = a precise fact or result up front, one useful lesson, paragraphs of one or two lines and a level tone
+simple|natural|casual|sounds? like me|chill|low.?key = a spoken first-person voice, everyday words, a single lived detail and no advertising phrases
+makes? (?:people|them|you) want|sells?|tempting|mouth.?watering|enticing = a concrete sensation, taste, texture or light, an immediate benefit and a single action offered at the end
+not (?:too )?(?:salesy|pushy|spammy|like an ad|corporate)|subtle = an anecdote or behind-the-scenes gesture in front, the offer in one line and an invitation without pressure
+viral|blow\w* up|gets? (?:likes|views|shares)|does numbers|bangers? = a clear opinion or shareable scene that anyone can answer with an experience of their own
+engaging|gets? (?:people|them) (?:talking|to comment)|interactive|starts? a conversation = a precise question with a short answer, tied to the detail just told, rather than "what do you think?"
+touching|emotional|inspiring|heartfelt|wholesome = one dated, embodied moment, a difficulty told without pathos and a conclusion readers draw for themselves
+unique|original|different|not (?:too )?(?:generic|basic|cliche\w*) = a side angle on a familiar subject, one observation from real life and no overused social-media phrasing
+mysterious|tease\w*|teaser|builds? hype|hype|intriguing = one exact clue, one piece of information deliberately withheld and a date to watch without inflated promises
+short|quick|snappy|to the point|not (?:too )?long = one to three sentences, a single piece of information, a concrete verb and a call to action of a few words
+friendly|warm|welcoming|down to earth|relatable = direct address to the reader, a thank-you tied to a specific fact and a neighbourly tone
+(?<!not )(?<!not too )(?:cringe\w*|sucks?|trash|(?:(?<=so )|(?<=pretty )|(?<=kinda )|(?<=is ))mid|lame|corny|cheesy|boring) = to avoid: an announcement centred on its author, a shower of emojis, superlatives and hashtags longer than the message
+sounds? (?:like )?(?:ai|chatgpt|a robot|robotic|fake|a bot)|generic|copy.?pasted? = to avoid: a rhetorical question to open, lists of three, enthusiasm about nothing and no checkable detail
+k: first-line hook, sensory detail, brand voice, single call to action, proof by anecdote, micro-story, one-line paragraphs, closed question, alt text, niche hashtags
+? Which network will you post it on? | The network I use | support
+? What should the reader do right after? | What I want readers to do | but
+? What true detail can you share about it? | My true detail | matiere
+? Who follows you, and how do you usually talk to them? | The people who follow me | personnes
+? Which photo or video goes with it? | The picture I am using | matiere
+
+@annonce
+makes? (?:people|them|you) want|appealing|attractive|enticing|sells? = a title with the item, its real strength and the price, then one concrete detail of use that lets readers picture it
+catchy|punchy|eye.?catching|stands? out|grabs? attention|cool|fire = a title under 60 characters where the rarest strength comes before the common search words
+professional|legit|serious|trustworthy|polished = condition described without vagueness, exact measurements and dates, flaws declared and clear handover terms
+honest|transparent|upfront|no bs|without lying = flaws named with their size and location, the reason for letting it go and what is not included
+simple|clear|easy to read|straightforward = what, where, when and how much in the first two lines, then features grouped in brief lines
+short|quick|brief|to the point|not (?:too )?long = a complete title, five to eight lines of facts, one important condition and one way to reply
+detailed|complete|thorough|precise|specific = brand, model, year, dimensions, condition, bills or accessories included, with no rough figure or obscure abbreviation
+nice|good.?looking|well.?written|pretty|clean|neat = paragraphs of one to three lines, a constant order, facts in place of adjectives and no line in capitals
+friendly|warm|chill|welcoming|laid.?back = a direct conversational tone, one sentence about daily life in the place and an easy invitation to write
+sells? (?:fast|quick\w*)|asap|quickly|gone (?:by|this)|fast|in a hurry = a price in line with the market, immediate availability stated, viewing slots and a reply that takes one message
+unique|original|different|funny|not (?:too )?(?:boring|generic) = one true anecdote in a sentence, an unexpected use and practical details that stay in their usual place
+luxur\w*|high.?end|premium|classy|elegant|fancy = named materials and origin, a restrained vocabulary, a price stated plainly and no superlative
+no (?:weirdos?|creeps?|flakes?|lowball\w*|time.?wasters?|tire.?kickers?)|serious (?:people|buyers|inquiries) only|filter\w* = non-negotiable terms stated politely and two precise pieces of information requested in the first message
+not (?:too )?(?:sketchy|scammy|shady|sus)|reassuring|safe = handover in a public place, traceable payment and available proof such as a receipt or serial number
+(?<!not )(?<!not too )(?:sketchy|scammy|shady|sucks?|trash|lazy|ugly) = a vague title, a missing price, capitals everywhere, flaws left unsaid and no indication of place
+nobody (?:replies|answers|responds|bites)|no (?:replies|responses|bites)|not selling|won.?t sell|crickets = a title without the words people search, a price out of step with the market or a deciding fact missing from the preview
+k: keyword-rich title, differentiating strength, firm or negotiable price, exact condition, declared flaws, handover terms, availability window, selection criteria, proof of purchase, guided first message
+? What exactly are you offering, and in what condition? | What I am offering | matiere
+? What price do you want, and how low can you go? | The price I want | budget
+? Where is it located? | Where I am | lieu
+? From when, and until when? | My dates | date
+? Which flaw or condition must be mentioned right away? | What I must disclose | probleme

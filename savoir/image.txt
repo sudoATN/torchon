@@ -1,0 +1,43 @@
+REGLE Quand deux idées s'opposent, choisis celle qui se comprend le plus vite au premier regard.
+PUBLIC Pars de l'endroit où l'image sera vue : la distance, la taille et le temps de regard décident de presque tout. Une miniature se lit en une fraction de seconde sur un écran de téléphone, une affiche se lit en marchant.
+COEUR L'image dit une seule chose. Choisis d'abord le point où l'œil doit se poser, puis organise le reste pour y conduire : lignes directrices, contraste, espace négatif. Tout ce qui attire le regard ailleurs sans raison doit disparaître ou s'assombrir.
+? affiche|flyer|poster|panneau
+C Construis l'affiche sur un message dominant et trois niveaux de lecture au plus, lisible de loin.
+M Vérifie-la en la réduisant à la taille d'un timbre : si le message principal survit, la composition tient. Laisse des marges de sécurité pour l'impression.
+? miniature|youtube|vignette|couverture
+C Compose pour un très petit format : un sujet, une expression ou un objet net, trois ou quatre mots au plus.
+M L'image et le titre se complètent au lieu de se répéter. Elle promet seulement ce que le contenu tient, et laisse libre le coin où s'affiche la durée.
+? logo|marque|icone
+C Dessine un signe vectoriel à la silhouette simple, qui reste reconnaissable en tout petit et en une seule couleur.
+M Commence en noir et blanc : la couleur ne doit pas porter l'idée. Propose trois pistes vraiment différentes, avec une phrase d'intention chacune, et signale toute ressemblance avec une marque connue.
+? realiste|photo|vrai ! photo
+C Décris-la comme une vraie prise de vue : focale, ouverture, hauteur de l'appareil, direction et dureté de la lumière.
+M Ce sont les petites imperfections qui rendent crédible : grain léger, matières irrégulières, ombres cohérentes avec une seule source. Évite la peau lisse et la netteté partout.
+? retro|vintage|ancien|annees
+C Appuie le style rétro sur un procédé d'époque précis : sérigraphie, trame de points, aplats de couleur, papier légèrement teinté.
+M Choisis une seule décennie et tiens-la jusque dans la typographie : mélanger les époques donne un décor, pas un style.
+? sombre|dark|nuit|mystere|dramatique|peur
+C Travaille en clair-obscur (chiaroscuro) : une seule source de lumière, et des noirs qui gardent du détail.
+M Un liseré de contre-jour (rim light) détache le sujet du fond. L'obscurité doit cacher quelque chose de précis, pas seulement assombrir.
+? doux|chaleur|cosy|poetique|reve|joli|beau
+C Emploie une lumière latérale douce de fin de journée (golden hour) et une palette de trois teintes proches.
+M Laisse de l'air autour du sujet et une seule touche plus vive pour réveiller l'ensemble.
+* ? texte|titre|ecrit|date|nom\b
+C Écris les mots à afficher entre guillemets, à l'identique, puis vérifie chaque lettre.
+M Si le texte dépasse quelques mots, laisse un espace vide prévu pour l'ajouter ensuite avec un vrai logiciel de mise en page.
+? serie|plusieurs|meme style|personnage
+C Fixe une fiche commune à toute la série : palette, lumière, cadrage, traits du personnage.
+M Répète cette fiche mot pour mot dans chaque demande, et ne change qu'un élément à la fois.
+* ? cadr|composition|centre|gros plan
+C Choisis le cadrage pour ce qu'il fait ressentir : contre-plongée pour grandir le sujet, gros plan pour l'intimité, plan large pour la solitude.
+M Place le point fort sur une ligne de force plutôt qu'au hasard, laisse de l'espace du côté du regard, et vérifie que les bords ne coupent rien d'important.
+* ? couleur|rouge|bleu|vert|jaune|noir|rose|orange|violet|fond
+C Limite la palette et fais travailler le contraste : une couleur domine, une autre l'accompagne, une dernière attire l'œil.
+M Le contraste le plus fort de l'image se trouve là où l'on doit regarder, jamais dans un coin du décor.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies toi-même : le sujet se reconnaît en une demi-seconde, l'image fonctionne encore en noir et blanc et réduite à la taille d'un ongle, la lumière vient d'une seule direction cohérente, et aucun détail (mains, lettres, objets du fond) ne trahit une erreur.
+METHODE Commence par trois petites esquisses décrites en deux lignes chacune, qui diffèrent par la composition et pas seulement par la couleur. Dis laquelle tu retiens et pourquoi, puis développe-la. Si tu génères l'image, donne aussi la phrase exacte utilisée, pour que je puisse la modifier.
+PIEGES N'aligne pas vingt mots de style qui se contredisent, et n'écris pas « 8K » ou « chef-d'œuvre » : cela ne décrit rien. Ne demande pas le style d'un artiste vivant : décris ses qualités, la matière, le trait, la lumière. N'invente ni date, ni lieu, ni logo de partenaire.
+Q instagram|youtube|imprim|a4|a3|carre|story|ecran|mur|format :: où sera-t-elle vue, et dans quel format ?
+Q :: que doit-on comprendre ou ressentir en premier ?
+Q couleur|rouge|bleu|vert|jaune|noir|rose|orange|violet :: y a-t-il des couleurs ou un logo imposés ?
+RELIRE comme un passant qui ne s'arrête pas, comme un directeur artistique qui cache une partie de l'image pour voir ce qui manque, puis comme l'imprimeur ou la plateforme qui la recevra

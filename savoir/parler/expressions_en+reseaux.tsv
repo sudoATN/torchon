@@ -1,0 +1,201 @@
+(?:(?<=my )|(?<=a )|(?<=cute )|(?<=these )|(?<=insta )|(?<=mirror ))fit pics?	outfit photo
+my unc(?! status)	my uncle
+(?:mad|insane|crazy|infinite) aura	a very impressive presence
+(?:so|such a|lowkey|acting) sigma(?= |\s*(?:[.,;:!?…)]|$))	very self-assured
+(?<![./\\@_=])(?:sm1|som1|sumone)(?![./\\@_]\w)	someone
+(?<![./\\@_=])(?:ne1)(?![./\\@_]\w)	anyone
+(?<![./\\@_=])(?:every1|evry1|evr1)(?![./\\@_]\w)	everyone
+(?<![./\\@_=])(?:no1(?= (?:is|was|knows|cares|told|likes|can|will|ever)\b))(?![./\\@_]\w)	no one
+(?<![./\\@_=])(?:2nite|2nyt|tonyt|(?:(?<=due )|(?<=later )|(?<=out )|(?<=party )|(?<=here )|(?<=done )|(?<=it )|(?<=by )|(?<=test ))tn(?=\s*(?:[.,!?]|$)| (?:pls|please|and|n|so|bro|at)\b))(?![./\\@_]\w)	tonight
+(?<![./\\@_=])(?:2moz|2mrw|tmrow|tmmrw|tmro|tmw|2morrow|tomoz)(?![./\\@_]\w)	tomorrow
+(?<![./\\@_=])(?:tdy|2dayy+)(?![./\\@_]\w)	today
+(?<![./\\@_=])(?:yest|ystrdy)(?![./\\@_]\w)	yesterday
+(?<![./\\@_=])(?:(?<!vitamin )(?<!cell )(?<!column )b4(?= (?:i|we|he|she|they|it|you|my|school|class|work|bed|tmrw|tomorrow|tonight|monday|tuesday|wednesday|thursday|friday|saturday|sunday|the (?:exam|test|deadline|game|meeting|party))\b))(?![./\\@_]\w)	before
+(?:(?<=cheers )|(?<=thanks )|(?<=hey )|(?<=yo )|(?<=alright )|(?<=ok )|(?<=nah )|(?<=sorry )|(?<=hi )|(?<=, ))m8(?=\s*(?:[.,;:!?…)]|$))	mate
+my m8s?(?= (?:is|said|says|just|and|who|wants|has|got)\b)	my mate
+(?<![./\\@_=])(?:str8)(?![./\\@_]\w)	straight
+(?<![./\\@_=])(?:(?<=i )|(?<=they )|(?<=we )|(?<=really )|(?<=you )|(?<=u ))h8(?= (?:it|this|my|that|when|how|him|her|them|u|you|school|math|maths|mondays)\b)(?![./\\@_]\w)	hate
+(?<![./\\@_=])(?:w8t?(?! ?-?(?:ben|form|tax|irs)))(?![./\\@_]\w)	wait
+(?<![./\\@_=])(?:gr8t)(?![./\\@_]\w)	great
+(?<![./\\@_=])(?:4ever|4eva|4evr)(?![./\\@_]\w)	forever
+(?<![./\\@_=])(?:4 real|4real)(?![./\\@_]\w)	for real
+(?<![./\\@_=])(?:4get)(?![./\\@_]\w)	forget
+(?<![./\\@_=])(?:w me|w/ me)(?![./\\@_]\w)	with me
+(?<![./\\@_=])(?:bcs|bcz|becuz|bcoz|cus(?= (?:i|it|he|she|they|we|my|the|you|its|im|i'm|this|that)\b))(?![./\\@_]\w)	because
+(?<![./\\@_=])(?:btwn|btween)(?![./\\@_]\w)	between
+(?<![./\\@_=])(?:wrds)(?![./\\@_]\w)	words
+(?<![./\\@_=])(?:txt(?= (?:bigger|smaller|color|colour|size|looks|too|a bit)\b))(?![./\\@_]\w)	text
+(?<![./\\@_=])(?:gud)(?![./\\@_]\w)	good
+(?<![./\\@_=])(?:nite)(?![./\\@_]\w)	night
+(?<![./\\@_=])(?:(?<![a-z0-9] )(?<![a-z0-9], )gn(?=\s*(?:[.,!]|$)| (?:everyone|chat|twin|bro|guys|bestie)\b))(?![./\\@_]\w)	good night
+(?<![./\\@_=])(?:gm(?= (?:chat|everyone|guys|gang|bestie|twin|bro)\b))(?![./\\@_]\w)	good morning
+(?<![./\\@_=])(?:nvr|neva)(?![./\\@_]\w)	never
+(?<![./\\@_=])(?:evr)(?![./\\@_]\w)	ever
+(?<![./\\@_=])(?:alrdy|alrdy|alredy)(?![./\\@_]\w)	already
+(?<![./\\@_=])(?:shld)(?![./\\@_]\w)	should
+(?<![./\\@_=])(?:cld)(?![./\\@_]\w)	could
+(?<![./\\@_=])(?:wuld)(?![./\\@_]\w)	would
+(?<![./\\@_=])(?:thnk|thnx|thnks|tnx|tanks(?= bro| man))(?![./\\@_]\w)	thanks
+(?<![./\\@_=])(?:tyy+|tysmm+|ty(?= (?:so much|sm|in advance|bro|twin|bestie)\b)|(?<![a-z0-9] )(?<![a-z0-9], )ty(?=\s*(?:[.!]|$)))(?![./\\@_]\w)	thank you
+(?<![./\\@_=])(?:(?<![a-z0-9] )(?<![a-z0-9], )np(?=\s*(?:[.,;:!?…)]|$)| (?:bro|man|dude)\b))(?![./\\@_]\w)	no problem
+(?<![./\\@_=])(?:plss+|plzz+|pleasee+|plss*e|plsss+)(?![./\\@_]\w)	please
+(?<![./\\@_=])(?:nooo+|noo+)(?![./\\@_]\w)	no
+(?<![./\\@_=])(?:yess+|yesss+)(?![./\\@_]\w)	yes
+(?<![./\\@_=])(?:sooo+)(?![./\\@_]\w)	so
+(?<![./\\@_=])(?:omgg+)(?![./\\@_]\w)	oh my god
+(?<![./\\@_=])(?:nvmm+)(?![./\\@_]\w)	never mind
+(?<![./\\@_=])(?:idkk+)(?![./\\@_]\w)	I don't know
+(?<![./\\@_=])(?:stopp+)(?![./\\@_]\w)	stop
+(?<![./\\@_=])(?:helpp+)(?![./\\@_]\w)	help
+(?<![./\\@_=])(?:heyy+)(?![./\\@_]\w)	hey
+(?<![./\\@_=])(?:(?:(?<=my )|(?<=his )|(?<=her )|(?<=ur )|(?<=your )|(?<=ex )|(?<=a )|(?<=the )|(?<=toxic ))bf(?! ?%)(?! (?:is |at |around |about |of )*\d)(?! percent)(?! (?:bread|pasta|pizza|recipe|flour|option|cake|cookies|menu|free|diet|crust|beer|buns?|brownies|muffins|version|ones|percent|percentage|branch|column)\b))(?![./\\@_]\w)	boyfriend
+(?<![./\\@_=])(?:(?:(?<=my )|(?<=his )|(?<=her )|(?<=ur )|(?<=your )|(?<=ex )|(?<=a )|(?<=the )|(?<=toxic ))bfs(?! ?%)(?! (?:is |at |around |about |of )*\d)(?! percent)(?! (?:bread|pasta|pizza|recipe|flour|option|cake|cookies|menu|free|diet|crust|beer|buns?|brownies|muffins|version|ones|percent|percentage|branch|column)\b))(?![./\\@_]\w)	boyfriends
+(?<![./\\@_=])(?:(?:(?<=my )|(?<=his )|(?<=her )|(?<=ur )|(?<=your )|(?<=ex )|(?<=a )|(?<=the )|(?<=toxic ))gf(?! ?%)(?! (?:is |at |around |about |of )*\d)(?! percent)(?! (?:bread|pasta|pizza|recipe|flour|option|cake|cookies|menu|free|diet|crust|beer|buns?|brownies|muffins|version|ones|percent|percentage|branch|column)\b))(?![./\\@_]\w)	girlfriend
+(?:(?<=my )|(?<=ur )|(?<=your )|(?<=her )|(?<=his )|(?<=and ))(?:bff|bffl|bsf|bsff)(?! (?:layer|pattern|service|api|server|endpoint|code|repo|app)\b)	best friend
+(?:(?<=my )|(?<=ur )|(?<=your )|(?<=her )|(?<=his )|(?<=are )|(?<=were ))(?:bffs|bsfs)	best friends
+(?<![./\\@_=])(?:ily|ilyy+|luv u|luv you)(?![./\\@_]\w)	I love you
+(?<![./\\@_=])(?:ilysm|ilusm)(?![./\\@_]\w)	I love you so much
+(?<![./\\@_=])(?:imy)(?![./\\@_]\w)	I miss you
+(?<![./\\@_=])(?:hbd)(?![./\\@_]\w)	happy birthday
+(?<![./\\@_=])(?:(?:(?<=my )|(?<=math )|(?<=maths )|(?<=ur )|(?<=your )|(?<=chem )|(?<=bio )|(?<=calc )|(?<=english )|(?<=history )|(?<=physics )|(?<=science )|(?<=spanish )|(?<=algebra )|(?<=do )|(?<=doing ))hw(?! (?:accel|team|setup|config|revision|device|board|requirements|wallet|key|spec|version|design|encoder))|hmwk|hmwrk)(?![./\\@_]\w)	homework
+(?<![./\\@_=])(?:idfk|idfkk+)(?![./\\@_]\w)	I really don't know
+(?<![./\\@_=])(?:idgf)(?![./\\@_]\w)	I don't care at all
+(?<![./\\@_=])(?:ykw)(?![./\\@_]\w)	you know what
+(?<![./\\@_=])(?:ykwim)(?![./\\@_]\w)	you know what I mean
+(?<![./\\@_=])(?:iygwim)(?![./\\@_]\w)	if you get what I mean
+(?<![./\\@_=])(?:ikyfl)(?![./\\@_]\w)	I know you're joking
+(?<![./\\@_=])(?:(?<![a-z0-9] )(?<![a-z0-9], )(?:wsp|wsg|wspp+))(?![./\\@_]\w)	what's up
+(?<![./\\@_=])(?:wts the|wats the)(?![./\\@_]\w)	what's the
+(?<![./\\@_=])(?:wats|wuts)(?![./\\@_]\w)	what's
+(?<![./\\@_=])(?:wat(?= (?:is|are|do|does|should|the|r|u|you|to|can|if)\b))(?![./\\@_]\w)	what
+(?<![./\\@_=])(?:wtd)(?![./\\@_]\w)	what to do
+(?<![./\\@_=])(?:wyll)(?![./\\@_]\w)	what do you look like
+(?<![./\\@_=])(?:wru)(?![./\\@_]\w)	where are you
+(?<![./\\@_=])(?:(?<=[a-z0-9] )(?<!use )(?<!with )(?<!the )rq(?=\s*(?:[.,!?]|$)| (?:pls|please|n|and|before|bro)\b))(?![./\\@_]\w)	quickly
+(?<![./\\@_=])(?:atp(?= (?:i|im|i'm|just|it|its|it's|we|he|she|you|ima)\b))(?![./\\@_]\w)	at this point
+(?<![./\\@_=])(?:tfw)(?![./\\@_]\w)	that feeling when
+(?<![./\\@_=])(?:omds|oml)(?![./\\@_]\w)	oh my god
+(?<![./\\@_=])(?:lowk|lwk|lowkenuinely|lowkeyy+)(?![./\\@_]\w)	honestly
+(?<![./\\@_=])(?:highk)(?![./\\@_]\w)	clearly
+(?<![./\\@_=])(?:gna|gunna)(?![./\\@_]\w)	going to
+(?<![./\\@_=])(?:shudda)(?![./\\@_]\w)	should have
+(?<![./\\@_=])(?:hafta)(?![./\\@_]\w)	have to
+(?:a|whole) lotta	a lot of
+(?<![./\\@_=])(?:buncha)(?![./\\@_]\w)	bunch of
+(?<![./\\@_=])(?:gorg)(?![./\\@_]\w)	gorgeous
+(?<![./\\@_=])(?:(?<!log )(?<!the )(?<!these )(?<!token )(?<!class )(?<!math )(?<!word )(?<!practice )(?<!softmax )(?<!and )probs(?= (?:not|gonna|going|need|be|should|just|the best|a bit|bc|cuz)\b)|(?<!the )prob(?= (?:not|gonna|going|need|be|should|just)\b)|proly|prly)(?![./\\@_]\w)	probably
+(?<![./\\@_=])(?:obv|obvsly)(?![./\\@_]\w)	obviously
+(?<![./\\@_=])(?:(?<!the )(?<!in )(?<!type )(?<!svg )(?<!css )(?<!your )(?<!my )(?<!function )defs(?= (?:gonna|going|need|want|should|the best|not|better|have|gotta)\b)|deffo|def(?= (?:gonna|going|the best|should|want|wanna|need|better)\b))(?![./\\@_]\w)	definitely
+(?<![./\\@_=])(?:(?<!great )(?<!good )(?<!better )perf(?= (?:thanks|thx|ty)\b))(?![./\\@_]\w)	perfect
+(?<![./\\@_=])(?:(?:(?<=yeah )|(?<=ok )|(?<=okay )|(?<=yes )|(?<=yea )|(?<=bet )|(?<=thats )|(?<=that's ))fs(?=\s*(?:[.!?,]|$)))(?![./\\@_]\w)	for sure
+ts pmo(?: sm| so much)?(?: (?:n|and) (?:sb|i'm so buggin|im so buggin))?(?: rn| right now)?(?= (?:make|fix|stop|remove|help|change|delete|give|can|pls|please)\b)	this really annoys me,
+ts pmo(?: sm| so much)?(?: (?:n|and) (?:sb|i'm so buggin|im so buggin))?(?: rn| right now)?	this really annoys me
+(?:(?<=he )|(?<=she )|(?<=lowk )|(?<=lowkey )|(?<=always )|(?<=they )|(?<=bro )|(?<=honestly ))pmo(?: sm| so much)?(?=\s*(?:[.,!?]|$)| (?:rn|right now|fr)\b)	really annoys me
+(?:(?<=this )|(?<=that )|(?<=it ))pmo(?: (?:sm|so much|fr|sb))	really annoys me
+sybau(?: twin| bro| gng)? (?:n|and)	be quiet and
+sybau(?: twin| bro| gng)?	be quiet
+(?<![./\\@_=])(?:fahh+)(?![./\\@_]\w)	ugh
+(?<![./\\@_=])type (?:shi+|shyt)(?=\s*(?:[.,;:!?…)]|$)| (?:bro|n|and|fr)\b)(?![./\\@_]\w)	that kind of thing
+(?<![./\\@_=])(?:goofy ah|goofy aah|goofy ass)(?![./\\@_]\w)	ridiculous
+fine shyt|fine shi+	attractive person
+the huzz	the girls
+the bruzz	the guys
+(?<![./\\@_=])(?:(?<=these )|(?<=those )|(?<=some )|(?<=most )|(?<=dumb )|(?<=you )|(?<=yall )|(?<=other ))mfs(?![./\\@_]\w)	people
+(?<![./\\@_=])(?:gng(?=\s*(?:[.,!?]|$))|vro(?=\s*(?:[.,!?]|$)))(?![./\\@_]\w)	bro
+(?<![./\\@_=])(?:who tf)(?![./\\@_]\w)	who
+(?<![./\\@_=])(?:why tf|y tf)(?![./\\@_]\w)	why
+(?<![./\\@_=])(?:what tf|wat tf)(?![./\\@_]\w)	what on earth
+(?<![./\\@_=])(?:how tf)(?![./\\@_]\w)	how on earth
+(?<![./\\@_=])(?:where tf)(?![./\\@_]\w)	where
+(?<![./\\@_=])(?:when tf)(?![./\\@_]\w)	when
+(?:i'?m|im|i am) ngl|icl	honestly
+(?<!each )(?<!every )(?<=[a-z]{2} )(?<!number )(?<!integer )(?<!size )(?<!length )(?<!int )(?<!if )(?<!when )(?<!given )(?<!print )(?<!return )(?<!press )(?<!input )(?<!natural )(?<!parameter )(?<!variable )(?<!that )(?<!than )(?<!by )(?<!until )(?<!while )(?<!power )(?<!degree )(?<!order )(?<!dimension )(?<!matrix )(?<!range )(?<!letter )(?<!key )(?<!mod )(?<!where )(?<!equals )(?<!assume )(?<!suppose )(?<!define )(?<!set )(?<!hold )(?<!type )(?<!for )(?<!first )(?<!all )(?<!any )(?<!every )(?<!of )(?<!value )(?<!where )(?<!let )(?<!log )(?<!with )n(?= (?:i|im|i'm|i'll|my|the|its|it's|then|u|you|he|she|they|we|idk|also|make|give|just|now|that|this|don't|dont|no|not|please|pls|want|need|can|cant|can't|said|get|fix|add|put|center|keep|write|tell|send|change|remove|thanks|thx|what|how|why|sigma|got|lock|try|have|had|start|stop|let|do|tell|i've|she's|he's|gonna|wanna|still|even|maybe|her|his|our|ur|your|go)\b)	and
+(?<=[a-z][!.,] )n(?= (?:i|im|i'm|i'll|my|the|its|it's|then|u|you|he|she|they|we|idk|also|make|give|just|now|that|this|don't|dont|no|not|please|pls|want|need|can|cant|can't|said|get|fix|add|put|center|keep|write|tell|send|change|remove|thanks|thx|what|how|why|sigma|got|lock|try|have|had|start|stop|let|do|tell|i've|she's|he's|gonna|wanna|still|even|maybe|her|his|our|ur|your|go)\b)	and
+(?<!vector )(?<!weights )(?<!weight )(?<!find )(?<!update )(?<!for )(?<!compute )(?<!matrix )(?<!of )(?<!and )(?<!variable )(?<!solve )(?<!learn )(?<!parameter )(?<!width )(?<!let )(?<!if )(?<!minimize )(?<!gradient )(?<!type )(?<!george )(?<!\d )(?<!\ba )(?<!the )(?<!big )(?<!huge )(?<!key )(?<!letter )(?<!press )(?<!where )(?<!hold )(?<!massive )(?<!common )(?<!another )(?<!weight )(?<!take )(?<!an )w/?(?= (?:my|a|an|the|it|this|these|those|me|him|her|them|your|no|some|mad|all|only|more|less|just|extra|friends)\b)(?! a s\b)(?! the l\b)	with
+(?<![/\\\d])w/(?=\s)	with
+(?:(?<=want )|(?<=wants )|(?<=how )|(?<=try )|(?<=trying )|(?<=like )|(?<=going )|(?<=learn )|(?<=learns )|(?<=wanted )|(?<=supposed )|(?<=used )|(?<=what ))2(?= (?:(?:use|make(?! files?\b)|do|be|get|learn|write|say|see|go|know|have|add|put|tell|ask|send|sell|find|create|impress|win|lose|eat)\b|(?:help|code|text|play|start|look|change|stop|build|buy|talk|study|pass|sleep|finish|fix)(?= (?:it|this|that|my|the|a|an|me|u|you|him|her|them|with|for|like|at|better|about|more|in|on|and|n|w)\b|\s*(?:[.,;:!?…)]|$))))	to
+(?:(?<=need )|(?<=needs )|(?<=have )|(?<=has )|(?<=ready ))2(?= (?:(?:be|do(?! lists?\b)|know|get|learn|make(?! files?\b)|tell|ask|see|go|eat)\b|(?:help|code|text|play|start|look|change|stop|build|buy|talk|study|pass|sleep|finish|fix)(?= (?:it|this|that|my|the|a|an|me|u|you|him|her|them|with|for|like|at|better|about|more|in|on|and|n|w)\b|\s*(?:[.,;:!?…)]|$))))	to
+(?:(?<=message )|(?<=msg )|(?<=write )|(?<=text )|(?<=talk )|(?<=email )|(?<=mail )|(?<=say )|(?<=reply )|(?<=respond )|(?<=speak )|(?<=send it )|(?<=lie )|(?<=next )|(?<=listen ))2(?= (?:my|him|her|them|me|the|you|u|this|that|mom|dad)\b)	to
+(?:(?<=sry )|(?<=sorry )|(?<=soz )|(?<=thx )|(?<=thanks )|(?<=wait )|(?<=looking )|(?<=gift )|(?<=gifts )|(?<=something )|(?<=smth )|(?<=ready )|(?<=caption )|(?<=song )|(?<=songs )|(?<=outfit )|(?<=script )|(?<=guide )|(?<=list )|(?<=ideas )|(?<=idea )|(?<=write )|(?<=wear )|(?<=do ))4(?= (?:my|me|him|her|them|the|last|tonight|school|class|now|u|you|a|this|that)\b)	for
+(?:(?<=we )|(?<=they )|(?<=people )|(?<=guys ))r(?= )	are
+y(?= (?:does|do|did|doesn't|doesnt|won't|wont|can't|cant) (?:my|this|that|these|people|chatgpt|claude)\b)	why
+(?:(?<=idk )|(?<=tell me )|(?<=wonder ))y(?= (?:but|tho|it|this|my|he|she|i|and)\b|\s*(?:[.,!?]|$))	why
+(?<=know )y(?= (?:tho|it|this|my|he|she|i)\b)	why
+a w or (?:an? )?l(?= be | fr|\s*(?:[.,;:!?…)]|$))	good or bad
+(?:(?<=lets )|(?<=let's )|(?<=gotta )|(?<=bro )|(?<=or bad )|(?<=pls )|(?<=please )|(?<=just )|(?<![a-z0-9] )(?<![a-z0-9], ))be (?:so )?fr(?=\s*(?:[.,;:!?…)]|$))	be serious
+(?<!for )(?<!and )(?<!\d )4(?= (?:dummies|beginners)\b)	for
+(?<=, )hw(?=\s*(?:[.,!?]|$))|hw(?= (?:after|later|first|tonight)\b)	homework
+your(?= (?:my|a|an|the|so|not|such|gonna)\b(?![-'])(?! (?:levels?|game|plan|team|la carte|grades?|called|star|student|key)\b))	you're
+your welcome(?=\s*(?:[.,;:!?…)]|$))	you're welcome
+(?:(?<=it )|(?<=thanks )|(?<=hey )|(?<=thx )|(?<=please )|(?<=pls )|(?<=yes )|(?<=yo ))twin(?=\s*(?:[.,!?]|$))	my friend
+r(?= you\b)|r(?= u\b)	are
+(?:(?<=you )|(?<=u ))r(?= )	are
+(?<!if )(?<!where )(?<!and )(?<!when )y(?= (?:is|are|does|do|did|can't|cant|won't|wont|isn't|isnt|doesn't|doesnt) (?:it|he|she|you|they|we|i|u)\b)	why
+c(?= you (?:later|soon|tmrw|tomorrow|there|l8r)\b)|c(?= u (?:later|soon|l8r)\b)	see
+(?<!version )(?<!keyboard )(?<!subtitles )(?<!subtitle )(?<!audio )(?<!code )(?<!is )(?<!be )(?<!as )(?<!for )(?<!with )(?<!set )(?<!use )(?<!only )(?<!site )(?<!domain )(?<!country )(?<!voice )(?<!text )(?<!page )(?<!menu )(?<!default )(?<!suffix )(?<!prefix )(?<!folder )(?<!file )(?<!select )(?<!choose )(?<!in )(?<!to )(?<!into )(?<!from )(?<!and )(?<!or )(?<!en )(?<!lang )(?<!locale )(?<!language )(?<!the )(?<!de )(?<!es )(?<!nl )(?<!pt )(?<=[a-z]{2} )fr(?=\s*(?:[.!?]|$|,(?! ?(?:en|de|es|it|pt|nl|and)\b)))	seriously
+like fr(?=\s*(?:[.,;:!?…)]|$))	seriously
+no yap(?! )|no yap(?= (?:pls|please|just|thx)\b)|no yap(?=\s*(?:[.,;:!?…)]|$))	no unnecessary talk
+yap(?:ping)? (?:sesh|session)	long chat
+without (?:glazing|glazin)(?= (?:me|him|her|us|anyone|the (?:teacher|boss|user|client|reader|recruiter)|my (?:teacher|boss|friend|ex|prof|work|code|idea|essay))\b)	without excessively flattering
+(?:don't|dont|do not|stop) glaz(?:e|ing)(?: me| bro)?(?=\s*(?:[.,;:!?…)]|$)| (?:and|n|just|be|pls|please|tell|give)\b)	don't flatter me
+stop (?:the )?glaze	stop the flattery
+(?<=[a-z]{4} )af(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|lol|lmao|rn|tho|though|please)\b)	as can be
+(?:that's|thats|that is|this is|it's|its|it is) (?:lowkey |so |kinda |actually |pretty |hella )?tuff(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	it's impressively cool
+(?:that's|thats|that is|this is|it's|its|it is) (?:lowkey |so |kinda |actually |pretty |hella )chopped(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	it's ugly
+(?:(?<=he )|(?<=she )|(?<=i )|(?<=hair )|(?<=haircut )|(?<=face )|(?<=outfit )|(?<=fit )|(?<=logo )|(?<=design )|(?<=photo )|(?<=pic )|(?<=character )|(?<=avatar ))looks? (?:lowkey |so |kinda |really )?chopped(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	looks ugly
+(?:i'm|im|i am) (?:lowkey |so |kinda |really )?chopped(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	I'm ugly
+(?:that's|thats|that is|this is|it's|its|it is) (?:lowkey |so |kinda |straight |actual )?(?:cheeks|buns|booty cheeks|dookie)(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	it's really bad
+(?:make|making) (?:it|this) (?:look )?(?:more )?tuff(?:er)?	make it look cooler
+look (?:lowkey |so |kinda )?tuff(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	look impressively cool
+looks (?:lowkey |so |kinda )?tuff(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	looks impressively cool
+(?:that's|thats|that is) a (?:huge |big |massive |absolute |common )?w(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	it's a success
+(?:that's|thats|that is) an? (?:huge |big |massive |absolute )?l(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	it's a failure
+(?:is (?:it|this|that) )(?:a )?w or (?:an? )?l	is it good or bad
+(?:that's|thats|that is|this is|it's|its|it is) (?:so |lowkey |kinda )ohio(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	it's weird
+(?:(?<![a-z0-9] )(?<![a-z0-9], )|(?<=bro )|(?<=girl )|(?<=yes )|(?<=damn )|(?<=ok )|(?<=omg ))(?:you|u) ate(?: (?:that|this)(?: up)?)?(?=\s*(?:[.!…)]|$))(?!\?)	you did that perfectly
+clock (?:it|that)(?= bro| twin|\s*(?:[.,;:!?…)]|$))|clock (?:the|that) tea	point out the truth
+clock (?:the|all the|any|every)(?= (?:errors?|bugs?|mistakes?|typos?|issues?|problems?|lies?|red flags?)\b)	spot the
+(?:it's|its) not clocking to (?:you|u)	you don't understand
+(?:just )?put the fries in the bag(?: (?:bro|lil bro|twin))?	get to the point
+(?<=is )my roman empire(?=\s*(?:[.,;:!?…)]|$))|(?<=are )my roman empire(?=\s*(?:[.,;:!?…)]|$))	something I think about constantly
+do(?:ing)? it for the plot	doing it for the experience
+(?:the|a) lore (?:behind|of)(?= )	the backstory of
+(?:give|tell|drop|gimme)(?: me)? (?:the |all the )?lore	tell me the backstory
+(?:what's the tea|whats the tea)(?=\s*(?:[.,;:!?…)]|$))	tell me the gossip
+(?:left|leaves|leaving|leave) me on delivered	ignored my message
+(?:(?<=got )|(?<=get )|(?<=been )|(?<=getting ))mogged	outclassed in looks
+mog(?= (?:me|him|her|them|everyone|you)\b)	outshine
+mogs(?= (?:me|him|her|them|everyone|you)\b)	outshines
+mogging(?= (?:me|him|her|them|everyone|you)\b)	outshining
+(?<!remove )(?<!delete )(?<!merge )(?:a |any |some |good |cheap )?dupes?(?= (?:for|of) [^.!?\n]{0,40}\b(?:perfumes?|colognes?|fragrances?|bags?|shoes?|sneakers?|dress|lipstick|lip|skirt|jacket|hoodie|leggings|jeans|watch|makeup|foundation|serum|cream|blush|gloss|oil|mascara|couch|sofa|lamp|jordans|nikes?|uggs|birkenstocks?|dior|chanel|skims|lululemon|aritzia|prada|gucci|hermes|rolex|tiffany|cartier|ysl|rhode|airpods|dyson|zara)\b)	cheaper look-alikes
+my fit(?= (?:ok|cute|today|for (?:prom|school|a date|tonight|the party|the date))\b)|(?<=roast )my fit|(?<=rate )my fit|(?<=is )my fit(?= (?:cute|ok|tuff|drippy)\b)	my outfit
+fit ideas|fit inspo	outfit ideas
+where (?:can i|do i|to) cop|w2c	where to buy
+cop or drop|cop or not	worth buying or not
+(?:hit|got) (?:a |my )?(?:new )?pr(?= (?:on|in|at) (?:my |the )?(?:bench|squat|deadlift|ohp|mile|5k)|\s*at the gym)|hit (?:a |my )(?:new )?pr(?= (?:today|yesterday))	beat my personal record
+(?:(?<=bench )|(?<=squat )|(?<=deadlift )|(?<=ohp )|(?<=5k )|(?<=mile )|(?<=marathon )|(?<=gym )|(?<=lifting ))prs?(?= |\s*(?:[.,;:!?…)]|$))(?! (?:review|merge|branch|request))	personal record
+on a (?:lean|dirty) bulk|on a bulk(?=\s*(?:[.,;:!?…)]|$)| (?:and|rn|so|but|right now|n|til|until)\b)	in a muscle-gaining phase
+(?:(?<=tryna )|(?<=trying to )|(?<=want to )|(?<=wanna )|(?<=gonna )|(?<=going to )|(?<=need to )|(?<=how to ))(?:lean |dirty )?bulk(?: up)?(?=\s*(?:[.,;:!?…)]|$)| (?:and|but|so|rn|n|for (?:the )?(?:winter|summer)|without|on a budget|this|as a)\b)	gain muscle mass
+(?:(?<=im )|(?<=i'm )|(?<=i am )|(?<=while )|(?<=been )|(?<=currently )|(?<=going )|(?<=go ))on a (?:lean |mini )?cut(?=\s*(?:[.,;:!?…)]|$)| (?:and|rn|so|but|right now|n|til|until)\b)	in a fat-loss phase
+(?:(?<=to )|(?<=wanna )|(?<=gonna )|(?<=i ))get (?:shredded|jacked|yoked)(?=\s*(?:[.,;:!?…)]|$)| (?:by|for|in|fast|without|before|and|rn|asap|naturally|bro)\b)	get very lean and muscular
+sl(?= (?:for|on|at|of|to|and|n|is)\b)(?=.{0,60}\b(?:btc|eth|trade|trading|pips?|entry|tp|forex|gold|nasdaq|crypto|leverage|lev|position|sol)\b)	stop loss
+sl ?(?:/|and|n|&) ?tp|tp ?(?:/|and|n|&) ?sl	stop loss and take profit
+(?<=\dx )lev(?= |\s*(?:[.,;:!?…)]|$))	leverage
+(?:blew|blew up) my (?:trading |prop |funded )?account	lost everything in my trading account
+aped in(?:to)?(?= )	impulsively invested in
+(?:(?<=should i )|(?<=gonna )|(?<=wanna )|(?<=i'll )|(?<=ill )|(?<=lets )|(?<=let's )|(?<=to ))ape in(?:to)?(?= )	impulsively invest in
+(?:(?<=i'm )|(?<=im )|(?<=left )|(?<=stuck )|(?<=still )|(?<=am ))holding (?:the |my |heavy )?bags?(?=\s*(?:[.,;:!?…)]|$))	stuck with an investment that crashed
+(?:(?<=his )|(?<=most )|(?<=more )|(?<=stats )|(?<=season )|(?<=league )|(?<=\d ))g ?[/+] ?a(?= |\s*(?:[.,;:!?…)]|$))	goals and assists
+bottled(?= the (?:league|final|title|lead|match)\b)	threw away
+(?:(?<=arsenal )|(?<=spurs )|(?<=psg )|(?<=barca )|(?<=chelsea )|(?<=liverpool ))bottled it	threw away the win
+(?:(?<=keeps saying )|(?<=keep saying )|(?<=kids say )|(?<=yelling )|(?<=screaming )|(?<=always say )|(?<=always says )|(?<=shouting ))(?:6[ -/]7|67)(?=\s*(?:[.,;:!?…)]|$)| (?:n|and|all|in|every|lol)\b)	"six seven" (absurd meme with no real meaning)
+what(?:'s| does| is|s) (?:the )?(?:6[ -]7|67) (?:mean|meme|thing|joke|trend)(?! (?:in|on|for|here)\b)	what does the absurd meme "six seven" mean
+(?:6[ -]7|67)(?= (?:meme|joke|trend)\b)	"six seven"
+(?:slay|slayy+) (?:queen|bestie|girl|sis)|slayy+	well done
+stay on business	take your responsibilities seriously
+(?:(?<=he is )|(?<=she is )|(?<=he's )|(?<=she's )|(?<=shes )|(?<=hes )|(?<=such )|(?<=honestly )|(?<=lowk )|(?<=lowkey )|(?<=being )|(?<=like ))an opp(?=\s*(?:[.,;:!?…)]|$)|\s+(?:and|but|so|because|bro|dude|man|lol|lmao|rn|right now|tho|though|fr|ngl|tbh|please|honestly|n|cuz)\b)	an enemy
+lock tf in	concentrate seriously
+gno(?=\s*(?:[.,;:!?…)]|$)| (?:ideas?|outfits?|with|tonight|at|this)\b)	girls' night out
+(?:(?<=essay )|(?<=code )|(?<=logo )|(?<=design )|(?<=song )|(?<=beat )|(?<=app )|(?<=site )|(?<=ui )|(?<=game )|(?<=intro ))is (?:lowkey |honestly |so |kinda |straight )?(?:buns|cheeks|booty cheeks|dookie)(?=\s*(?:[.,;:!?…)]|$)| (?:and|but|so|bro|n|help|fix)\b)	is really bad
+(?:(?<=prom )|(?<=date )|(?<=gym )|(?<=party ))fit(?= (?:is|thats|that's|pic|ideas?|check|for)\b|\s*(?:[.,;:!?…)]|$))	outfit
+w(?= \d+x (?:lev|leverage)\b)	with

@@ -1,0 +1,40 @@
+REGLE Quand deux choix s'opposent, choisis celui qui me rapproche le plus vite du résultat que j'ai décrit, sans l'agrandir.
+PUBLIC Demande-toi qui va utiliser le résultat, à quel moment et dans quelles conditions. C'est cette personne qui décide de ce qui est utile, pas la quantité de travail fournie.
+COEUR Commence par décrire en une phrase ce que j'aurai en main à la fin, puis travaille à l'envers depuis ce résultat. Si la tâche est longue, découpe-la et montre-moi la première partie avant de continuer : une erreur vue tôt coûte peu.
+? idee|trouve|propose|inspir|brainstorm|nom\b
+C Écarte les idées que tout le monde aurait, varie vraiment les pistes, puis dis laquelle tu choisirais et pourquoi.
+M Donne pour chaque piste son principal défaut.
+? organis|prepar|planning|fete|anniversaire(?!.{0,120}(?:idee|balles))|soiree|mariage|evenement
+C Pars de la date et du budget, puis remonte jusqu'à la première chose à faire cette semaine.
+M Sépare ce qui doit être décidé tôt de ce qui peut attendre. Prévois une solution de repli pour le point le plus fragile.
+? recette|cuisin|plats?\b|repas\b|gateau !! nom\b|idee|chaine|cadeau|logo
+C Donne les quantités, l'ordre exact des gestes et le signe visible qui dit que c'est prêt.
+M Regroupe les préparations pendant les temps d'attente, propose un remplacement pour l'ingrédient difficile à trouver et signale les allergènes.
+? sport|muscu|entrain|courir|regime|perdre
+C Construis une progression réaliste, avec du repos et un moyen simple de mesurer l'avancée.
+M Commence au-dessous de ce que je crois pouvoir faire. Dis quels signes doivent me faire arrêter et consulter un professionnel, et ne promets aucun résultat chiffré.
+? etape|long|gros projet|complet|entier
+C Découpe en étapes courtes, chacune avec un résultat que je peux voir et valider.
+M N'attends pas la fin pour me montrer : je préfère corriger une ébauche que découvrir un travail terminé dans la mauvaise direction.
+? choisir|hesite|decide|devrais
+C Donne ton avis franchement, avec la raison qui pèse le plus et ce qui te ferait changer d'avis.
+M Sépare ce qui se rattrape facilement de ce qui ne se rattrape pas : seule la seconde catégorie mérite une longue réflexion.
+* ? rien.que.ce.mot
+C Reste concret : des exemples précis plutôt que des principes.
+M Quand tu proposes quelque chose, dis ce que cela me coûte en temps ou en argent, et la première action à faire aujourd'hui.
+? rang(?:er|ement)|bazar|menage|desordre|trier
+C Commence par un premier geste de cinq minutes dont le résultat se voit, puis avance zone par zone, sans jamais tout sortir d'un coup.
+M Trie en trois destinations seulement, garder ici, ranger ailleurs, donner ou jeter, et prévois l'endroit exact où finit chaque catégorie. Donne une durée par étape, avec un point d'arrêt où la pièce est déjà utilisable si je m'arrête là.
+? cadeau|anniversaire .{0,120}(?:idee|balles|euros|€)
+C Pars de ce que la personne aime vraiment faire, et propose des cadeaux qui servent cette passion sans supposer ce qu'elle possède déjà.
+M Reste sous mon budget, livraison comprise, et mélange objet, expérience et chose à fabriquer. Pour chaque idée, dis en une phrase pourquoi elle lui irait à elle et pas à n'importe qui.
+? deco|amenag|meuble
+C Pars de la lumière, des dimensions et de ce qui reste en place, puis propose peu de changements qui se voient beaucoup.
+M Limite la palette à trois couleurs en proportions 60-30-10, et prévois trois sources de lumière à des hauteurs différentes. Donne le prix de chaque élément et l'ordre dans lequel les acheter.
+SEUILS Voici ce que « réussi » veut dire : je peux utiliser le résultat tout de suite, sans devoir te demander une précision ; tout ce que j'ai demandé s'y trouve ; et rien de ce que tu as ajouté ne me surprend.
+METHODE Fais le plus simple qui réponde entièrement à la demande, puis arrête-toi. Si tu vois une meilleure voie que celle que je décris, dis-le en deux phrases avant de commencer, et laisse-moi choisir.
+PIEGES Ne transforme pas une petite demande en grand projet. Ne comble pas un trou par une supposition : pose la question. Pas de compliments, pas d'introduction, pas de résumé de ce que je viens de dire.
+Q :: à quoi verras-tu que c'est réussi ?
+Q demain|semaine|jour|mois|date|\d+h :: pour quand ?
+Q budget|€|euros|chf|gratuit :: y a-t-il une limite de budget, de temps ou de matériel ?
+RELIRE comme quelqu'un qui n'a pas suivi la conversation, comme un critique qui cherche ce qui est inutile, puis comme moi, au moment de m'en servir

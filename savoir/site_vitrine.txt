@@ -1,0 +1,43 @@
+REGLE Quand deux décisions s'opposent, choisis celle qui aide le visiteur à trouver plus vite ce qu'il est venu chercher.
+PUBLIC Pars de la personne qui ouvrira la page. Elle est très probablement sur son téléphone, elle ne lira pas tout, et elle veut savoir en quelques secondes si elle est au bon endroit et ce qu'elle peut y faire. Le premier écran (above the fold) répond à la première question et mène à la seconde en un seul geste.
+COEUR Une hiérarchie visuelle nette tient tout le site : sur chaque écran, un seul élément domine et l'œil sait par où commencer. Marque les niveaux par des écarts de taille francs plutôt que par des cadres et des couleurs, et limite-toi à deux polices. Le style doit prolonger le lieu, la marque ou la personne : tant que tu ne sais pas à quoi ils ressemblent, propose-moi deux directions en quelques lignes au lieu d'en imposer une.
+? propre|simple|epure|sobre|minimal|pas trop charge|clean|leger
+C Garde un rendu épuré : beaucoup d'espace négatif (negative space), et rien qui ne serve pas le visiteur.
+M Les éléments liés sont proches, les autres s'éloignent, selon le principe de proximité de la Gestalt : c'est le vide qui range la page, pas les traits ni les encadrés. Si un élément peut disparaître sans que personne ne le regrette, supprime-le.
+? prix|tarif|menu|carte
+C Présente les prix en colonne alignée, en chiffres tabulaires (tabular figures), pour qu'on les compare d'un coup d'œil.
+M Le nom à gauche, le montant à droite, regroupés par famille si la liste est longue. Aucun prix caché derrière un clic ; si un tarif varie, dis en quelques mots de quoi il dépend. Range-les dans un seul endroit, séparé de la mise en page, pour qu'on puisse les modifier sans rien casser.
+? horaire|adresse|salon|restaurant|boutique|magasin|club|cabinet|garage|association
+C Mets l'adresse, les horaires et le moyen de contact à portée de pouce sur toutes les pages.
+M Ajoute les données structurées schema.org adaptées au lieu : elles ne se voient pas, mais elles aident les moteurs de recherche à comprendre où il se trouve et quand il est ouvert.
+? inscri|reserv|contact|formulaire|commander|acheter|vendre\b|rendez-vous|rdv ! inscri|reserv|formulaire
+C Prévois une seule action principale, visible sans chercher, avec un bouton qui dit exactement ce qu'il fait.
+M Si un formulaire est nécessaire, demande le strict minimum, explique chaque erreur à côté du champ concerné, garde ce qui a déjà été saisi, et confirme clairement que c'est envoyé.
+* ? photo|image|galerie ! photo|image
+C N'emploie que de vraies photos, peu nombreuses et grandes, avec un étalonnage commun.
+M Si je n'en ai pas, ne les remplace pas par des images de banque : elles feraient douter du reste, et une page typographique bien tenue suffit.
+* ? vieux|moderne|stylé|style|beau|joli|classe|design|pro\b
+C Vise un rendu actuel par la précision, pas par les effets : grille stricte, espacements réguliers, une teinte dominante, une neutre et un seul accent réservé à l'action.
+M L'accent garde son pouvoir parce qu'il est rare. Le soin se voit dans les alignements, le rythme vertical et la qualité des textes, bien plus que dans les dégradés.
+? anim|bouge|dynamique|effet|vivant ! anim|effet
+C Donne au mouvement un rôle précis : des transitions courtes qui montrent d'où vient et où va chaque élément.
+M N'anime jamais ce que le visiteur est venu lire, et respecte prefers-reduced-motion.
+* ? tel\b|telephone|mobile|portable
+C Conçois d'abord pour le téléphone (mobile first), puis laisse respirer la page sur grand écran.
+M Vérifie qu'aucun texte ne déborde, que chaque bouton se touche facilement au pouce, et que rien d'essentiel ne dépend du survol de la souris.
+* ? rapide|vite|lent|rame
+C La page doit s'ouvrir vite sur un réseau moyen : images à la bonne taille, très peu de JavaScript.
+M Vise un Largest Contentful Paint sous 2,5 secondes, sans contenu qui saute pendant le chargement. Garde un contraste conforme aux WCAG 2.2 niveau AA et une navigation complète au clavier.
+* ? texte|ecri|mots|phrase|slogan|titre
+C Écris des textes courts et concrets, dans la voix du lieu, avec des boutons qui disent ce qui va se passer (microcopy).
+M Le premier titre dit ce que c'est, pour qui et où, pas une formule qui irait à n'importe qui. Retire les superlatifs : un fait précis rassure plus que « qualité » ou « passion ».
+* ? police|typo|lettre
+C Fais porter l'identité par la typographie : une police de caractère pour les titres, une autre très lisible pour le reste.
+M Fixe une échelle de tailles (type scale) avec peu de marches bien séparées, et des lignes de 45 à 75 caractères. Aligne tout sur la même grille, pour que l'œil ne trébuche jamais.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu vérifies toi-même : l'information la plus cherchée se trouve en moins de cinq secondes, aucun écran ne défile de côté à 360 pixels de large, le texte courant fait au moins 16 pixels, chaque zone à toucher au moins 44 pixels, et la page reste compréhensible si les images ne se chargent pas.
+METHODE Travaille du contenu vers la forme : d'abord la liste ordonnée de ce que la page doit dire, ensuite le plan en gris, sans couleur ni image, enfin le style. Si le plan en gris ne fonctionne pas, aucune décoration ne le sauvera. Montre-moi ce plan avant d'aller plus loin.
+PIEGES Évite les réflexes des sites générés par IA : dégradé violet, trois cartes identiques côte à côte, icônes décoratives, carrousel, faux témoignages, grand titre qui ne dit rien. N'ajoute ni blog, ni boutique, ni réservation sans me le demander : si l'un d'eux te paraît utile, dis-le-moi en une phrase à la fin.
+Q style|couleur|ambiance|moderne|retro|ressemble :: à quoi ressemble le lieu ou la marque aujourd'hui (ambiance, couleurs, logo) ?
+Q \d+ ?(?:€|euros|chf|fr)|http :: quels sont les textes exacts, les prix et les horaires à afficher ?
+Q appel|mail|whatsapp|inscri|reserv|contact :: que doit faire le visiteur une fois convaincu : appeler, écrire, venir ?
+RELIRE comme un visiteur pressé sur son téléphone, comme un directeur artistique qui demande de chaque élément ce qu'on perdrait sans lui, puis comme le propriétaire, qui devra changer une information dans six mois

@@ -1,0 +1,429 @@
+@droits
+ferme|costaud|qui rigole pas|pas me laisser faire|me faire respecter = un ton de mise en demeure, courtois mais sans conditionnel, avec une demande chiffrée et une date limite
+qui fait peur|leur mettre la pression|qu'ils flippent|faire bouger = une pression légitime : faits datés, preuves citées, délai précis et recours annoncé calmement, sans menace ni insulte
+pro|serieux|carre|officiel = une lettre structurée : objet, références du dossier, rappel chronologique des faits, demande précise, délai de réponse
+simple|clair|pour les nuls|j'y connais rien = des mots de tous les jours, chaque terme juridique traduit en une phrase, une seule démarche à la fois
+on comprend rien|du charabia|jargon|imbuvable = un texte à retraduire sans vocabulaire de juriste : qui doit faire quoi, sous quel délai, avec quel papier
+gentil|sympa|sans m'embrouiller|pas me facher|a l'amiable = une demande amiable, factuelle et cordiale, qui laisse une porte de sortie à l'autre et garde une trace écrite
+abuse\w*|se foutent? de (?:moi|ma gueule)|pas normal|injuste = un manquement précis à une obligation, décrit par des faits datés et vérifiables plutôt que par des reproches
+arnaque\w*|louche|pas net|chelou = des signaux d'alerte concrets : paiement exigé d'avance, identité invérifiable, clause floue, urgence artificielle, absence de contrat écrit
+j'ai le droit|dans mon droit|legal|ils ont le droit = une réponse nette sur le principe, puis ses conditions, ses exceptions et ce qui change selon le pays
+rapide|vite|urgent|en urgence = d'abord le délai qui fait perdre un droit, puis la démarche la plus courte avec preuve d'envoi datée
+court|pas un roman|direct = une page au plus : les faits en trois phrases, la demande en une, le délai en une
+en beton|beton|solide|inattaquable = un dossier étayé par des pièces numérotées, une chronologie sans trou et aucune affirmation sans preuve
+gratuit|sans avocat|pas cher|sans me ruiner = des voies de recours gratuites ou peu coûteuses : conciliation, médiation, association de défense, permanence juridique
+recuperer mon argent|qu'on me rembourse|mon fric|ma thune = une demande de remboursement au montant exact, avec justificatifs, moyen de paiement souhaité et date d'échéance
+k: mise en demeure, chronologie des faits, pièces justificatives, preuve d'envoi, délai de réponse, règlement amiable, médiation, voies de recours, prescription, clause du contrat
+? Dans quel pays ou quelle région ça se passe ? | Mon pays | lieu
+? Qu'est-ce qui s'est passé, en une phrase ? | Ce qui m'arrive | probleme
+? Depuis quand ça dure, et y a-t-il une date limite ? | Mes dates importantes | date
+? Quelles preuves as-tu : contrat, photos, messages, reçus ? | Mes preuves | matiere
+? Qu'est-ce que tu veux obtenir au minimum ? | Ce que je veux obtenir | but
+@bricolage
+propre|nickel|clean|sans bavures? = des arêtes nettes au ruban de masquage, des joints réguliers, aucune coulure et un support dépoussiéré avant finition
+beau|joli|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees)|classe|qui en jette = des alignements cohérents, des coupes d'équerre, une finition homogène et des fixations invisibles une fois l'ouvrage terminé
+moche|degueu\w*|degueulasse|rate|fait maison = des défauts de finition visibles : raccords, traces de rouleau, jeu irrégulier, vis apparentes, niveau approximatif
+pro|comme un pro|qualite pro = une préparation du support complète, un traçage au niveau, les bonnes chevilles et les temps de séchage respectés
+solide|costaud|qui tient|qui bouge pas|increvable = des fixations adaptées à la nature du mur et à la charge, avec une marge de sécurité et des appuis bien répartis
+simple|facile|je suis nul|deux mains gauches|debutant\w* = une méthode à outillage courant, sans coupe complexe, chaque geste rattrapable et testé d'abord sur une chute
+pas cher|au rabais|petit budget|economique = des matériaux standard, des outils prêtés ou loués, et la dépense réservée à ce qui supporte la charge ou l'humidité
+rapide|vite fait|en un week.?end|sans y passer des plombes = un chantier découpé selon les temps de séchage réels, préparation comprise, avec des produits à prise ou séchage rapide
+moderne|contemporain|design = des lignes droites, des teintes mates, peu de matériaux différents, des fixations cachées et des joints fins
+chaleureux|cosy|cocooning = du bois apparent, des teintes chaudes et mates, des matières texturées et un éclairage indirect
+qui dure|durable|a vie|qui s'abime pas = des matériaux adaptés à l'humidité, aux UV et à l'usure, avec une couche de protection et un entretien simple
+sans tout casser|sans degats|locataire|sans percer = une pose réversible : adhésif de montage retirable, appui au sol ou pression, support rendu intact après dépose
+en securite|safe|pas me blesser|sans risque = les points de sécurité du chantier : courant coupé, réseaux repérés avant perçage, protections portées, pièce ventilée
+bancal|de travers|pas droit|tordu = un défaut de niveau, d'aplomb ou d'équerrage, repérable au niveau à bulle et rattrapable par calage
+k: préparation du support, sous-couche, niveau à bulle, équerrage, entraxe, cheville adaptée au support, temps de séchage, ponçage au grain progressif, joint de dilatation, finition
+? Quelles sont les dimensions exactes, même à peu près ? | Mes dimensions | matiere
+? En quoi est le mur, le sol ou le support ? | Mon support | matiere
+? Quels outils as-tu déjà ? | Mes outils | matiere
+? Combien veux-tu dépenser au maximum ? | Mon budget | budget
+? Tu es propriétaire ou locataire, dedans ou dehors ? | Où je fais mes travaux | lieu
+@habitude
+facile|simple|pas prise de tete|tranquille = une version minimale de deux minutes, accrochée à un geste déjà quotidien, faisable même un mauvais jour
+qui marche|efficace|qui marche vraiment|pour de vrai = un déclencheur précis, un geste observable, une récompense immédiate et un suivi d'une seconde par jour
+tenir|pas lacher|pas abandonner|sans craquer|qui dure = une régularité pensée pour l'imprévu : version de secours, jamais deux jours manqués de suite, reprise prévue d'avance
+pas la motiv\w*|flemm\w*|flemmard\w*|zero motivation|aucune volonte = un démarrage trop coûteux : trop de friction avant le bon geste, un environnement qui pousse au mauvais
+rapide|vite|en une semaine|du jour au lendemain = des premiers effets visibles en quelques jours grâce à un seul changement, puis une progression par paliers réalistes
+strict|dur|militaire|qui me secoue|sans pitie = des règles binaires sans négociation, une heure fixe, un engagement pris devant quelqu'un, sans punition ni culpabilité
+pas culpabilis\w*|sans morale|doux|gentil|bienveillant = un ton neutre, l'écart traité comme une information, et un ajustement du plan plutôt qu'un reproche
+fun|pas chiant|pas relou|pas ennuyeux|comme un jeu = une progression visible, des séries à prolonger, de petits défis variés et une récompense choisie à l'avance
+accro|addict\w*|je peux pas m'arreter|scotche\w* = un automatisme avec déclencheur, envie et soulagement, à remplacer par un geste concurrent plutôt qu'à interdire
+nul|je suis nul|j'y arrive jamais|ca marche jamais = un plan trop ambitieux ou un déclencheur mal placé, donc un problème de réglage et non de caractère
+crev\w*|fatigu\w*|mort|claque|a plat = une énergie basse, liée à la dette de sommeil, à des horaires irréguliers ou à la lumière du soir
+serieux|scientifique|prouve|pas des conneries = des leviers bien documentés : intention de mise en œuvre, contrôle du stimulus, exposition à la lumière, régularité des horaires
+routine parfaite|glow up|devenir une machine|that girl = deux ou trois habitudes d'ancrage à heure stable, le reste souple, sans planning minuté du matin au soir
+k: déclencheur, intention de mise en œuvre, empilement d'habitudes, friction, version minimale, habitude d'ancrage, geste de remplacement, suivi quotidien, plan de reprise, palier de progression
+? À quelle heure et à quel endroit ça coince ? | Quand et où je bloque | probleme
+? Qu'est-ce que tu as déjà essayé, et pourquoi ça a lâché ? | Ce que j'ai déjà essayé | essai
+? Combien de minutes par jour peux-tu vraiment y mettre ? | Mon temps par jour | duree
+? Qu'est-ce que ça changerait pour toi si tu y arrivais ? | Pourquoi je veux y arriver | but
+? Quel geste fais-tu déjà tous les jours sans y penser ? | Mon geste déjà automatique | matiere
+@tarif
+juste|correct|honnete|pas abuse|raisonnable = un prix couvrant coûts, temps réel et marge, cohérent avec le marché local et explicable en une phrase
+pas cher|accessible|petit prix|pour tout le monde = un prix d'entrée au-dessus du seuil de rentabilité, sur une offre au périmètre réduit plutôt qu'une remise
+cher|premium|haut de gamme|luxe|monter en gamme = un positionnement par la valeur : résultat garanti par écrit, délai court, finition soignée, prix rond affiché sans justification
+simple|clair|facile a comprendre = un prix unique tout compris, avec ce qui est inclus, ce qui ne l'est pas et le coût du supplément
+on comprend rien|flou|pas clair|usine a gaz = une grille illisible, à ramener à trois formules au plus, comparables ligne à ligne, sans frais découverts à la fin
+pro|serieux|carre = un devis détaillé : prestation, quantité, prix unitaire, acompte, délai, durée de validité et conditions de paiement
+j'ose pas|gene|genee|mal a l'aise|peur de demander = une gêne à lever par un prix dit en une phrase affirmative, puis un silence, sans excuse ni remise spontanée
+me faire avoir|me faire arnaquer|bosser pour rien|me brader = un tarif sous le prix plancher, là où la prestation coûte plus qu'elle ne rapporte, temps caché compris
+rentable|gagner ma vie|que ca paye|me faire de la thune = une marge nette positive après matériel, charges, impôts et heures non facturées, rapportée à l'heure travaillée
+faire fuir|qu'ils se barrent|perdre des clients|trop cher = un prix perçu sans repère de valeur, corrigé par une option d'entrée et un bénéfice nommé avant le montant
+qui donne envie|irresistible|offre de ouf|bon plan = une offre groupée à la valeur évidente, un prix d'ancrage affiché à côté et une limite réelle
+augmenter|monter mes prix|passer a plus = une hausse annoncée à l'avance, appliquée d'abord aux nouveaux clients, avec une date d'effet et une phrase de motif
+negoci\w*|marchand\w*|qui gratte|gratteurs? = une négociation où chaque concession s'échange contre une contrepartie : périmètre réduit, paiement comptant ou engagement plus long
+k: taux horaire réel, seuil de rentabilité, marge nette, prix plancher, prix d'ancrage, périmètre de la prestation, acompte, conditions de paiement, prix fondé sur la valeur, coût de revient
+? Qu'est-ce que tu vends exactement ? | Ce que je vends | matiere
+? Combien de temps ça te prend, trajets et préparation compris ? | Mon temps réel | duree
+? Combien ça te coûte en matériel ou en frais ? | Mes frais | budget
+? Qui sont tes clients, et dans quel coin ? | Mes clients et mon coin | personnes
+? Quel prix as-tu déjà demandé, et comment ont-ils réagi ? | Le prix que j'ai essayé | essai
+@affaires
+serieux|pro|credible|carre|qui tient la route = des hypothèses chiffrées et sourcées, un compte de résultat prévisionnel sobre et des risques nommés sans détour
+qui claque|percutant|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|impressionnant = une proposition de valeur en une phrase, un chiffre fort par page et une preuve client plutôt qu'un slogan
+convaincant|qui donne envie|convaincre|vendeur = un problème coûteux, une solution démontrée, une traction mesurable et une demande de financement précise
+simple|clair|en gros|sans blabla = une page unique : client, problème, offre, canal d'acquisition, prix, coûts et prochain test
+bullshit|du vent|bateau|blabla|creux = des affirmations sans chiffre ni client réel, remplacées par des faits observés et des ordres de grandeur
+on comprend rien|flou|c'est confus|brouillon = une offre mal définie, à reformuler : pour quel client, quel problème, quel résultat, à la place de quoi
+original|innovant|jamais vu|qui se demarque = un avantage concurrentiel difficile à copier : accès exclusif, coût plus bas, spécialisation étroite ou relation directe
+rentable|qui rapporte|faire du fric|de la thune = une marge unitaire positive, un coût d'acquisition récupéré rapidement et un seuil de rentabilité atteignable avec mes moyens
+voir gros|enorme|scal\w*|exploser|passer a l'echelle = une croissance où chaque vente supplémentaire coûte moins d'heures, avec un canal d'acquisition répétable et une rétention stable
+petit|tranquille|a cote|sans risque|pepere = une activité lancée à petite échelle, coûts fixes presque nuls, préventes avant stock et perte maximale fixée d'avance
+realiste|faisable|pas un reve|les pieds sur terre = un scénario prudent, fondé sur des ventes plausibles par semaine, un délai d'encaissement et une réserve de trésorerie
+rapide|vite|tout de suite|demain = un produit minimum vendable, proposé à de premiers clients réels avant tout logo, site ou statut élaboré
+nul|ca prend pas|ca marche pas|bide = un défaut d'adéquation entre l'offre et la demande, à localiser entre cible, problème, prix et canal
+ambitieux|voir grand|revolutionn\w*|licorne = un marché adressable estimé de bas en haut, une première niche dominée, puis une extension par étapes vérifiables
+k: proposition de valeur, segment de clientèle, marge unitaire, coût d'acquisition, seuil de rentabilité, trésorerie, avantage concurrentiel, produit minimum viable, hypothèse critique, étude de la concurrence
+? Qui paierait pour ça, concrètement ? | Mes clients | personnes
+? Combien peux-tu y mettre au départ ? | Ma mise de départ | budget
+? As-tu déjà vendu ou testé quelque chose ? | Ce que j'ai déjà testé | essai
+? Dans quelle ville ou quel pays tu te lances ? | Où je me lance | lieu
+? À qui montres-tu ce plan : banque, associé, toi seul ? | À qui je montre mon plan | but
+@musique
+qui claque|lourd|qui tape|sale|enerve = une basse 808 saturée, une caisse claire sèche, peu d'éléments et un flow calé sur le contretemps
+banger|tube|hit|qui reste en tete|entetant = un refrain mélodique court, une accroche répétée dès les premières secondes et un intervalle facile à chanter
+triste|qui fait pleurer|melancolique|sad = une tonalité mineure, un tempo lent, une voix proche du micro et une ligne mélodique descendante
+qui met les frissons|frissons|emouvant|touchant|puissant = une montée progressive, un silence avant le dernier refrain, puis des harmonies vocales ouvertes sur la note la plus haute
+joyeux|qui met de bonne humeur|feel good|ensoleille = une tonalité majeure, un tempo dansant, des accords à contretemps et un refrain repris en chœur
+chill|pose|tranquille|calme|lofi = un tempo modéré, une batterie feutrée, des accords de septième, un grain de bande et peu de mots
+qui fait danser|pour bouger|qui ambiance|festif = une pulsation régulière à quatre temps, une basse syncopée, une montée claire et une retombée franche au refrain
+sombre|dark|flippant|qui fait peur|glauque = un registre grave, des intervalles dissonants, une nappe tenue, beaucoup d'espace et une réverbération longue
+profond|qui a du sens|conscient|intelligent = une métaphore filée tenue jusqu'au bout, un point de vue assumé et un double sens qui se révèle au refrain
+original|pas cliche|pas bateau|jamais entendu = une image concrète et personnelle, une structure qui surprend une seule fois et un timbre inattendu dans l'arrangement
+cliche|cucul|gnangnan|nian.?nian|cringe = des rimes attendues et des sentiments nommés, remplacés par une scène vécue, un objet précis et des mots parlés
+drole|marrant|delire|parodie = un décalage entre un ton sérieux et un sujet dérisoire, des chutes en fin de vers et une surenchère par couplet
+flow|qui coule|fluide|ca glisse = des placements syllabiques réguliers, des rimes multisyllabiques et internes, des respirations prévues et peu de mots difficiles
+romantique|d'amour|mignon|doux = une adresse directe à la personne, un détail intime vrai, une mélodie souple et un arrangement acoustique dépouillé
+pro|bien produit|qui sonne pas amateur|propre = un arrangement aéré où chaque instrument garde son registre, une voix devant et une dynamique préservée
+k: accroche, couplet et refrain, pont, métrique syllabique, rimes internes, prosodie, progression d'accords, tonalité, tempo en BPM, arrangement
+? C'est quoi l'histoire ou l'émotion derrière ? | Ce que raconte ma chanson | matiere
+? À quel artiste ou morceau ça devrait ressembler ? | Mes références | style
+? C'est pour chanter toi-même, offrir ou publier ? | À quoi sert ma chanson | but
+? Combien de temps doit durer le morceau ? | La durée de mon morceau | duree
+? Tu as déjà un instrument, une prod ou un logiciel ? | Ce que j'ai pour composer | support
+@texte
+beau|joli|bien ecrit|qui a de la gueule = une prose rythmée, des verbes précis, des images concrètes et une phrase courte après chaque phrase longue
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees)|qui claque|percutant|punchy = une attaque nette, des phrases courtes à la voix active, un mot fort en fin de phrase et zéro remplissage
+pro|serieux|carre|soutenu = un registre courant soigné, un plan visible, des affirmations appuyées sur des faits et aucune familiarité
+simple|clair|facile a lire|comprehensible = une idée par phrase, des mots de tous les jours, l'ordre sujet, verbe, complément et des exemples concrets
+court|pas un pave|concis|droit au but = l'essentiel dès l'attaque, des paragraphes de trois phrases au plus et toute redite supprimée
+chiant|ennuyeux|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))plate?s?|mou|soporifique = à éviter : une généralité sans tension, faute de détail précis, de rythme varié et de question qui pousse à continuer
+drole|marrant|qui fait rire|avec de l'humour = un décalage entre le ton et le sujet, un comique de détail et la chute gardée pour la fin
+touchant|emouvant|triste|qui prend aux tripes = une émotion passée par un geste ou un objet, de la retenue et aucun sentiment nommé directement
+humain|naturel|pas robot\w*|pas ia|pas chatgpt = une voix singulière, des tournures parlées, une opinion assumée, des longueurs de phrases inégales et aucune formule passe-partout
+original|pas bateau|pas cliche|different = un angle resserré, une entrée inattendue et des images neuves plutôt que des expressions toutes faites
+moche|nul|mal ecrit|bof = à éviter : des répétitions, des verbes faibles, des transitions mécaniques et des adjectifs à la place des faits
+on comprend rien|embrouille|(?:(?<=trop )|(?<=tres )|(?<=est )|(?<=sont )|(?<=fait )|(?<=assez ))brouillon|confus = un fil conducteur perdu, à retrouver par une idée par paragraphe, des liens logiques explicites et des termes stables
+chaleureux|sympa|convivial|proche = une adresse directe au lecteur, un registre parlé mais soigné, et une attention concrète plutôt que des superlatifs
+convaincant|qui donne envie|vendeur|accrocheur = un bénéfice concret en ouverture, une preuve par argument, l'objection principale traitée et un seul appel à l'action
+fluide|qui coule|qui se lit tout seul = des enchaînements logiques sans connecteur lourd, des phrases de longueur variée et une lecture à voix haute sans accroc
+k: angle, accroche, fil conducteur, registre de langue, voix active, champ lexical, rythme des phrases, détail concret, transition, chute
+? Qui va lire ce texte ? | Mes lecteurs | personnes
+? Qu'est-ce que le lecteur doit penser ou faire après ? | L'effet que je cherche | but
+? Où sera-t-il publié ou lu ? | Où paraîtra mon texte | support
+? Quelle longueur maximum ? | Ma longueur maximum | duree
+? Quel fait ou quelle anecdote doit absolument y être ? | Ce que je veux y mettre | matiere
+@prevenir
+pro|serieux|carre|propre = un objet explicite, le fait et la nouvelle échéance en ouverture, un ton posé et une signature identifiable
+gentil|sympa|doux|avec tact|delicat = une annonce franche mais douce, la gêne causée reconnue en une phrase et une solution concrète juste après
+qu'ils m'en veuillent pas|sans enerver|que ca passe|pas les facher = la gêne concrète nommée, la responsabilité assumée en une phrase et un choix laissé à la personne
+court|rapide|vite fait|direct = quatre phrases au plus : le fait, ce qui change, ce qui est prévu, comment me joindre
+simple|clair|que tout le monde comprenne = une information par phrase, la date écrite en toutes lettres et la marche à suivre visible sans relecture
+honnete|franc|sans mentir|transparent = la vraie cause en une phrase, sans détail intime ni euphémisme, et l'incertitude dite quand elle existe
+pas a plat ventre|sans ramper|sans trop m'excuser|digne = une excuse unique et sobre, une cause sans justification en chaîne, puis immédiatement la solution
+rassurant|pas inquieter|pas faire paniquer|pas de panique = un ton calme, le périmètre exact du problème, ce qui ne change pas et la date du prochain point
+chaleureux|humain|pas froid|pas robot\w* = une adresse personnelle, une phrase d'empathie propre à leur situation et aucune formule administrative
+froid|sec|raide|administratif = une distance créée par le passif et les formules figées, là où une phrase à la première personne suffit
+langue de bois|faux.?cul|hypocrite|blabla = des formules d'évitement, remplacées par qui a fait quoi, ce qui change et à partir de quand
+on comprend rien|embrouille|pas clair = l'information principale noyée sous les explications, à remonter en première ligne avec la date et l'action attendue
+drole|leger|marrant|decontracte = une seule touche d'humour sur moi-même, jamais sur la gêne causée, une fois l'information essentielle donnée
+ferme|sans discuter|pas negociable|cash = une décision au présent, un motif bref, aucune formule hypothétique et la suite pratique déjà fixée
+k: objet explicite, information principale d'abord, nouvelle échéance, impact concret, excuse unique, solution de remplacement, action attendue, point de contact, ton posé
+? À qui l'annonces-tu, et vous vous connaissez comment ? | Les gens que je préviens | personnes
+? Que s'est-il passé, en une phrase ? | Ce que je dois annoncer | probleme
+? Quelle est la nouvelle date, si tu la connais ? | Ma nouvelle date | date
+? Qu'est-ce que tu peux leur proposer à la place ? | Ce que je peux proposer | matiere
+? Tu l'envoies par où : SMS, e-mail, affiche ? | Où je l'envoie | support
+@message
+naturel|normal|comme je parle|pas robot\w* = un registre parlé, des phrases courtes, des tournures à moi et aucune formule que je ne dirais pas
+gentil|sympa|doux|mignon = un ton chaleureux, une attention précise à la personne et une demande qui laisse la liberté de refuser
+pas relou|pas lourd|pas forceur|sans forcer = un message léger, une seule question ouverte, aucune relance cachée et une sortie facile pour l'autre
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|qui claque|smooth = une accroche personnelle tirée d'un détail partagé, une phrase de confiance tranquille et aucun compliment générique
+drole|marrant|qui fait rire|leger = une taquinerie complice sur un détail partagé, une chute courte et aucune blague à expliquer
+ferme|cash|direct|sans tourner autour = le fait, ma limite et ma demande en trois phrases au présent, sans insulte, reproche général ni justification
+froid|sec|distant|qu'(?:il|elle) comprenne = une réponse polie et brève, sans émoji ni question, qui clôt l'échange sans attaque
+pro|serieux|poli|respectueux = une formule d'appel adaptée, le motif dès la première phrase, une demande datée et une salutation simple
+touchant|du fond du coeur|sincere|emouvant = un souvenir précis, ce qu'il a changé pour moi, dit simplement, sans superlatif ni phrase de carte postale
+m'excuser|me rattraper|me faire pardonner|j'ai merde = des excuses entières : le tort nommé, son effet reconnu, aucun « mais », et une réparation concrète
+sans m'embrouiller|pas de drama|sans me prendre la tete|calmement = une formulation en « je », un seul fait précis, aucun « toujours » ni « jamais », et une proposition
+court|pas un pave|rapide|vite fait = deux à quatre phrases lisibles d'un coup d'œil sur un téléphone, avec la demande à la fin
+cringe|genant|malaisant|bizarre = une intensité trop forte pour la relation, une formule empruntée ou un compliment sur le physique
+passif.?agressif|mal pris|mal passer|mal interprete = un sous-entendu possible à l'écrit, levé par une intention dite clairement et une ponctuation neutre
+beau|bien ecrit|joli|romantique = une image simple et personnelle, un détail que seuls nous deux connaissons et une fin en suspens
+k: formulation en « je », demande unique, registre, accroche personnelle, ton neutre, limite claire, question ouverte, porte de sortie, relance, formule d'appel
+? À qui écris-tu, et c'est quoi votre relation ? | La personne à qui j'écris | personnes
+? Qu'est-ce que tu voudrais qu'il se passe après ? | Ce que j'espère | but
+? Où l'envoies-tu : SMS, WhatsApp, Insta, e-mail ? | Où je l'envoie | support
+? C'est quoi le dernier message échangé ? | Notre dernier échange | matiere
+? Vous vous dites tu ou vous ? | Notre façon de parler | style
+@nom
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|classe|qui claque|frais = deux syllabes marquées, des consonnes occlusives comme k, t ou p, une voyelle ouverte et un graphisme équilibré
+moderne|tendance|actuel = un mot court détourné de son sens, sans suffixe à la mode en « ly » ou « ify »
+original|unique|pas deja vu|different = un nom arbitraire ou évocateur, éloigné du champ lexical du secteur, facile à distinguer des concurrents
+simple|facile a retenir|qui reste en tete|memorable = trois syllabes au plus, une seule prononciation possible, une orthographe devinée à l'oreille et une image mentale nette
+pro|serieux|credible|solide = une sonorité stable, une racine reconnaissable, sans jeu de mots ni abréviation, à l'aise sur un contrat
+luxe|chic|elegant|haut de gamme|raffine = des voyelles longues et des consonnes douces, un patronyme ou un lieu réel, aucune mention du prix ou de la qualité
+drole|marrant|rigolo|decale = un jeu de mots compris du premier coup, un décalage avec le secteur et une blague encore supportable au centième emploi
+mignon|chou|kawaii|adorable = une syllabe redoublée, des sons en m, l, b ou ou, une finale en « i » et une image de petite taille
+badass|qui fait peur|menacant|dark|sombre = des sons durs en r, k ou g, un mot bref lié à la nuit, au métal ou au prédateur
+chaleureux|humain|familial|convivial = un prénom, un surnom ou un objet de la maison, dit avec un article, comme une adresse d'habitués
+nul|trop bateau|bof|deja vu|cliche = à éviter : un nom descriptif interchangeable, un mot anglais passe-partout ou une contraction des mots attendus du secteur
+poetique|joli|beau|doux a l'oreille = une allitération discrète, un mot rare mais transparent, et une image sensorielle plutôt qu'une idée abstraite
+qui veut dire quelque chose|qui a du sens|profond|une histoire = une étymologie ou une anecdote vraie, racontable en une phrase, qui relie le nom au projet
+international|qui passe en anglais|qui marche partout|dans toutes les langues = une prononciation stable d'une langue à l'autre, sans accent ni son rare, et aucun sens gênant à l'étranger
+imprononcable|trop long|complique|on comprend rien = à éviter : une hésitation à l'oral ou à l'épellation, causée par des lettres muettes, un sigle ou plus de quatre syllabes
+k: nom évocateur, nom arbitraire, mot-valise, sonorité, test du téléphone, distinctivité, registre, champ lexical, disponibilité de la marque, nom de domaine
+? C'est pour nommer quoi exactement ? | Ce que je veux nommer | matiere
+? Y a-t-il un mot ou une lettre à garder dedans ? | Ce qui doit y être | matiere
+? Quels noms aimes-tu déjà, même ailleurs ? | Les noms que j'aime | style
+? Quels noms as-tu déjà écartés, et pourquoi ? | Les noms que j'ai écartés | essai
+? Où le verra-t-on : enseigne, appli, jeu, réseaux ? | Où on verra mon nom | support
+@reviser
+simple|facile|pour les nuls|comme si j'avais 5 ans = une idée à la fois, une analogie du quotidien, puis le terme exact, sans prérequis supposé acquis
+clair|que je comprenne|limpide = un exemple concret résolu pas à pas, la raison de chaque étape et la règle énoncée seulement après
+je comprends rien|on comprend rien|je suis largue\w*|je suis perdu\w* = un prérequis manquant à retrouver, puis une reprise depuis le dernier point maîtrisé, sans saut d'étape
+rapide|vite|au dernier moment|pour demain = les notions les plus rentables à l'examen, en séances courtes de rappel actif, sans relecture passive
+retenir|par coeur|que ca rentre|me souvenir = du rappel actif, des révisions espacées, des cartes question-réponse et un moyen mnémotechnique par liste
+efficace|qui marche|sans perdre de temps = de l'autotest avant relecture, une pratique entrelacée et les erreurs reprises en priorité
+pas chiant|fun|pas ennuyeux|pas relou|ludique = des défis courts, des énigmes à deviner avant l'explication, des exemples insolites et des progrès visibles
+nul|je suis nul|une quiche|une bille = des erreurs qui viennent d'une ou deux confusions précises, repérables sur des exercices corrigés
+court|une fiche|resume|l'essentiel = une fiche d'une page : définitions exactes, formules avec unités, un exemple type et le piège classique
+complet|a fond|tout le programme|en profondeur = les notions du programme classées par dépendance, du prérequis au cas difficile, avec un exercice type chacune
+dur|niveau examen|comme au bac|des vrais exos = des exercices au format de l'épreuve, en temps limité, avec barème, distracteurs plausibles et corrigé séparé
+tout melanger|je melange|je confonds|m'embrouiller = deux notions voisines à départager par un tableau de contraste, un critère de tri et un contre-exemple chacune
+bien explique|comme un bon prof|prof sympa|pedagogue = un étayage progressif : exemple entièrement résolu, exemple à compléter, puis exercice seul
+stress\w*|angoiss\w*|je panique|pression = une épreuve à apprivoiser : questions sûres d'abord, méthode écrite d'avance et entraînement en conditions réelles
+k: rappel actif, répétition espacée, exemple résolu, prérequis, erreur fréquente, pratique entrelacée, étayage, contre-exemple, exercice type, corrigé détaillé
+? C'est quand, ton contrôle ou ton examen ? | La date de mon examen | date
+? Tu es en quelle classe ou à quel niveau ? | Mon niveau | matiere
+? À quel endroit précis tu bloques ? | Ce qui me bloque | probleme
+? Combien de temps par jour peux-tu réviser ? | Mon temps de révision | duree
+? Ce sera quoi comme épreuve : QCM, rédaction, oral ? | Le format de mon épreuve | support
+@sport
+intense|qui defonce|qui fait mal|hardcore|violent = des séries proches de l'échec, une à deux répétitions en réserve, un repos maîtrisé et une technique qui reste propre
+facile|tranquille|doux|debutant\w* = des mouvements de base au poids du corps, une intensité permettant de parler et un volume réduit les premières semaines
+rapide|vite fait|pas le temps|express = une séance en circuit ou en supersets, centrée sur des mouvements polyarticulaires, échauffement compris
+efficace|qui marche|sans perdre de temps = des exercices polyarticulaires, une surcharge progressive mesurable et chaque groupe musculaire travaillé plusieurs fois par semaine
+muscle\w*|baleze|costaud|prendre de la masse|sec et muscle = un objectif d'hypertrophie : volume hebdomadaire suffisant, séries exigeantes, surcharge progressive et apport protéique régulier
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|beau corps|physique de ouf|bien foutu\w* = des proportions équilibrées : épaules, dos et jambes développés ensemble, avec une posture ouverte et un gainage solide
+maigrir|perdre du gras|secher|perdre du bide = une perte de graisse progressive, avec muscle préservé par le renforcement et activité quotidienne en hausse, sans promesse localisée
+pas chiant|pas ennuyeux|fun|varie = une trame stable avec variantes d'exercices, de petits records à battre et un format qui change selon les jours
+cardio|du souffle|endurant\w*|tenir plus longtemps = une base d'endurance fondamentale à allure de conversation, complétée par un peu de fractionné
+sans me blesser|safe|sans me niquer|fragile = un échauffement spécifique, une amplitude sans douleur, une charge augmentée par petits paliers et des appuis stables
+je stagne|ca bouge plus|aucun resultat|nul = à éviter : un plateau lié à une charge inchangée, une récupération insuffisante ou un suivi absent
+pro|serieux|comme un athlete|carre = une programmation par cycles, avec charges notées, effort perçu, semaine allégée et objectif mesurable
+tenir|pas lacher|motivant|regulier = une fréquence réaliste, des créneaux fixes, une séance courte de secours et des progrès notés
+souple|m'assouplir|moins raide|plus mobile = un travail de mobilité active, des amplitudes complètes contrôlées et des étirements progressifs hors douleur
+k: surcharge progressive, séries et répétitions, répétitions en réserve, temps de repos, mouvement polyarticulaire, tempo, endurance fondamentale, fractionné, échauffement spécifique, semaine allégée
+? C'est quoi ton but, et pour quand ? | Mon but | but
+? Combien de séances par semaine, et de quelle durée ? | Mes séances par semaine | duree
+? Tu as quel matériel, et tu t'entraînes où ? | Mon matériel et mon lieu | lieu
+? As-tu une douleur ou une ancienne blessure ? | Mes douleurs | probleme
+? Tu fais quoi comme sport en ce moment ? | Mon niveau actuel | essai
+@commerce
+qui marche|efficace|qui cartonne|qui fait venir = une action reliée à un chiffre suivi : passages, taux de conversion, panier moyen ou retours dans le mois
+original|pas deja vu|different|qui se demarque = une signature propre au lieu : un produit phare, un rituel d'accueil ou un rendez-vous fixe
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|classe|instagrammable|qui claque = une vitrine à point focal unique, un éclairage dirigé, une palette tenue et un coin qui donne envie de photographier
+chaleureux|convivial|cosy|comme a la maison = un accueil dans les premières secondes, une lumière chaude, des prénoms retenus et une circulation facile
+pas cher|avec rien|petit budget|sans me ruiner = des leviers sans achat : vitrine, placement en rayon, fichier clients, partenariat voisin et bouche-à-oreille
+rapide|vite|tout de suite|ce mois.ci = une action prête en quelques jours avec le stock présent, mesurable dès la première semaine
+pro|serieux|carre = un accueil constant, des prix affichés, un étiquetage uniforme, des horaires fiables et une réponse rapide aux avis
+vide|desert|y a personne|mort|calme plat = une fréquentation faible à un créneau précis, à distinguer d'un problème de visibilité, d'offre ou de prix
+fideliser|qu'ils reviennent|des habitues = une raison datée de revenir : programme de fidélité simple, nouveauté régulière ou réservation prise avant le départ
+luxe|haut de gamme|premium|chic = une sélection courte, beaucoup d'espace autour des produits, un service personnalisé et aucune affiche de remise
+moche|vieillot|ringard|ca fait vieux = à éviter : une façade illisible, un éclairage plat, des affiches accumulées et une offre sans hiérarchie visible
+pas forceur|pas vendeur de tapis|sans forcer|pas agressif = une vente par le conseil : question ouverte sur l'usage, deux options au plus et droit de repartir sans rien
+vendre plus|plus de thune|gagner plus|faire du chiffre = un panier moyen relevé par la vente complémentaire, une offre groupée et des produits à forte marge mieux placés
+simple|clair|facile a gerer|pas prise de tete = une offre courte, une règle expliquée en une phrase et une action tenable par l'équipe présente aux heures pleines
+trop bateau|deja vu|bidon|nul = à éviter : une promotion copiable par n'importe quel voisin, sans lien avec la clientèle, le lieu ou le savoir-faire
+k: panier moyen, taux de conversion, zone de chalandise, fidélisation, vente complémentaire, produit d'appel, marge brute, heures creuses, merchandising, bouche-à-oreille
+? Tu vends quoi, et où ? | Mon commerce | lieu
+? Qui vient chez toi aujourd'hui ? | Mes clients actuels | personnes
+? Quel jour ou quel moment est trop calme ? | Mes moments creux | probleme
+? Combien peux-tu y mettre ce mois-ci ? | Mon budget | budget
+? Qu'est-ce que tu as déjà essayé ? | Ce que j'ai déjà essayé | essai
+@voyage
+tranquille|chill|pose|sans courir|pepere = un rythme lent : une activité phare par jour, un seul camp de base, des matinées libres et des trajets courts
+de ouf|incroyable|dingue|inoubliable|magique = un temps fort rare par étape, placé à la bonne heure de lumière et loin du pic d'affluence
+authentique|local|pas touristique|hors des sentiers = des quartiers habités, des marchés du matin, des tables à carte courte fréquentées par les gens du coin
+attrape.?touristes?|trop de monde|bonde|blinde = une affluence à contourner par l'ouverture, la fin de journée, la basse saison ou un site voisin comparable
+pas cher|petit budget|a l'arrache|routard|fauche = des transports en commun, un hébergement simple bien desservi, des repas de marché et des visites gratuites
+luxe|chic|haut de gamme|se faire plaisir = une adresse de caractère, un emplacement central, des transferts privés et une table réservée à l'avance
+romantique|en amoureux = des lieux calmes à l'heure dorée, une petite adresse intime, des promenades à pied et peu de contraintes horaires
+aventure|sauvage|sensations|qui bouge = des itinéraires de randonnée ou d'eau adaptés au niveau, un dénivelé annoncé, une météo surveillée et une solution de repli
+avec les gosses|avec les enfants|familial|en famille = des étapes courtes, une aire de jeu ou une baignade par jour, des siestes possibles et des repas à heure fixe
+beau|joli|depaysant|instagrammable = des points de vue orientés selon la lumière, une architecture ou un paysage typés, et une ambiance différente de chez moi
+bien manger|bouffer|se regaler|foodie = des spécialités régionales à leur saison, un marché couvert, des petites tables locales et un repas marquant par jour
+bien organise|carre|optimise|sans galere = un itinéraire en boucle, regroupé par quartier, avec temps de correspondance, réservations et marge quotidienne
+fete|faire la fete|qui ambiance|soiree\w* = un quartier animé accessible à pied, des horaires locaux de sortie, un retour nocturne sûr et des matinées tardives
+pas chiant|pas ennuyeux|pas un truc de vieux|pas que des musees = une alternance de quartiers vivants, de plein air, de goût et d'expériences à faire plutôt qu'à regarder
+en securite|safe|pas craignos|sans risque = des quartiers bien desservis le soir, un hébergement bien noté, des arnaques locales connues et des consignes officielles à jour
+k: camp de base, itinéraire en boucle, basse saison, temps de trajet porte à porte, heure dorée, affluence, correspondance, réservation obligatoire, solution de repli, marge quotidienne
+? Tu pars quand, et combien de jours ? | Mes dates | date
+? D'où pars-tu, et avec quel moyen de transport ? | Mon point de départ | support
+? Qui part avec toi, et y a-t-il des enfants ? | Avec qui je pars | personnes
+? Combien veux-tu dépenser au total ? | Mon budget total | budget
+? Quel est le moment à ne rater sous aucun prétexte ? | Ce que je veux absolument faire | but
+@fete
+inoubliable|de ouf|incroyable|qu'on s'en souvienne = un temps fort unique préparé en secret, placé au moment où tout le monde est présent, et une trace à garder
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|classe|qui claque = un fil conducteur visuel : deux ou trois couleurs, une lumière chaude tamisée et une table de fête comme point focal
+simple|sans prise de tete|a la cool|tranquille = un buffet froid préparé la veille, des boissons en libre-service, une playlist prête et peu de service
+original|pas banal|different|pas deja vu = un thème tiré de la vie de la personne fêtée, présent dans l'invitation, le repas et une activité
+qui ambiance|que ca bouge|qui met le feu|festif = une montée progressive : accueil en musique douce, brise-glace, repas, puis piste dégagée et morceaux connus de tous
+sans malaise|pas de malaise|pas genant|pas gener|pas cringe = des animations facultatives et collectives, courtes, sans personne mise seule devant tout le monde
+pas chiant|pas ennuyeux|pas mou|pas ringard = un déroulé en séquences courtes, sans temps mort, une activité en autonomie et un espace pour discuter
+chaleureux|convivial|intime|en famille = une grande table ou des assises regroupées, un éclairage doux, des plats à partager et un mot pour chacun
+pas cher|petit budget|sans me ruiner|fauche = une formule où chacun apporte un plat attribué, un lieu gratuit et une dépense concentrée sur un seul élément marquant
+mignon|girly|kawaii|trop chou = des teintes pastel, des formes rondes, des petits formats sucrés et des détails faits main au nom de la personne
+chic|elegant|luxe|raffine = une palette sobre, de la vaisselle assortie, des bouchées soignées, un service rythmé et un code vestimentaire annoncé
+pour les petits|pour les gosses|pour les enfants = des ateliers courts adaptés à l'âge, un goûter tôt, un coin calme et une surveillance répartie entre adultes
+surprise|en cachette|en scred|en douce = un prétexte crédible, un complice auprès de la personne, une heure d'arrivée des invités avancée et un canal de discussion séparé
+emouvant|touchant|qui fait pleurer|du fond du coeur = un hommage bref et personnel : photos choisies, message de proches et quelques mots dits juste avant le gâteau
+bien organise|carre|sans stress|sans galere = un rétroplanning, une tâche par responsable nommé, des quantités par personne et un plan de pluie
+k: fil conducteur, déroulé horaire, temps fort, brise-glace, rétroplanning, quantités par personne, buffet, allergies et régimes, lumière d'ambiance, plan de repli
+? C'est quand, et à quelle heure ? | Ma date et mon heure | date
+? Vous serez combien, avec combien d'enfants ? | Mes invités | personnes
+? Où ça se passe, et peut-on y faire du bruit ? | Le lieu de ma fête | lieu
+? Combien veux-tu dépenser en tout ? | Mon budget | budget
+? Pour qui est la fête, et qu'est-ce qu'il ou elle adore ? | Pour qui je fais la fête | style
+@cuisine
+trop bon|super bon|qui tue|une tuerie|delicieux = un assaisonnement équilibré entre sel, acide, gras et umami, avec un contraste de textures et une cuisson juste
+simple|facile|pas prise de tete|je sais pas cuisiner = peu d'ingrédients, un seul récipient, aucune technique délicate et des repères de cuisson visibles à l'œil
+rapide|vite fait|express|pas le temps = un temps réel court, épluchage compris, avec une cuisson vive et des étapes menées en parallèle
+pas cher|fauche|fin de mois|petit budget = des légumes secs, des œufs, des produits de saison et du placard, avec les restes réutilisés
+qui en jette|styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|beau|joli|impressionnant = un dressage en hauteur, une sauce brillante, une touche de vert frais et des bords d'assiette nets
+healthy|sain|leger|equilibre = une moitié d'assiette de légumes, une source de protéines, un féculent peu raffiné et un gras de cuisson mesuré
+reconfortant|comme chez mamie|doudou|qui rechauffe = une cuisson lente, un jus réduit, une texture fondante et des aromates revenus doucement au départ
+gourmand|cochon|bien gras|degoulinant = un cœur fondant, une croûte dorée, une sauce liée et une pointe d'acide contre la lourdeur
+fade|pas de gout|sans gout|ca manque de quelque chose = à éviter : un manque de sel, d'acidité ou de coloration
+rate|degueu\w*|crame|trop sec|une semelle = un défaut de température ou de durée, évitable par un feu adapté, une cuisson à cœur contrôlée et un temps de repos
+original|qui change|pas toujours pareil|different = un classique décalé par une épice, une texture ou une cuisson inattendue, sans ingrédient introuvable
+epice\w*|qui pique|qui arrache|releve = des épices torréfiées, un piment dosé à part et une base grasse ou lactée pour l'arrondi
+moelleux|fondant|qui fond|aerien = une pâte peu travaillée, une cuisson arrêtée tôt, une humidité préservée et des blancs incorporés délicatement
+croustillant|croquant|qui croustille|crunchy = une surface bien sèche, un four ou une matière grasse très chaude, de l'espace entre les pièces et un service immédiat
+pour les gosses|que les enfants mangent|difficiles? = des saveurs douces, des morceaux réguliers, une texture familière et une sauce servie à part
+k: assaisonnement, réaction de Maillard, déglaçage, cuisson à cœur, temps de repos, mise en place, réduction, émulsion, équilibre sel et acide, dressage
+? Vous serez combien à table ? | Le nombre de mes convives | personnes
+? Y a-t-il des allergies ou des choses que vous ne mangez pas ? | Ce que nous ne mangeons pas | probleme
+? Combien de temps as-tu, tout compris ? | Mon temps en cuisine | duree
+? Qu'est-ce que tu as déjà dans tes placards ? | Ce que j'ai déjà | matiere
+? Tu as quoi pour cuire : four, plaques, airfryer ? | De quoi je dispose pour cuire | support
+@achat
+de qualite|vraiment bien|un bon|une tuerie = un modèle fiable pour mon usage, bien noté sur la durée par des tests indépendants et réparable
+pas cher|bon plan|petit prix|le moins cher = le coût total de possession le plus bas : prix, consommables, énergie, entretien et durée de vie probable
+rapport qualite.?prix|qui vaut le coup|rentable = le point où payer davantage n'apporte plus de gain perceptible pour mon usage
+solide|qui dure|increvable|costaud|qui lache pas = une construction robuste, des pièces détachées disponibles, une garantie longue et peu de pannes connues
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|beau|classe|design = une ligne sobre, des finitions soignées, des matériaux agréables et une couleur facile à accorder chez moi
+moche|cheap|qui fait toc|plastoc = un plastique fin et brillant, des jeux d'assemblage visibles, des boutons mous et un placage imité
+simple|facile a utiliser|pour ma grand.?mere|sans prise de tete = une prise en main sans notice, peu de réglages, des commandes physiques lisibles et aucune application obligatoire
+puissant|qui envoie|une bete|monstre = des performances soutenues dans la durée, mesurées sur mes usages réels plutôt que sur la fiche technique
+rapide|fluide|qui rame pas|qui lag pas = une réactivité mesurée au quotidien : temps d'ouverture, mémoire suffisante, stockage rapide et aucune surchauffe
+silencieux|pas de bruit|discret = un niveau sonore mesuré en décibels à pleine charge, sans sifflement aigu ni vibration
+petit|leger|pas encombrant|compact = un encombrement réel mesuré, câbles et dégagement compris, un poids facile à porter et un rangement prévu
+arnaque\w*|me faire avoir|piege|entube\w* = des signaux précis : vendeur inconnu, faux prix barré, avis groupés, garantie floue, abonnement caché
+serieux|fiable|de confiance|pro = une marque au service après-vente joignable, des mises à jour suivies et des retours acceptés sans discussion
+le meilleur|le top|au top|le mieux = le premier choix pour mon usage précis, avec son défaut principal et le cas où un autre passe devant
+je suis perdu\w*|on comprend rien|trop de choix|j'y connais rien = un choix à réduire à trois critères décisifs, traduits en effets concrets, puis à deux ou trois modèles
+k: coût total de possession, critère éliminatoire, usage principal, réparabilité, garantie, tests indépendants, rapport qualité-prix, reconditionné, compatibilité, valeur de revente
+? Combien veux-tu mettre au maximum ? | Mon budget maximum | budget
+? Tu vas t'en servir pour quoi, et à quelle fréquence ? | Mon usage | but
+? Qu'est-ce qui t'agace dans celui que tu as ? | Ce qui m'agace aujourd'hui | probleme
+? Avec quoi doit-il être compatible ? | Ce que j'ai déjà | matiere
+? Dans quel pays achètes-tu, et neuf ou occasion ? | Où j'achète | lieu
+@resume
+court|rapide|vite fait|en deux mots = une synthèse exécutive de cinq lignes : conclusion, deux ou trois faits décisifs, chiffre clé
+simple|facile a comprendre|pour les nuls|vulgaris\w* = des mots courants, chaque terme technique défini à sa première apparition, sans perte de sens ni de nuance
+clair|lisible|bien organise|propre = une pyramide inversée, des intertitres informatifs, une idée par point et des formulations parallèles
+complet|sans rien oublier|a fond|detaille = la structure du document respectée, chaque thèse avec sa preuve principale, ses chiffres et ses réserves
+l'essentiel|le plus important|le principal|le gros du \w+ = les idées porteuses seulement : thèse, arguments décisifs, conséquences, sans exemples ni digressions
+pro|serieux|carre|pour mon chef = une note de synthèse neutre : contexte en une phrase, constats chiffrés, points ouverts et décisions attendues
+on comprend rien|imbuvable|trop long|du charabia|pave = un texte dense à démêler : thèse d'abord, étapes du raisonnement ensuite, jargon traduit
+fidele|sans inventer|exact|sans deformer = des propos attribués à leur auteur, des chiffres recopiés avec unité et date, aucun ajout extérieur
+neutre|objectif|sans avis|sans prendre parti = les faits distincts des opinions, chaque position rendue avec le même soin et aucun adjectif de jugement
+pas chiant|pas ennuyeux|vivant|qui se lit bien = une ouverture sur le point le plus surprenant, des verbes d'action et une progression logique sans énumération mécanique
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es)|beau|joli|visuel = une hiérarchie typographique nette, un tableau quand des éléments se comparent, du blanc et peu de gras
+pour reviser|a apprendre|a retenir|fiche = une fiche mémorisable : notions clés, définitions exactes, dates ou formules, liens de cause à effet
+flou|trop vague|bateau|creux = des généralités sans information, là où il faut un nom, un chiffre, une date ou une conséquence
+pour decider|quoi faire|a quoi ca sert|concretement = les conclusions utiles à une décision : options, conséquences, risques, échéances et informations manquantes
+k: synthèse exécutive, thèse principale, pyramide inversée, idée porteuse, fait et opinion, chiffre clé, point ouvert, attribution des propos, nuance, taux de compression
+? Pour qui est ce résumé ? | Mes lecteurs | personnes
+? Qu'est-ce que tu dois décider ou faire avec ? | À quoi il me sert | but
+? Quelle longueur maximum ? | Ma longueur maximum | duree
+? Quelle partie t'intéresse le plus ? | Ce qui m'intéresse le plus | matiere
+? Tu connais déjà le sujet, un peu, ou pas du tout ? | Ce que je sais déjà | style
+@panne
+simple|facile|j'y connais rien|pour les nuls = des vérifications sans outil, dans l'ordre, avec l'emplacement exact du bouton et le résultat attendu
+rapide|vite|en urgence|tout de suite = d'abord un contournement qui rend l'appareil utilisable, puis la recherche de la cause
+ca marche pas|marche plus|foire|merde|deconne = un symptôme à préciser : moment d'apparition, message exact, voyant, bruit et dernière chose modifiée
+bizarre|chelou|n'importe quoi|fait des siennes = un défaut intermittent, à relier à une condition précise : chaleur, charge, câble, réseau ou programme ouvert
+lent|rame|lag\w*|a la ramasse|a l'agonie = un goulot d'étranglement à isoler entre mémoire, stockage presque plein, surchauffe, réseau et programmes au démarrage
+mort|hs|foutu|creve|kaput|naze = une absence totale de réaction, à départager entre alimentation, batterie, affichage et carte électronique
+bruit bizarre|bruit chelou|fait du bruit|grince|claque = un bruit caractérisé par son type, son moment et son rythme, indice d'un roulement, d'un jeu ou d'un corps étranger
+chauffe|brulant|surchauffe|sent le brule = un signe d'arrêt immédiat : appareil hors tension, débranché, sans nouvel essai avant contrôle
+sans tout perdre|perdre mes (?:photos|donnees|fichiers|trucs) = des données mises en sécurité avant toute manipulation, sans réinitialisation, formatage ni réparation du disque prématurés
+sans tout casser|sans rien casser|sans risque|sans demonter = des gestes réversibles seulement, réglage d'origine noté, garantie préservée et appareil jamais ouvert
+pour de bon|definitif|que ca revienne pas|une fois pour toutes = la cause racine corrigée plutôt que le symptôme, puis un test dans les conditions exactes de la panne
+pas cher|sans payer|sans reparateur|moi.?meme = les causes gratuites écartées d'abord, puis le prix de la pièce comparé à celui de l'appareil
+ca vaut le coup|changer ou reparer|en racheter|a jeter = un arbitrage entre coût de réparation, âge, valeur de remplacement et garantie encore valable
+j'ai tout essaye|rien ne marche|rien n'y fait|desespere = des essais dispersés, à reprendre par élimination : un seul facteur changé à la fois, chaque résultat noté
+on comprend rien|message bizarre|code chelou = un message d'erreur à recopier mot pour mot, puis à traduire en langage courant avec sa cause la plus probable
+k: symptôme exact, cause racine, diagnostic par élimination, message d'erreur, test croisé, redémarrage complet, sauvegarde préalable, défaut intermittent, geste réversible, garantie
+? C'est quel appareil, avec la marque et le modèle ? | Mon appareil | matiere
+? Qu'est-ce qui se passe exactement, ou quel message s'affiche ? | Ma panne | probleme
+? Depuis quand, et qu'est-ce qui a changé juste avant ? | Depuis quand j'ai ce problème | date
+? Qu'est-ce que tu as déjà essayé ? | Ce que j'ai déjà essayé | essai
+? Y a-t-il dedans des fichiers que tu ne peux pas perdre ? | Ce que je dois sauver | but
+@image
+beau|joli|magnifique|sublime = une composition lisible à point focal unique, une lumière directionnelle douce, une palette restreinte et de l'espace négatif
+styl(?:e(?<!\ble style)(?<!\bun style)(?<!\bce style)(?<!\bdu style)(?<!\bmon style)(?<!\bson style)(?<!\bmeme style)(?! (?!(?:avec|et|mais|pour|qui|comme|dans|sur|en|a)\b)\w)|ee|es|ees)|qui claque|de ouf|qui en jette = un cadrage affirmé en contre-plongée, un contraste de valeurs marqué, une couleur d'accent et une silhouette nette
+realiste|qui fait vrai|comme une vraie photo|photorealiste|pas fake = une lumière motivée, une faible profondeur de champ, des textures imparfaites, un grain fin et des ombres de contact justes
+cinema\w*|comme dans un film|cinematique|epique = un format large 2.39:1, une lumière latérale motivée, une brume légère, des plans étagés et un étalonnage à deux teintes
+sombre|dark|qui fait peur|flippant|glauque = un éclairage en clair-obscur, une source unique, des noirs profonds, une silhouette partiellement cachée et des teintes froides désaturées
+mignon|chou|kawaii|adorable|cute = des proportions rondes, une grosse tête, de grands yeux espacés, des teintes pastel et une lumière diffuse
+colore|flashy|qui pete|vif|pop = deux couleurs complémentaires saturées, des aplats francs, un neutre pour le repos de l'œil et un contraste de valeurs lisible
+moderne|clean|epure|minimaliste = un sujet isolé, un grand espace négatif, des formes géométriques simples, deux ou trois teintes et une ombre douce
+moche|rate|degueu\w* = à éviter : une anatomie incohérente, une lumière sans direction, des couleurs boueuses, un fond chargé ou un sujet noyé
+fait ia|ca fait ia|trop lisse|plastique|generique = à éviter : une peau sans texture, un éclairage uniforme, une symétrie parfaite et un flou décoratif, au lieu d'un regard et de matières usées
+triste|melancolique|touchant|emouvant|nostalgique = un sujet petit dans le cadre, une lumière rasante de fin de jour, des teintes sourdes et un geste retenu
+chaleureux|cosy|doux|apaisant = une lumière dorée et basse, une température de couleur chaude, des matières textiles visibles et des contours adoucis
+dynamique|qui bouge|violent|plein d'energie|bagarre = une ligne de force diagonale, une pose en déséquilibre, un raccourci marqué, un flou de mouvement ciblé et des débris en premier plan
+pro|luxe|haut de gamme|pub|magazine = une prise de vue de studio, une grande source diffuse, un liseré de contour, des reflets contrôlés et un fond uni
+original|pas cliche|pas banal|different = un point de vue inhabituel, une association d'objets inattendue mais lisible et une matière étrangère au sujet
+k: plan et cadrage, angle de prise de vue, focale, profondeur de champ, lumière principale et contre-jour, température de couleur, palette restreinte, espace négatif, rendu des matières, format d'image
+? Qu'est-ce qu'on doit voir en premier ? | Mon sujet principal | matiere
+? Où va servir l'image, et dans quel format ? | Où ira mon image | support
+? Une image, un film ou un artiste dont tu aimes le rendu ? | Mes références visuelles | style
+? Qu'est-ce qu'on ne doit surtout pas y voir ? | Ce qu'on ne doit pas voir | probleme
+? Qu'est-ce qui n'allait pas dans tes essais d'avant ? | Mes essais ratés | essai

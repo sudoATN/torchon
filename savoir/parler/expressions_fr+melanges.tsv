@@ -1,0 +1,21 @@
+(?<!dire )(?<!dire quoi )(?<!mot )(?<!mots )(?<!quoi )(?<!signifie )(?<!expression )(?<!traduis )(?<!traduire )(?<!ecrit )(?<!ecris )(?<!dit )(?<!titre )(?<!phrase )(?<!phrases )(?<!: )(?<!")(?<!“)(?<!«)(?<!« )(?<!\()(?<!comme )(?:wallah|wallahi|wallaye|wallai|walah|wlh|wllh|wllah|wlah|vallah|vallahi|vallaha)(?: (?:billah|bilah|la3dim|l'?adim|al azim|el adim|la vie))?(?! (?:(?:ca |cela )?(?:veut|veux|signifie)|en (?:francais|arabe|russe|anglais|polonais|italien|espagnol|turc|portugais)|c'est (?:quoi|de l|du|une? )|ecrit|dessus|(?:sur|dans) (?:le|la|mon|un)\b)|[\"”»)]| »)	franchement
+(?<!dire )(?<!dire quoi )(?<!mot )(?<!mots )(?<!quoi )(?<!signifie )(?<!expression )(?<!traduis )(?<!traduire )(?<!ecrit )(?<!ecris )(?<!dit )(?<!titre )(?<!phrase )(?<!phrases )(?<!: )(?<!")(?<!“)(?<!«)(?<!« )(?<!\()(?<!comme )sur le coran(?: de la mecque)(?: je (?:te )?jure)?(?! (?:(?:ca |cela )?(?:veut|veux|signifie)|en (?:francais|arabe|russe|anglais|polonais|italien|espagnol|turc|portugais)|c'est (?:quoi|de l|du|une? )|ecrit|dessus|(?:sur|dans) (?:le|la|mon|un)\b)|[\"”»)]| »)	franchement
+(?<!dire )(?<!dire quoi )(?<!mot )(?<!mots )(?<!quoi )(?<!signifie )(?<!expression )(?<!traduis )(?<!traduire )(?<!ecrit )(?<!ecris )(?<!dit )(?<!titre )(?<!phrase )(?<!phrases )(?<!: )(?<!")(?<!“)(?<!«)(?<!« )(?<!\()(?<!comme )(?<!de )(?<!bobr )(?<!bober )(?:cyka blyat|suka blyat|cyka|blyat|bliat|kurwa mac|kurwa|nardinamouk|nardin amouk|zebi|zebbi|zeubi|3asba|siktir|foda se|puta que pariu|caralho|de puta madre que|hijo de puta|puta madre|porca miseria|porca puttana|porco dio|che cazzo|cazzo|vaffanculo|so eine scheisse|verdammte scheisse|scheisse|gopfertam+i|gopfriedstutz)(?! (?:(?:ca |cela )?(?:veut|veux|signifie)|en (?:francais|arabe|russe|anglais|polonais|italien|espagnol|turc|portugais)|c'est (?:quoi|de l|du|une? )|ecrit|dessus|(?:sur|dans) (?:le|la|mon|un)\b)|[\"”»)]| »),?	
+(?<!le )(?<!un )(?<!ce )(?<!du )(?<!pro )quid(?= (?:de|du|des) | d')	qu'en est-il
+(?:ana )?(?:bghit|bghite|nheb|n7eb|nhab) (?:nakteb|nekteb|nketeb)	je veux écrire
+(?:ana )?(?:bghit|bghite)(?= (?:une? |des |le |la |les |mon |ma |mes |faire |que ))	je veux
+(?:nheb|n7eb|nhab)(?= (?:une? |des |le |la |les |mon |ma |mes |faire |que ))	je veux
+(?:ana )?3(?:a)?ndi(?= (?:une? |des |deux |trois |\d|exam|rdv|rendez|controle|cours|besoin|mochkil|mouchkil|probleme|pas ))	j'ai
+(?:ma ?)?makach (?:mochkil|mouchkil)|ma ?kayn(?:ch|sh)? (?:mochkil|mouchkil)|mafi (?:mochkil|mouchkil|mushkila)	aucun problème
+(?:kayn|kayen|kayna) (?:chi |wahed |un )?(?:probleme|mochkil|mouchkil|mochkila|mouchkila|mochkel|bug|bugs)(?: (?:f|fi|dans)(?= (?:le |la |les |l'|mon |ma |mes |ce |cette )))	il y a un problème dans
+(?:kayn|kayen) (?:chi |wahed |un )?(?:probleme|mochkil|mouchkil|mochkila|mouchkila|mochkel|bug|bugs)	il y a un problème
+(?:ana )?ma ?(?:fhemt|fhamt|fhmt)(?:ch|sh|ech)? (?:walou|wallou|oualou|rien)	je n'ai rien compris
+(?:ana )?ma ?(?:fhemt|fhamt|fhmt)(?:ch|sh|ech)	je n'ai pas compris
+(?:ana )?ma ?3r(?:e|a)?ft(?:ch|sh|ech)|(?:ana )?ma ?3(?:re|ra)ft(?:ch|sh|ech)	je ne sais pas
+ma ?(?:khdam|khdama|khedam|temchi|tmchi|yemchi)(?:ch|sh)(?=\s*(?:[.,;:!?]|$)| (?:du tout|bien|pour|et|mais|depuis|le|la|les|mon|ma)\b)	ne marche pas
+(?:c'est|cest) (?:du |un )?haram(?= de (?:manger|boire|faire|porter|ecouter|dessiner|jouer|vendre|acheter))	ce n'est pas permis par l'islam
+(?:c'est|cest) (?:halal|7lal)(?= de (?:manger|boire|faire|porter|ecouter|dessiner|jouer|vendre|acheter))	c'est permis par l'islam
+no (?:hablo|comprendo) (?:nada|rien)	je ne comprends rien
+(?<=mochkil )f(?= (?:le |la |mon |ma |mes |l'))	dans
+(?<=mouchkil )f(?= (?:le |la |mon |ma |mes |l'))	dans
+(?:mon|ma) bias(?= (?:(?:c'est|est) (?:le|la) (?:danseur|danseuse|chanteur|chanteuse|rappeur|rappeuse|leader|plus jeune|maknae)|(?:dans|de|du) (?:le groupe(?=\s*(?:[.,;!?]|$)| c'est )|(?:bts|blackpink|stray kids|twice|aespa|seventeen|newjeans|enhypen|txt|ateez|exo|itzy|le sserafim|ive|got7|red velvet|babymonster|illit|riize|zerobaseone|nct)))\b)	mon membre préféré

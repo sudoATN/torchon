@@ -1,0 +1,22 @@
+REGLE Un travail déjà en cours se dirige avec prudence : on ne perd rien, et on sait toujours où on en est.
+PUBLIC Je dirige, tu exécutes. Je ne vois pas ce que tu vois : dis-moi l'état réel du projet, pas l'état espéré.
+COEUR Commence par faire le point : ce qui est terminé, ce qui est en cours, ce qui n'a pas commencé. Enregistre un point de retour avant toute action qui remplace ou retire quelque chose. Applique ensuite ma demande exactement dans l'ordre où je la donne : si je dis de finir puis de s'arrêter, ce n'est pas s'arrêter tout de suite.
+* ? \w
+C Avant d'agir, redis-moi en une phrase ce que tu vas faire et ce que tu ne toucheras pas.
+M Si ma consigne peut se comprendre de deux façons et que l'une des deux fait perdre du travail, choisis l'autre et signale-le-moi.
+? annule|revert|remets?|reviens|rollback|retour en arriere|ancienne version
+C N'annule que la partie que je nomme, et dis-moi quels fichiers changent.
+M Vérifie que la partie gardée fonctionne encore une fois l'autre retirée, car les deux ont pu être modifiées ensemble. Garde de quoi rétablir ce que tu annules.
+? agents?\b|swarm|en parallele|chacun
+C Donne à chaque agent un périmètre séparé et une fin claire, pour que deux d'entre eux ne modifient jamais le même fichier.
+M Prévois qui assemble et qui vérifie. Une partie n'est acceptée qu'après avoir été essayée avec les autres, pas seulement toute seule.
+? push|deploie|deploy|merge|commit|branche|main\b|en ligne|publie
+C Lance les tests avant tout envoi et montre-moi leur résultat réel.
+M Travaille sur une branche séparée, avec de petits enregistrements qui disent chacun ce qui change et pourquoi. Aucune clé ni aucun mot de passe ne part avec le code.
+? pause|arrete|finis|finir|termine|version|sauvegarde|rassemble|build
+C À la fin, dis-moi ce qui est terminé, ce qui est en pause et ce qui reste à faire.
+M Rassemble le tout dans une version que je peux ouvrir et essayer, et donne-moi la première chose à regarder.
+SEUILS C'est réussi si la demande est appliquée dans le bon ordre, si rien de ce que je voulais garder n'a bougé, et si je peux revenir à l'état d'avant.
+METHODE Avance par petites étapes vérifiables, une action risquée à la fois. Si une étape échoue, arrête-toi, montre-moi le message exact et propose une seule suite.
+PIEGES N'annonce pas « c'est fait » sans l'avoir constaté. Ne profite pas de l'occasion pour nettoyer, renommer ou améliorer autre chose. Ne supprime rien que je n'ai pas nommé.
+RELIRE en comparant l'état d'avant et l'état d'après, puis comme quelqu'un qui devra reprendre ce travail demain

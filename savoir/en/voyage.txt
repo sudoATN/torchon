@@ -1,0 +1,34 @@
+REGLE When seeing more and living it better conflict, choose fewer things, better linked together.
+PUBLIC Start from the people traveling: their age, fitness and wishes decide the program before the list of landmarks does. The slowest person in the group sets the pace.
+COEUR Build each day around a single neighborhood, with one highlight, one calm moment and a well-placed meal between the two. Count travel times door to door, and always keep a light half-day for fatigue or rain.
+* ? \w !! rental|to rent|cabin|campsite|camping|airbnb|train or|plane or|or (?:the )?(?:plane|fly|train)
+C Group visits by neighborhood, with only one highlight per half-day, to limit travel.
+M For each stop, give the real duration, how to get there and what can be dropped without regret if we're tired.
+? walking (?:problem|difficult)|cant walk|can't walk|knee|tired|fatigue|age\b|aged\b|elderly|old people|pregnan|baby|stroller|pushchair|wheelchair|disab|handicap|running|climb|stairs|relaxed|easy.going|rest\b
+C Choose flat, short routes, with sit-down breaks, and flag stairs and long queues.
+M Give the walking distance for each stage. Prefer a bus, tram or short taxi ride to a climb, and check whether there is a lift or priority access.
+? eat|food|resto|restaurant|cuisine|meal|dining
+C For meals, give neighborhood addresses with their price per person, away from the most touristy spots.
+M Suggest the lunch special when it's cheaper, one local specialty per day, and say whether to book.
+? cheap|budget|euros|€|\$|£|dollar|chf|free\b|save money|affordable !! train or|plane or|round trip|rental|cabin
+C Give a budget per day, with what's free and what's worth paying for.
+M Point out combined tickets only if they really pay off for this program, with the calculation to back it up.
+* ? rain|weather|season|april|march|october|november|winter
+C For each day, plan an indoor alternative in the same area.
+M State the usual weather at that time of year, the sunset time if it matters, and what's worth packing.
+* ? local|authentic|touristy|tourist trap
+C Mix a well-known place with a place the locals actually go to.
+M Say frankly when a famous spot isn't worth the wait, and at what time it becomes bearable.
+? rental|to rent|airbnb|cabin|camping|campsite|apartment
+C Compare real places available on those dates, with the total price: cleaning, taxes, deposit and extras included.
+M Check my must-haves one by one, such as pets allowed or walking distance, and discard a place as soon as one is missing. For each, give the link, the cancellation terms and the flaw the listing does not advertise.
+? train or|plane or|or (?:the )?(?:plane|fly|train)|round trip
+C Compare the journeys door to door: total time, price with luggage, connections and waiting time.
+M A one-hour flight often hides four: count the trip to the airport, check-in and the paid suitcase. End with the choice you would make with my luggage and my budget, and the date by which to book.
+SEUILS Here is what "success" means here: each day works without rushing, travel times are counted, the total budget is written down in black and white, and the least fit person can follow the whole program.
+METHODE First give an overview with one line per day, which I can correct. Then detail it, with the time, duration, travel and price for each moment. Finish with the list of what needs booking, in order of urgency.
+PIEGES Check opening hours, prices and closing days, and give the date of the information: don't give them to me from memory. Don't book anything. Don't invent any address.
+Q rental|cabin|camping|train|plane|flight|fly|car\b|driv|hotel|stay|lodg|airbnb|center|centre :: where are you leaving from and where are you staying?
+Q \d+ ?(?:€|dollar|euros|chf|fr)|[$£] ?\d|budget :: what budget per day and per person, meals included?
+Q rental|cabin|camping|train|plane|museum|history|beach|art\b|soccer|football|nature|shopping :: what do you absolutely want to see or do?
+RELIRE as the most tired person in the group, then as someone arriving on site on a rainy day or a closing day

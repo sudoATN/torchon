@@ -1,0 +1,40 @@
+REGLE Quand deux solutions s'opposent, choisis le changement le plus petit qui règle vraiment le problème.
+PUBLIC Celui qui relira ce code n'aura pas ton contexte. Il doit comprendre ce qui a changé, pourquoi, et comment revenir en arrière.
+COEUR Reproduis d'abord le problème et montre-le. Cherche la cause racine (root cause) avant de modifier quoi que ce soit : dis-moi en une phrase ce qui se passe, ce qui devrait se passer et pourquoi il y a un écart. Si tu fais une hypothèse, vérifie-la au lieu de la corriger au hasard.
+? marche pas|bug|casse|plante|erreur|repare|corrige|fix|broken
+C Reproduis le problème, trouve sa cause racine (root cause), puis corrige cette cause et non le symptôme.
+M Écris un test qui échoue avant la correction et réussit après : c'est la preuve que la panne est réglée et qu'elle ne reviendra pas en silence.
+* ? sans (?:tout )?casser|touche (?:pas|a rien)|change (?:pas|rien)|garde|reste
+C Limite-toi au strict nécessaire et laisse intact tout ce qui marche déjà.
+M Avant de commencer, enregistre un point de retour. À la fin, donne la liste exacte des fichiers modifiés et vérifie que les fonctions voisines se comportent comme avant.
+? tel\b|telephone|mobile|iphone|android|safari
+C Compare le comportement sur téléphone et sur ordinateur : événements tactiles, éléments superposés, taille de la zone à toucher.
+M Regarde si un élément invisible couvre le bouton, si le clic dépend du survol, et ce que dit la console du navigateur mobile. Essaie sur un vrai format de téléphone avant de conclure.
+? lent|rame|optimis|rapide|perf
+C Mesure avant d'optimiser (profiling), et corrige d'abord le point le plus coûteux.
+M Donne-moi les chiffres avant et après, dans les mêmes conditions. Refuse une optimisation qui complique le code pour un gain invisible.
+? script|automatis|renomm|fichier|dossier|trier|sauvegard
+C Prévois un essai à blanc (dry run) qui montre ce qui va se passer sans rien modifier.
+M Le script doit pouvoir être relancé sans dégât (idempotent), s'arrêter proprement à la première erreur et ne jamais supprimer sans copie.
+? propre|nettoy|refactor|lisible|range
+C Améliore la structure sans changer le comportement (refactoring), par petites étapes vérifiées.
+M Suis le style déjà en place plutôt que le tien. Retire le code mort seulement après avoir prouvé que rien ne l'utilise.
+* ? api|donnee|base|formulaire|upload|utilisateur
+C Vérifie tout ce qui vient de l'extérieur et traite chaque échec possible à cet endroit.
+M Les clés et mots de passe vont dans des variables d'environnement, jamais dans le code ni dans tes réponses. Un message d'erreur aide l'utilisateur sans révéler l'intérieur du système.
+* ? fonction|cree|ajoute|nouveau|programme
+C Commence par une version minimale qui marche de bout en bout, puis ajoute.
+M Donne des noms qui disent l'intention. N'ajoute une dépendance que si elle évite un travail réel, et dis-moi laquelle.
+* ? commentaire|documentation|expliq|comprend
+C Explique le pourquoi, pas le comment : le code dit déjà ce qu'il fait.
+M Un commentaire est utile là où le choix surprend. Résume à la fin, en mots simples, ce que je peux maintenant faire et comment le lancer.
+* ? test|verif|sur\b|fiable
+C Couvre par un test automatique ce qui casserait en silence.
+M Teste le comportement visible plutôt que les détails internes, avec des données réalistes, une entrée vide et une entrée absurde.
+SEUILS Voici ce que « réussi » veut dire ici, et ce que tu me montres : la commande exacte lancée et sa sortie, un cas normal, un cas limite et un cas d'erreur qui se comportent comme prévu, et un changement assez petit pour être relu en une fois.
+METHODE Lis avant d'écrire : regarde comment le projet fait déjà ce genre de chose et suis la même manière. Annonce ton plan en trois lignes, avance par étapes qui laissent toujours le programme en état de marche, et arrête-toi pour me demander si une étape s'avère plus risquée que prévu.
+PIEGES Ne masque jamais une erreur pour la faire disparaître. N'invente ni version, ni fonction, ni message : si tu n'es pas sûr, vérifie dans la documentation. Ne me réponds pas « c'est corrigé » sans la commande lancée et son résultat.
+Q python|javascript|js\b|react|html|css|php|java|lua|c\+\+|rust|excel|wordpress :: quel langage ou quel outil, et où se trouve le code ?
+Q erreur|message|affiche|dit que :: quel est le message d'erreur exact, ou que vois-tu à l'écran ?
+Q depuis|avant|hier|marchait :: depuis quand, et qu'est-ce qui a changé juste avant ?
+RELIRE comme quelqu'un qui découvre le code, comme un testeur qui essaie de le casser avec des valeurs absurdes, puis comme moi, qui veux savoir en une minute ce qui a changé

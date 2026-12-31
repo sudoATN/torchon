@@ -1,0 +1,171 @@
+pusher	push	envoyer sur le dépôt
+commiter	commit	enregistrer une version du code
+committer	committ	enregistrer une version du code
+merger	merg	fusionner
+forker	fork	copier le dépôt à part
+rebaser	rebas	réappliquer sur une autre branche
+stasher	stash	mettre de côté les modifications
+fetcher	fetch	récupérer les données
+cherry-picker	cherry-pick	reprendre un commit précis
+rollbacker	rollback	revenir à la version précédente
+reverter	revert	annuler la modification
+releaser	releas	publier une version
+deployer	deploy	mettre en ligne
+hoster	host	héberger
+self-hoster	self-host	héberger soi-même
+builder	build	compiler, construire
+rebuilder	rebuild	recompiler, reconstruire
+bundler	bundl	regrouper les fichiers
+packager	packag	emballer en paquet installable
+transpiler	transpil	convertir vers un autre langage
+rerunner	rerunn	relancer
+debugger	debugg	corriger les bugs
+debuguer	debugu	corriger les bugs
+debuger	debug	corriger les bugs
+buguer	bugu	avoir un bug
+crasher	crash	planter
+freezer	freez	se figer
+lagger	lagg	ralentir par à-coups
+glitcher	glitch	avoir un défaut d'affichage
+hotfixer	hotfix	corriger en urgence
+patcher	patch	corriger par une mise à jour
+refactorer	refactor	réorganiser le code
+refactoriser	refactoris	réorganiser le code
+hardcoder	hardcod	écrire en dur dans le code
+vibecoder	vibecod	coder en décrivant à l'IA
+vibe-coder	vibe-cod	coder en décrivant à l'IA
+scraper	scrap	extraire les données d'un site
+crawler	crawl	parcourir automatiquement un site
+mapper	mapp	faire correspondre
+splitter	splitt	diviser
+spliter	split	diviser
+slicer	slic	découper
+looper	loop	répéter en boucle
+throttler	throttl	limiter la fréquence
+debouncer	debounc	attendre la fin des appels
+hasher	hash	transformer en empreinte
+tokeniser	tokenis	découper en tokens
+mocker	mock	simuler pour les tests
+benchmarker	benchmark	comparer les performances
+monitorer	monitor	surveiller
+triggerer	trigger	déclencher
+seeder	seed	remplir avec des données de départ
+dropper	dropp	supprimer ou abandonner
+requeter	requet	interroger la base de données
+updater	updat	mettre à jour
+upgrader	upgrad	passer à la version supérieure
+downgrader	downgrad	revenir à une version inférieure
+syncer	sync	synchroniser
+backuper	backup	sauvegarder
+back-uper	back-up	sauvegarder
+rebooter	reboot	redémarrer
+restarter	restart	redémarrer
+resetter	resett	remettre à zéro
+reseter	reset	remettre à zéro
+reloader	reload	recharger
+refresher	refresh	actualiser
+uploader	upload	envoyer en ligne
+downloader	download	télécharger
+zipper	zipp	compresser en ZIP
+dezipper	dezipp	décompresser
+unzipper	unzipp	décompresser
+set-uper	set-up	configurer
+customiser	customis	personnaliser
+customizer	customiz	personnaliser
+tweaker	tweak	ajuster
+toggler	toggl	activer ou désactiver
+switcher	switch	changer, basculer
+swapper	swapp	échanger
+swaper	swap	échanger
+overrider	overrid	remplacer le comportement par défaut
+overwriter	overwrit	écraser le contenu
+bypasser	bypass	contourner
+skipper	skipp	passer, ignorer
+skiper	skip	passer, ignorer
+disabler	disabl	désactiver
+enabler	enabl	activer
+whitelister	whitelist	autoriser
+blacklister	blacklist	bloquer
+leaker	leak	divulguer
+spammer	spamm	envoyer en masse
+pinger	ping	contacter pour vérifier
+pentester	pentest	tester la sécurité
+spoofer	spoof	usurper l'identité
+bruteforcer	bruteforc	tester toutes les combinaisons
+brute-forcer	brute-forc	tester toutes les combinaisons
+scaler	scal	faire monter en charge
+upscaler	upscal	agrandir en améliorant la qualité
+downscaler	downscal	réduire la résolution
+rescaler	rescal	remettre à l'échelle
+resizer	resiz	redimensionner
+cropper	cropp	recadrer
+croper	crop	recadrer
+scroller	scroll	faire défiler
+swiper	swip	balayer du doigt
+hoverer	hover	passer la souris dessus
+redesigner	redesign	refaire l'apparence
+wireframer	wirefram	dessiner la structure des écrans
+maquetter	maquett	dessiner la maquette
+prototyper	prototyp	faire un prototype
+prompter	prompt	donner une consigne à l'IA
+reprompter	reprompt	redonner une consigne à l'IA
+re-prompter	re-prompt	redonner une consigne à l'IA
+fine-tuner	fine-tun	affiner le modèle
+finetuner	finetun	affiner le modèle
+jailbreaker	jailbreak	contourner les limites
+inpainter	inpaint	redessiner une zone de l'image
+outpainter	outpaint	étendre l'image
+deepfaker	deepfak	truquer un visage par IA
+quantizer	quantiz	alléger le modèle
+quantiser	quantis	alléger le modèle
+embedder	embedd	convertir en vecteurs
+chunker	chunk	découper en morceaux
+reranker	rerank	reclasser les résultats
+labeliser	labelis	étiqueter
+labelliser	labellis	étiqueter
+overfitter	overfitt	trop coller aux données
+pluguer	plugu	brancher
+plugger	plugg	brancher
+interfacer	interfac	relier
+templater	templat	transformer en modèle réutilisable
+templatiser	templatis	transformer en modèle réutilisable
+checker	check	vérifier
+tcheker	tchek	vérifier
+tchecker	tcheck	vérifier
+double-checker	double-check	vérifier deux fois
+reviewer	review	relire et vérifier
+brainstormer	brainstorm	chercher des idées
+briefer	brief	donner les consignes
+debriefer	debrief	faire le bilan
+pitcher	pitch	présenter en bref
+drafter	draft	faire un brouillon
+scheduler	schedul	planifier
+rescheduler	reschedul	reporter
+forwarder	forward	transférer
+ghoster	ghost	ne plus répondre
+screenshoter	screenshot	faire une capture d'écran
+screenshotter	screenshott	faire une capture d'écran
+taguer	tagu	étiqueter ou mentionner
+tagger	tagg	étiqueter ou mentionner
+onboarder	onboard	accueillir et former
+focuser	focus	se concentrer
+focusser	focuss	se concentrer
+multitasker	multitask	faire plusieurs choses à la fois
+outsourcer	outsourc	sous-traiter
+benchmarquer	benchmarqu	comparer les performances
+timeboxer	timebox	limiter dans le temps
+speedrunner	speedrunn	finir le plus vite possible
+rusher	rush	faire dans la précipitation
+bookmarker	bookmark	mettre en favori
+copy-paster	copy-past	copier-coller
+copypaster	copypast	copier-coller
+highlighter	highlight	surligner
+renamer	renam	renommer
+deleter	delet	supprimer
+spawner	spawn	faire apparaître
+dockeriser	dockeris	mettre dans un conteneur Docker
+containeriser	containeris	mettre dans un conteneur
+conteneuriser	conteneuris	mettre dans un conteneur
+provisionner	provisionn	préparer les ressources
+versionner	versionn	suivre les versions
+booster	boost	améliorer, accélérer

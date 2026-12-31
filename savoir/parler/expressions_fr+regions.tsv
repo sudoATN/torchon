@@ -1,0 +1,277 @@
+(?:(?<=pese sur )|(?<=peser sur )|(?<=peses sur )|(?<=pesez sur ))le piton	le bouton
+(?<=(?:moi|ous) si )(?:ca|sa) joue(?=\s*(?:[.,;:!?]|$))	ça marche
+est-?ce que (?:ca|sa) joue(?= (?:si|pour|comme ca|avec|demain|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b)	est-ce que ça marche
+(?<!si )(?<!que )(?:ca|sa) joue(?= si (?:je|tu|on|nous|vous|c'est|le rendez|la reunion|j'))	ça marche
+(?:ca|sa) joue comme (?:ca|sa)	c'est bien comme ça
+(?:ca|sa) (?:ne )?joue pas(?= avec (?:mon|ma|mes|le budget|la date|les dates|l'horaire|les horaires|le reste)\b)	ça ne va pas
+(?:ca|sa) (?:ne )?joue pas du tout(?=\s*(?:[.,;:!?]|$))	ça ne marche pas du tout
+(?:ca|sa) (?:va|veut) jouer(?=\s*(?:[.,;!]|$))	ça va aller
+place de parc(?! (?:naturel|national|d'attractions?|aquatique|asterix|disney\w*|walibi|zoologique|animalier|public|pour enfants))	place de parking
+places de parc(?! (?:naturel|national|d'attractions?|aquatique|asterix|disney\w*|walibi|zoologique|animalier|public|pour enfants))	places de parking
+cornet(?= en plastique)	sac
+cornets(?= en plastique)	sacs
+faire (?:les|mes|tes|nos) commissions(?! (?:des?|du|sur|d|par|pour les|a l'europe)\b)	faire les courses
+liste (?:de|des) commissions(?= pour (?:la semaine|le week|le souper|la maison|samedi)\b)	liste de courses
+(?:(?<=est )|(?<=etait ))monstre(?= (?:bien|beau|belle|bon|bonne|cool|cher|chere|long|longue|facile|dur|dure|drole|content|contente|grand|grande)\b)	très
+(?:c'est|cest) pas tant(?= (?:bon|beau|bien|cher|facile|grave|clair|joli|simple)\b(?! (?:que|qu)\b))	ce n'est pas très
+tip top(?: en ordre)?	parfait
+il fait (?:tout )?cru(?=\s*(?:[.,;!?]|$)| (?:dehors|et|ce matin|aujourd)\b)	il fait froid et humide
+(?:ca|sa) va le chalet	tu exagères
+(?:au|vers le|apres le|avant le) giratoire	au rond-point
+parquer(?= (?:la|ma|sa|ta|mon|le|une|des|les) (?:voiture|voitures|auto|autos|moto|motos|velo|velos|camion|vehicule|vehicules|scooter)\b)	garer
+fourres? (?:en )?plastique	pochette plastique
+dejeuner,? (?:le )?diner,? et (?:le )?souper	petit-déjeuner, repas de midi et repas du soir
+le diner et le souper	le repas de midi et le repas du soir
+(?:diner|un diner) et (?:un )?souper	repas de midi et repas du soir
+on dine a midi	on mange à midi
+sur (?:le|mon) temps de midi	pendant la pause de midi
+(?:tu sais|vous savez)(?= (?:me|nous) (?:faire|dire|envoyer|donner|trouver|corriger|ecrire|traduire|resumer|preparer|lister|refaire|montrer|passer|conseiller|proposer|rediger)\b)	tu peux
+(?:sais-tu|sais tu)(?= (?:me|nous) (?:faire|dire|envoyer|donner|trouver|corriger|ecrire|traduire|resumer|preparer|lister|refaire|montrer|passer|conseiller|proposer|rediger)\b)	peux-tu
+tu sais m'aider	tu peux m'aider
+sais[- ]tu m'aider	peux-tu m'aider
+tu sais m'expliquer	tu peux m'expliquer
+sais[- ]tu m'expliquer	peux-tu m'expliquer
+je (?:ne )?sais (?:pas|plus)(?= (?:venir|dormir|bouger|ouvrir le|ouvrir la|ouvrir ce|ouvrir mon|avaler)\b)	je n'arrive pas à
+je te (?:dis|dirai|redis) quoi(?=\s*(?:[.,;!]|$)| (?:demain|ce soir|apres|plus tard|quand|des que|lundi|cette semaine)\b)	je te tiens au courant
+je vous (?:dis|dirai|redis) quoi(?=\s*(?:[.,;!]|$)| (?:demain|ce soir|apres|plus tard|quand|des que|lundi|cette semaine)\b)	je vous tiens au courant
+un essuie(?! (?:tout|glace|main|mains|pied|pieds|vitre|meuble|meubles|phare)s?)(?= (?:propre|de plage|de cuisine|sale|eponge|pour)\b)	une serviette
+un essuie(?= (?:blanc|mouille|bleu|noir|gris)\b)	un linge de toilette
+l'essuie(?= (?:de plage|de cuisine|eponge|de bain)\b)	la serviette
+passer la toile (?:par terre|au sol)	passer la serpillière
+pistolets?(?= (?:au (?:fromage|jambon|beurre|filet americain|hache)|garnis?|fourres?)\b)	petit pain rond
+mitraillettes?(?= (?:frites|sauce|fricadelle|merguez|boulette)\b)	sandwich garni de frites
+la bloque (?:a commence|commence)	la période de révision commence
+j'ai ete buser?(?= (?:en|a|au|aux)\b|\s*(?:[.,;!?]|$))	j'ai échoué
+je me suis fait buser(?= (?:en|a|au|aux)\b|\s*(?:[.,;!?]|$))	j'ai échoué
+chipoter(?= (?:avec|a|dans|sur) (?:le|la|les|mon|ma|mes|ce) (?:pc|ordi|ordinateur|gsm|telephone|parametres|reglages|code|fichier|wifi|routeur|box|cables?)\b)	bidouiller
+tirette(?= (?:de|du) (?:ma|mon|la|sa|son|ta|ton) (?:veste|pantalon|jupe|manteau|jean|robe|sac|blouson|valise)\b)	fermeture éclair
+taques?(?= (?:de cuisson|vitroceramique|electrique|a induction|induction)\b)	plaque
+(?:aux|sur les) valves(?= (?:de (?:l'ecole|la fac|l'unif|la faculte)|du (?:secretariat|departement))\b)	sur le panneau d'affichage
+(?<=recu )mon c4	mon avis de licenciement
+(?:arrete|arretez) de braire	arrête de pleurer
+hein biloute	mon ami
+(?:ca|sa) se peut(?:-| )tu(?= que\b|\s*(?:[.,;!?]|$))	est-ce que c'est possible
+(?<!si )(?<!quand )(?<!que )(?:ca|sa) (?:marche|fonctionne)(?:-tu| tu(?= (?:si|avec|sur|pour|encore|quand)\b|\s*(?:[.,;!?]|$)))	est-ce que ça marche
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )tu veux(?:-tu| tu(?= (?:(?:(?:me |m'|te |t'|le |la |les |l'|nous |y |en |lui |leur )*\w+(?:er|ir|dre|tre|ire|oir|aire|ivre|ure)|que|un|une|du|des|de la)\b)))	est-ce que tu veux
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )tu peux(?:-tu| tu(?= (?:(?:(?:me |m'|te |t'|le |la |les |l'|nous |y |en |lui |leur )*\w+(?:er|ir|dre|tre|ire|oir|aire|ivre|ure)|que|un|une|du|des|de la)\b)))	est-ce que tu peux
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )tu vas(?:-tu| tu(?= (?:(?:(?:me |m'|te |t'|le |la |les |l'|nous |y |en |lui |leur )*\w+(?:er|ir|dre|tre|ire|oir|aire|ivre|ure)|que|un|une|du|des|de la)\b)))	est-ce que tu vas
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )tu penses(?:-tu| tu(?= (?:(?:que|pouvoir|a)\b)))	est-ce que tu penses
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )tu sais(?:-tu| tu(?= (?:(?:si|comment|ou|quand|pourquoi|c'est|faire|combien|quel|quelle)\b)))	est-ce que tu sais
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )tu connais(?:-tu| tu(?= (?:(?:un|une|des|le|la|les|mon|quelqu'un)\b)))	est-ce que tu connais
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )(?:t'as|tu as)(?:-tu| tu(?= (?:(?:un|une|des|du|de l'|mon|ma|mes|pense|vu|fini|deja|essaye|eu|fait|besoin|envie|regarde|recu|mis|corrige|compris|change|trouve|assez)\b)))	est-ce que tu as
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )je peux(?:-tu| tu(?= (?:(?:(?:me |m'|te |t'|le |la |les |l'|nous |y |en |lui |leur )*\w+(?:er|ir|dre|tre|ire|oir|aire|ivre|ure)|que|un|une|du|des|de la)\b)))	est-ce que je peux
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )je dois(?:-tu| tu(?= (?:(?:(?:me |m'|te |t'|le |la |les |l'|nous |y |en |lui |leur )*\w+(?:er|ir|dre|tre|ire|oir|aire|ivre|ure)|que|un|une|du|des|de la)\b)))	est-ce que je dois
+(?<!si )(?<!que )(?<!quand )(?<!comme )(?<!qui )(?<!ou )(?<!qu' )on peut(?:-tu| tu(?= (?:(?:(?:me |m'|te |t'|le |la |les |l'|nous |y |en |lui |leur )*\w+(?:er|ir|dre|tre|ire|oir|aire|ivre|ure)|que|un|une|du|des|de la)\b)))	est-ce qu'on peut
+(?:y a|y'a|ya|il y a)(?:-| )tu(?= (?:un|une|des|du|de|moyen|quelque|quelqu'un|assez)\b)	est-ce qu'il y a
+(?<!\btant )(?<!\bet )(?<!\bles )(?<!\bdeux )(?<!\bdes )(?<!\ben )(?<!\bde )(?<!\bau )(?<!\ble )(?<!\bun )(?<!\bqui )pis(?= (?:la|apres|du|avec|pour|quand|tout|je|j'ai|tu|t'as|on|il|elle|ca|c'est|faut|mets|met|fais|enleve|ajoute|change|corrige|dis|donne|rends|explique|ecris|garde|oublie|si|un|une|des|le|les|mon|ma|mes)\b)	et
+et pis(?= (?:la|apres|du|avec|pour|quand|tout|je|j'ai|tu|t'as|on|il|elle|ca|c'est|faut|mets|met|fais|enleve|ajoute|change|corrige|dis|si|un|une|des|le|les|mon|ma|mes)\b)	et puis
+(?<!du )(?<!demain )(?<!hier )(?<!matin )a soir(?= (?:on|je|pour|pas|avec|a|c'est|il|elle)\b|\s*(?:[.,;!?]|$))	ce soir
+hier a soir	hier soir
+hier a matin	hier matin
+(?<!du )(?<!soir )(?<!hier )(?<!demain )a matin(?= (?:on|je|j'ai|avec|a|c'est|il|elle)\b|\s*(?:[.,;!?]|$))	ce matin
+(?:(?<=dit )|(?<=demande )|(?<=envoye )|(?<=parle )|(?<=montre )|(?<=ecrit ))tantot(?!,? tantot)	tout à l'heure
+(?:c'est|cest) (?:vraiment |ben |trop |tellement |full )?plate(?= que\b)	c'est dommage
+(?:c'est|cest) (?:vraiment |ben |trop |tellement |full )?plate(?=\s*(?:[.,;!?]|$)| (?:ton|ta|tes|ce|cette|mais|pis)\b| a (?:lire|voir|faire|regarder|ecouter|jouer|mort)\b)	c'est ennuyeux
+(?:c'est|cest) (?:vraiment |ben |trop |full )?poche(?=\s*(?:[.,;!?]|$)| (?:ton|ta|tes|ce|cette|mais|pis)\b)	c'est nul
+(?:je suis|chu|chus|chuis) (?:vraiment |ben |full |pas mal )?poche(?= en\b|\s*(?:[.,;!?]|$))	je suis nul
+(?:c'est|cest)(?: pas mal)? correct de meme	c'est bien comme ça
+full(?= (?:beau|belle|bon|bonne|cool|cute|cher|chere|long|longue|lent|lente|malade|plate|poche|nice|facile|dur|dure|grave|content|contente|stresse|stressee|drole|fatigue|fatiguee)\b)	très
+(?:c'est|cest) (?:ben|bin) trop	c'est beaucoup trop
+(?:c'est|cest) (?:ben|bin) correct	c'est très bien
+(?:c'est|cest) (?:ben|bin)(?= (?:bon|beau|long|cher|dur|simple|facile|drole|cute|cool|important)\b)	c'est très
+(?:c'est|cest) (?:ben |vraiment |full |trop )?le fun(?=\s*(?:[.,;!?]|$)| (?:mais|et|pis|pour|a|ton|ta)\b)	c'est amusant
+(?:(?<=jeu )|(?<=truc )|(?<=quelque chose de )|(?<=affaire )|(?<=activite )|(?<=activites )|(?<=plus )|(?<=rends ca )|(?<=idees )|(?<=ben ))le fun(?=\s*(?:[.,;!?]|$)| (?:a|pour|avec|pis|et|mais|comme|que)\b)	amusant
+(?:je suis|chu|chus|chuis) pogne(?= (?:avec|sur|dans|a)\b)	je suis coincé
+(?:(?<=ai )|(?<=as )|(?<=il a )|(?<=elle a ))pogne les nerfs	perdu patience
+pogner les nerfs	perdre patience
+pogne les nerfs	perd patience
+(?:je suis|chu|chus|chuis) (?:pus|plus) capable(?=\s*(?:[.,;!?]|$)| (?:la|de l'entendre|de la voir|de le voir)\b)	je n'en peux plus
+j'ai pus(?= (?:de|d'))	je n'ai plus
+j'en ai pus	je n'en ai plus
+(?<!le )(?<!du )(?<!au )(?<!un )(?<!ce )(?<!chaque )(?<!des )(?<!les )(?<!quel )(?<!aux )(?:chu|chus)(?= (?:en train|pas|tanne|trop|vraiment|fatigue|malade|mort|perdu|tellement|content|contente|ben|rendu|full|stresse|nul|debutant|a l'ecole|a la maison|au travail|capable|dans la (?:marde|merde)|dans le jus)\b)	je suis
+(?:je suis|chu|chus|chuis) en (?:crisse|criss|tabarnak|tabarnac|maudit|calisse|esti|osti|beau fusil)(?= (?:apres|contre|de|parce|car|pis|et)\b|\s*(?:[.,;!?]|$))	je suis très en colère
+(?:(?<=bon )|(?<=bonne )|(?<=beau )|(?<=belle )|(?<=cher )|(?<=long )|(?<=dur )|(?<=cute )|(?<=cool )|(?<=lent )|(?<=gros )|(?<=drole )|(?<=frette ))en (?:crisse|criss|tabarnak|tabarnac|esti|osti|maudit|calisse|titi)	au plus haut point
+(?:crisse|criss|osti|ostie|esti|estie|calisse|tabarnak|maudit|maudite) de(?= (?:bon|bonne|beau|belle|gros|grosse)\b)	très
+je m'en (?:crisse|criss|calisse|sacre|contrecrisse)	ça m'est égal
+(?:c'est|cest) de la scrap(?! (?:data|web)\b)	c'est bon à jeter
+peser sur(?= (?:le|la|les|un|une|ton|mon) (?:bouton|boutons|piton|touche|play|start|pause|enter|ecran|icone|icones|menu|lien|fleche)\b)	appuyer sur
+je pese sur(?= (?:le|la|les|un|une|ton|mon) (?:bouton|boutons|piton|touche|play|start|pause|enter|ecran|icone|icones|menu|lien|fleche)\b)	j'appuie sur
+tu peses? sur(?= (?:le|la|les|un|une|ton|mon) (?:bouton|boutons|piton|touche|play|start|pause|enter|ecran|icone|icones|menu|lien|fleche)\b)	tu appuies sur
+pese sur(?= (?:le|la|les|un|une|ton|mon) (?:bouton|boutons|piton|touche|play|start|pause|enter|ecran|icone|icones|menu|lien|fleche)\b)	appuie sur
+partir(?= (?:une|ma|mon|un|ta|ton|sa|son|notre) (?:business|entreprise|compagnie|chaine|projet|blog|podcast|commerce|boutique|start-up|startup|cie)\b)	lancer
+(?:lavage|laver|lave) (?:de|mon|ton|son|le) char	lavage de voiture
+char usagee?	voiture d'occasion
+chars usages	voitures d'occasion
+(?:(?<=aller )|(?<=vais )|(?<=va )|(?<=passer )|(?<=travaille )|(?<=job )|(?<=acheter )|(?<=commis ))au depanneur	à la supérette du quartier
+commis de depanneur	vendeur dans une supérette
+la longue fin de semaine	le long week-end
+chaudieres?(?= (?:de sirop|de peinture|de sable|de plage|en plastique|a moppe|d'eau sale|d'eau froide|d'eau savonneuse)\b)	seau
+mon cadran a pas sonne	mon réveil n'a pas sonné
+mon cadran (?:a sonne|est parti)	mon réveil a sonné
+mon cadran sonne	mon réveil sonne
+espadrilles de course	chaussures de course
+listes? d'epicerie	liste de courses
+une couple de(?= (?:jours|semaines|heures|minutes|mois|annees|fois|idees|affaires|choses|photos|phrases|lignes|exemples|questions|bieres|trucs|amis|chums|changements|erreurs|bugs)\b)	quelques
+(?:j'ai|jai) pas une (?:cenne|cent|piasse)	je n'ai pas d'argent
+(?:mon|le) compte est barre	le compte est bloqué
+(?:(?<=vivre )|(?<=vit )|(?<=etre )|(?<=est )|(?<=suis )|(?<=tombe )|(?<=tomber ))sur le bs	à l'aide sociale
+en (?:sec 1|secondaire (?:1|un(?=\s*(?:[.,;:!?]|$)| (?:au|a|et|pis)\b)))(?! ?(?:min|sec|h|fois|jour|heure|x|%)\w*)	en première année du secondaire (12-13 ans)
+en (?:sec 2|secondaire (?:2|deux(?=\s*(?:[.,;:!?]|$)| (?:au|a|et|pis)\b)))(?! ?(?:min|sec|h|fois|jour|heure|x|%)\w*)	en deuxième année du secondaire (13-14 ans)
+en (?:sec 3|secondaire (?:3|trois(?=\s*(?:[.,;:!?]|$)| (?:au|a|et|pis)\b)))(?! ?(?:min|sec|h|fois|jour|heure|x|%)\w*)	en troisième année du secondaire (14-15 ans)
+en (?:sec 4|secondaire (?:4|quatre(?=\s*(?:[.,;:!?]|$)| (?:au|a|et|pis)\b)))(?! ?(?:min|sec|h|fois|jour|heure|x|%)\w*)	en quatrième année du secondaire (15-16 ans)
+en (?:sec 5|secondaire (?:5|cinq(?=\s*(?:[.,;:!?]|$)| (?:au|a|et|pis)\b)))(?! ?(?:min|sec|h|fois|jour|heure|x|%)\w*)	en dernière année du secondaire (16-17 ans)
+(?:mon|un) bac en(?= (?:administration|psychologie|psycho|genie|droit|enseignement|biologie|philosophie|criminologie|travail social|nursing)\b)	une licence universitaire en
+semaine de relache(?! (?:au|du|de la|pour le|pour la) (?:theatre|spectacle|troupe|cinema))	semaine de vacances scolaires d'hiver
+joutes?(?= de (?:hockey|soccer|baseball|football|foot|basket)\b)	match
+besoin d'un lift	besoin qu'on m'emmène en voiture
+faire du pouce(?! (?:bleu|leve|en l'air))	faire de l'auto-stop
+(?:c'est|cest) (?:ben |trop |vraiment |full )?melant	c'est confus
+(?:c'est|cest) quoi l'affaire(?=\s*(?:[.,;!?]|$))	de quoi s'agit-il
+(?:tire|tirez)(?:-| )(?:toi|vous) une buche	installe-toi
+worry pas(?: ta brain)?	ne t'inquiète pas
+(?:mets|met|remets|remet)(?:-| )(?:ca|sa) back(?=\s*(?:[.,;:!?]|$)| (?:comme|dans|a|la ou|en place|apres)\b)	remets ça
+(?:c'est|cest) gave(?= (?:bon|bien|beau|cool|long|dur|cher|style|drole)\b)	c'est très
+bouchon lyonnais	restaurant traditionnel lyonnais
+(?<=manger dans les )bouchons lyonnais|(?<=meilleurs )bouchons lyonnais	restaurants traditionnels lyonnais
+je m'en vois(?= (?:pour|avec)\b)	j'ai beaucoup de mal
+(?:ca|sa) va gehts?	ça va
+(?:ca|sa) geht'?s	ça va
+(?:(?<=ordi )|(?<=ordinateur )|(?<=telephone )|(?<=portable )|(?<=pc )|(?<=voiture )|(?<=moto )|(?<=machine )|(?<=imprimante )|(?<=ecran )|(?<=clavier )|(?<=site )|(?<=wifi )|(?<=appli )|(?<=application )|(?<=frigo ))(?:est|s'est) gatee?(?! par\b)	est en panne
+(?:t'as|tu as|tu m'as) (?:tout )?gate(?= (?:mon|le|la|ma|mes|les) (?:code|fichier|site|page|design|texte|menu|jeu|appli|application|mise en page|document|tableau|travail|image|photo|logo|titre)\b)	tu as abîmé
+(?:t'as|tu as) tout gate(?=\s*(?:[.,;!?]|$))	tu as tout abîmé
+je wanda	je suis étonné
+(?:ca|sa) me wanda	ça m'étonne
+bipe(?:-| )moi	préviens-moi
+^(?:salut |bonjour |yo |grand frere |mon frere |frere |la famille |le vieux )on dit quoi(?=\s*(?:[.,;!?]|$))	salut, comment ça va
+(?:c'est|cest) caillou(?=\s*(?:[.,;!?]|$)| (?:pour|en ce moment|dehors)\b)	c'est difficile
+(?:manger|mange|bouffer|soir|resto) au maquis	manger au petit restaurant populaire
+(?:machi|makayen|makayn|makach|pas de|mafi|ma kayen|kayn|kayen) (?:mouchkil|mochkil|mouchkila|mochkila|mushkil)	pas de problème
+(?:c'est|cest) (?:trop |grave |vraiment )?guez(?=\s*(?:[.,;!?]|$)| (?:ton|ta|ce|cette|leur|mais|et)\b)	c'est nul
+(?:c'est|cest) (?:grave |vraiment )?reuch(?=\s*(?:[.,;!?]|$)| (?:ton|ta|ce|cette|leur|mais|et|pour)\b)	c'est cher
+(?:ca|sa) fait (?:un bail|une paye)(?=\s*(?:[.,;:!?]|$)| (?:que|qu')\b| qu')	ça fait longtemps
+guette(?:-| )?(?: moi )?(?:ca|sa)	regarde ça
+(?:se|me|te) faire de l'oseille	gagner de l'argent
+faire de l'oseille(?= (?:rapidement|facilement|vite|en ligne|sur (?:internet|le net|youtube|tiktok|insta)|avec (?:mon|un|l'ia|internet|le))\b)	gagner de l'argent
+qu'est-?ce (?:que )?t'en penses	qu'est-ce que tu en penses
+qu'est(?:-| )ce(?= (?:tu|vous|on|je|j'|il|elle|t'as|t'es)\b)	qu'est-ce que
+(?:kestu|kesstu|kestuh|kess tu|kes tu|keske tu|kesk tu|quesque tu)	qu'est-ce que tu
+(?<!c'est )(?<!cest )comment qu'on	comment on
+comment que (?:tu|t')(?= )	comment tu
+(?<!c'est )(?<!cest )comment que je	comment je
+comment que ca	comment ça
+(?:c'est|cest) pu(?= (?:bon|le|la|possible|pareil|a jour|du tout|un|une|pour)\b)	ce n'est plus
+(?:il y a|y a|y'a|ya) pu(?= (?:de|d'|rien|personne|aucun|aucune|que)|\s*(?:[.,;!?]|$))	il n'y a plus
+(?:ca|sa) marche pu(?=\s*(?:[.,;:!?]|$)| (?:du tout|depuis|quand|et|sur|avec|apres)\b)	ça ne marche plus
+(?:ca|sa) fonctionne pu(?=\s*(?:[.,;:!?]|$)| (?:du tout|depuis|quand|et|sur|avec|apres)\b)	ça ne fonctionne plus
+(?:ca|sa) demarre pu(?=\s*(?:[.,;:!?]|$)| (?:du tout|depuis|quand|et|sur|avec|apres)\b)	ça ne démarre plus
+(?:ca|sa) s'ouvre pu(?=\s*(?:[.,;:!?]|$)| (?:du tout|depuis|quand|et|sur|avec|apres)\b)	ça ne s'ouvre plus
+(?:ca|sa) s'affiche pu(?=\s*(?:[.,;:!?]|$)| (?:du tout|depuis|quand|et|sur|avec|apres)\b)	ça ne s'affiche plus
+je (?:veux|veut) pu(?= (?:de|voir|que|du|le|la)\b)	je ne veux plus
+c'te	cette
+not'(?= (?:site|projet|equipe|boite|maison|classe|groupe|appli|jeu|entreprise|famille)\b)	notre
+vot'(?= (?:site|projet|equipe|boite|maison|classe|groupe|appli|jeu|entreprise|famille|avis|reponse)\b)	votre
+degott?e(?:-| )moi	trouve-moi
+(?:ca|sa) se goupille	ça s'organise
+(?<=elle )a casse sa pipe(?! (?:en|de|a)\b)	est morte
+a casse sa pipe(?! (?:en|de|a)\b)	est mort
+(?:ca|sa) (?:m'a|ma) coupe la chique	je n'en revenais pas
+foehn(?= (?:ne marche|marche|est casse|est en panne|a grille|dyson|babyliss|pour (?:les|mes) cheveux))	sèche-cheveux
+(?:t'as|tu as|t'aurais|tu aurais) meilleur temps(?= d(?:e |')(?:tout |bien |ne pas |me |te |le |la |les |y |se |vous |nous |l')*\w+(?:er|ir|re|oir)\b)	tu ferais mieux
+(?:j'ai|j'aurais|j'aurai) meilleur temps(?= d(?:e |')(?:tout |bien |ne pas |me |te |le |la |les |y |se |vous |nous |l')*\w+(?:er|ir|re|oir)\b)	je ferais mieux
+(?:on a|on aurait) meilleur temps(?= d(?:e |')(?:tout |bien |ne pas |me |te |le |la |les |y |se |vous |nous |l')*\w+(?:er|ir|re|oir)\b)	on ferait mieux
+(?:vous avez|vous auriez) meilleur temps(?= d(?:e |')(?:tout |bien |ne pas |me |te |le |la |les |y |se |vous |nous |l')*\w+(?:er|ir|re|oir)\b)	vous feriez mieux
+diner de midi	repas de midi
+diner a midi	manger à midi
+entre midi(?= (?:je|on|tu|pour|il|elle)\b|\s*(?:[.,;!?]|$))	pendant la pause de midi
+(?:dis|dites)(?:-| )moi quoi(?= (?:quand (?:c\'est|tu|t\'as|t\'es|vous|ils?|elle|on)|des que|demain|ce soir|la semaine)\b)	tiens-moi au courant
+des essuies(?! (?:tout|glace|main|mains))	des serviettes
+(?:(?<=passer )|(?<=passe ))la (?:loque(?: a reloqueter)?|since|moppe|vadrouille)	la serpillière
+(?:(?<=passer )|(?<=passe ))la balayeuse(?! d)	l'aspirateur
+(?:en pleine|pendant la|(?<=suis )en|(?<=est )en) bloque(?=\s*(?:[.,;:!?]|$)| (?:et|pour|donc|depuis|jusqu)\b)	en période de révision
+semaines? de bloque	semaine de révision
+(?:c'est|cest)-tu(?= )	est-ce que c'est
+(?:c'est|cest) tu(?= (?:bon|possible|normal|correct|vrai|cher|mieux|grave|assez|clair|pareil|ok|legal)\b)	est-ce que c'est
+(?:ca|sa) va-tu	est-ce que ça va
+(?:ca|sa) prend-tu	est-ce que ça prend
+(?:ca|sa) coute-tu	est-ce que ça coûte
+(?:ca|sa) vaut-tu	est-ce que ça vaut
+(?:ca|sa) fait-tu	est-ce que ça fait
+(?:il )?faut-tu(?= )	est-ce qu'il faut
+(?:il )?faut tu(?= que\b)	est-ce qu'il faut
+(?:c'est|cest) pas (?:si )?pire pantoute	ce n'est pas mal du tout
+(?:c'etait|cetait) pas (?:si )?pire pantoute	ce n'était pas mal du tout
+(?:je suis|chu|chus|chuis) rendue?(?= (?:a|au|aux) (?:la |l')?(?:etape|niveau|chapitre|page|question|partie|moitie|fin|deuxieme|troisieme|dernier|derniere)\b)	j'en suis
+on est rendus?(?= (?:a|au|aux) (?:la |l')?(?:etape|niveau|chapitre|page|question|partie|moitie|fin|deuxieme|troisieme|dernier|derniere)\b)	on en est
+char electrique(?! (?:militaire|d'assaut|lourd|de combat))	voiture électrique
+chars electriques(?! militaires)	voitures électriques
+(?:(?<=vendre )|(?<=assurer )|(?<=stationner )|(?<=pneus de )|(?<=assurance de )|(?<=huile de )|(?<=huile dans )|(?<=cles de )|(?<=paiements de )|(?<=vitres de )|(?<=coffre de ))mon char(?! (?:d'assaut|lourd|leger|blinde))	ma voiture
+mon char(?= (?:est au garage|consomme|passe pas l'inspection|est scrap))	ma voiture
+(?:(?<=heures )|(?<=minutes )|(?<=au travail )|(?<=a l'ecole )|(?<=road trip ))en char	en voiture
+cette fin de semaine	ce week-end
+ma fin de semaine	mon week-end
+toutes les fins de semaine	tous les week-ends
+les fins de semaine	les week-ends
+(?:(?<=tarte )|(?<=tartes )|(?<=muffin )|(?<=muffins )|(?<=confiture )|(?<=crepes )|(?<=gateau )|(?<=smoothie )|(?<=crumble ))aux bleuets	aux myrtilles
+(?:(?<=faire )|(?<=fais ))(?:l'|mon |ton |notre )epicerie(?! (?:de|du|dans|avec|en|comme)\b)	les courses
+une couple d'idees	quelques idées
+une couple d'heures	quelques heures
+une couple d'annees	quelques années
+une couple d'erreurs	quelques erreurs
+une couple d'amis	quelques amis
+(?:(?<=mon )|(?<=ton )|(?<=son ))cell	téléphone portable
+debarrer(?= (?:mon|ton|son|le) (?:cell|telephone|laptop|compte)\b)	déverrouiller
+barrer(?= (?:mon|ton|son|le) (?:cell|telephone|laptop)\b)	verrouiller
+doubler(?= (?:mon|son|ton|une|l') ?annee\b)	redoubler
+(?:(?<=j'ai )|(?<=il a )|(?<=elle a ))double(?= (?:mon|son|une) annee\b)	redoublé
+(?:(?<=donner )|(?<=donne )|(?<=offrir )|(?<=avoir )|(?<=chercher )|(?<=cherche ))un lift(?! (?:facial|du visage|(?:au|a (?:la|mon|ton|son|ma|notre|ce|cette|l')) ?(?:site|page|design|logo|marque|visuel|image|interface|appli|application|salon|video|photo|projet|menu|cv)))	un trajet en voiture
+(?:je suis|chu|chus|chuis) (?:tout |ben |full |vraiment )?mele(?=\s*(?:[.,;:!?]|$))	je suis perdu
+(?:mets|met|remets|remet)-le back(?=\s*(?:[.,;:!?]|$)| (?:comme|dans|a|la ou|en place|apres)\b)	remets-le
+(?:mets|met|remets|remet)-la back(?=\s*(?:[.,;:!?]|$)| (?:comme|dans|a|la ou|en place|apres)\b)	remets-la
+(?:mets|met|remets|remet)-les back(?=\s*(?:[.,;:!?]|$)| (?:comme|dans|a|la ou|en place|apres)\b)	remets-les
+(?:revenir|venir) back(?! (?:end|office|up)\b)	revenir
+(?:reviens|viens) back(?! (?:end|office|up)\b)	reviens
+quoi-ce que	qu'est-ce que
+un (?:gros )?party(?= (?:de (?:noel|bureau|fete|famille)|chez|surprise)\b)	une fête
+le party(?= (?:de (?:noel|bureau|famille)|chez|surprise)\b)	la fête
+la vogue(?= (?:des marrons|de la croix)\b)	la fête foraine
+j'embauche(?= (?:a|vers) (?:\d{1,2}|cinq|six|sept|huit|neuf|dix|quatorze|quinze|seize|dix-sept|dix-huit) ?h| (?:a|vers) (?:midi|minuit)| (?:tot|tard)\b)	je commence le travail
+je debauche(?= (?:a|vers) (?:\d{1,2}|cinq|six|sept|huit|neuf|dix|quatorze|quinze|seize|dix-sept|dix-huit) ?h| (?:a|vers) (?:midi|minuit)| (?:tot|tard)\b)	je finis le travail
+en rade d'(?:inspi|inspiration|idees)	à court d'idées
+(?<!bateau est )(?<!navire est )(?<!bateau )(?<!navire )(?<!ancre )(?<!mouille )(?<!voilier )en rade(?=\s*(?:[.,;:!?]|$)| (?:sur|avec|depuis|et)\b)	en panne
+(?:il y a|y a|y'a|ya) gave(?= d(?:e |'))	il y a beaucoup
+^(?:salut|bonjour|yo|gars|mon frere|mbom|la famille),? (?:c'est|cest) (?:comment|how)(?=\s*(?:[.,;:!?]|$))	salut, comment ça va
+(?:(?<=payer )|(?<=paye )|(?<=paie )|(?<=envoyer )|(?<=envoie )|(?<=paiement )|(?<=argent )|(?<=transfert )|(?<=depot ))(?:par|via|avec|sur) momo	par Mobile Money
+(?<!note )(?<!le )(?<!un )(?<!du )(?<!fa )(?<!re )mi(?= (?:veux|vois|comprends|comprend|connais|pense|voudrais)\b)	je
+t'ie(?= (?:un|une|ou|fou|pas|le|la|trop)\b)	tu es
+(?:c'est qui qui|qui c'est qui)(?= )	qui est-ce qui
+j'ai pu(?= de (?:batterie|place|temps|memoire|credits?|tokens?|son|reseau|connexion|wifi|sous|forfait|stockage|courant|images?|data)\b| d'(?:idees?|argent|espace|encre|images?|energie)\b)	je n'ai plus
+(?:(?<=appartement )|(?<=appart )|(?<=logement )|(?<=pieces )|(?<=penthouse ))en attique	au dernier étage avec terrasse
+la go(?= (?:qui|que|de mon|m'a|avec qui)\b)	la fille
+(?:^|(?<=ah )|(?<=la )|(?<=la, ))j'ai mon voyage(?=\s*(?:[.,;:!?]|$))	je n'en reviens pas
+^bon matin	bonjour
+a la va-comme-je-te-pousse|a la va comme je te pousse	n'importe comment
+pourquoi que(?= (?:tu|je|ca|c'est)\b)	pourquoi
+(?:(?<=bghitha )|(?<=bghito )|(?<=bghit ca )|(?<=fais ca )|(?<=fais le )|(?<=corrige )|(?<=besoin )|(?<=3afak )|(?<=viens ))daba	maintenant
+(?<!animaux )(?<!poissons )(?<!insectes )brouteurs(?= (?:ivoiriens|en ligne|sur (?:facebook|internet|whatsapp|insta\w*|le net)|d'abidjan)\b)	arnaqueurs en ligne
+(?<!animal )(?<!poisson )(?<!insecte )(?:un|le|ce) brouteur(?= (?:ivoirien|en ligne|sur (?:facebook|internet|whatsapp|insta\w*|le net)|d'abidjan)\b)	un arnaqueur en ligne
+(?:(?<=arnaque par )|(?<=arnaquee par )|(?<=victime d'))un brouteur	un arnaqueur en ligne
+(?:(?<=avoir par )|(?<=arnaquer par )|(?<=arnaque par )|(?<=contre ))les brouteurs	les arnaqueurs en ligne
+(?:c'est|cest) trop reuch	c'est trop cher
+(?<=ca )ben(?= (?:simple|beau|clair|court|propre|drole)\b)	bien
+(?:(?<=c'est )|(?<=suis )|(?<=chu )|(?<=marche )|(?<=aime )|(?<=est )|(?<=change )|(?<=fait ))right pas	pas du tout
+freins de mon char	freins de ma voiture
+t'es-tu(?= (?:correct|correcte|pret|prete|la|sur|sure|capable|malade|tanne|tannee|fache|serieux|serieuse|libre)\b)	est-ce que tu es
+(?:^|(?<=[.,!?] )|(?<=mais )|(?<=et )|(?<=donc )|(?<=qu )|(?<=pis ))i faut	il faut
+(?<=si )(?:ca|sa) joue(?= pour (?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|demain|ce soir|toi|vous|eux|lui|elle)\b| (?:demain|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b)	ça convient
+fak(?= (?:la|je|j'ai|on|tu|t'as|il|elle|c'est|ca|faut|mets|fais|si|dis|peux-tu)\b)(?<!la fak)(?<!ma fak)(?<!en fak)(?<!de fak)	donc
+(?:^|(?<=[.,;!?] )|(?<=pis )|(?<=marche pas )|(?<=plus )|(?<=pu ))fac que(?= )	donc
+(?:(?<=avec )|(?<=pour )|(?<=de )|(?<=chez ))sa blonde(?=\s*(?:[.,;:!?]|$)| (?:pis|qui|est|a|m'a|veut|pour)\b)	sa petite amie
+(?:(?<=avec )|(?<=pour )|(?<=de )|(?<=chez ))ta blonde(?=\s*(?:[.,;:!?]|$)| (?:pis|qui|est|a|m'a|veut|pour)\b)	ta petite amie
+une go(?= (?:qui|m'a|avec qui|de mon (?:lycee|quartier|ecole|bahut)|que je)\b)	une fille
+un way(?=\s*(?:[.,;:!?]|$)| (?:la|que|qui|marche|est|a|pour|dans|comme|cool|simple|propre|genre)\b)(?<!one way)	un truc
+(?:le|ce) way(?=\s*(?:[.,;:!?]|$)| (?:la|que|qui|marche|est|a|pour|dans|comme|cool|simple|propre|genre)\b)(?<!one way)	ce truc
+(?:les|des|ces) ways(?=\s*(?:[.,;:!?]|$)| (?:la|que|qui|sont|pour|dans|comme)\b)	des trucs
+v'la	voilà
+d'la	de la
+(?:(?<=avec )|(?<=pour )|(?<=chez ))oim	moi
+(?:j'me|je me|j'm'|j'me) (?:sus|suis) pete les bretelles que	je me suis vanté en disant que

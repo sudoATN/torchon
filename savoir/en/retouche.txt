@@ -1,0 +1,13 @@
+REGLE This is a touch-up, not a redesign: the requested change, and nothing else.
+COEUR First find the exact spot concerned and everything that depends on it. If the same element appears elsewhere, tell me before touching it. If you notice a detail that could be improved along the way, mention it in one sentence, without doing it.
+* ? \w
+C Change only what I ask and leave everything else strictly identical.
+M Keep a way to roll back and show me the before and after of the same spot.
+? colou?r|red\b|blue|green|yellow|orange|pink|purple|violet|black|white|gr[ae]y|dark|light
+C Check that the text stays easy to read with the new color.
+M Keep a contrast of at least 4.5 to 1 (WCAG AA) between the text and its background. Also think about the element's other states: hovered, active, disabled.
+? size|big|small|large|font|move|bigger|enlarge|smaller|shrink|resize
+C Check that nothing overflows or shifts, on phone as well as on computer.
+M Respect the type scale and spacing already in place instead of introducing a one-off value.
+PIEGES Don't rename anything, don't reorganize anything and don't "clean up" anything around it. Don't tell me it's done without having looked at the result.
+RELIRE comparing the before and after, first at the modified spot, then everywhere else

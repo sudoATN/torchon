@@ -1,0 +1,401 @@
+# Cartes de metier, courtes. Mesure du 26/12 : longues, elles abiment la reponse. Rien ici ne demande un travail en plus, ne pose de question, ne laisse de trou.
+# @nom | sujets | mots du message (vide = carte par defaut du sujet)      c: Carre et Masterclass      m: Masterclass seulement
+# Une phrase qui ne sert que dans certains cas le dit ici, lu par conseiller.py. Les phrases sont numerotees c, puis m, puis p. si N : seulement si la demande contient ces mots ; sauf N : jamais si elle les contient. {NOM} : une liste partagee, $NOM.
+# p: phrase pour un cas precis, proposee en premier quand son « si » est rempli. Les conditions sont ecrites une seule fois, dans le fichier francais, et valent pour les deux langues.
+$LIMITE \b(?:supprim|delet|remov|corrig|repar|chang|modifi|touch|regl|fix|repair|edit|adjust)\w* (?:uniquement|seulement|juste|que|only|just)\b|\b(?:uniquement|seulement|juste|only|just) (?:corriger|changer|modifier|reparer|ce|cette|ca|cela|this|that|fix|change)\b|\bsans (?:rien )?(?:toucher|changer|modifier)\b|\b(?:ne |n')(?:touche|change|modifie)\w* (?:pas|rien|a rien)\b|\brien d'autre\b|\b(?:the|le|tout le) (?:reste|rest) (?:ne |doit |reste|intact|identique|tel|alone|as |must|the same)|\bnothing (?:else|more)\b|\bleave (?:the rest|everything else|all the rest)\b|\bwithout (?:touching|changing)\b|\b(?:don't|do not) (?:touch|change|modify)\b|\b(?:only|just|que|seulement|uniquement) (?:that|ca|cela)\b|\brien de plus\b
+$NEUFJEU \b(?:fai[st]|faire|cree[rz]?|cre(?:ation|ons)|construi\w*|code[rz]?|coder|programme[rz]?|invente[rz]?|imagine[rz]?|developpe[rz]?|make|making|create|creating|build|building|design|develop|want|veux|voudrais|aimerais|souhaite|besoin d'|need)\b[^.!?;:]{0,25}?\b(?:un|une|a|an|nouveau|new) (?:(?!(?:in|my|dans|mon|the|for|pour|le|la|notre|our|du|au|to|of|sur|from)\b)[\w'-]+ ){0,3}(?:jeux?|games?|platformer|plateformer|shooter|runner|rpg|clicker|tycoon|obby|fps|metroidvania|roguelike)\b(?! (?:mode|pass|menu|over|master|plan|night|de cartes a imprimer))|^\W*(?:un|une|a|an) (?:(?!(?:in|my|dans|mon|the|for|pour)\b)[\w'-]+ ){0,3}(?:jeu|game)\b
+$PERF \b(?:(?:\d+|low|bas|more|plus de|perte de|chute de|drop in) fps|fps (?:drop|chut|baiss|tomb)\w*|images par seconde|frames? per second|frame ?rate|lag(?:s|gy|ging|ged|ue|uent|uer)?|rame(?:r|nt)?(?! de )|saccad\w*|ralenti(?:t|r|s|e|es|ssent|ssements?)?|stutter\w*|lent(?:e|s|es|eur|eurs)?|slow(?:s|ly|er|ness|down)?|performances?|optimis\w+|optimiz\w+|profil(?:er|ing|age))\b
+$MIEN \b(?:mon|ma|mes|notre|nos|my|our) (?:\w+ )?(?:site|page|appli\w*|app|jeu|game|script|code|programme?|plugin|extension|bot|fonction|function|formulaire|form|api|serveur|server|menu|add-?on|mod|theme)\b|\b(?:javascript|typescript|python|react|css|html|php|roblox|unity|unreal|godot|api|webhook|tailwind)\b
+$TIERS (?s:^(?!.*(?:{MIEN})).*?\b(?:premiere pro|after effects|photoshop|lightroom|davinci|final cut|capcut|illustrator|indesign|ableton|fl studio|logic pro|garageband|obs|microsoft \w+|powerpoint|outlook|(?:sur|on|de|under|sous) windows|windows (?:1[01]|update)|macos|blender|steam|spotify|netflix|whatsapp|fortnite|valorant|iphone|android|chatgpt|canva)\b)
+$POEME (?s:^(?!.*\b(?:dissertation|essay|report|rapport|article|commentaire|analys\w*|expose|review|expliqu\w*|explain\w*|explication|resum\w*|summar\w*|regles|rules|concours|contest)\b).*?\b(?:poemes?|une poesie|haikus?|sonnets?|poems?|acrostiches?|limericks?)\b)
+$TACHE \b(?:taches? (?:de (?!la semaine|menage|chacun)|d'|sur|au|aux|jaun\w+|tenaces?|brun\w*|noir\w*|grass\w*)|detach\w*|(?<!wood )stains?(?! (?:my|the|your|a|glass|it)\b)|stained (?!glass)\w+|spill(?:s|ed)?|(?:ai|a|as|s'est|avons|ont) renverse\w*|renverse (?:du|de la|de l'|un verre|une tasse|mon cafe)|odeurs? (?:de|d'|dans)|smells? (?:of|in|like)|moisissures?|mold|mould|graisse sur|grease on|rouille|rust)\b
+$POSSIBLE (?:^|[.!?] )\W*(?:est.(?:il|ce(?: que c'est)?) possible|c'est possible|est.ce qu\S* ?(?:on|je|\w+(?: \w+)?) peu[tx]|puis.je|peut.on|y a.t.il (?:un|une) (?:moyen|reglage|option|commande|raccourci)|il y a (?:un )?moyen|existe.t.il|is it possible|is there (?:a|an|any) (?:way|setting|option|shortcut|command|built)|can (?!you\b|u\b|someone|anyone)[\w'. ]{1,25}? (?:run|do|be|only|format|handle|open|save|use|make)|does [\w'. ]{1,25}? (?:support|have|let|allow))\b(?!.{0,60}\b(?:ecri\w*|cree\w*|faire|coder|write|make|create|build|code) (?:un|une|a|an|me an?)\b)
+$DOCS \b(?:photos?|videos?|images?|fichiers?|files?|documents?|dossiers?|folders?|doublons?|duplicates?|mails?|e-?mails?|messages?|comptes?|accounts?|contacts?|donnees|data|sauvegardes?|backups?|pictures?|clips?|rows|lignes|branches?|commits?)\b
+$VIDEOLONGUE \b(?:[4-9]|[1-9]\d|cinq|six|sept|huit|dix|douze|quinze|vingt|trente|five|six|seven|eight|ten|twelve|fifteen|twenty|thirty) ?-?(?:min(?:utes?)?|mn)\b|\b(?:une|deux|\d+|an|one|two) ?(?:heures?|hours?|h)\b(?! de rush)|\b(?:documentaire|documentary|court.metrage|podcast|emission|interview|webinaire?|conference|vlogs?)\b
+$ECRANCOURT \b(?:tik ?tok|reels?|shorts?|insta\w*|snap\w*|vertical\w*|story|stories|reseaux|social)\b
+$SCIENCES \b(?:math\w*|fractions?|equations?|calcul\w*|geometrie|geometry|algebr\w+|algebra|trigo\w*|deriv\w+|integral\w*|probabilit\w+|statisti\w+|stats|physi(?:que|cs)|chimie|chemistry|exercices?|exercises?|theoreme?|theorem|pourcentages?|percentages?|comptabilite|accounting|economie|economics|electricite|puissances?|vecteurs?|vectors?|matri(?:ces?|x)|logarithm\w*|pythagor\w*|thales|division|multiplication|pointeurs?|pointers?|recursi\w+|python|java|javascript|sql|algorithm\w*)\b
+$GESTE (?s:^(?!.*\b(?:code de la route|highway code|theor\w*|panneaux|priorites|road signs|right of way|solfege|histoire|history|qcm|quiz|reunions?|meetings?)\b).*?\b(?:creneaux?(?= |[.,!?]|$)(?! (?:horaire|libre|disponible|de \d))|se garer|me garer|garer (?:la|ma|une)|(?:apprendre a|apprends a|savoir|bien|peur de|cours de|lecons? de) conduire|conduire (?:en ville|sur|une (?:voiture|manuelle|moto|boite))|conduite (?:accompagnee|en ville|sur)|permis de conduire|examen de conduite|parallel.park\w*|parking (?:a|my|the) car|driv(?:e|ing) (?:test|lesson|exam|a |stick|manual)|learn(?:ing)? to drive|(?:learn|play|practi[cs]e|jouer|apprendre|travailler)\b(?! (?:how (?:the|did|do)|why|about|pourquoi|comment l))(?: [\w'-]+){0,4} (?:guitare?|piano|violon|violin|batterie|drums?|ukulele|saxo\w*|flute|harmonica|basse|bass)|jongl\w+|juggl\w+|(?:apprendre|learn)\w* (?:a|to|how to) (?:nager|swim|skier|ski|surfer|surf|danser|dance|patiner|skate|tricoter|knit|coudre|sew|siffler|whistle|plonger|dive|dessiner|draw))\b)
+$CORPS \b(?:muscu\w*|musculation|pompes|squats?|abdos?|halteres?|poids|tractions?|renfo\w*|gainage|series|salle de sport|crossfit|souleve de terre|developpe couche|workouts?|push.?ups?|pull.?ups?|chin.?ups?|weights?|dumbbells?|barbell|kettlebell|strength|muscles?|lifting|deadlift|bench|abs|core|plank|bodybuilding|gym|full.?body|biceps|fitness)\b
+$LITIGE \b(?:refus\w*|rembours\w*|caution|proprio\w*|litiges?|amendes?|contest\w*|reclam\w*|licenci\w*|arnaqu\w*|escro\w*|garantie|bail|loyers?|resili\w*|huissier|plainte|prud.?hom\w*|impayes?|heures sup\w*|abusi\w*|harcel\w*|indemni\w*|droits?|deposit|landlord|refund\w*|dispute\w*|den(?:y|ied|ies)|fined?|scam\w*|rights?|warranty|owes?|fired|unfair|evict\w*|claims?|complain\w*|overcharg\w*|breach|sue|lawsuit|compensation|cancel\w*|annul\w*)\b
+$PAPIERS \b(?:cartes? d'identite|passeports?|permis|visas?|titres? de sejour|certificats?|actes? de (?:naissance|mariage)|cartes? grises?|documents?|papiers|formulaires?|demarches?|dossier (?:de|a)|immatricul\w*|naturalisation|passports?|licen[cs]es?|permits?|birth certificate|id cards?|identity cards?|paperwork|forms?|citizenship|residency)\b
+$CONFLIT \b(?:bruit\w*|retards?|re(?:nd|nde|ndre|mbours\w*)|doi(?:t|vent|s)|problemes?|plain\w*|disput\w*|fach\w*|excus\w*|desole\w*|refus\w*|reproch\w*|casse\w*|repar\w*|relanc\w*|voisins?|proprietaire|impayes?|augment\w*|colere|enerv\w*|vexe\w*|marre|toujours pas|deja demande|encore|insult\w*|noise|noisy|loud|late|ow(?:e|es|ed)|problems?|complain\w*|argu\w+|angry|upset|sorry|apolog\w*|refus\w*|broke\w*|repair|fix|remind\w*|overdue|unpaid|landlord|raise|behaviou?r|keeps? \w+ing|stop \w+ing|again|still)\b
+$FAIM \b(?:mang\w*|bois|boit|boire|urin\w*|vomi\w*|litiere|eat(?:s|ing)?|ate|drink\w*|pee\w*|urinat\w*|vomit\w*|throw\w* up|threw up|appetit\w?|appetite|litter)\b
+$MALADIE \b(?:douleurs?|mal (?:a|au|aux)|malade|medic\w*|medecine|doliprane|paracetamol|ibuprofen\w*|boite(?! (?:a|de|aux))|blesse\w*|fievre|diarrhee|pain\w*|sick|ill|medicine|meds|hurt\w*|limp\w*|fever|diarrh?ea|injur\w*|gonfle\w*|swollen|tousse\w*|cough\w*|vomi\w*|vomit\w*|throw\w* up|threw up|saigne\w*|bleed\w*|gratt\w*|itch\w*)\b
+$DRESSAGE \b(?:aboi\w*|mord\w*|mordill\w*|saute\w* (?:sur|partout)|tire\w* (?:sur|en|comme)|dress(?:er|age)|eduqu\w*|education|proprete|pipi|caca|griff\w*|detrui\w*|defonc\w*|rong\w*|machouill\w*|obei\w*|rappel|(?:en|sa|la) laisse|agress\w*|gueule|miaul\w*|bark\w*|bit(?:e|es|ing)|nip\w*|jump\w* (?:on|up|at)|pull\w* (?:on|the)|train(?:ing|ed)?|potty|scratch\w*|chew\w*|destroy\w*|recall|leash|teach|trick|behav\w*|obey\w*|aggressi\w*|growl\w*|meow\w*)\b
+$MOUVEMENT \b(?:saut\w*|courir|course|deplac\w*|controles?|commandes?|manette|clavier|tir(?:e|er|s)?|esquiv\w*|attaqu\w*|attack\w*|jump\w*|run(?:ning|s)?|mov(?:e|es|ement|ing)|controls?|controller|shoot\w*|dodg\w*|dash\w*|hitbox|plateformes?|platform\w*|combat|fight\w*|conduite|driving)\b
+$COUPS \b(?:frapp\w*|attaqu\w*|tir(?:e|er|s|ent)?|explos\w*|combat|impacts?|degats|coups?|epees?|marteau\w*|hits?|hitting|shoot\w*|attack\w*|punch\w*|explo\w*|damage|sword|hammer|weapons?|armes?|smash\w*|fracass\w*)\b
+$MIXAGE \b(?:mix(?:e|er|age|ing|ed|down)?(?! (?:of|de|francais|anglais|between|entre)\b)|master(?:ing|ise\w*|ed)?(?! ?(?:chef|of|class|the art|piece)\b)|lufs|(?:un|a|le|the|mon|my) limiter|limiteurs?|compress(?:or|eur|ion)|egaliseur|equalizer|snare|caisse claire|reverb|ableton|fl studio|logic pro|sidechain|(?:un|a|le|the|mon|my) kick(?! (?:off|out|in))|saturat\w+|satur(?:e|er|ent)|clipp(?:e|ing|er)|(?:ca|it|qui|voix|son) clipe?)\b
+@serie | serie |
+c: Chaque plan doit avoir une raison : faire avancer l'histoire, ou faire monter la tension.
+m: Fais monter la tension par paliers, avec des moments calmes entre deux chocs : un jump scare ne marche que si on ne l'a pas vu venir, donc prépare-le par de fausses alertes. Garde la même apparence, les mêmes vêtements et la même lumière pour chaque personnage d'un plan à l'autre (continuité).
+m: Si la scène doit faire peur, le son fait la moitié du travail : ambiance grave et basse, silences francs, bruits proches plus forts que les bruits lointains, étouffés derrière une porte ou une vitre. Dans une bagarre, garde le même côté de caméra (règle des 180 degrés), montre l'appui, l'impact, puis la réaction. En vue à travers les yeux (POV), la caméra respire, tourne avec un léger retard et montre des mains justes.
+si 2: \b(?:peur|horreur|horrifique|angoiss\w*|suspens\w*|tension|thriller|effray\w*|flipp\w*|jump.?scares?|monstres?|zombies?|fantomes?|hant\w*|scar(?:y|e\w*)|horror|creepy|suspense\w*|monsters?|ghosts?|haunted|terrif\w*|survi\w*)\b
+si 4: \b(?:peur|horreur|horrifique|angoiss\w*|flipp\w*|effray\w*|terrif\w*|scar(?:y|e\w*)|horror|creepy|hant\w*|haunted)\b
+si 5: \b(?:bagarres?|combats?|se (?:bat|battent|battre)|duels?|poursuites?|fights?|fighting|brawl|punch\w*|battles?|swordfight)\b
+si 6: \b(?:pov|premiere personne|first.person|(?:ses|les|mes|the|his|her) (?:yeux|eyes))\b
+@quiz | site_vitrine application jeu_video apprendre general | quiz+\b|questionnaire|qcm|flashcards?
+c: Des questions exactes, avec une seule bonne réponse possible, et une explication courte après chaque réponse.
+m: Les mauvaises réponses viennent des erreurs que les gens font vraiment. La bonne réponse ne doit se deviner ni à sa longueur ni à sa place : change-la de position d'une question à l'autre. Commence facile, finis plus dur. Le retour ne repose pas seulement sur la couleur, et s'il y a du code, mets les questions au début pour les changer facilement.
+sauf 2 3: \b(?:flash.?cards?|cartes? (?:memoire|de revision|recto)|anki|vrai (?:ou|/) faux|true (?:or|/) false)\b
+si 5: \b(?:code\w*|html|site|page|appli\w*|app|web\w*|javascript|python|interacti\w*|jeu|game|scratch|en ligne|online)\b
+@modele3d | general image code jeu_video video recherche apprendre | modelis\w+ .{0,60}\b(?:3d|blender|maya)\b|(?:in|dans|sous|avec|with|using) blender\b|(?:impression|imprimer|imprime|printed|print|printing) (?:en )?3d\b|3d.?print\w*|(?:modele|rendu|scene|objet|decor)s? (?:en )?3d\b|3d (?:model|render|scene|asset|object)\w*|low.?poly|zbrush|cinema ?4d|3ds ?max|sketchup|substance painter|fusion ?360|freecad|tinkercad|openscad
+c: Travaille aux vraies dimensions et contrôle la forme en gris, sous plusieurs angles, avant toute matière : une proportion fausse ou un objet qui flotte se voit là.
+m: Pour un rendu réaliste, donne un léger biseau aux arêtes visibles : aucune arête réelle n'est parfaitement vive, et c'est elle qui accroche la lumière. Fais varier la rugosité des surfaces, pas seulement leur couleur, et garde la même finesse de texture d'un objet à l'autre.
+m: Pour un jeu, annonce le nombre de triangles et prévois une collision simple à part. Pour une impression, le volume doit être fermé, avec une épaisseur suffisante partout et un sens de pose qui évite les supports.
+si 2: \b(?:reali\w*|photo\w*|vrai|real|reel\w*)\b
+sauf 3: \blow.?poly\b|\b(?:imprim\w*|impression|print\w*)\b
+si 4: \b(?:jeux?|unity|unreal|godot|roblox|games?|fps|gta|minecraft|fortnite|vr)\b
+si 5: \b(?:imprim\w*|impression|print\w*|filament|pla|resine|resin)\b
+@agents | general code texte recherche | (?:sous-?|sub-?)agents?\b|agents? (?:ia|claude|autonomes?)\b|(?:ai|claude|autonomous|parallel) agents?\b|(?:\d+|deux|trois|quatre|cinq|dix|plusieurs|several|two|three|four|five|ten) agents\b(?! (?:immo|de |secret|commercia|of ))
+c: Écris chaque consigne comme pour quelqu'un qui n'a rien lu de cette conversation : le but, les fichiers qui sont à lui, ce qui est interdit et la preuve à rapporter.
+m: Deux agents ne modifient jamais le même fichier en même temps. Celui qui contrôle n'est pas celui qui a fait, et il refait les essais au lieu de croire un compte rendu.
+m: Avant une boucle, écris en points vérifiables ce qui prouve que c'est fini ; quand un tour n'améliore plus rien, change de méthode au lieu de répéter. Un point d'étape dit ce qui est prouvé, ce qui a échoué et ce qui reste, jamais seulement que tout va bien.
+si 2: \b(?:fichiers?|files?|code\w*|projets?|projects?|repo\w*|app\w*|site|jeu|game|dossiers?|folders?|bugs?|tests?|modules?|pages?|chapitres?|chapters?)\b
+si 4: \b(?:boucles?|loop\w*|jusqu\w*|until|recommenc\w*|perfection|parfaits?|perfect|en continu|sans t'arreter|non.?stop|keep going|overnight|toute la nuit)\b
+@videoia | general video image serie texte | (?:sora ?2|veo ?[23]|kling|hailuo|seedance|runway ?(?:ml|gen))\b|prompts? .{0,20}\b(?:video|sora|veo|runway|pika)\b|video (?:ia|prompt)\b|ai video\b
+c: Une seule action et un seul mouvement de caméra par plan : au-delà, la vidéo générée se déforme.
+m: Répète mot pour mot la description du personnage, de ses vêtements et de la lumière dans chaque plan, car le générateur ne se souvient pas du précédent. Quand le même visage ou le même objet doit revenir, pars d'une image fixe.
+m: Écris ce qu'on voit et ce qu'on entend, pas ce que la scène veut dire. Si j'ai interdit quelque chose, décris ce qu'on voit à la place, car un générateur montre souvent ce qu'on lui nomme, même pour le refuser.
+si 2 3: \b(?:plans|scenes|clips|series?|episodes?|shots|films?|histoire|story|personnages?|characters?|meme|same|plusieurs|several|court.metrage)\b
+si 5: \b(?:sans|pas|jamais|aucune?|ni|evite\w*|no|not|never|without|avoid|nothing)\b|n't\b
+@electronique | general code apprendre | arduino\b|esp-?32|esp-?8266|raspberry pi pico|micro:?bit|breadboard
+c: Avant tout branchement, vérifie la tension et le courant de chaque pièce : 3,3 V ou 5 V, ce qu'une broche peut fournir, et une masse commune.
+m: Un moteur, un relais ou un ruban de LED ne s'alimente jamais par une broche de la carte. Donne le câblage broche par broche, puis un petit programme d'essai par pièce avant le programme complet. Préviens-moi clairement pour une batterie au lithium et pour tout ce qui touche au courant du secteur.
+si 2: \b(?:moteurs?|servos?|relais|rubans?|leds?|neopixels?|pompes?|ventilateurs?|electroaimant|haut.parleur|motors?|relays?|strips?|pumps?|fans?|solenoid|speaker)\b
+si 4: \b(?:batteries?|lithium|lipo|li-ion|18650|secteur|2[23]0 ?v?|1[12]0 ?v|prise|relais|mains|outlet|socket|lampes?|lamps?|chauffage|heater|volets?|portail|pompes?|pumps?|portable|solaire|solar)\b
+@jeuderole | general jeu_video texte | donjons? (?:et|&) dragons?|dungeons? (?:and|&) dragons?|d&d\b|dnd\b|jdr\b|jeu de role\b|murder (?:party|mystery)|one.?shot\b.{0,30}\b(?:rpg|dungeon)|tabletop rpg|escape game (?:maison|a la maison|chez)|chasse au tresor|treasure hunt
+c: Les joueurs feront autre chose que prévu : rien d'important ne doit dépendre d'une seule idée ou d'un seul indice.
+m: Place trois indices différents pour chaque chose qu'ils doivent absolument comprendre. Donne à chaque personnage ce qu'il veut, et ce qu'il fera si personne ne l'arrête. Sépare ce que je lis à voix haute de ce que je garde pour moi, et prévois un coup de pouce là où ils risquent de rester bloqués.
+si 2: \b(?:enquetes?|mysteres?|meurtres?|murder|indices?|enigmes?|clues?|myster\w*|puzzles?|riddles?|investigat\w*|complot|coupable|killer|traitre|secrets?|scenarios?|intrigue|plot|escape|tresor|treasure)\b
+sauf 3 4: \b(?:chasse au tresor|treasure hunt|escape game)\b
+@automate | general code message texte recherche video | automatis\w+|automat(?:e|ion|ing)\b|zapier|n8n\b|make\.com|scenario make\b|power automate|ifttt|tache planifiee|cron\b
+c: Une automatisation casse en silence : elle doit me prévenir quand elle échoue, et pouvoir être relancée sans rien faire deux fois.
+m: Commence par un essai sur deux ou trois cas, qui montre ce qui serait fait sans rien envoyer ni effacer. Garde une trace de ce qui a été traité. Les mots de passe et les clés ne s'écrivent jamais dans le script ou le scénario. Dis quelle limite du service, nombre d'actions ou délai, pourrait tout arrêter.
+@tableur | general recherche apprendre texte | (?<!\bi )(?<!\byou )(?<!\bto )excel\b|google sheets?|tableur|spreadsheets?\b|feuille de calcul|tableau croise|pivot table|csv\b
+c: Donne les formules dans la langue de mon tableur, avec ses séparateurs, et ne cache jamais un chiffre dans une formule : il va dans une case à part, avec son nom.
+m: Sépare la saisie, une ligne par entrée et une information par colonne, des calculs et de ce qu'on regarde ; aucune case fusionnée dans la saisie. Avant de conclure quoi que ce soit, compte les cases vides, les doublons et les nombres enregistrés comme du texte, et dis ce que tu en as fait. Contrôle chaque total par un second calcul.
+sauf 2: \b(?:formules?|formula)\b
+si 3: \b(?:analys\w*|donnees|data|chiffres|export\w*|csv|statisti\w*|comparer|nettoy\w*|clean\w*|doublons?|duplicates?|figures|numbers|tendance|trends?)\b
+si 4: \b(?:totaux|totals?|sommes?|sums?|calcul\w*|budgets?|heures|hours|depenses|expenses|spending|factures?|invoices?|salaires?|ventes|sales|stocks?|inventory|notes|grades)\b
+@diapos | general texte recherche image message jeu_video | power ?point|pptx?\b|diapos?\b|diapositives?|slide ?decks?\b|google slides|(?:\d+|my|mes|des) slides\b|slides (?:for|pour|sur|about|on)\b
+c: Le titre de chaque diapositive dit en une phrase ce qu'il faut en retenir, pas seulement le sujet.
+m: Lus à la suite, les titres doivent raconter toute la présentation. Ce que je dirai à l'oral va dans les notes, pas à l'écran, car la salle ne peut pas lire et écouter en même temps ; si le document sera lu sans moi, il doit au contraire se comprendre seul. Un graphique ne montre qu'un seul message.
+si 4: \b(?:chiffres|graphiques?|donnees|data|resultats?|charts?|graphs?|figures|ventes|sales|stats?|statisti\w*|kpis?|budgets?|sondage|survey|results|trimestre|quarter\w*|investisseurs?|investors?)\b|%
+@stream | general image video jeu_video apprendre | overlays?\b|obs\b|stream(?:er|ing)? (?:twitch|kick|sur twitch|on twitch)|^(?:(?!\b(?:posters?|flyers?|logos?|stickers?|banners?|emotes?|(?:une|mon|des) affiches?|autocollants?|bannieres?|miniatures?|thumbnails?|clips?|noms?|names?)\b).)*?\btwitch\b|habillage (?:de|du|pour) (?:mon |le |un )?(?:stream|live|direct)|streamer \w+|(?:mon|mes) (?:stream|live)s?\b|my (?:live )?stream\b(?! of)
+c: L'habillage ne doit jamais cacher ce qu'on vient regarder, comme la carte, la vie ou le score du jeu, et tout doit se lire sur un téléphone.
+m: Livre chaque élément à part, sur fond transparent, à la taille exacte de la scène. Règle le débit d'après la vitesse d'envoi mesurée, avec de la marge, jamais d'après celle de l'abonnement. Avant le premier direct, prévois un enregistrement d'essai avec le jeu lancé et la vraie voix, qui doit rester devant la musique.
+si 1 2: \b(?:overlays?|habillage|ecrans?|panneaux?|alertes?|emotes?|scenes?|cadres?|webcam|layouts?|screens?|panels?|alerts?|frames?|design|look|brb|starting soon|widgets?)\b
+si 3: \b(?:obs|reglages?|regler|debit|bitrate|settings?|set up|setup|lag\w*|qualite|rame\w*|pixel\w*|quality|encod\w*|connexion|internet|upload|1080p?|720p?|60 ?fps|saccad\w*|drop\w*)\b
+si 4: \b(?:premiere?|first|commenc\w*|debut\w*|lancer|start\w*|obs|reglages?|regler|settings?|setup|set up|micro\w*|son|audio|sound|voix|voice)\b
+@animal | general apprendre recherche | (?:mon|ma|mes|notre|un|une) (?:chiot|chien(?:ne)?|chat(?:te|on)?|lapin|hamster|perruche|perroquet|cheval|furet|cochon d'inde|tortue)s?\b(?! (?:de|en) )|(?:my|our|a) (?:puppy|dog|cat|kitten|rabbit|hamster|parrot|horse|ferret|guinea pig|turtle)s?\b
+c: Un comportement qui change peut cacher une douleur ou une maladie : dis quels signes y feraient penser et à partir de quand il faut voir un vétérinaire.
+m: Un animal qui cesse de manger, de boire ou d'uriner n'attend pas : dis en combien d'heures il faut agir pour cette espèce. Récompense dans la seconde ce qu'on veut revoir, et ne punis jamais après coup : l'animal ne fait pas le lien. Toute la maison applique la même règle, sinon rien ne tient. Aucun médicament pour humains sans l'accord du vétérinaire, même à petite dose.
+si 1: \b(?:depuis|d'un coup|soudain\w*|tout a coup|du jour au lendemain|change\w*|n'est plus|(?:ne|n') ?\w+ plus|plus du tout|vieux|vieille|since|suddenly|all of a sudden|stopped|started|no longer|not himself|not herself|old|senior|fatigue\w*|tired|maigri\w*|weight)\b|{MALADIE}|{FAIM}
+sauf 1: \b(?:chiot|chaton|puppy|kitten)s?\b
+si 2: {FAIM}
+sauf 2: \b(?:trop vite|too fast|gamelles? anti|croquettes a choisir|which food|quelles? croquettes?|canape|chaussures?|sofa|couch|shoes?|homework)\b
+si 3 4: {DRESSAGE}
+si 5: {MALADIE}
+p: Cherche d'abord ce qui lui manque dans la journée, assez de dépense avant d'être seul, de quoi mâcher ou s'occuper, une absence apprise par petits paliers, avant de parler d'obéissance.
+si 6: \b(?:(?:reste\w*|laiss\w*|left|home|stays?|be|leave (?:him|her|them|it)) (?:\w+ )?(?:seule?|alone)|(?:toute? )?seule? (?:a la maison|chez (?:moi|nous)|la journee|toute la journee|des heures|\d+ ?h)|(?:quand|des qu(?:e|')) ?(?:je|on|nous) (?:\w+ )?(?:pars|part|partons|sors|sort|sortons|quitte)|en mon absence|when(?:ever)? (?:i|we) (?:go (?:out|to work|away)|leave|are out|am out|am away|are away)|as soon as (?:i|we) leave|while (?:i|we)(?:'m| am|'re| are| was| were) (?:at work|out|away|gone)|pendant que (?:je|j') ?(?:suis|etais|travaill\w*|bosse) ?(?:au (?:travail|boulot|taf|bureau))?)\b
+sauf 6: \b(?:garder|garde|gardien\w*|(?:pet|cat|dog).?sitt\w*|sitter|pension|kennel|adopt\w*|quel(?:le)?s? (?:chien|chat|race|animal)|which (?:dog|cat|breed|pet)|vet|veterinaire|avion|plane|vacances|holidays?|mort|died|dead|second|along|s'entend\w*|compagn\w*|companion|bio|poemes?|poem|histoire|story|funny|drole)\b
+@jardin | general depannage apprendre recherche | (?:mon|ma|mes|le|notre|un|petit) (?:jardin|potager|balcon|pelouse|gazon|haie|rosiers?|orchidee|monstera|ficus|basilic|cactus)\b(?! (?:d'enfants?|public|secret|botanique))|potager|(?:quoi|que|quand) planter|planter (?:des|un|une|mes|du|en) (?!clous? d)|plantes? (?:d'interieur|vertes?|grasses?)|mes (?:plantes|tomates|fraisiers|courgettes|salades)\b|semis\b|(?<!of )(?:my|our|a|vegetable|small|herb) (?:vegetable |herb |small )?garden\b|(?:my|our|a) (?:lawn|hedge|rose ?bush|orchid|monstera|ficus|house ?plants?|tomato(?:es| plants?)|basil|cactus)\b|when to plant|what to plant|seedlings?\b
+c: Pars de mon climat, de la lumière que reçoit l'endroit et de ma terre, pas d'un calendrier général.
+m: Quand une plante dépérit, regarde d'abord l'arrosage et les racines : trop d'eau donne les mêmes feuilles molles et jaunes que la soif. Aucun produit avant d'avoir trouvé la cause. Compte la place qu'elle prendra adulte, pas sa taille à l'achat, et dis si elle est toxique pour un enfant ou un animal.
+si 2 3: \b(?:jauni\w*|jaunes?|noirci\w*|fan(?:e|es|ent|ees?)|meur\w*|mort\w*|mourir|creve\w*|deperi\w*|taches?|malades?|maladie|pucerons?|limaces?|insectes?|sech\w*|seche\w*|molles?|tombent|perd\w*|pourri\w*|moisi\w*|trous|yellow\w*|brown\w*|black\w*|wilt\w*|dying|dies?|dead|spots?|droop\w*|sick|bugs|aphids?|slugs?|pests?|holes|rot\w*|mushy|struggling|falling|curling|patches)\b
+si 4: \b(?:quelles? (?:plantes?|fleurs?|arbres?|arbustes?|haie|legumes?)|quoi planter|que planter|choisir|acheter|idees?|amenag\w*|haies?|arbres?|arbustes?|which|what (?:should i |can i |to )?(?:plant|grow)|buy|choose|ideas?|hedges?|trees?|shrubs?|house ?plants?|plantes? d'interieur|design|creer|create)\b
+p: Donne le signe qui dit que c'est le moment, comme la température de la nuit ou de la terre, et le moyen de protéger les plants si le froid revient.
+si 5: \b(?:quand(?! (?:je|il|elle|on|ils|elles|nous)\b| ?j')|a quel moment|quel mois|trop tot|date|when(?! (?:i|it|we|they|he|she|the)\b)|what month|which month|too early|best time|right time)\b.{0,60}\b(?:plant\w*|sem(?:er|e|is)|repiqu\w*|sort(?:ir|s)|mettre|sow\w*|seed\w*|transplant\w*|put|move|start)\b
+sauf 5: \b(?:engrais|fertili[sz]\w*|arros\w*|water\w*|repot\w*|rempot\w*|taill\w*|prun\w*|recolt\w*|harvest\w*|cueill\w*|pick)\b
+@cadeau | general recherche | (?:idees? (?:de |d'un )?|un |quels? |des |petit |trouve\w* (?:moi )?(?:un |des |le )?)cadeaux?\b(?! (?:de remerciement|empoisonne))|cadeaux? (?:pour|a offrir|d'anniversaire|de noel|original|de naissance)|(?:gift|present) ideas?|(?:a|birthday|christmas|wedding|perfect|nice|good|small|find) (?:gift|present)s?\b(?! (?:cards?|shop|wrap\w*|bag))|(?:^|\b)gifts? for (?:my|a|an|the|our|his|her)\b|quoi offrir|offrir (?:a|quoi)\b|what (?:should i|to) (?:get|give|buy) (?:for )?my (?:mom|mum|dad|wife|husband|girlfriend|boyfriend|friend|sister|brother|boss)
+c: Pars de ce que cette personne fait vraiment de ses semaines, pas de son âge ni de son rôle de père, de collègue ou d'amie.
+m: Quelqu'un de passionné a déjà son matériel et ses goûts : vise plutôt ce qui se consomme, ce qui complète ou un moment à vivre. Donne peu d'idées, avec pour chacune la raison qui la lie à cette personne et le risque de tomber à côté.
+si 2: \b(?:aim\w*|ador\w*|passionn\w*|fans?|jou\w*|fait (?:du|de la|de l')|collectionn\w*|jardin\w*|cuisin\w*|dessin\w*|loves?|likes?|into|plays?|enjoys?|collects?|passionate|crazy about|obsessed|hobby|hobbies|gardens?|cooks?|runs?|paints?)\b
+@photo | general image apprendre | (?:prendre|reussir|faire) .{0,40}\bphotos?\b|(?:prendre|photographier) .{0,30}\b(?:en photo|voie lactee|bijoux|plats?)\b|photographier\b|(?:take|taking|shoot|shooting) .{0,40}\b(?:photos?|pictures?|pics?)\b|(?:mes|des|les|ces) photos? .{0,40}\b(?:jaunes?|floues?|sombres?|ternes?|moches?)\b|(?:my|the|these) (?:photos?|pictures) .{0,30}\b(?:blurry|yellow|dark|dull|ugly)\b|(?:mon|un) (?:reflex|hybride)\b|(?:my|a) (?:dslr|mirrorless)\b|(?:retoucher|retouche|edit|editing) (?:mes|des|une|my|a) photos?\b
+c: Commence par la lumière, avant tout réglage et tout filtre : d'où elle vient, si elle est dure ou douce, et sans mélanger une lampe jaune et la lumière du jour.
+m: Donne les réglages pour mon appareil à moi. Un flou de mouvement se règle par la vitesse, un flou de mise au point par la distance : dis comment les reconnaître. Fais changer une seule chose entre deux vues, pour voir ce qui aide vraiment.
+sauf 2 4: \b(?:retouch\w*|lightroom|photoshop|edit(?:er|ing)?|filtres?|filters?|presets?)\b
+si 3: \b(?:flous?|floues?|nettes?|nettete|blur\w*|sharp\w*|focus|mouvement|motion|boug\w*|mov(?:e|es|ing)|vitesse|sport|action|courir|running|flight|vol|enfants?|kids?|concert)\b
+@budget | general recherche apprendre | (?:faire|tenir|gerer|suivre|refaire) (?:un |mon |notre |le |mes )?(?:budget|comptes|argent|depenses)|(?:make|keep|manage|track|plan) (?:a |my |our )?(?:monthly |household )?(?:budget|money|spending|expenses)|economiser(?= ?(?:$|[.,!?]|de l'argent|\d|chaque|par mois|pour|sur (?:mes|les) (?:courses|factures|depenses)))|mettre (?:\d+ .{0,15}|de l'argent |un peu |quelque chose )?de cote|(?:rembourser|payer|sortir de) (?:mes|ma|mon) (?:dettes?|credits?)|credit card debt|(?:pay off|out of) .{0,20}\bdebts?\b|save (?:up )?(?:money|\d+ (?!files|photos|images|items|times|slots|games)|up for)|decouvert\b|fins? de mois
+c: Compte aussi ce qui ne tombe qu'une fois par an, comme les impôts, les assurances, les cadeaux ou les réparations, ramené au mois : c'est ce qui fait sauter les budgets.
+m: Sépare les montants que je connais de ceux que je devine, car une dépense estimée de mémoire est presque toujours trop basse. Pour un crédit ou un paiement en plusieurs fois, regarde le coût total et pas la mensualité.
+si 3: \b(?:credits?|prets?|emprunt\w*|mensualit\w*|plusieurs fois|leasing|loans?|instal+ments?|financ\w+|monthly payments?|mortgage)\b
+@enquete | general recherche texte apprendre repondre | (?:fais|faire|lance|mene) (?:moi )?(?:une |des |la )?(?:recherches?|enquete|veille)\b|(?:avec|cite|donne) (?:les|des|tes|ses) sources|etat des lieux|(?:do|run|make) (?:some |a |deep )?research|^\W*research\b|research (?:the|how|whether|on)\b|cite (?:your )?sources|with sources|fact.?check
+c: Remonte à la source d'origine de chaque chiffre : dix sites qui répètent le même communiqué ne font qu'une seule source.
+m: Donne le lien et la date de chaque source, et n'en cite aucune que tu n'as pas ouverte. Cherche aussi ce qui contredit la première réponse. Sépare ce qui est établi, ce qui est discuté et ce que tu n'as pas pu vérifier.
+@site | site_vitrine |
+c: Le premier écran doit suffire : ce que c'est, l'ambiance, et une seule action, facile à retrouver partout.
+m: Choisis une vraie direction visuelle, tirée du métier et du lieu, et tiens-la jusqu'au bout : trois couleurs au plus, dont une réservée aux boutons, une police de caractère pour les titres et une très lisible pour le texte. Écris les textes comme parlerait la personne qui tient le lieu.
+m: Évite ce qui trahit une page faite à la chaîne : dégradé violet, trois cartes identiques avec une icône, « Bienvenue », faux avis, chiffres inventés. Tout ce qui se clique doit vraiment marcher, sur téléphone d'abord. S'il manque une information, écris la page pour qu'elle reste belle et juste sans elle.
+sauf 2: \b(?:multicolore|plein de couleurs|toutes les couleurs|arc.en.ciel|rainbow|colou?rful|lots of colou?rs)\b
+sauf 4: \b(?:violets?|violette|purple|lilas|mauve)\b
+@jeuneuf | jeu_video |
+c: L'action principale doit être agréable dès la première seconde, avant tout décor et tout menu.
+m: Soigne la prise en main : réponse immédiate, légère accélération, zone de contact un peu plus petite que le dessin pour que l'échec paraisse toujours juste. On joue en deux secondes, on recommence d'une touche. La difficulté monte par vagues, avec des respirations, et apporte du nouveau au lieu de seulement accélérer.
+m: Donne du poids à chaque événement (game feel) : son court, particules, tremblement léger de l'écran, arrêt très bref à l'impact. Le jeu doit tourner à la même vitesse sur toutes les machines (delta time). Livre d'abord un jeu simple qui marche du début à la fin ; les effets en plus viennent après.
+si 1 3 7: {NEUFJEU}
+sauf 3: \b(?:rpg|histoire|story|strateg\w*|roleplay|open.?world|monde ouvert|aventure|adventure|simulation|tycoon|gestion|management|puzzle|narrati\w*|enigmes?|visual novel|horreur|horror)\b
+si 2: {NEUFJEU}|{MOUVEMENT}
+si 4: {NEUFJEU}|\b(?:niveaux?|levels?|vagues?|waves?|difficult\w*|boss|endless|survie|survival)\b
+sauf 4: \b(?:rpg|histoire|story|narrati\w*|visual novel|sans difficulte|relax\w*|tranquille|zen|chill|cozy|cosy|calme|calm)\b
+si 5: {NEUFJEU}|{COUPS}
+sauf 2 4 5: \b(?:lobby|salon d'attente|waiting room|menu|inventaire|inventory|boutique|shop|interface|sauvegarde|save)\b
+sauf 5: \b(?:relax\w*|tranquille|zen|chill|cozy|cosy|calme|calm)\b|{LIMITE}
+si 6: {NEUFJEU}
+sauf 6: \b(?:roblox|minecraft|scratch|rpg maker|fortnite|unreal)\b
+p: Branche cet ajout sur ce que le jeu a déjà, sans rien changer autour, puis essaie les moments gênants : deux joueurs à la fois, un départ en plein milieu, une partie qui se termine.
+si 8: (?s:^(?=.*\b(?:ajout\w*|rajout\w*|add(?:s|ed|ing)?|nouvelle|nouvel|nouveau|new (?!players?)|besoin|need\w*|focus on|mets|met|put|place)\b)(?=.*\b(?:joueurs?|players?|lobby|multi\w*|respawn\w*|serveurs?|server|equipes?|teams?|manches?|rounds?|match(?:es)?|roblox|co-?op)\b))
+sauf 8: {NEUFJEU}|\b(?:idees?|ideas?|imagine\w*|propose\w*|suggest\w*|solo|single.?player|nom|name|histoire du|lore)\b|\b(?:score|hud|en haut|en bas|a droite|a gauche|top|bottom|tuto\w*|hints?|indices?|puzzles?|look\w* like|ressembl\w*|plus (?:sombre|clair\w*|beau|belle|joli\w*)|darker|brighter|prettier|musique|music|textures?|couleurs?|colou?rs?|sort(?:ed|ing)?|trie(?:r|s|es)?)\b|\b(?:un|une|a|an) (?:(?!mini)[\w'-]+ ){0,3}(?:jeu|game)\b(?! (?:mode|pass))
+p: Dans une salle d'attente, on doit pouvoir s'y mettre en un instant, à plusieurs, et être coupé par le début de la partie sans rien perdre.
+si 9: (?s:^(?=.*\b(?:lobby|salon d'attente|salle d'attente|waiting (?:room|area))\b)(?=.*\b(?:wait(?:s|ing)? (?!room|area)|(?:while|as) (?:you|they|players|we|people) wait|en attendant|attend(?:s|ent|re)?|patient\w*|to do|a faire|mini\S*|activit\w*|jouer|play(?:s|ing)?|s'occuper)\b))
+sauf 9: {NEUFJEU}|\b(?:score|hud|en haut|en bas|a droite|a gauche|top|bottom|tuto\w*|hints?|indices?|puzzles?|look\w* like|ressembl\w*|plus (?:sombre|clair\w*|beau|belle|joli\w*)|darker|brighter|prettier|musique|music|textures?|couleurs?|colou?rs?|sort(?:ed|ing)?|trie(?:r|s|es)?)\b|\b(?:un|une|a|an) (?:(?!mini)[\w'-]+ ){0,3}(?:jeu|game)\b(?! (?:mode|pass))
+@jeuvivant | jeu_video | (?:joueurs?|players?) .{0,40}(?:partent|partir|quitt|leav|quit\b|bored?\b)|(?:perds?|perdre|perdu|loses?|losing|lost) .{0,12}(?:joueurs|players)|retention|retenir|(?:garder|fideliser) (?:les|mes) joueurs|keep (?:my |the )?players|mises? a jour|updates?\b
+c: Pars de la cause avant les idées : à quel moment précis les joueurs décrochent, et pourquoi à ce moment-là.
+m: Cherche d'abord dans la boucle de jeu : une attente trop longue entre deux récompenses, un but invisible, rien à faire de ses mains, ou tout vu trop vite. Propose une solution par cause, jamais une liste en vrac, et classe-les par effet attendu pour le temps de travail.
+m: Vise trois choses : une petite action utile toutes les vingt ou trente secondes, une surprise avant le moment où les gens partent, et un prochain but toujours visible à l'écran. Dis comment vérifier avec quelques vrais joueurs que l'idée marche avant de tout construire.
+si 1 2 3 4: \b(?:part(?:ent|ir|i)?|quitt\w*|abandonn\w*|decroch\w*|s'ennui\w*|ennuy\w*|retention|garder|fidelis\w*|revien\w*|revenir|perd\w*|leav\w*|left|quit\w*|bored?|boring|drop\w*|keep|retain|com(?:e|ing) back|los(?:e|es|ing)|stay|restent|rester|engagement|churn|jour 1|day 1|d1)\b
+p: Ne change qu'une valeur à la fois, et dis ce qu'elle fait pour quelqu'un qui débute et pour quelqu'un qui joue depuis des semaines.
+si 6: \b(?:equilibr\w*|trop (?:fort|faible|facile|dur|difficile|cher|puissant|rapide)\w*|cheate\w*|nerf\w*|buff\w*|balanc\w*|overpowered|op|unfair|too (?:strong|weak|easy|hard|expensive|powerful|fast)|inflation|drop rate)\b
+sauf 6: \b(?:how (?:to|do i|can i) (?:beat|win|finish|pass)|(?:battre|gagner|finir) (?:le|la|ce|contre)|comment (?:passer|gagner|finir)|reponds?|repondre|reply|answer)\b
+@application | application |
+c: Fais d'abord marcher parfaitement la seule chose pour laquelle on ouvrira l'application.
+m: Le premier écran sert tout de suite, sans compte ni explication, et l'action la plus fréquente se fait en un ou deux gestes. Prévois ce qui arrive en vrai : écran vide au premier lancement, saisie fausse, réseau coupé, retour en arrière. Rien de ce que la personne a saisi ne doit jamais être perdu. Pas de fonction que je n'ai pas demandée.
+sauf 1 2 3: \b(?:bots?|discord|telegram|extensions?|plugins?|add-?ons?|api|cli|ligne de commande|terminal|serveur|server|backend|widget)\b
+si 4: \b(?:not(?:e|es|er|ent)|saisi\w*|list\w*|suiv\w*|track\w*|log|formulaires?|forms?|journal|diary|enregistr\w*|save|saves|write|ecri\w*|entr(?:er|ee|y|ies)|budget|depenses|inventaire|habits?|habitudes?|todo|to-do|taches?|tasks?|reserv\w*|book\w*|calendrier|calendar)\b
+sauf 4: \b(?:bots?|discord|telegram|extensions?)\b
+sauf 5: {LIMITE}|\b(?:no|pas de|sans|ni) [\w' -]{2,30}, (?:no|pas de|sans|ni|and no|et pas de)\b
+p: Pour un bot, garde la clé hors du code, demande le moins de droits possible, et fais en sorte qu'un redémarrage ne publie pas deux fois la même chose.
+si 6: (?s:^(?=.*\b(?:un|une|mon|le|a|an|my|the|ce|this) (?:[\w-]+ ){0,2}bot\b)(?=.*\b(?:discord|telegram|slack|twitch|whatsapp|twitter|reddit|mastodon|bluesky)\b))
+@script | code |
+c: Traite les cas qui cassent en vrai : fichier vide, ligne abîmée, accents, très gros volume.
+m: Avant d'effacer, de renommer ou d'écraser quoi que ce soit, montre ce qui serait fait. Une erreur doit dire ce qui ne va pas et où. Mets en haut les valeurs que je pourrais vouloir changer. Pas de bibliothèque en plus si le langage sait déjà le faire, et pas de cours autour du code.
+si 1: \b(?:fichiers?|csv|json|xml|logs?|txt|texte?s?|lignes?|donnees|dossiers?|import\w*|export\w*|files?|lines?|data|folders?|rows?|pars(?:e|er|ing)|lit|lire|reads?|pdfs?|excel|colonnes?|columns?|noms?|names?|formulaire|form|input|saisie)\b
+sauf 1 3: {LIMITE}|{POSSIBLE}|\b(?:css|tailwind|animation|hover)\b
+si 2: \b(?:effac\w*|supprim\w*|renomm\w*|deplac\w*|ecras\w*|nettoy\w*|tri(?:e|er|ent)|rang\w*|delet\w*|remov\w*|renam\w*|mov(?:e|es|ing)|overwrit\w*|clean\w*|sort(?:s|ed|ing)?|organi[sz]\w*|doublons?|duplicates?|convert\w*|sauvegard\w*|backups?|archiv\w*|merge|fusionn\w*)\b
+sauf 2: {POSSIBLE}|\b(?:css|regex|sql|select)\b
+sauf 3 4: \b(?:regex\w*|regexp|expression reguliere|requetes?|query|queries|sql|css|tailwind|formules?|formula|one.?liner)\b
+sauf 4: {LIMITE}|{POSSIBLE}
+sauf 5: {POSSIBLE}|\b(?:expliqu\w*|explain\w*|comprendre|understand\w*|appren\w*|learn\w*|pourquoi|why|debutante?s?|beginners?|comment ca marche|how it works|commente\w*|comments?)\b
+p: Dis d'abord si c'est possible, oui ou non, puis donne le réglage exact, l'endroit où le mettre et sa limite.
+si 6: {POSSIBLE}
+sauf 6: \b(?:css|js|javascript|typescript|python|regex\w*|sql|html|php|java|rust|golang|en c|in c|fonctions?|functions?|parser|algorithm\w*|json|tableau|array|listes?|ecri\w*|write|(?<!vs )code|coder|montre|show me)\b
+@bug | reparer |
+c: Trouve la cause avant de changer quoi que ce soit, puis fais la plus petite correction possible.
+m: Ne masque pas l'erreur : explique en une phrase pourquoi elle arrive, corrige à cet endroit, et vérifie que ce qui marchait marche toujours. Donne d'abord la correction de la cause la plus probable, puis en une ligne le test qui la confirme. Ne profite pas de la correction pour réécrire le reste.
+sauf 1: {TIERS}|\b(?:profil(?:er|ing|age)|mesurer|benchmark\w*|(?:quoi|what) (?:\w+ ){0,3}(?:en premier|first))\b
+sauf 2: {TIERS}|{PERF}|\bexplique\w*(?:.moi)? (?:pourquoi|la raison|la cause)|\b(?:explain|tell me) (?:\w+ )?(?:why|the reason|the cause)\b
+sauf 4: {TIERS}|{LIMITE}|{PERF}
+p: Pour une lenteur, mesure d'abord où part le temps, puis ne change qu'une chose à la fois et donne le gain à attendre de chacune.
+si 5: {PERF}
+sauf 5: \bslow(?:ly)? (?:motion|mo)\b|\b(?:plus lente?s?|slower|slow (?:it|this|that|the \w+) down)\b|\b(?:au ralenti|slows? down (?:the )?(?:car|enemy|time)|lentement)\b
+p: Donne une piste à la fois, de la plus probable à la moins probable, avec le réglage exact à changer et la façon de revenir en arrière.
+si 6: {TIERS}
+@retouche | retouche |
+c: Change seulement ce que je demande ; tout le reste doit rester identique.
+m: Regarde d'abord comment l'existant est fait et suis la même façon de faire. Si ce changement en oblige un autre ailleurs, fais-le seulement s'il est indispensable, et dis-le en une phrase.
+sauf 1: {LIMITE}
+sauf 3: \b(?:supprim|effac|vide|delet|remov|eras|clean)\w*\b[^.!?;]{0,40}{DOCS}
+sauf 2: \b(?:supprim|effac|vide|delet|remov|eras|clean)\w*\b[^.!?;]{0,40}{DOCS}|\b(?:mon|ma|mes|ce|cette|le|la|un|une|my|this|the|a|an) (?:texte|mail|e-?mail|lettre|message|paragraphe|resume|cv|discours|article|letter|paragraph|sentence|speech|essay)\b
+p: Montre-moi la liste exacte de ce qui partirait, et attends mon accord avant de supprimer quoi que ce soit.
+si 4: \b(?:supprim\w*|effac\w*|vid(?:e|er|es)|delet\w*|remov\w*|eras\w*|wip\w*|clean up|nettoi\w*|nettoy\w*) (?:(?:uniquement|seulement|juste|only|just|out) )?(?:tous |toutes |all (?:of )?)?(?:mes|les|my|the|old|vieux|vieilles|anciens?|all) (?:\w+ ){0,2}?(?:photos|videos|images|fichiers|files|documents|dossiers?|folders?|doublons|duplicates|mails|e-?mails|comptes|accounts|contacts|donnees|data|sauvegardes|backups|pictures|clips|branches)\b
+sauf 4: \b(?:tabs?|onglets?|icons?|icones?|pages?|site|menu|header|footer|sections?|slides?|diapo\w*|interface|jeu|game|scene|boutons?|buttons?|ecran|screen|formulaire|css|html|article|autoplay|carrousel|carousel|mise en page|layout)\b
+@avis | repondre |
+c: Donne d'abord ta réponse franche, en une ou deux phrases, puis tes raisons.
+m: Raisonne sur ma situation et mes chiffres, pas sur le cas général. Prends position : si tu hésites entre deux choix, dis lequel tu ferais à ma place et ce qui te ferait changer d'avis. Sépare ce que tu sais de ce que tu supposes. Si je me trompe de question, dis-le.
+@affiche | image | affiches?\b|flyers?\b|posters?\b|panneaux?\b|banderoles?|banners?\b|billboard|miniatures?\b|thumbnails?|carton d.invitation|(?:book|album|magazine) cover|couverture (?:de |d'|du |pour )(?:mon |ma |un )?(?:livre|album|roman|magazine)
+c: Une seule chose doit se voir en premier, de loin ; le reste vient après, en deux niveaux au plus.
+m: Peu de mots, et de forts écarts de taille entre eux. Choisis une idée visuelle propre à ce sujet plutôt qu'un décor. Tout texte doit être exact, bien orthographié et lisible à la distance où on le verra. Pour l'imprimer, prévois 3 mm de fond perdu et rien d'important tout au bord.
+si 5: \b(?:imprim\w*|affiches?|flyers?|cartes?|tracts?|depliants?|print\w*|posters?|leaflets?|cards?|brochures?|cartons?|banderoles?|banners?)\b
+sauf 5: \b(?:miniatures?|thumbnails?|youtube|twitch|insta\w*|ecran|screen|site|website|en ligne|online|numerique|digital)\b
+@logo | image | logos?\b|icones?\b|icons?\b|embleme|(?<!en )(?<!in a )t.?shirts?|(?<!en )(?<!in a )tee.?shirts?|(?<!en )(?<!avec le )(?<!avec un )(?<!avec son )maillots?|(?<!avec un )(?<!avec des )(?<!avec ses )tatouage|(?<!with a )(?<!with )tattoo|stickers?
+c: Le dessin doit se reconnaître en tout petit, en une seule couleur, et tenir en une idée.
+m: Cherche dans des directions vraiment différentes : une lettre transformée, un objet du métier simplifié, une forme abstraite, le nom seul bien dessiné. Évite les images usées du secteur, les dégradés et les détails fins qui disparaissent en petit.
+sauf 2: \b(?:t.?shirts?|stickers?|autocollants?|mascottes?|mascots?|tatou\w*|tattoos?|maillots?|icones?|icons?|emotes?|pull|hoodie|casquette|badges?|ecusson|patch)\b
+@realiste | image | photo|realis|portrait|cinematic|cinematograph\w*|comme (?:au cinema|dans un film)|(?:style|effet|ambiance|rendu|facon|look|genre|image|plan) (?:de |d'un |du )?(?:film|cinema)\b|like (?:a|in a) (?:film|movie)
+c: Le réalisme vient des défauts : grain de peau, poussière, plis, traces d'usage, rien de parfaitement propre ni symétrique.
+m: Dis d'où vient la lumière et sa couleur, l'heure, la distance et la hauteur de l'appareil, la focale (35 mm pour un lieu, 85 mm pour un visage), ce qui est net et ce qui est flou. Si j'ai interdit quelque chose, décris ce qu'on voit à la place, car un générateur montre souvent ce qu'on lui nomme, même pour le refuser.
+si 3: \b(?:sans|pas|jamais|aucune?|ni|evite\w*|no|not|never|without|avoid|nothing)\b|n't\b
+@video | video |
+c: Les deux premières secondes doivent donner une raison de rester : montre déjà le moment fort, sans introduction.
+m: Une idée par vidéo. Coupe tout ce qui n'avance pas, change de plan ou de cadre dès que l'attention baisse, et cale les coupes sur le rythme de la voix ou de la musique. Sous-titres courts, lisibles sans le son, loin des bords cachés par l'interface. La fin arrive vite et rejoint le début quand c'est possible, pour donner envie de revoir.
+sauf 1: {VIDEOLONGUE}|\b(?:bandes?.annonces?|trailers?|teasers?|tutos?|tutori\w*|mariage|wedding|cours|lesson)\b|\b(?:commenc\w*|ouvr\w*|debut\w*|open\w*|starts?|begins?)\b.{0,15}\b(?:par|sur|avec|on|with)\b
+sauf 2: {VIDEOLONGUE}|\b(?:bandes?.annonces?|trailers?|mariage|wedding|best.?of|compilation|resume de|recap)\b
+sauf 3: \b(?:podcast|contemplati\w*|plan.sequence|one take|single shot)\b
+si 4 5: {ECRANCOURT}
+sauf 4 5: \b(?:sans sous.titres?|no subtitles|podcast)\b|{VIDEOLONGUE}
+p: Pour une vidéo de plusieurs minutes, annonce dès le début ce qu'on va voir arriver, garde trois ou quatre moments forts dans un ordre qui monte, et laisse une respiration calme entre deux.
+si 6: {VIDEOLONGUE}
+sauf 6: \b(?:interview|conference|webinaire?|podcast|emission|cours|tutos?|tutori\w*|lesson|expliqu\w*|explain\w*|react\w*|reaction)\b|{ECRANCOURT}|\b(?:\d+|une|a|one|dix|quinze|vingt|trente|quarante|ten|fifteen|twenty|thirty|forty|fifty) ?-?(?:s|sec|secondes?|seconds?)\b|\b(?:[1-3]|une|one|a|deux|two|trois|three) ?-?(?:min(?:utes?)?|mn)\b
+p: Pour une bande-annonce, minute chaque plan pour tomber juste sur la durée, et laisse un vrai silence avant le moment le plus fort.
+si 7: \b(?:bandes?.annonces?|trailers?(?! (?:park|home|hitch|i |we |for my (?:truck|car|boat|horse)))|(?<!pour )teasers?)\b
+sauf 7: \b(?:react\w*|reaction|review|analys\w*|commente\w*|truck|camion|remorque|caravan\w*|tow\w*|horse|boat)\b
+@histoire | texte | histoires?\b|une nouvelle(?= (?:sur|ou|dans|avec|de) |[,.]|$)|contes?\b|romans?\b|recits?\b|chapitres?\b|scenes?\b|story\b|stories\b|tales?\b|novels?\b|chapters?\b
+c: Montre au lieu d'expliquer : un geste, un objet, une réplique, jamais la phrase qui dit ce qu'il faut ressentir.
+m: Entre directement dans la scène, avec quelqu'un qui veut quelque chose et quelque chose qui l'en empêche. Choisis peu de détails, mais précis et inattendus : un seul détail juste vaut mieux que dix adjectifs. Les personnages parlent court, à côté de ce qu'ils pensent vraiment. Fuis les images usées et finis sur une image, pas sur une morale.
+sauf 5: \b(?:avec une (?:petite |jolie |belle )?morale|morale a la fin|with a (?:small |little )?moral|moral at the end|fables?)\b
+@discours | texte | discours|(?:un|mon) expose\b|presentation orale|toast|mariage|eloge|speech|wedding|eulogy|anniversaire
+c: Bâtis tout autour d'un seul moment ou exemple vrai, raconté avec ses détails, puis dis pourquoi il compte.
+m: Écris pour l'oreille : phrases courtes, mots que je dis d'habitude, un silence après chaque moment fort. S'il y a une blague, toute la salle doit la comprendre et personne ne doit être gêné. Ouvre sans te présenter longuement et termine par une phrase simple que tout le monde peut retenir. Compte environ 130 mots par minute.
+sauf 1: \b(?:concentr\w*|centr\w*|focus\w*|build\w* (?:it )?around|autour d\w*|raconte\w*|tell (?:the story|about))\b.{0,40}\b(?:moment|jour|fois|histoire|anecdote|day|time|story)\b|\b(?:expose|presentation orale|debat|debate|talk about|oral)\b
+si 3: \b(?:drole\w*|blagues?|humour\w*|rire|rigol\w*|marrant\w*|funny|jokes?|laugh\w*|humou?r|light|leger|legere|roast)\b
+si 5: \b(?:minutes?|min|mn|secondes?|seconds?)\b
+@lettre | texte message general | (?:lettre|mail|courrier) de motivation|candidature|cv\b|(?:pour|cherche|demande de|decrocher) (?:un |mon )?stage\b|apprenti|embauche|cover letter|my resume\b|resume for (?:a|my) |job application
+c: Une preuve concrète vaut mieux qu'une qualité annoncée : raconte une chose que j'ai vraiment faite.
+m: Commence par le sujet, jamais par « C'est avec un grand intérêt ». Dis un manque d'expérience une seule fois, sans t'excuser, puis passe à ce que je sais déjà faire. Langue simple, que je pourrais redire en entretien. Une demi-page. N'invente ni diplôme, ni stage, ni exploit. Termine par une proposition facile à accepter.
+si 2 5 7: \b(?:lettres?|motivation|mails?|e-?mails?|candidatures?|letters?|cover|apply\w*|application|postul\w*)\b
+sauf 2 5 7: \b(?:entretiens?|interviews?|recruteurs? (?:me|va|vont)|recruiter (?:asks?|will))\b
+si 3: \b(?:(?:sans|peu d'|pas d'|pas beaucoup d'|manque d'|aucune|premiere?|no|little|lack of|without|not much|any|zero|first|much) ?(?:\w+ )?experience|debutante?s?|stages?|premier (?:emploi|job|poste|travail)|first job|junior|jamais travaille|never worked|internships?|interns?|students?|etudiante?s?|apprenti\w*|reconver\w*|career change|alternance|sans diplome|no degree)\b
+p: Commence par la question que je redoute le plus, avec une réponse courte et vraie, puis donne deux questions que je pourrais poser à mon tour.
+si 8: (?s:^(?=.*\b(?:(?<!contrat d')(?<!frais d')(?<!produit d')entretiens? (?:d'embauche|demain|lundi|mardi|mercredi|jeudi|vendredi|pour|avec|dans|chez|de)|job interviews?|interviews? (?:at|for|with|on|tomorrow|next|coming|is)|(?:my|an) interview|mon entretien|(?:un|cet) entretien)\b)(?=.*\b(?:prepar\w*|questions?|repond\w*|answer\w*|practi[cs]e|entrain\w*|simul\w*|mock|aide\w*|help|conseils?|tips|advice|reussir|stress\w*|nerv\w*|ready|dire|say|succeed|pass|train)\b))
+sauf 8: \b(?:entretien (?:du|de la|de l'|des) (?!stage)|entretien (?:annuel|individuel)|(?:mails?|e-?mails?|message|note|letter) .{0,25}(?:after|apres|merci|thank)|(?:thank|merci|remerci)\w*|habit\w*|vetements?|tenue|wear|outfit|clothes|zoom|camera|podcast|journalis\w*|magazine|lettre de motivation|cover letter|faire passer|recrut\w*|embauch(?:er|ons)|hire|hiring|candidate?s?)\b
+@post | texte message video | (?<!blog )posts?\b(?! office)|insta(?:gram)?\b|(?:bio|legende|description|caption|compte) (?:\w+ )?tiktok|linkedin|facebook|legende (?:de|pour|sous) (?:ma|mon|mes|la|une|cette) (?:photo|post|image|reel|video)|caption|reseaux
+c: La première ligne fait tout : quelque chose qu'on voit ou qu'on sent, pas « Grande nouvelle ».
+m: Écris comme je parlerais à quelqu'un, court, avec un seul détail précis qui donne envie et une seule chose à faire à la fin. Trois émojis au plus, quelques mots-dièse utiles, pas de gras ni d'astérisques. N'invente ni horaire, ni prix, ni promesse : s'il en manque un, tourne la phrase pour s'en passer.
+si 3: \b(?:insta\w*|facebook|fb|tik ?tok|linkedin|twitter|x|threads|posts?|legendes?|captions?|stories|story|reseaux|social)\b
+sauf 1 2 3: \b(?:bio|biographie|profil|profile)\b
+sauf 3: \b(?:discord|reddit|forums?|slack|whatsapp|blog|telegram)\b
+@annonce | message texte general application | (?<!j')(?<!il )(?<!elle )(?<!on )annonces?\b(?! (?:a|au|aux|que|lui)\b)|sous.?lou\w*|(?:cherche|trouver|trouve|chambre en) .{0,15}coloc\w*|a vendre\b|leboncoin|for sale|sublet\w*|(?:looking for|find|need) .{0,15}roommate|(?:a|my|rental|airbnb) listing
+c: Mets en premier ce que la personne cherche : quoi, où, quand, combien.
+m: Les faits d'abord, courts et exacts, puis le détail vrai qui donne envie. Dis tout de suite ce qui pourrait gêner, cela évite les visites perdues et inspire confiance. Pas de majuscules partout, pas de « à saisir ». Termine en disant comment répondre et ce qu'il faut écrire dans le premier message.
+@droits | general recherche repondre message texte | proprio\w*|mutuelle|(?:refuse|refusent) de (?:me |nous )?rembours\w*|resili\w+|mise en demeure|garantie (?:refuse|ne |n'|du vendeur)|contester? (?:mon|ma|mes|une?|cette|le|la) (?:amende|facture|decision|licenciement|note de frais|refus)|(?:insurance|claim) (?:denied|claim|refus\w+)|denied my|appeal letter|cancel (?:my|a) (?:subscription|contract|membership)|loyer|bail\b|contrat|(?<!avec )(?<!agent d')assurance|reclamation|impots?\b|amende|prud.?hommes|licenci\w*|remboursement|landlord|rent (?:increase|went)|lease\b|refund|contract\b|lawsuit|(?:parking|speeding|traffic|library|(?:pay|paid|paying|contest|fight|appeal|dispute|challenge|got|get|getting|received) (?:a|the|this|my)) fine\b(?! (?:line|art|dining|day|example|job|print|balance|grain|idea|point|detail))|a fine (?:for|of|from)\b|fined\b
+c: Sépare ce que je peux demander tout de suite de ce qui dépend de la loi là où je vis.
+m: Donne l'ordre des étapes : les preuves à garder, le premier contact à l'écrit, le délai raisonnable, puis à qui m'adresser gratuitement si ça bloque. Écris le premier message pour moi, ferme et poli, avec les références, les faits et les dates, sans menace, et demande une confirmation écrite. Quand une règle change selon le pays ou le contrat, dis-le franchement et indique où le vérifier, sans inventer d'article de loi.
+si 1 2 3: {LITIGE}
+sauf 3: ^\W*(?:ecri\w*|redig\w*|prepar\w*|write|draft|fais.moi|aide.moi a ecrire|help me write)\b|\b(?:ecri(?:s|re|vez)|redige[rz]?|write|draft)\b.{0,30}\b(?:lettre|mail|e-?mail|courrier|message|letter)\b
+p: Pour les papiers, dis où les demander, le prix, le délai et ce qui fait refuser un dossier, avec le site officiel où tout vérifier.
+si 5: {PAPIERS}
+sauf 5: {LITIGE}|\b(?:vole\w*|stolen|vol|garder|keep(?:ing)?|conserver|jeter|throw|rempli\w*|fill (?:in|out|this)|open.?source|logiciels?|software|github)\b
+p: Mets en premier les délais : dis lequel, une fois dépassé, me fait perdre un droit.
+si 6: \b(?:vole\w*|vol|stolen|theft|assurances?|insurance|accidents?|licenci\w*|fired|amendes?|fine[ds]?|sinistre|degats?|expuls\w*|evict\w*|deadlines?|contest\w*|appeal|heritage|inheritance|retractation|declar\w*)\b
+sauf 6: \b(?:resili\w*|cancel\w* (?:my|the) (?:subscription|insurance|contract)|assurance (?:pas cher|a choisir)|quelle assurance|which insurance)\b
+@bricolage | general depannage | bricol\w*|repeindre|peindre (?:(?:le|la|les|mon|ma|mes|un|une|des) )?(?:murs?|chambre|salon|plafond|portes?|facade|volets?|meubles?|cuisine|terrasse)|peinture (?:du|des|de (?:mon|ma|mes)|sur (?:le|du|mon)) (?:bois|murs?|salon|chambre|plafond|volets)|(?:refaire|poser|construire|traiter) .{0,15}terrasse|parquet|carrel\w*|percer (?:(?:un|des|le|du|dans le|dans du) )?(?:trous?|murs?|beton|carrelage|metal|bois)|etageres?\b|mur\b|poncer|diy\b|repaint|paint (?:my|the) (?!town)|(?:build|stain|sand|repair|refinish)\w* .{0,12}(?<!pitch )(?<!slide )deck\b(?! (?:of|for|about))|drill\w* (?:holes?|a hole|into)|(?<!the )shelf\b|shelves\b|hang (?:a|my|the) .{0,20}\b(?:mirror|shelf|picture|tv)\b|drywall|plaster wall|accrocher .{0,25}\b(?:miroir|tableau|tele|etagere)\b
+c: Commence par ce qu'il faut vérifier avant d'acheter quoi que ce soit, car la préparation fait la moitié du résultat.
+m: Pour chaque étape, dis à quoi on voit qu'elle est réussie, le vrai temps de séchage ou d'attente et l'erreur que tout le monde fait. Compte les quantités à partir de la surface, chutes comprises. Préviens pour ce qui se cache dans un mur avant de le percer. Signale les produits dangereux et ce qui demande un professionnel.
+sauf 1 2: {TACHE}|\b(?:nettoy\w*|nettoi\w*|cleaning|clean)\b
+si 3: \b(?:pein\w*|repein\w*|carrel\w*|parquet|papier peint|sols?|murs?|terrasses?|lasure\w*|enduit|crepi|moquette|plafonds?|isol\w*|m2|paint\w*|repaint\w*|tiles?|tiling|floor\w*|walls?|decks?|wallpaper|ceilings?|carpet|insulat\w*|gravel|gravier|beton|concrete)\b
+si 4: \b(?:perc\w*|etageres?|accroch\w*|cloisons?|suspend\w*|fixer|chevilles?|drill\w*|shel(?:f|ves)|hang\w*|mount\w*|tele|tv|miroirs?|mirrors?|plasterboard|drywall|placo\w*)\b
+si 5: \b(?:electri\w*|gaz|gas|plomb\w*|coll\w*|decap\w*|vernis\w*|solvants?|amiante|prises?|toits?|toitures?|wir(?:e|ing)|glu(?:e|ing)|strip\w*|solvents?|asbestos|roof\w*|outlets?|sockets?|foam|mousse|resine|resin|poncer|ponc\w*|sand(?:ing|er)|spray\w*|bombe|murs? porteurs?|load.bearing|chaudiere|boiler|plumb\w*|javel|bleach|lead)\b
+p: Donne d'abord le geste à faire tout de suite avec ce qu'on a chez soi, puis ce qui aggraverait tout, et fais essayer sur un coin caché.
+si 6: {TACHE}
+sauf 6: \b(?:peinture effet|cours|eleves?|test|cancer|odeurs?|smells?|moisi\w*|mou?ld\w*|rouille\w*|rust\w*)\b
+p: Pour une tenue, fais d'abord un patron en papier ou en carton à ma taille, et prévois un essai debout, assis et bras levés avant de coller ou de coudre pour de bon.
+si 7: \b(?:cosplays?|costumes?|deguisements?|armures?|armou?r|robes?|jupes?|capes?|dress(?:es)?|skirts?)\b
+sauf 7: \b(?:costume cravate|robe de chambre a|acheter|buy|louer|rent|armoire|armour?y|dressing|garde.robe|wardrobe|dresser|penderie|repar\w*|repair\w*|fix|trous?|holes?|dechir\w*|torn|raccommod\w*|taches?|stains?|murs?|walls?|dress.?up|coin|corner|room|chambre)\b
+@habitude | general apprendre application repondre | me lever|reveil(?:s|le|ler)?\b|(?<!ou )(?<!pour )dormir|dormir (?:mieux|plus|la nuit)|(?:astuces?|conseils?|aide moi|routine) pour dormir|sommeil|dors? (?:mal|pas|plus|peu|tres peu)\b|sleep(?:ing)? (?:badly|poorly)|insomni\w*|arreter de (?:fumer|scroller|manger)|habitudes?|procrastin\w*|me motiver|(?:morning|evening|daily|night) routine|routine (?:du|de) (?:matin|soir)|wak(?:e|ing) up|(?:can't|cant|cannot|don't|better|my|trouble|enough|more) sleep(?:ing)?\b|sleep (?:better|schedule|earlier|well)|fall asleep|quit smoking|habits?\b|(?:plus de|pas de|manque de|ma) motivation\b|(?:no|lost|stay|my) motivat\w*
+c: Donne un plan complet par petits paliers, chacun assez facile pour tenir même un mauvais jour.
+m: Pars de ce qui bloque vraiment, pas de la volonté : l'heure, le lieu, le téléphone, la fatigue. Avance par paliers, avec ce que je fais concrètement la première semaine, puis la suivante. Prévois le jour où je rate : quoi faire le lendemain pour que ça ne s'arrête pas là. Pas de morale, pas de routine parfaite. Dis à partir de quand il vaut mieux en parler à un médecin.
+si 6: \b(?:insomni\w*|dors?|dormir|sommeil|depuis|mois|epuis\w*|fatigu\w*|angoiss\w*|anxi\w*|depress\w*|alcool|boire|cigarett\w*|fum\w*|drogue|sleep\w*|months?|weeks?|exhaust\w*|tired|depress\w*|alcohol|drinking|smok\w*|vap\w*)\b
+@tarif | general recherche repondre texte application | combien (?:demander|facturer|je (?:peux|dois) (?:demander|prendre))|mes? tarifs?|quel prix|fixer (?:un|mon|mes) prix|tu mettrais combien|(?:faire|fais|rediger|chiffrer|calculer) .{0,12}devis|how much (?:should i|to) charge|my rates?|pricing
+c: Donne un prix précis, pas une fourchette vague, et dis pourquoi.
+m: Calcule à partir du temps réel, préparation et trajets compris, de ce que les autres prennent près de chez moi et de ce que j'apporte. Propose un prix de départ et le moment où l'augmenter. Donne la phrase exacte pour l'annoncer sans m'excuser. Si un chiffre du marché n'est pas sûr, dis-le et explique comment le vérifier vite.
+@affaires | general recherche texte repondre | plan d.affaires|business.?plan|etude de marche|lancer (?:ma|une|mon) (?:boite|entreprise|marque|activite)|startups?\b|start-up|(?:ma|une|my|a) start up\b|investisseurs?|investors?\b|pitch deck|pitcher\b|(?:mon|my|elevator) pitch|start (?:a|my) (?:business|company)
+c: Commence par le client : qui paie, pour quel problème, et pourquoi il ne fait pas autrement aujourd'hui.
+m: Montre les calculs simplement : ce que rapporte une vente, ce qu'elle coûte, combien il en faut par mois pour vivre. Sépare les chiffres sûrs des suppositions, et dis laquelle peut tout faire tomber. Propose l'essai le moins cher pour la vérifier avant d'investir. Pas de phrases creuses sur la vision ou l'innovation.
+sauf 1 2: \b(?:association|asso|benevol\w*|non.?profit|charity|volunteers?)\b
+@musique | general texte video | chanson|paroles|couplet|refrain\b(?! from)|rap\b|un beat\b|beat (?:trap|drill)\b|(?:fais|faire|ecri\w+|compose\w*|cree|sortir)(?: moi|-moi)? un son\b|(?:a|the|this|my|trap|rap) beat\b|melodie|composer (?:une?|la|de la|ma|mon) (?:chanson|musique|morceau|melodie|air)|song\b|lyrics|chorus|verse\b|melody
+c: Tout part d'une seule image ou d'une seule phrase forte, celle qu'on retient après une écoute.
+m: Le refrain dit l'idée, les couplets racontent des scènes précises qui la font comprendre. Compte les syllabes pour que ça se chante, place les mots importants sur les temps forts, préfère des rimes simples et naturelles aux rimes riches forcées. Évite les images usées : le cœur brisé, la nuit, les étoiles. Pour un générateur comme Suno, sépare le style (genre, tempo, instruments, voix) des paroles, et annonce chaque partie.
+sauf 1: \b(?:instrumentale?s?|instrumentals?|sans paroles|no lyrics|beat|melodie|melody|accords|chords)\b|{MIXAGE}
+si 2 3 4: \b(?:paroles?|chansons?|couplets?|refrains?|rap|raps|rappe\w*|lyrics?|songs?|chorus|verses?|chant\w*|sing\w*|hook|comptine|hymne|anthem|berceuse|lullaby)\b
+sauf 2 3 4: {MIXAGE}|\b(?:instrumentale?s?|instrumentals?|sans paroles|no lyrics)\b
+sauf 4: \b(?:nuits?|etoiles?|coeur brise|ruptures?|night\w*|stars?|heart.?break\w*|broken hearts?|break.?up|lune|moon|berceuse|lullaby)\b
+si 5: \b(?:suno|udio|ia|ai|generat\w*|prompts?)\b
+p: Compare toujours à volume égal avec un morceau du même style, car le plus fort semble toujours meilleur, et ne change qu'un réglage à la fois.
+si 6: {MIXAGE}
+@texte | texte |
+c: Enlève toute phrase qui pourrait se dire de n'importe quel autre sujet.
+m: Une idée par paragraphe, dans un ordre qu'on pourrait raconter, et des phrases de longueurs différentes. N'invente ni citation, ni source, ni chiffre. Pas de conclusion qui répète.
+sauf 2 3 4: {POEME}
+sauf 2 4: \b(?:regles|reglement|rules)\b
+p: Une image concrète par strophe, et un rythme qu'on entend en lisant à voix haute.
+si 5: {POEME}
+sauf 5: \b(?:haikus?|limericks?|acrostiches?|tradui\w*|translat\w*|transform\w*|(?:ce|cette|this|that|these) (?:poemes?|poems?|sonnets?|poesie))\b
+@prevenir | message texte | retard|prevenir|excuser|absen\w*|report(?:er|e)\b|annuler\b|(?:j'|on )annule\b|(?:soiree|reunion|rendez.?vous|rdv|cours|fete|repas|atelier|match) (?:est|sont) (?:annulee?s?|decalee?s?|repoussee?s?|deplacee?s?|reportee?s?)\b|delay\w*|late\b|let .{0,20} know|apolog\w*|cancel\w*|(?:je|on|magasin|boutique|resto\w*|cabinet|salon) (?:sera |est )?ferme[er]?a? (?:du|le|pour|pendant|une|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|demain|exceptionnellement)\b|(?:i'm|i am|we're|we are|(?:shop|store|office|restaurant) (?:is|will be)) clos(?:ed|ing)\b
+c: Le fait et ce qui change pour la personne doivent se lire dès les premières lignes.
+m: Une excuse au plus, simple, sans se rabaisser ni chercher un coupable. La cause en une phrase, seulement si je l'ai donnée. Dis ce qui change concrètement pour la personne, ce qu'elle doit faire, ou qu'elle n'a rien à faire, et la solution si cela ne lui convient pas. Garde mon ton habituel avec elle. Un objet clair si c'est un e-mail. N'invente ni geste commercial ni date : s'il en manque une, tourne la phrase pour s'en passer.
+si 2: \b(?:excus\w*|desole\w*|retards?|annul\w*|absen\w*|report\w*|decal\w*|sorry|apolog\w*|late|cancel\w*|miss\w*|delay\w*|postpon\w*|can't|cannot|resched\w*|(?:ne|n') ?(?:pourra\w*|peux|peut|viendr\w*))\b
+si 6: \b(?:e-?mails?|mails?|newsletter|courriels?)\b
+sauf 7: \b(?:reduction|discount|remise|bon d'achat|voucher|geste commercial)\b
+@message | message |
+c: La personne qui lit cherche d'abord ce qu'on lui demande : le fait en une phrase, puis une seule demande, facile à comprendre.
+m: Garde ma façon de parler. Dis le fait, puis ce que je voudrais, sans reproche caché ni excuse en trop. Enlève tout ce qui pourrait être mal pris à l'écrit, où l'on n'entend pas le ton. Donne le message prêt à envoyer, sans l'expliquer.
+sauf 1: \b(?:un (?:petit )?mot (?:pour|a|au)|a note (?:for|to)|leave a note|consignes?|instructions?|remerci\w*|merci|thank\w*|felicit\w*|congrat\w*|condoleances?|condolences?|sympathy|souhait\w*|bon anniversaire|happy birthday|carte (?:de|pour)|avis|review|reponds?|reply|repondre)\b
+si 3: {CONFLIT}
+sauf 3: \b(?:avis client|happy birthday|bon anniversaire|remerci\w*|thank\w*|felicit\w*|congrat\w*|condol\w*|consignes?|garde\w* (?:mes|les|nos|mon|ma|le|la)|(?:mon|ma|my) date)\b
+sauf 4: \b(?:un (?:petit )?mot (?:pour|a|au)|consignes?|instructions?|garde\w* (?:mes|les|nos|mon|ma|le|la)|(?:watch|feed)\w* (?:my|the|our) (?:cats?|dogs?|kids?|plants?))\b
+p: Rappelle un détail vrai de la dernière fois, puis propose une seule chose, facile à accepter comme à refuser.
+si 6: \b(?:(?:ma|mon) date\b(?! (?:de|d'|limite))|my date\b(?! of)|rencards?|crush|(?:envie de|plaisir de|hate de|aimerais|voudrais|veux|adorerais) (?:le|la|les|te|vous|nous) revoir|se revoi\w*|see (?:her|him|them) again|ask (?:her|him) out|second date|perdu de vue|prendre des nouvelles|catch up with|reconnect|lost touch)\b
+sauf 6: \b(?:can't|cannot|won't|(?:peux|peut|pourrai|viendrai) pas|annul\w*|cancel\w*|report\w*|postpon\w*|cles?|keys?|argent|money|angry|fache\w*|en colere|colleague|collegue|boss|chef|client\w*|rembours\w*|loyer|facture|rent|invoice|police|rupture|quitter|break up|breaking up|excus\w*|apolog\w*)\b
+@nom | * | \bnoms? pour|(?:trouve\w*|cherche|idees?|propose\w*|besoin|choisir|quel)\b.{0,20}\bnoms?\b(?! (?:du|des|de la|de ce|complet))|pseudo\b|comment (?:je (?:peux|pourrais|dois) |on peut )?(?:appeler|nommer) (?:mon|ma|notre|un|une|le) (?!pere|mere|patron|prof|medecin)|\bname (?:for|ideas?)|\bnames for|slogan
+c: Un bon nom se comprend du premier coup à l'oreille et dit quelque chose de ce qu'il nomme ; mieux vaut simple et joli qu'étrange.
+m: Cherche dans des directions vraiment différentes : un lieu, un geste du métier, un objet, un nom de personne. Un bon nom se comprend au téléphone, s'écrit sans hésiter et tient en trois syllabes ou à peu près. Montre une dizaine de noms au plus, avec quelques mots chacun, puis dis franchement lequel tu choisirais. Rappelle qu'il reste à vérifier qu'il est libre.
+sauf 2 3: \b(?:titres?|titles?|slogans?|phrases? d'accroche|taglines?)\b
+sauf 4: \b(?:\d+|un seul|deux|trois|quatre|cinq|dix|vingt|two|three|four|five|ten|twenty|just one) (?:\w+ )?(?:idees? de )?(?:noms?|titres?|slogans?|pseudos?|names?|titles?|usernames?|ideas?|idees?)\b
+sauf 5: \b(?:prenoms?|bebes?|chats?|chiens?|chatons?|chiots?|lapins?|hamsters?|personnages?|heros|villages?|planetes?|bab(?:y|ies)|cats?|dogs?|kittens?|puppy|puppies|rabbits?|characters?|hero|planets?|groupe whatsapp|group chat|titres?|titles?|bateau|boat|voiture|car)\b
+@reviser | apprendre |
+c: Un exemple concret avant chaque règle, et le piège où presque tout le monde tombe.
+m: Choisis pour moi l'essentiel au lieu de tout couvrir : une seule méthode sûre vaut mieux que trois formules. Résous un exemple ligne par ligne. Quand je révise, fais-moi chercher avant de montrer la réponse, car relire ne suffit pas. Pour une langue, des phrases entières qu'on dit vraiment, pas des listes de mots.
+sauf 1: {GESTE}
+sauf 2 3 4: {GESTE}
+si 2 4: \b(?:revis\w*|controles?|examens?|exams?|tests?|interros?|bac|brevet|partiels?|concours|memoris\w*|par coeur|stud(?:y|ying)|memori[sz]\w*|quiz|finals?|midterms?|retenir|fiches?|remember)\b|{SCIENCES}
+sauf 4: \b(?:comme si j'avais|like i'm|as if i were)\b
+si 3: {SCIENCES}
+si 5: \b(?:langues?|anglais|allemand|espagnol|italien|chinois|mandarin|japonais|coreen|portugais|russe|arabe|latin|vocabulaire|vocabulary|vocab|conjug\w+|languages?|english|french|spanish|german|italian|chinese|japanese|korean|portuguese|russian|arabic|toefl|ielts)\b
+sauf 5: \b(?:history|histoire|revolution|cuisine|food|culture|(?:in|en) (?:english|french|anglais|francais))\b
+p: Découpe le geste en étapes, avec pour chacune un repère précis à voir ou à sentir et la façon de se rattraper quand ça part de travers.
+si 6: {GESTE}
+@sport | general apprendre | muscu|entrainement|courir\b|course a pied|reprendre la course\b(?! (?:de|du))|swim\w* (?:training|program|lessons?)|training (?:plan|program|schedule)|(?:start|go|going|for|my) running|running (?:plan|program|shoes)|workout|(?:strength|weight|marathon) training|gym\b|abdos|fitness|natation|nager|marathon
+c: Dis comment progresser d'une semaine à l'autre avec ce que j'ai, et le signe qui doit me faire arrêter.
+m: Donne chaque séance dans l'ordre, avec séries, répétitions, repos et la consigne de placement qui compte le plus. Pour courir, la plupart des sorties restent assez lentes pour pouvoir parler. Rien qui force une zone douloureuse.
+si 2: {CORPS}
+si 3: \b(?:cour(?:ir|s|t|ses?)|courais|footing|marathon|semi|trail|\d+ ?km?|runs?|running|jog\w*|5k|10k)\b
+sauf 3: \b(?:velo|cycl\w*|nat\w+|swim\w*|bike|biking|cours (?:de|d'))\b
+si 4: \b(?:mal (?:au|a la|aux|a l')|douleurs?|douloureu\w*|bless\w*|genoux?|dos|epaules?|chevilles?|tendini\w*|operation|opere\w*|entorse|hernie|enceinte|pain\w*|hurts?|injur\w*|knees?|back pain|bad back|my back|shoulders?|ankles?|surgery|sprain\w*|pregnant|arthr\w*|reprendre|reprise|after a (?:long )?break)\b
+@commerce | general recherche repondre | clients?\b|(?:faire|me faire) connaitre|(?:plus d'|gagner des )abonnes|promouvoir|promote my|grow my (?:channel|account|audience)|more (?:followers|subscribers|views)|(?:mon|ma|notre|ai un|ai une) (?:p?.?tite? )?(?:resto|restaurant|boutique|magasin|commerce)\b|vendre (?:plus|mieux)|ventes\b|chiffre d'affaires|customers|(?:my|our) (?:\w+ )?(?:shop|store|restaurant|cafe)\b|sales\b
+c: Peu d'idées, mais vraiment faisables avec mes moyens, et pensées pour les gens que je veux toucher.
+m: Écarte ce qui marcherait pour n'importe qui d'autre. Cherche ce qui fait revenir plutôt qu'un coup d'éclat, et pars de ce que j'ai déjà. Pour chaque idée : qui vient, pourquoi, ce que ça coûte, ce qui peut la faire échouer. Dis laquelle essayer en premier et à quel chiffre je saurai si ça marche.
+@voyage | voyage |
+c: Moins de choses, mieux enchaînées : un seul moment fort par demi-journée.
+m: Regroupe par quartier pour limiter les trajets, compte les vrais temps de déplacement et de repas, garde une marge chaque jour et une solution s'il pleut. Donne un ordre de prix quand tu en es sûr, et signale ce qui doit être réservé ou vérifié avant de partir.
+sauf 3: \b(?:valises?|bagages?|pack(?:ing)?|suitcase|luggage|carry.on)\b
+sauf 1 2: \b(?:valises?|bagages?|pack(?:ing)?|suitcase|luggage|carry.on|visas?|passeports?|passports?|billets? d'avion|flights? only)\b
+@fete | general | (?<!cadeau d')(?<!cadeau pour l')(?<!cadeaux pour l')anniversaire|(?<!cadeau d')anniv\b|fetes?\b|feter|soirees?\b|mariage|repas de famille|invites?\b|invitation|(?<!third.)party\b|birthday(?! (?:gift|present))|bbq|barbecue
+c: Le plan doit marcher le jour même : qui fait quoi, quand, et quoi faire s'il y a un imprévu.
+m: Remonte depuis l'heure de fin pour fixer le reste. Prépare la veille tout ce qui peut l'être. Vérifie chaque plat avec les allergies et les interdits. Quantités pour le vrai nombre de personnes, enfants compris, et total qui tient dans le budget.
+@cuisine | general | recettes?\b|cuisiner\b|(?<!la )(?<!ma )cuisine\b|(?<!ventre )plats?\b|repas\b|gateaux?\b|manger\b|menus?\b|recipes?\b|cook|meals?\b|dinner|dish\b
+c: Pour chaque cuisson, dis ce qu'on doit voir, sentir ou entendre, car le temps seul trompe d'un four à l'autre.
+m: Donne les étapes dans l'ordre où on les fait vraiment, avec des quantités exactes, le piège principal et comment le rattraper. Dis ce qui peut se préparer à l'avance et par quoi remplacer ce qui manque.
+sauf 1 2: \b(?:menus?|meal plans?|meal prep\w*|idees? de (?:repas|plats?|menus?|diners?)|meal ideas?|dinner ideas?|combien (?:de|d')(?! ?(?:temps|minutes))|quelles? quantites?|how (?:much|many)|liste de courses|shopping list|\d+ (?:repas|diners?|dinners?|meals?|dejeuners?|lunches))\b
+p: Donne les quantités par personne puis au total.
+si 4: (?s:^(?=.*\b(?:combien d\w*|quelles? quantites?|quantites? pour|how (?:much|many))\b)(?=.*\b(?:personnes?|people|guests?|invites?|convives?|adultes?|adults?|enfants?|kids|on (?:est|sera)|nous s(?:ommes|erons)|we(?:'re| are| will be)|(?:pour|for) (?:\d+|huit|dix|douze|quinze|vingt|six|eight|ten|twelve|twenty)|famille|family)\b))
+sauf 4: \b(?:recettes?|recipes?|gateaux?|cakes?|maigrir|lose weight|regime|diet|\d+ ?(?:min|minutes|degres|degrees)|combien de (?:temps|repas|fois)|how many (?:times|meals)|how much (?:time|does it cost)|combien (?:ca )?coute|how long|calories?|proteines?|protein)\b
+p: Fais resservir les mêmes ingrédients d'un repas à l'autre.
+si 5: \b(?:menus? (?:de|pour) (?:la|toute la|une) semaine|meal plans?|meal prep\w*|\d+ (?:idees? de )?(?:repas|diners?|dinners?|meals?|dejeuners?|lunches|meal ideas)|(?:idees? de repas|repas|diners|dinners|meals|lunches)\b.{0,25}\b(?:semaine|week|jours|days))\b
+p: Vérifie chaque plat, un par un, avec ce que j'ai exclu.
+si 6: (?s:^(?=.*\b(?:menus?|meal plans?|meal prep\w*|repas|diners?|dinners?|meals?|dejeuners?|lunches|plats|dishes)\b)(?=.*\b(?:deteste\w*|aime\w* pas|mange\w* pas|supporte\w* pas|allerg\w*|intoleran\w*|vegan\w*|vegetari\w*|halal|casher|kosher|hates?|(?:don't|doesn't|can't|cannot) (?:like|eat|stand)|(?:sans|no|without) (?:gluten|lactose|porc|pork|viande|meat|poisson|fish|noix|nuts|oeufs?|eggs?|lait|milk|dairy|champignons?|mushrooms?|oignons?|onions?))\b))
+sauf 6: \b(?:une recette|a recipe|gateaux?|cakes?|restaurants?)\b
+p: Compte à part ceux qui ne mangent pas de tout.
+si 7: (?s:^(?=.*\b(?:combien d\w*|quelles? quantites?|quantites? pour|how (?:much|many))\b)(?=.*\b(?:deteste\w*|aime\w* pas|mange\w* pas|supporte\w* pas|allerg\w*|intoleran\w*|vegan\w*|vegetari\w*|halal|casher|kosher|hates?|(?:don't|doesn't|can't|cannot) (?:like|eat|stand)|(?:sans|no|without) (?:gluten|lactose|porc|pork|viande|meat|poisson|fish|noix|nuts|oeufs?|eggs?|lait|milk|dairy|champignons?|mushrooms?|oignons?|onions?))\b))
+sauf 7: \b(?:recettes?|recipes?|gateaux?|cakes?|maigrir|lose weight|regime|diet|\d+ ?(?:min|minutes|degres|degrees)|combien de (?:temps|repas|fois)|how many (?:times|meals)|how much (?:time|does it cost)|combien (?:ca )?coute|how long|calories?|proteines?|protein)\b
+@achat | recherche |
+c: Compare sur ce qui compte pour mon usage, pas sur toutes les caractéristiques.
+m: Écarte vite ce qui ne respecte pas mes limites. Dis le vrai défaut de chaque choix qui reste. Donne ton choix clairement, et dans quel cas il faudrait prendre l'autre. Si un prix ou une disponibilité a pu changer, dis-le au lieu de l'affirmer.
+@resume | recherche texte | resum|synthe|summar|sum up|points? cles?|key points
+c: Garde ce qui change une décision ; laisse tomber le reste.
+m: Commence par la conclusion. N'ajoute rien qui ne soit pas dans le document, garde les chiffres exacts et signale ce qui y est flou ou contradictoire.
+sauf 1 2: \bwhat (?:broke|changed|went wrong|you(?:'ve| have)? (?:did|done|fixed|changed|broke|made))\b|\bce (?:que tu as|qui a|que t'as) (?:fait|change|corrige|casse|repare|modifie)\b
+sauf 1: \b(?:livres?|romans?|chapitres?|cours|books?|novels?|chapters?|lessons?|films?|movies?|lecture)\b
+sauf 2: \b(?:chronologi\w*|dans l'ordre|in order|timeline|garde le meme plan|same structure)\b
+si 3: \b(?:documents?|rapports?|reports?|articles?|pdfs?|mails?|e-?mails?|textes?|transcri\w*|notes?|livres?|books?|papers?|reunions?|meetings?|contrats?|contracts?|chapitres?|chapters?|pages?|tableaux?|tables?|compte.rendu|minutes|threads?|discussions?|conversations?|etudes?|study)\b
+sauf 3: \b(?:in|en) (?:\d|une?|deux|trois|one|two|three)\b(?: \w+)? (?:lignes?|phrases?|mots|lines?|sentences?|words)\b
+@panne | depannage |
+c: Commence par ce qui est le plus probable et le plus facile à vérifier, sans rien démonter.
+m: Une vérification à la fois, avec ce que je dois observer et ce que ça veut dire. Préviens avant tout geste qui risque de me blesser ou d'abîmer l'appareil, et dis à partir de quand il vaut mieux appeler quelqu'un. Avant toute remise à zéro, dis comment mettre mes fichiers à l'abri.
+si 4: (?s:^(?=.*\b(?:pc|ordi\w*|laptop|computer|macbook|mac|telephone|phone|iphone|smartphone|tablette|tablet|ipad|disque dur|hard drive|ssd|cle usb|usb (?:stick|drive)|nas)\b)(?=.*\b(?:demarre\w*|boot\w*|(?:won't|doesn't|not) (?:start|turn on)\w*|s'allume|lente?s?|slow\w*|virus|malware|plant\w*|freez\w*|frozen|fige\w*|mise a jour|updates?|reset|reinitialis\w*|remise a zero|remettre a zero|format\w*|factory|(?:ecran|blue|black) (?:bleu|noir|screen)|stockage|storage|full|plein|crash\w*)\b))
+sauf 4: \b(?:ecouteurs?|casque|enceinte|imprimante|manette|clavier|souris|chargeur|earbuds|headphones|headset|speaker|printer|controller|keyboard|mouse|charger|wifi|box|router|app(?:li\w*)?|jeu|game|son\b|sound|fan noise|ventilateur)\b
+@image | image |
+c: Une seule idée forte dans l'image, comprise au premier regard.
+m: Décris une image, pas une intention : le sujet, ce qu'il fait, où il est, d'où vient la lumière, à quelle distance on le voit. Si j'ai interdit quelque chose, décris ce qu'on voit à la place, car un générateur montre souvent ce qu'on lui nomme, même pour le refuser. Laisse de la place vide là où un texte doit venir.
+si 3: \b(?:sans|pas|jamais|aucune?|ni|evite\w*|no|not|never|without|avoid|nothing)\b|n't\b
+si 4: \b(?:textes?|titres?|fonds? d'ecran|couvertures?|titles?|text|wallpapers?|covers?|banners?|bannieres?|slogans?|logo|carte|card|invitation)\b
+sauf 4: \b(?:sans|pas de|aucun|no|without|without any) (?:texte?|mots?|words?|lettering|titres?|titles?)\b

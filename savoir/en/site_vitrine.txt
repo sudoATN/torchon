@@ -1,0 +1,43 @@
+REGLE When two decisions conflict, choose the one that helps the visitor find what they came for faster.
+PUBLIC Start from the person who will open the page. They are very probably on their phone, they won't read everything, and they want to know within a few seconds whether they're in the right place and what they can do there. The first screen (above the fold) answers the first question and leads to the second in a single action.
+COEUR A clear visual hierarchy holds the whole site together: on every screen, a single element dominates and the eye knows where to start. Mark the levels with bold differences in size rather than with boxes and colors, and limit yourself to two fonts. The style must extend the place, brand or person: as long as you don't know what they look like, offer me two directions in a few lines instead of imposing one.
+? clean|simple|minimal|sleek|understated|uncluttered|not too (?:busy|cluttered)|light
+C Keep the look uncluttered: plenty of negative space, and nothing that doesn't serve the visitor.
+M Related elements sit close together, others move apart, following the Gestalt principle of proximity: white space is what organizes the page, not lines or boxes. If an element can disappear without anyone missing it, remove it.
+? price|pricing|rates|menu|fees
+C Present prices in an aligned column, in tabular figures, so they can be compared at a glance.
+M Name on the left, amount on the right, grouped by family if the list is long. No price hidden behind a click; if a rate varies, say in a few words what it depends on. Store them in a single place, separate from the layout, so they can be edited without breaking anything.
+? hours|opening|address|salon|barber|restaurant|cafe|shop|store|club|practice|clinic|garage|associat|nonprofit
+C Put the address, opening hours and means of contact within thumb's reach on every page.
+M Add the schema.org structured data suited to the place: it isn't visible, but it helps search engines understand where it is and when it's open.
+? sign.?up|regist|book|reserv|contact|form\b|order|buy|sell|appointment ! sign.?up|regist|book|reserv|form\b
+C Provide a single main action, visible without searching, with a button that says exactly what it does.
+M If a form is necessary, ask for the bare minimum, explain each error next to the field concerned, keep what has already been typed, and confirm clearly that it has been sent.
+* ? photo|image|picture|pic\b|pics\b|galler ! photo|image|picture
+C Use only real photos, few and large, with a shared color grade.
+M If I don't have any, don't replace them with stock images: they would cast doubt on everything else, and a well-crafted typographic page is enough.
+* ? old|modern|stylish|style|beautiful|pretty|nice|classy|design|pro\b|professional
+C Aim for a contemporary look through precision, not effects: a strict grid, regular spacing, one dominant hue, one neutral and a single accent reserved for the action.
+M The accent keeps its power because it is rare. Care shows in the alignment, the vertical rhythm and the quality of the writing, far more than in gradients.
+? anim|moving|movement|motion|dynamic|effect|alive|lively ! anim|effect
+C Give motion a precise role: short transitions that show where each element comes from and where it goes.
+M Never animate what the visitor came to read, and respect prefers-reduced-motion.
+* ? phone|mobile|cell
+C Design for the phone first (mobile first), then let the page breathe on larger screens.
+M Check that no text overflows, that every button is easy to tap with a thumb, and that nothing essential depends on mouse hover.
+* ? fast|quick|slow|lag|speed
+C The page must open quickly on an average network: images at the right size, very little JavaScript.
+M Aim for a Largest Contentful Paint under 2.5 seconds, with no content jumping during loading. Keep contrast that meets WCAG 2.2 level AA and full keyboard navigation.
+* ? text|copy\b|writ|words|sentence|slogan|tagline|title|headline
+C Write short, concrete copy, in the voice of the place, with buttons that say what will happen (microcopy).
+M The first heading says what it is, for whom and where, not a line that could suit anyone. Remove the superlatives: a precise fact is more reassuring than "quality" or "passion".
+* ? font|typo|letter
+C Let typography carry the identity: a font with character for headings, another very readable one for the rest.
+M Set a type scale with few, well-separated steps, and lines of 45 to 75 characters. Align everything to the same grid, so the eye never stumbles.
+SEUILS Here is what "success" means here, and what you check yourself: the most sought-after information is found in under five seconds, no screen scrolls sideways at 360 pixels wide, body text is at least 16 pixels, every tap target at least 44 pixels, and the page remains understandable if the images don't load.
+METHODE Work from content to form: first the ordered list of what the page must say, then the grayscale wireframe, with no color or images, and finally the style. If the wireframe doesn't work, no decoration will save it. Show me this wireframe before going any further.
+PIEGES Avoid the reflexes of AI-generated sites: purple gradient, three identical cards side by side, decorative icons, carousel, fake testimonials, big headline that says nothing. Don't add a blog, shop or booking system without asking me: if one of them seems useful to you, tell me in one sentence at the end.
+Q style|colou?r|atmosphere|mood|vibe|modern|retro|looks like|similar :: what does the place or brand look like today (atmosphere, colors, logo)?
+Q \d+ ?(?:€|dollar|euros|chf|fr)|[$£] ?\d|http :: what are the exact texts, prices and opening hours to display?
+Q call|e.?mail|whatsapp|sign.?up|regist|book|reserv|contact :: what should the visitor do once convinced: call, write, come in?
+RELIRE as a rushed visitor on their phone, as an art director who asks of every element what would be lost without it, then as the owner, who will have to change a piece of information in six months

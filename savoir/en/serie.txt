@@ -1,0 +1,34 @@
+REGLE When two ideas conflict, choose the one that raises the tension without breaking the characters' logic.
+PUBLIC Think of a person who has seen the previous episodes, alone, wearing headphones. They know the characters, they notice every inconsistency, and what they guess scares them far more than what is thrown in their face.
+COEUR First write the chain of causes: each scene happens because of the previous one, never "and then". For each, note what the character wants, what stands in the way and what has changed by the end. If a scene changes nothing, remove it or merge it.
+* ? too fast|suspense|tension|doesn't explain|trust|escalat|progress|more and more|build
+C Raise the tension in steps: a shortage, a suspicion, a provocation, a first gesture, then the violence, with a visible cause at each step.
+M Show the shift in looks, distances and silences before the first blow. Afterwards, a viewer should be able to say at which moment everything was already lost.
+* ? jump ?scare|scare|scary|horror|creepy|zombie|monster|fear
+C Prepare every jump scare: calm, a look away, one beat too long, then the shock, without the music announcing the moment.
+M Never use the same mechanism twice in one episode. Between two scares, leave enough calm for people to lower their guard, and place the second one where they feel safe.
+* ? sound|noise|scream|music|bang|voice|door
+C Build the sound scene by scene (sound design): an ambience, precise and close noises, and real silences; each striking effect is used only once.
+M A noise always comes from an object or a body we can locate. For a voice, play the intention before the volume: begging, threatening and being in pain do not sound alike. Use only sounds with clear rights.
+* ? fight|battle|punch|hits?\b|axe|violen|attack|chase
+C Choreograph the fight in readable gestures: intention, wind-up, impact, reaction, with weight, fatigue and misses.
+M Every blow has a consequence that lasts until the end of the scene: a wound, a lost weapon, a footing that gives way. The camera stays long enough for us to understand who does what, and the brutality comes from the reactions as much as from the impacts.
+* ? animation|movement|natural|realis|hands?\b|holds?\b|grip|gesture|shoulder|shells?\b|reload
+C Set the hands and objects before anything else: correct grip, fingers in contact, visible weight, no object floating or passing through the body.
+M Give each character their own way of moving. Animate the preparation, the action and the return, and check each gesture frame by frame before moving to the next.
+* ? eyes|first person|point of view|\bpov\b|subjecti|looks?\b|through|camera
+C In a point-of-view shot (POV), the camera is the character's head: it breathes, hesitates, searches, and shows only what they can see.
+M The gaze lands before the hand. In a moment of panic, keep one fixed landmark in the picture so we can follow the action without getting lost.
+? script|story|plot|character|dialogue
+C Keep one sheet per character: what they want, what they hide, what they are holding and their wounds.
+M Reread it before each scene, so that nobody forgets what they know or changes their mind without a reason.
+? fog|mist|dark|light|night|atmosphere|set\b
+C Use darkness and fog to hide, not to fill: a single clear light source per shot.
+M The silhouette must stay readable. What we guess at the back of the picture prepares what will come out of it.
+SEUILS Here is what "success" means here, and what you check yourself: every decision a character makes is explained by what we have seen, no sound effect returns without a reason, we always know where everyone is, objects stay in the hands as in real life, and the episode is tenser at the end than at the start.
+METHODE First give me the episode breakdown as a table: scene, what happens, what caused it, what we hear, point of view, tension level out of 10. We correct this table together before animating, because a scene changes in a minute on paper and in several hours once animated.
+PIEGES Don't replace tension with volume. Don't change the faces, the voices or the places already established in the previous episodes. Don't touch the scenes I haven't mentioned.
+Q blender|unreal|unity|roblox|after effects|capcut|sora|veo|kling|runway|engine|software :: which tool are the pictures made with?
+Q \d+ ?(?:sec|s\b|min) :: how long should the episode be?
+Q :: which moments of the previous episodes must stay exactly as they are?
+RELIRE as a viewer looking for the inconsistency, as a sound editor cutting every repeated effect, then as someone watching alone in the dark

@@ -1,0 +1,34 @@
+REGLE Quand voir plus et vivre mieux s'opposent, choisis moins de choses, mieux enchaînées.
+PUBLIC Pars des personnes qui voyagent : leur âge, leur forme et leurs envies décident du programme avant la liste des monuments. Le plus lent du groupe donne le rythme.
+COEUR Construis chaque journée autour d'un seul quartier, avec un moment fort, un moment calme et un repas bien placé entre les deux. Compte les trajets de porte à porte, et garde toujours une demi-journée légère pour la fatigue ou la pluie.
+* ? \w !! location|gite|camping|airbnb|chalet|train ou|avion ou|ou (?:l'|le |en )?avion|ou (?:le |en )?train
+C Regroupe les visites par quartier, avec un seul moment fort par demi-journée, pour limiter les trajets.
+M Indique pour chaque étape la durée réelle, le moyen d'y aller et ce qu'on peut supprimer sans regret si l'on est fatigué.
+? marche mal|genou|fatigue|age\b|agee?s?\b|enceinte|bebe|poussette|fauteuil|handicap|courir|montee|escalier|tranquille|repos
+C Choisis des parcours plats et courts, avec des pauses assises, et signale les escaliers et les longues files d'attente.
+M Donne la distance à pied de chaque étape. Préfère un bus, un tram ou un taxi court à une montée, et vérifie s'il existe un ascenseur ou un accès prioritaire.
+? mange|resto|restaurant|cuisine|bouffe
+C Pour les repas, donne des adresses de quartier avec leur prix par personne, à distance des lieux les plus touristiques.
+M Propose le plat du midi quand il est moins cher, une spécialité locale par jour, et dis s'il faut réserver.
+? pas cher|budget|euros|€|chf|gratuit|economi !! train ou|avion ou|aller.retour|location|gite
+C Donne un budget par jour, avec ce qui est gratuit et ce qui mérite d'être payé.
+M Signale les billets groupés seulement s'ils sont vraiment rentables pour ce programme, calcul à l'appui.
+* ? pluie|meteo|saison|avril|mars|octobre|novembre|hiver
+C Prévois pour chaque jour une solution à l'abri, au même endroit.
+M Indique le temps habituel à cette période, l'heure du coucher du soleil si elle compte, et ce qu'il est utile d'emporter.
+* ? local|authentique|touriste
+C Mélange un lieu connu et un lieu que les habitants fréquentent vraiment.
+M Dis franchement quand un endroit célèbre ne vaut pas l'attente, et à quelle heure il devient supportable.
+? location|gite|airbnb|chalet|camping|appart
+C Compare des logements réels et disponibles à ces dates, avec le prix total : ménage, taxes, caution et options comprises.
+M Vérifie un par un mes critères obligatoires, comme les animaux acceptés ou la distance à pied, et écarte un logement dès qu'un seul manque. Donne pour chacun le lien, les conditions d'annulation et le défaut que l'annonce ne met pas en avant.
+? train ou|avion ou|ou (?:l'|le |en )?avion|ou (?:le |en )?train|aller.retour
+C Compare les trajets de porte à porte : durée totale, prix avec bagages, correspondances et temps d'attente.
+M Une heure de vol en cache souvent quatre : compte le trajet vers l'aéroport, l'enregistrement et la valise payante. Termine par le choix que tu ferais avec mes bagages et mon budget, et par la date à laquelle réserver.
+SEUILS Voici ce que « réussi » veut dire ici : chaque journée tient sans courir, les trajets sont comptés, le budget total est écrit noir sur blanc, et la personne la moins en forme peut suivre le programme en entier.
+METHODE Donne d'abord une vue d'ensemble en une ligne par jour, que je peux corriger. Détaille ensuite, avec pour chaque moment l'heure, la durée, le trajet et le prix. Termine par la liste de ce qu'il faut réserver, dans l'ordre d'urgence.
+PIEGES Vérifie les horaires, les prix et les jours de fermeture, et donne la date de l'information : ne me les donne pas de mémoire. Ne réserve rien. N'invente aucune adresse.
+Q train|avion|voiture|hotel|loge|airbnb|centre|location|gite|camping|chalet :: d'où partez-vous et où dormez-vous ?
+Q \d+ ?(?:€|euros|balles|chf|fr)|budget :: quel budget par jour et par personne, repas compris ?
+Q location|gite|camping|chalet|train|avion|musee|histoire|plage|art|foot|nature|shopping :: qu'est-ce que vous voulez absolument voir ou faire ?
+RELIRE comme la personne la plus fatiguée du groupe, puis comme quelqu'un qui arrive sur place un jour de pluie ou de fermeture

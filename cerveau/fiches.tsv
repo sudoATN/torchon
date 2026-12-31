@@ -1,0 +1,17 @@
+site_vitrine	site sites page web landing vitrine internet
+jeu_video	jeu jeux score loot respawn spawn pnj npc gameplay (?:le|un|mon|son).saut\b sauter hitbox niveau.\d fps (?<!escape.)game roblox joueur boss perso ennemi ennemis map.roblox zombies map gameplay multijoueur
+application	appli application app apps logiciel programme outil extension.(?:chrome|firefox|de.navigateur) notification
+image	image images photo affiche logo dessin dessine[rz]? illustration portrait midjourney dall.?e stable.diffusion fond.d'ecran tatouage poster flyer miniature
+video	video videos clip montage tiktok shorts reel trailer film
+texte	histoire article dissertation redaction commentaire.de.texte ecri(?:s|re|vez).(?:une|la|le|un|cette|ce).(?:scene|nouvelle|conte|texte|resume|paragraphe) discours poeme chanson roman publicite slogan blog story speech expose presentation.orale
+code	bug bugs code (?<!video.)(?<!tiktok.)script(?!.(?:tiktok|video|youtube|de.film|pour.(?:ma|une|mon|un).(?:video|reel|tiktok|chaine|podcast))) regex sqlite postgres\w* requete.sql base.de.donnees fonction erreur repare plante fix python javascript bouton
+message	mail email mails message sms lettre texto (?:refuse|decline).(?:poliment|l'invitation|son.invitation|cette.invitation|cette.offre|sa.proposition) demande.(?:a|au|aux).(?:mon|ma|mes)\b previen(?:s|dre).(?:mon|ma|mes) prevenir.(?:mon|ma|mes) repondre reponds ecris.(?:a|au|aux|lui|leur)\b dis.lui dis.(?:a|au|aux).(?:mon|ma|mes|un|une|m\.|mme)\b previens.(?:le|la)
+apprendre	explique expliquer cours.(?:de|d\')(?!.jeu) exercice revision reviser apprendre lecon exam controle(?!.(?:technique|parental|d.acces|qualite)) comprendre pratiquer.(?:mon|l') explain learn
+recherche	compare comparer recherche resume resumer tableau (?<!base.de.)donnees chiffres analyse mieux.pour le.mieux lequel laquelle quel.(?:velo|pc|ordi\w*|telephone|casque|micro|aspirateur|matelas|appareil|ecran|clavier) meilleur je.(?:prends|choisis|achete) summary research
+voyage	voyage vacances hotel vol aller.de.(?!l.avant) train.ou avion.ou camping location.(?:a|en|au|pour|avec)\b itineraire road.?trip sejour week.?end visiter (?:\d+|un|deux|trois|quatre|cinq|six|une|deux).(?:jours?|semaines?|nuits?).(?:a|au|en|aux).(?!l'avance|partir|pas\b)[a-z]+
+retouche	rien.que.ce.mot
+depannage	rien.que.ce.mot
+general	recette surprise soiree fete nom.pour noms.pour prenom ranger rangement menage bazar cadeau anniversaire deco decorer decoration jardin muscu muscler courir entrainement chambre
+repondre	rien.que.ce.mot
+piloter	rien.que.ce.mot
+serie	episodes? scenes?.d'animation suspense jump.?scares? court.metrage

@@ -1,0 +1,68 @@
+(?:ca|sa|cela|qui) (?:ne |n')?envoie		(?:l[ea]s?|une?|des|du|deux|trois|quatre|cinq|six|dix|\d+|mon|ma|mes|ton|ta|tes|ce(?! que| qui)|cet|cette|ces|son|sa|ses|nos|vos|leurs?|plusieurs|chaque|tou[ts]e?s?) \w|l'\w	
+(?:ca|sa|cela|qui) (?:ne |n')?[a-z]+		(?:l[ea]s?|une?|des|du|deux|trois|quatre|cinq|six|dix|\d+|mon|ma|mes|son|sa|ses|nos|vos|leurs?|plusieurs|chaque|tou[ts]e?s?) \w|l'\w	
+(?:ca|sa) (?:me |m')?(?:parle|cause) pas(?: du tout)?		(?:de|d'|du|des|a|au|aux|que|trop|assez|\w+ais)\b	
+(?:que |qui )?(?:ca |sa )?(?:claque|dechire|envoie|depote|pete|tue)\b.*	\b(?:portes?|portail|volets?|fenetres?|drapeaux?|fouets?|doigts?|talons?|langue|dents|tissus?|papiers?|pantalon|sacs?|cartons?|robe|feuilles?|ligaments?|muscles?|ballons?|bulles?|pneus?|cordes?|elastiques?|voiles?|collants?|poison|gaz|virus|emballages?|bruit|vent|moteur)(?: \w+)?,?		
+(?:est |soit |etait )?tombee? a l'eau	\b(?:telephone|tel|portable|cles?|montre|bague|lunettes?|sac|velo|chien|chat|enfant|fils|fille|frere|soeur|ballon|drone|camera|appareil|iphone|ordi\w*|voiture|il|elle|je|tu|suis|es|on|quelqu'un|personne|bebe|joueur|heros|personnage)(?: \w+){0,2}		
+tomber a l'eau			\b(?:bateau|bord|nager|piscine|pont|lac|riviere|quai|bouee|noy\w*|ponton|mer)\b
+(?:a|pour) (?:3|2) balles			.
+(?:a|pour) (?:trois|deux) balles	\b(?:blagues?|humour|excuses?|philosophie|psychologie|phrases?|scenario|vannes?|discours|morale)|\b(?:vend\w*|cout\w*|achet\w*|pay\w*|passe\w*|prix|tarif|menu|billet\w*|ticket\w*)\b.*	(?:piece|l'unite|chac\w*|l[ea] |les |par )	
+de fou		rire|furieu	
+prise de tete	\b(?:une|la|cette|notre|votre|leur|grosse|petite|des|les|sans)		
+(?:c'est|cest) (?:la galere|galere|la misere|chaud|tendu)			\b(?:touch\w+|brul\w*|soupe|cafe|chauff\w*|degres|temperature|cuisson|cuit\w*|radiateur|chargeur|casserole|assiette|boisson|thermometre|fil|corde|cable|tissu)\b
+(?:c'est|cest) (?:mort|foutu|rape)	\b(?:telephone|tel|ordi\w*|pc|batterie|ecran|moteur|voiture|tele\w*|imprimante|appareil|tablette|montre|chaudiere|four|clim\w*|ventilo\w*|radiateur|pneus?|embrayage|velo|scooter|scoot|frigo|machine|clavier|souris|console|chargeur|casque|lampe|ampoule|disque dur|plante|poisson|pile|cable|port|charge pas|allume plus|demarre plus|marche plus|fromage|gruyere|carottes?)(?: [\w']+){0,2},?	(?:en|a|de|dans|depuis|finement|pour de bon|(?:(?:l[ea]|mon|ma|ton|ta|son|sa) |l')(?:port|cable|batterie|moteur|ecran|disque|chargeur|pile|frigo|ordi|pc|tel|telephone|ordinateur|appareil|imprimante|tele|machine|console|voiture|montre|tablette|lampe|alternateur|embrayage|four))\b	
+sa race	\b(?:est|et|donne\w*|de|sur|connai\w*|selon|pour|avec|devine\w*|indique\w*|ou|trouve\w*|a|comme|quelle|change\w*|choisi\w*|nom|age|taille|couleur|classe|poids),?		\b(?:chiens?|chiots?|chatons?|cheval|chevaux|vaches?|lapins?|elfes?|nains?|orcs?|adopt\w*|veterinaire|veto|eleveu\w*)\b
+(?:me suis|m'suis|s'est|sest) pris la tete		(?:avec|sur) 	
+nickel(?: chrome)?	\b(?:en|au|du|de|le|batteries?|plaque\w*|alliage|allergi\w*|pieces?|fil|cordes?|chrome)		\b(?:metal\w*|metaux|alliage|zinc|cuivre|lithium|soudure)\b
+(?:les|ses) doigts dans le nez	\b(?:met\w*|mis|fourr\w*|a|avec|enlev\w*|retir\w*|garde)		
+(?:mettre|met|mets) (?:la gomme|le paquet)		\w	
+(?:mettre|met|mets) sur le banc			\A(?!.*\b(?:foot\w*|matchs?|equipe|joueu\w*|coach|compo\w*|titulaires?|remplacants?|basket|hand|onze)\b)
+poser? un lapin	\b(?:a|ai|as|ont|avait|avoir)	(?:sur|dans|en|devant|derriere|a cote|qui|blanc|gris)\b	
+tomber? dans les pommes	\b(?:est|suis|es|etait|sont|il|elle|on|je|tu|qui|ils|elles)		
+(?:j'ai|ai) (?:trop |grave |une )*(?:la dalle|les crocs|les boules|les nerfs|la haine|la rage|les glandes|le seum|faim de loup)		(?:qui|que|du|des|(?:de |d')(?!(?:(?:ne|pas|plus|me|te|se|le|la|les|y|en|lui|leur|tout|toujours) |[mtsl]')*[a-z]+(?:er|ir|re)\b)|(?:de |d')(?:vaincre|vivre|gagner|reussir))	
+j'ai (?:du pain sur la planche|du pain)		(?:a decouper|a pain|en bois)	
+(?:c'est|cest) (?:carre|carre dans l'axe)			\b(?:rectang\w*|ronde?s?|forme|format|cercles?|triangles?|metres?|cm|pixels?|dimensions?|ovale)\b
+(?:ca|sa) (?:ne |n')?pique (?:les|aux) yeux			\b(?:oignons?|fumee|shampoo?ing|savon|piscine|chlore|gaz|larmes?|lentilles?|allergi\w*|spray|creme|collyre)\b
+(?:pour moi |pour nous )?(?:c'est|cest) (?:du chinois|de l'hebreu|du charabia)(?: pour moi)?		(?:ou|et|simplifie|traditionnel|mandarin|ancien)\b	\b(?:tradui\w*|langues?|japonais|mandarin|cantonais|coreen|caracteres?|ecrit en|ecriture|arabe|pekin|chine|tatouage)\b
+.*\ben live			\b(?:twitch|stream\w*|youtube|tiktok|insta\w*|diffus\w*|cameras?|concert|abonnes|viewers|antenne)\b|\b\d\d? ?h\b
+(?:(?:il|elle|on|je|tu) (?:ne )?|j'y )(?:pige|capte|bite) .+			\b(?:tel|telephone|portable|reseau|wifi|4g|5g|antenne|signal|radio|box|campagne|sous-sol|metro|operateur|forfait|micro)\b
+(?:ca|sa) (?:ne |n')?(?:tient|tenait) (?:pas|plus) debout			\b(?:tables?|chaises?|meubles?|etageres?|tente|figurines?|plantes?|murs?|statues?|trepied|bebe|support|lampe|piquets?)\b
+tu (?:geres|assures|dechires)\b.*	\b(?:comment|combien|que|quoi|si|quand|qui|ou|quel\w*)(?: \w+)?		
+(?:on|pars) (?:.+ )?sur		(?:une?|des|du) (?:petite |grande |longue |belle )?(?:iles?|plages?|routes?|chemins?|sentiers?|cotes?|terrain|bateau|montagnes?|continent|planetes?|parking|pistes?|quai|autoroute)\b	
+bornes?		(?:de|d'|en|a|pour|wifi|usb|electr\w*|arcade|interactiv\w*|tactiles?|incendie|solaires?|automat\w*|kilometriques)\b	
+balance(?:-moi| moi)?	\b(?:la|une|ta|ma|sa|de|en|cette|leur|ca|qui)		
+(?:ca|sa) (?:ne |n')?manque de .+			\b(?:recettes?|cuisine\w*|dessert|gouter|repas|four|patisserie|patissier\w*|ingredients?|farine|sucre|poele|sauces?|fromage|beurre|recipes?|dinner|kitchen|meals?|food|oven|pasta|rice|chicken|steak|eggs?|grill|bbq|soup|cake)\b
+(?:.*\b(?:du gateau|du rechauffe|le poisson|la tarte|des salades|la sauce|les carottes)|dar)			\b(?:recettes?|cuisine\w*|dessert|gouter|repas|four|patisserie|patissier\w*|ingredients?|farine|sucre|poele|sauces?|fromage|beurre|recipes?|dinner|kitchen|meals?|food|oven|pasta|rice|chicken|steak|eggs?|grill|bbq|soup|cake)\b
+went (?:off the rails|sideways|pear.shaped|tits up|haywire)	\b(?:cars?|trucks?|trains?|bikes?|crabs?|tables?|players?|sprites?|bus|boat|ball|camera|he|she)(?: \w+)?		
+let (?:me|him) cook|cooked			\b(?:recettes?|cuisine\w*|dessert|gouter|repas|four|patisserie|patissier\w*|ingredients?|farine|sucre|poele|sauces?|fromage|beurre|recipes?|dinner|kitchen|meals?|food|oven|pasta|rice|chicken|steak|eggs?|grill|bbq|soup|cake)\b
+cooked		(?:the|a|an|some|my|it|them|for|at|with|in|on)\b	
+mid	\b(?:in|the|from|by|until|to)	(?:lengths?|heights?|priced?|budgets?|priority|tier|weight|rise|brown|gr[ea]y|blue|sections?|levels?|sizes?|sized|century|range|games?|lane|seasons?|weeks?|months?|years?|days?|mornings?|air|roll|sentences?|way|tones?|term|journey|project|\d\w*)\b	
+spill the tea		(?:on|over|onto|all|in)\b	
+the goat		(?:escaped|eats?|ate|jump\w*|runs?|cheese|farm|milk|who|that|and the)\b	\b(?:farm\w*|sheep|milk|cheese|barn|horns|herd|fences?|village|cows?|chickens?)\b
+she ate that		\w	
+this is fire		(?!and|but|so|because|bro|dude|man|lol|lmao|rn|tho|though|fr|ngl|tbh|please|honestly)\w	
+took the l		(?:trains?|line|subway|bus|to|from)\b	
+i m dead		(?:tired|serious|inside|set|sure|broke|last|asleep|on|in|at|to|from|against|even|center)\b	
+(?:a )?pete un (?:cable|plomb)		(?:dans|sur|en)\b	\b(?:prises?|disjonct\w*|fusibles?|courant|electri\w*|perceuse|perc\w+|tableau electrique|compteur)\b
+crush	\b(?:candy|orange)	(?:the|a|saga|les|des|garlic|ice)\b	
+fait? n'importe quoi			.
+(?:m'a|ma|t'a|ta) tape		(?:mon|ma|mes|ton|ta|tes) (?:petite? |grande? )?(?:freres?|soeurs?|cousine?s?|pere|mere|oncle|voisine?|copine?|pote)\b	
+(?:don't|dont|do not) cut corners		(?:on|of|off|from) (?:the|my|this) (?:box|paper|cards?|square|photo|image|page|table|frame)\b	
+en live			\A(?!.*\b(?:twitch|stream\w*|youtube|tiktok|insta\w*|diffus\w*|cameras?|concert|abonnes|viewers|antenne)\b).*\bpart\w* en live
+(?:sans|pas de) (?:chichi|chichis|blabla|bla bla)			.
+no cap	\b(?:has|have|there's|there is|with|is|are)	(?:on|for|to|at|in|per|limits?)\b	
+gutted	\b(?:i|we|they|he|she|you|fire|have|has|had|(?:cleaned|scaled|skinned) and|a|the|freshly)	(?:the|a|my|our|it|and (?:cleaned|scaled)|fish|house|building|trout|salmon|kitchen|bathroom)\b	
+stoked		(?:the|a|up)\b	\b(?:fireplace|furnace|coals?|embers|stove)\b
+unhinged			\b(?:doors?|gates?|hinges?|cabinets?|lids?|shutters?)\b
+crunchy			\A(?!.*\b(?:sounds?|audio|mic|micro|bass|guitars?|distort\w*|kick|snare|mix|beats?|tracks?|808|tone|amp|music|son|musique|lofi|lo-fi|drums?|synths?)\b)
+buggy	\b(?:a|the|my|our|baby|golf|beach|dune|horse|double)	(?:ride|for|with|to|from|wheels?|tou?r|and horse)\b	\b(?:baby|golf|beach|horses?|dunes?|pram|amish)\b
+muppets?		(?:show|movie|babies|christmas)\b	\b(?:kermit|piggy|puppets?|jim henson)\b
+swatted			\b(?:fly|flies|wasps?|mosquitos?|mosquitoes|bugs?|bees?|ball|insects?|away)\b
+quid		pro quo\b	
+cringe	\b(?:i|you|we|they|to|me|people|always|makes? (?:me|you|us|them)|je|tu|on)		
+coucou		suisse\b	\b(?:horloges?|pendules?|oiseaux?|nid|coucous)\b
+(?:crevant|marrant|soulant|chiant)	\b(?:en|en se)		
+sapes?	\b(?:tu|je|il|elle|on|qui|me|te|nous)		
+(?:casquer|pigeonner)			\b(?:motos?|scooter|velo|casques?|pigeons?|pigeonneaux)\b
+raclee			\b(?:peinture|carottes?|casserole|poele|planche|parquet)\b
+tarins?			\b(?:oiseaux?|nid|plumes|mangeoire|aulnes?)\b
+bangers?			\b(?:mash|sausages?|saucisses?|firework\w*|feu d'artifice|petards?)\b

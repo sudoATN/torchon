@@ -1,0 +1,11 @@
+(?:(?<= a )|(?<='a )|(?<= ai )|(?<='ai )|(?<= as )|(?<='as )|(?<= ont )|(?<=avons )|(?<=avez )|(?<=avait ))one[ -]?shot(?:te|ted)?(?= (?:le |la |les |ce |cet |cette |ces |un |mon |ton |son )?(?:boss|joueurs?|ennemis?|monstres?|mobs?|perso\w*|mecs?|types?|adversaires?)\b)	tué en un seul coup
+(?:(?<= a )|(?<='a )|(?<= ai )|(?<='ai )|(?<= as )|(?<='as )|(?<= ont )|(?<=avons )|(?<=avez )|(?<=avait ))one[ -]?shot(?:te|ted)?(?= (?:le |la |les |l'|un |une |ce |cet |cette |ces |mon |ma |mes |ton |ta |tes |tout |toute ))	réussi du premier coup
+(?:(?<=boss )|(?<=perso )|(?<=personnage )|(?<=heros )|(?<=sort ))(?:il )est (?:trop |completement |grave |vraiment )?pete(?![\w])	est beaucoup trop puissant
+(?:(?<=arme )|(?<=classe )|(?<=epee )|(?<=unite )|(?<=carte )|(?<=attaque ))(?:elle )est (?:trop |completement |grave |vraiment )?petee(?![\w])	est beaucoup trop puissante
+(?<!le )(?<!un )(?<!du )(?<!ce )(?<!nouveau )nerf[ -]l[ea](?=\s*(?:[.,;:!?…)]|$)| (?:mais|et|un peu|vraiment|beaucoup|trop|grave|stp|svp|s'il|vite|direct|sans|pour|avant|sinon|de ouf|fort|legerement)\b)	affaiblis-le
+(?<!les )(?<!des )(?<!un )(?<!le )nerf[ -]les(?=\s*(?:[.,;:!?…)]|$)| (?:mais|et|un peu|vraiment|beaucoup|trop|grave|stp|svp|s'il|vite|direct|sans|pour|avant|sinon|de ouf|fort|legerement)\b)	affaiblis-les
+(?<!le )(?<!un )(?<!du )(?<!ce )(?<!nouveau )buff[ -]l[ea](?=\s*(?:[.,;:!?…)]|$)| (?:mais|et|un peu|vraiment|beaucoup|trop|grave|stp|svp|s'il|vite|direct|sans|pour|avant|sinon|de ouf|fort|legerement)\b)	renforce-le
+(?<!les )(?<!des )(?<!un )(?<!le )buff[ -]les(?=\s*(?:[.,;:!?…)]|$)| (?:mais|et|un peu|vraiment|beaucoup|trop|grave|stp|svp|s'il|vite|direct|sans|pour|avant|sinon|de ouf|fort|legerement)\b)	renforce-les
+(?:(?<=et )|(?<=puis )|(?<=, ))ship(?:pe)?(?= (?:ce soir|demain|aujourd|avant|asap|maintenant|direct|des que|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))	publie
+(?<=\bon )ship(?:pe)?(?= (?:ce soir|demain|aujourd|avant|asap|maintenant|direct|quand|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|le |la |les |l'|ca\b))	publie
+(?:(?<= a )|(?<='a )|(?<= ai )|(?<='ai )|(?<= as )|(?<='as )|(?<= ont )|(?<=avons )|(?<=avez )|(?<=avait ))hallu(?:cine)?(?= (?:le |la |les |l'|un |une |des |ce |cette |son |sa |ses ))	inventé
